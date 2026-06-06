@@ -107,6 +107,19 @@
     background:rgba(255,255,255,.08);color:var(--paper);font-size:14px;min-width:260px;font-family:inherit}
   .signup input::placeholder{color:rgba(251,250,248,.5)}
 
+  /* DLM section */
+  .dlm-stack{display:flex;flex-direction:column;gap:14px;margin-top:36px}
+  .dlm-row{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px;border-left-width:4px}
+  .dlm-good{border-left-color:var(--sky)}
+  .dlm-bad{border-left-color:#e8a3a3}
+  .dlm-head{font-size:13px;font-weight:700;letter-spacing:-0.01em;color:var(--ink-soft)}
+  .dlm-flag{margin-right:4px}
+  .dlm-sent{margin-top:10px;font-size:18px;font-weight:500;letter-spacing:-0.01em;line-height:1.5}
+  .dlm-sent .arc{background:var(--sky);border-radius:4px;padding:1px 4px}
+  .dlm-sent .arc-bad{background:#f6d6d6;border-radius:4px;padding:1px 4px}
+  .dlm-sent .add{background:var(--sky);border-radius:4px;padding:0 3px}
+  .dlm-note{margin-top:12px;font-size:14px;color:var(--ink-soft);font-weight:500}
+
   footer{padding:40px 0;border-top:1px solid var(--line);color:var(--ink-soft);font-size:13px}
   .foot-in{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 </style>
@@ -119,6 +132,7 @@
     <div class="nav-links">
       <a href="#why">왜 짧을까</a>
       <a href="#devices">6가지 장치</a>
+      <a href="#dlm">의존거리</a>
       <a href="#library">학습 노트</a>
     </div>
     <a class="btn" href="#start">시작하기 →</a>
@@ -178,6 +192,33 @@
       <div class="card"><div class="num">06</div><h3>부정사구 · to-infinitive</h3>
         <div class="ex"><b>I came.</b> → I came <span class="add">to see you.</span></div></div>
     </div>
+  </div>
+</section>
+
+<section id="dlm">
+  <div class="wrap">
+    <div class="eyebrow">The principle</div>
+    <h2 class="tight">의존거리 최소화 — 모든 언어가 지키는 법칙</h2>
+    <p class="lead"><b>Dependency Length Minimization (DLM)</b>: 문법적으로 연결된 두 단어는 가까이 두려는 보편 경향. 37개 언어에서 확인됐어요(Futrell·Mahowald·Gibson, 2015). 연결이 멀어질수록 뇌가 RAM처럼 붙들고 있어야 할 부담이 커지기 때문입니다. 길어도 되지만, <b>멀리 떨어진 연결(center-embedding)은 피한다</b> — 이게 핵심.</p>
+
+    <div class="dlm-stack">
+      <div class="dlm-row dlm-good">
+        <div class="dlm-head"><span class="dlm-flag">✅</span> 영어 · 오른쪽 가지치기 (right-branching)</div>
+        <div class="dlm-sent">I met the man <span class="arc">who wrote the book</span> <span class="arc">that won the prize.</span></div>
+        <div class="dlm-note">연결이 <b>짧게 이어짐</b> → 부담 낮음 → 끝을 몰라도 계속 매달 수 있음</div>
+      </div>
+      <div class="dlm-row dlm-bad">
+        <div class="dlm-head"><span class="dlm-flag">❌</span> 가운데 끼워넣기 (center-embedding)</div>
+        <div class="dlm-sent">The reporter <span class="arc-bad">who the senator <span class="arc-bad">who Mary met</span> attacked</span> ignored the president.</div>
+        <div class="dlm-note">연결이 <b>멀리 떨어져</b> 겹침 → RAM 폭발 → 모든 언어가 회피</div>
+      </div>
+      <div class="dlm-row dlm-good">
+        <div class="dlm-head"><span class="dlm-flag">✅</span> 한국어·일본어 · 연결어미로 나열 (chaining)</div>
+        <div class="dlm-sent">아침에 일어나<span class="add">서</span>, 커피를 내리<span class="add">고</span>, 뉴스를 보<span class="add">면서</span> 준비했다.</div>
+        <div class="dlm-note">절을 <b>순차로 이어 붙임</b> → 끼워넣지 않으니 거리 짧음 (단, 본동사가 끝이라 천장이 낮음)</div>
+      </div>
+    </div>
+    <p class="lead" style="margin-top:28px">결론: 세 언어 모두 DLM을 지킵니다. 영어는 <b>오른쪽 가지치기</b>로, 한국어·일본어는 <b>연결어미 나열</b>로 메모리 부담을 피할 뿐이에요.</p>
   </div>
 </section>
 
