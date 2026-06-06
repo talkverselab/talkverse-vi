@@ -188,12 +188,23 @@ var LESSON={ sets:[
 var enVoice=null, rate=0.85;
 function pickVoice(){ try{ var vs=speechSynthesis.getVoices(); enVoice=vs.find(function(v){return /en[-_]US/i.test(v.lang);})||vs.find(function(v){return /^en/i.test(v.lang);})||null; if(!vs.length||!enVoice){ /* maybe later */ } }catch(e){} }
 if('speechSynthesis' in window){ pickVoice(); speechSynthesis.onvoiceschanged=pickVoice; } else { document.getElementById('tts-warn').style.display='block'; }
+function nativeTTS(){ return (window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.TextToSpeech) || null; }
 function say(text, onend){
-  if(!('speechSynthesis' in window)){ onend&&onend(); return; }
-  try{ speechSynthesis.cancel(); }catch(e){}
-  var u=new SpeechSynthesisUtterance(text); u.lang='en-US'; u.rate=rate; if(enVoice) u.voice=enVoice;
-  u.onend=function(){ onend&&onend(); }; u.onerror=function(){ onend&&onend(); };
-  setTimeout(function(){ speechSynthesis.speak(u); }, 30);
+  var done=false; function fin(){ if(!done){done=true; onend&&onend();} }
+  var tts=nativeTTS();
+  if(tts){ // 앱: 네이티브 기기 TTS
+    try{ tts.stop(); }catch(e){}
+    tts.speak({text:text, lang:'en-US', rate:rate, pitch:1.0, volume:1.0}).then(fin).catch(fin);
+    return;
+  }
+  if('speechSynthesis' in window){ // 웹: 브라우저 음성
+    try{ speechSynthesis.cancel(); }catch(e){}
+    var u=new SpeechSynthesisUtterance(text); u.lang='en-US'; u.rate=rate; if(enVoice) u.voice=enVoice;
+    u.onend=fin; u.onerror=fin;
+    speechSynthesis.speak(u);
+    return;
+  }
+  fin();
 }
 
 // ── 상태 ──
