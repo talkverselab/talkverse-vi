@@ -135,7 +135,10 @@
     <div class="vidcard">
       <div class="label" style="margin-bottom:6px">📺 원음 영상 (개인 학습용)</div>
       <div class="hint" style="margin-top:0">TTS로 칼집을 익힌 뒤, 원어민 원음으로 같은 부분을 들어보세요. TED 원본이라 개인 학습용입니다.</div>
-      <button class="btn btn-ghost" id="showvid" style="margin-top:12px">▶ 이 SET 원음 보기</button>
+      <div class="bar" style="margin-top:12px">
+        <button class="btn btn-ghost" id="showvid">▶ 앱 안에서 보기</button>
+        <a class="btn btn-sky" id="extvid" target="_blank" rel="noopener">↗ 유튜브에서 열기</a>
+      </div>
       <div class="videobox" id="vidwrap" style="display:none"></div>
     </div>
   </div></section>
@@ -292,11 +295,11 @@ document.getElementById('nextset').onclick=function(){loadSet((setIdx+1)%LESSON.
 document.querySelectorAll('.spd').forEach(function(b){b.onclick=function(){rate=parseFloat(b.dataset.r);document.querySelectorAll('.spd').forEach(function(x){x.classList.remove('on');});b.classList.add('on');};});
 
 // 원음 영상
-var vidWrap=document.getElementById('vidwrap'), showVidBtn=document.getElementById('showvid');
-function resetVid(){ vidWrap.style.display='none'; vidWrap.innerHTML=''; showVidBtn.style.display='inline-flex'; }
+var vidWrap=document.getElementById('vidwrap'), showVidBtn=document.getElementById('showvid'), extVid=document.getElementById('extvid');
+function resetVid(){ vidWrap.style.display='none'; vidWrap.innerHTML=''; showVidBtn.style.display='inline-flex'; var st=SET.vstart||10; extVid.href='https://www.youtube.com/watch?v='+LESSON.youtubeId+'&t='+st+'s'; }
 showVidBtn.onclick=function(){
   var st=SET.vstart||10;
-  vidWrap.innerHTML='<iframe src="https://www.youtube.com/embed/'+LESSON.youtubeId+'?start='+st+'&rel=0&modestbranding=1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>';
+  vidWrap.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+LESSON.youtubeId+'?start='+st+'&playsinline=1&rel=0&modestbranding=1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>';
   vidWrap.style.display='block'; showVidBtn.style.display='none';
 };
 
