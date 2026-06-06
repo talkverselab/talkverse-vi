@@ -60,6 +60,15 @@
   .panel .next{margin-top:12px;font-size:15px}.panel .next b{background:#fff3c4;border-radius:5px;padding:1px 5px}
   .calib{margin-top:16px;border:1px dashed var(--line);border-radius:12px;padding:14px 16px;background:var(--paper-2)}
   .calib code{font-size:12px;color:var(--ink-soft);word-break:break-all}
+  /* embedding reminder bar */
+  .embedbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:6px 0 4px;padding:10px 14px;background:var(--paper-2);border:1px solid var(--line);border-radius:12px;font-size:13px}
+  .embedbar .lab{font-weight:700;color:var(--ink)}
+  .echip{font-size:12px;font-weight:700;color:var(--ink-soft);background:#fff;border:1px solid var(--line);padding:4px 10px;border-radius:999px;transition:.2s}
+  .echip.on{background:var(--sky);color:var(--ink);border-color:var(--sky);transform:scale(1.06)}
+  .ebnote{font-size:12px}
+  .vembed{display:inline-block;font-size:12px;font-weight:700;padding:5px 13px;border-radius:999px;margin-bottom:6px}
+  .vembed.is{background:var(--sky);color:var(--ink)}
+  .vembed.no{background:#fff;border:1px solid var(--line);color:var(--ink-soft)}
 </style>
 </head>
 <body>
@@ -82,11 +91,21 @@
     </div>
   </header>
 
+  <div class="embedbar">
+    <span class="lab">📌 암기! Embedding 4:</span>
+    <span class="echip" data-k="관계절">① 관계절</span>
+    <span class="echip" data-k="분사">② 분사</span>
+    <span class="echip" data-k="전치사구">③ 전치사구</span>
+    <span class="echip" data-k="동격">④ 동격</span>
+    <span class="ebnote muted" id="eb-note">— 명사 뒤로 잇는 4가지. 지금 청크의 장치가 켜집니다.</span>
+  </div>
+
   <!-- STEP 1: vocab carousel -->
   <section style="padding:14px 0;border:none" id="step1">
     <div class="card">
       <div class="label">Step 1 · 청크 단어 미리보기 (RAM 비우기)</div>
       <div class="vcard">
+        <div id="v-embed"></div>
         <div class="vchunk" id="v-chunk"></div>
         <div class="vterm" id="v-term"></div>
         <div class="vko" id="v-ko"></div>
@@ -174,21 +193,21 @@ var SENTENCE_KO = "내가 27살이었을 때, 나는 경영 컨설팅이라는 �
 
 // 청크 단위 단어 (이전/다음으로 순회)
 var VOCAB = [
-  {chunk:"(강연 주제)", term:"grit", ko:"끈기 · 투지", note:"열정(passion) + 인내(perseverance). 이 강연의 핵심어."},
-  {chunk:"I left a very demanding job", term:"demanding", ko:"고된, 힘이 많이 드는", note:"a very demanding job = 아주 고된 일."},
-  {chunk:"in management consulting", term:"management consulting", ko:"경영 컨설팅", note:"기업 경영을 자문하는 직종."},
-  {chunk:"for a job that was…", term:"even more demanding", ko:"훨씬 더 고된", note:"앞의 일보다 더 힘든 — 관계절로 'a job'을 수식."},
-  {chunk:": teaching", term:"teaching", ko:"가르치는 일 · 교직", note:"콜론 뒤 동격. 그 'job'의 정체를 밝힘."}
+  {chunk:"(강연 주제)", term:"grit", ko:"끈기 · 투지", note:"열정(passion) + 인내(perseverance). 이 강연의 핵심어.", role:"주제어", embedKey:null},
+  {chunk:"I left a very demanding job", term:"demanding", ko:"고된, 힘이 많이 드는", note:"a very demanding job = 아주 고된 일.", role:"문장의 뼈대 (S+V+O)", embedKey:null},
+  {chunk:"in management consulting", term:"management consulting", ko:"경영 컨설팅", note:"기업 경영을 자문하는 직종. 'in'으로 job에 붙음.", role:"전치사구", embedKey:"전치사구"},
+  {chunk:"for a job that was…", term:"even more demanding", ko:"훨씬 더 고된", note:"'that'으로 'a job'을 뒤에서 수식.", role:"관계절", embedKey:"관계절"},
+  {chunk:": teaching", term:"teaching", ko:"가르치는 일 · 교직", note:"콜론 뒤. 그 'job'의 정체를 명사로 다시 말함.", role:"동격", embedKey:"동격"}
 ];
 
 // 칼집(juncture) — Step4 자동정지 지점. time 추정값, 보정 가능.
 var MARKS = [
-  {t:13.0, en:"When I was 27 years old,", ko:"내가 27살이었을 때,", role:"종속 부사절(배경)", sig:["Pause","Lengthening"], embed:null, note:"문장 앞 배경절. 'old' 뒤를 늘이고 멈춰 경계를 알림.", next:"이제 주어·동사가 나옵니다."},
-  {t:15.6, en:"I left a very demanding job", ko:"나는 아주 고된 일을 떠났다", role:"주절 핵심 (S+V+O)", sig:["Pitch reset"], embed:null, note:"문장의 뼈대. 여기서 이미 완결. 뒤는 전부 덤.", next:"명사 'job'에 살을 붙입니다."},
-  {t:17.4, en:"in management consulting", ko:"경영 컨설팅 분야의", role:"전치사구", sig:["Lengthening"], embed:"전치사구 (③)", note:"'in' = 칼집. 앞의 job을 뒤에서 수식.", next:"또 다른 전치사구."},
-  {t:18.7, en:"for a job", ko:"어떤 일자리를 위해", role:"전치사구", sig:["Pause"], embed:"전치사구 (③)", note:"'for' = 칼집. 새 명사 'a job' 등장.", next:"이 job을 관계절로 꾸밉니다."},
-  {t:20.7, en:"that was even more demanding", ko:"훨씬 더 고된", role:"관계절", sig:["Pitch reset"], embed:"관계절 (①)", note:"'that' = 칼집. 'a job'을 수식.", next:"콜론 뒤에서 정체 공개."},
-  {t:22.3, en:"teaching.", ko:"바로 — 가르치는 일.", role:"동격 (appositive)", sig:["Pause","Lengthening"], embed:"동격 (④)", note:"콜론 자리에서 길게 멈춘 뒤 'teaching'. 앞 job을 명사로 다시 말함.", next:"한 문장 안에 전치사구·관계절·동격이 모두 쌓였습니다."}
+  {t:13.0, en:"When I was 27 years old,", ko:"내가 27살이었을 때,", role:"종속 부사절(배경)", sig:["Pause","Lengthening"], embed:null, embedKey:null, note:"문장 앞 배경절. 'old' 뒤를 늘이고 멈춰 경계를 알림.", next:"이제 주어·동사가 나옵니다."},
+  {t:15.6, en:"I left a very demanding job", ko:"나는 아주 고된 일을 떠났다", role:"주절 핵심 (S+V+O)", sig:["Pitch reset"], embed:null, embedKey:null, note:"문장의 뼈대. 여기서 이미 완결. 뒤는 전부 덤.", next:"명사 'job'에 살을 붙입니다."},
+  {t:17.4, en:"in management consulting", ko:"경영 컨설팅 분야의", role:"전치사구", sig:["Lengthening"], embed:"전치사구 (③)", embedKey:"전치사구", note:"'in' = 칼집. 앞의 job을 뒤에서 수식.", next:"또 다른 전치사구."},
+  {t:18.7, en:"for a job", ko:"어떤 일자리를 위해", role:"전치사구", sig:["Pause"], embed:"전치사구 (③)", embedKey:"전치사구", note:"'for' = 칼집. 새 명사 'a job' 등장.", next:"이 job을 관계절로 꾸밉니다."},
+  {t:20.7, en:"that was even more demanding", ko:"훨씬 더 고된", role:"관계절", sig:["Pitch reset"], embed:"관계절 (①)", embedKey:"관계절", note:"'that' = 칼집. 'a job'을 수식.", next:"콜론 뒤에서 정체 공개."},
+  {t:22.3, en:"teaching.", ko:"바로 — 가르치는 일.", role:"동격 (appositive)", sig:["Pause","Lengthening"], embed:"동격 (④)", embedKey:"동격", note:"콜론 자리에서 길게 멈춘 뒤 'teaching'. 앞 job을 명사로 다시 말함.", next:"한 문장 안에 전치사구·관계절·동격이 모두 쌓였습니다."}
 ];
 
 // ── 상태 (localStorage 영속) ──
@@ -201,8 +220,17 @@ var vi=0;
 var elChunk=document.getElementById('v-chunk'),elTerm=document.getElementById('v-term'),elKo=document.getElementById('v-ko'),
     elNote=document.getElementById('v-note'),elIdx=document.getElementById('v-idx'),
     bKnow=document.getElementById('v-know'),bSave=document.getElementById('v-save');
+var ebNote=document.getElementById('eb-note');
+function highlightEmbed(key){
+  document.querySelectorAll('.echip').forEach(function(c){ c.classList.toggle('on', c.dataset.k===key); });
+  if(ebNote) ebNote.textContent = key ? '→ 지금: '+key+' (외우세요!)' : '— 명사 뒤로 잇는 4가지. 지금 청크의 장치가 켜집니다.';
+}
 function renderVocab(){
   var v=VOCAB[vi];
+  var eb=document.getElementById('v-embed');
+  if(v.embedKey){ eb.className='vembed is'; eb.textContent='＋ Embedding · '+v.role; }
+  else{ eb.className='vembed no'; eb.textContent=v.role; }
+  highlightEmbed(v.embedKey);
   elChunk.textContent='청크 · '+v.chunk;
   elTerm.textContent=v.term;
   elKo.textContent=v.ko;
@@ -275,7 +303,8 @@ function showPanel(i){
   m.sig.forEach(function(s){var b=document.createElement('b');b.textContent='🔊 '+s;sig.appendChild(b);});
   document.getElementById('p-chunk').textContent='“'+m.en+'”';
   document.getElementById('p-ko').textContent=m.ko;
-  document.getElementById('p-embedwrap').innerHTML = m.embed ? '<span class="embed-tag">＋ Embedding · '+m.embed+'</span>' : '';
+  document.getElementById('p-embedwrap').innerHTML = m.embed ? '<span class="embed-tag">＋ Embedding · '+m.embed+' (외우세요!)</span>' : '';
+  highlightEmbed(m.embedKey);
   document.getElementById('p-note').textContent=m.note;
   document.getElementById('p-next').innerHTML = m.next ? '👉 <b>'+m.next+'</b>' : '';
   panel.className='panel show';
