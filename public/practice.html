@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Practice · Grit — Longform</title>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet" />
+<style>
+  :root{--ink:#161512;--ink-soft:#5b574f;--paper:#fbfaf8;--paper-2:#f3f1ec;--line:#e7e3db;--sky:#b9dff0;--sky-2:#b7ccde;--spine:#8aa4b8;--warn:#e8a3a3}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Raleway","Noto Sans KR",system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:900px;margin:0 auto;padding:0 20px}
+  a{color:inherit;text-decoration:none}
+  .tight{letter-spacing:-0.02em}
+  nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(10px);background:rgba(251,250,248,.85);border-bottom:1px solid var(--line)}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;height:58px}
+  .brand{font-weight:700;letter-spacing:-0.03em;font-size:18px;display:flex;align-items:center;gap:8px}
+  .dot{width:10px;height:10px;border-radius:50%;background:var(--sky);box-shadow:0 0 0 4px rgba(185,223,240,.35)}
+  .back{font-size:14px;font-weight:600;color:var(--ink-soft)}
+  header.h{padding:40px 0 8px}
+  .domain{display:inline-flex;gap:7px;align-items:center;font-size:13px;font-weight:700;color:var(--ink);background:var(--sky);padding:6px 13px;border-radius:999px}
+  h1{font-size:clamp(26px,4vw,38px);font-weight:700;letter-spacing:-0.03em;margin-top:16px;line-height:1.1}
+  .talk-meta{margin-top:8px;color:var(--ink-soft);font-weight:500;font-size:15px}
+
+  section{padding:26px 0}
+  .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
+  .label{font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--spine);margin-bottom:12px}
+
+  /* jargon */
+  .jargon{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+  @media(max-width:600px){.jargon{grid-template-columns:1fr}}
+  .jg{display:flex;gap:10px;align-items:baseline;font-size:15px;padding:8px 12px;background:var(--paper-2);border-radius:10px}
+  .jg b{font-weight:700}
+  .jg span{color:var(--ink-soft);font-weight:500;font-size:14px}
+
+  /* video */
+  .videobox{position:relative;border-radius:16px;overflow:hidden;background:#000;aspect-ratio:16/9;border:1px solid var(--line)}
+  .videobox iframe{width:100%;height:100%;display:block}
+
+  .bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:14px}
+  .btn{display:inline-flex;align-items:center;gap:7px;background:var(--ink);color:var(--paper);padding:10px 18px;border-radius:999px;font-weight:600;font-size:14px;border:none;cursor:pointer;font-family:inherit;transition:transform .12s,opacity .12s}
+  .btn:hover{transform:translateY(-1px);opacity:.92}
+  .btn:disabled{opacity:.4;cursor:default;transform:none}
+  .btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+  .btn-sky{background:var(--sky);color:var(--ink)}
+  .time{font-size:13px;font-weight:600;color:var(--ink-soft);font-variant-numeric:tabular-nums}
+  .time b{color:var(--ink);font-size:15px}
+
+  /* script chunks */
+  .script{margin-top:18px;font-size:21px;font-weight:500;letter-spacing:-0.01em;line-height:1.9}
+  .ck{padding:2px 5px;border-radius:6px;transition:background .2s,color .2s;color:var(--ink-soft)}
+  .ck.done{color:var(--ink)}
+  .ck.active{background:var(--sky);color:var(--ink);font-weight:600}
+  .ck .sep{color:var(--spine);font-weight:700;margin:0 2px}
+
+  /* annotation panel */
+  .panel{margin-top:16px;border:1px solid var(--line);border-left:4px solid var(--sky);border-radius:14px;background:#fff;padding:20px;display:none}
+  .panel.show{display:block;animation:pop .18s ease}
+  @keyframes pop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  .panel .seam{font-size:13px;font-weight:700;color:var(--spine)}
+  .sig{display:inline-flex;gap:5px;flex-wrap:wrap;margin:10px 0}
+  .sig b{font-size:12px;font-weight:700;background:var(--paper-2);border:1px solid var(--line);padding:4px 10px;border-radius:999px}
+  .panel .chunk-now{font-size:20px;font-weight:600;margin-top:6px}
+  .panel .ko{color:var(--ink-soft);font-weight:500;font-size:15px;margin-top:4px}
+  .embed-tag{display:inline-block;margin-top:12px;font-size:13px;font-weight:700;color:var(--ink);background:var(--sky);padding:5px 12px;border-radius:999px}
+  .panel .note{margin-top:12px;font-size:14px;color:var(--ink-soft);font-weight:500;line-height:1.55}
+  .panel .next{margin-top:12px;font-size:15px}
+  .panel .next b{background:#fff3c4;border-radius:5px;padding:1px 5px}
+
+  /* calibration */
+  .calib{margin-top:16px;border:1px dashed var(--line);border-radius:12px;padding:14px 16px;background:var(--paper-2)}
+  .calib .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+  .calib code{font-size:12px;color:var(--ink-soft);word-break:break-all}
+  .muted{color:var(--spine)}
+  .hint{font-size:13px;color:var(--ink-soft);margin-top:8px;line-height:1.5}
+  footer{padding:30px 0;color:var(--ink-soft);font-size:12px;border-top:1px solid var(--line);margin-top:20px}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap nav-in">
+  <a class="brand" href="./index.html"><span class="dot"></span>Longform</a>
+  <a class="back" href="./index.html">← 홈으로</a>
+</div></nav>
+
+<div class="wrap">
+  <header class="h">
+    <span class="domain">🌱 Domain · 자기계발</span>
+    <h1 class="tight">Juncture Signal 듣기 연습</h1>
+    <div class="talk-meta">Angela Lee Duckworth — <b>Grit: The Power of Passion and Perseverance</b> (TED, 2013)</div>
+  </header>
+
+  <!-- STEP 1: jargon pre-load -->
+  <section>
+    <div class="card">
+      <div class="label">Step 1 · Jargon 미리보기 (RAM 비우기)</div>
+      <div class="jargon">
+        <div class="jg"><b>grit</b><span>끈기·투지 (열정+인내)</span></div>
+        <div class="jg"><b>perseverance</b><span>인내, 버텨내는 힘</span></div>
+        <div class="jg"><b>demanding</b><span>고된, 힘이 많이 드는</span></div>
+        <div class="jg"><b>management consulting</b><span>경영 컨설팅</span></div>
+        <div class="jg"><b>seventh graders</b><span>(미국) 7학년 ≈ 중1</span></div>
+        <div class="jg"><b>IQ</b><span>지능지수</span></div>
+        <div class="jg"><b>stratospheric</b><span>(비유) 엄청나게 높은</span></div>
+        <div class="jg"><b>quizzes / tests</b><span>쪽지시험 / 시험</span></div>
+      </div>
+      <div class="hint">단어를 미리 알아두면 리스닝할 때 머릿속 RAM을 <b>경계(칼집) 듣기</b>에 쓸 수 있어요.</div>
+    </div>
+  </section>
+
+  <!-- STEP 2: video + juncture pausing -->
+  <section>
+    <div class="card">
+      <div class="label">Step 2 · 영상 재생 → Juncture Signal마다 자동 정지</div>
+      <div class="videobox"><div id="yt"></div></div>
+
+      <div class="bar">
+        <button class="btn" id="play">▶ 재생</button>
+        <button class="btn btn-ghost" id="restart">↺ 문장 처음부터</button>
+        <span class="time">현재 <b id="t">0.0</b>s · 다음 칼집 <span id="nextt">—</span>s</span>
+      </div>
+
+      <!-- script with chunks -->
+      <div class="script" id="script"></div>
+
+      <!-- annotation panel -->
+      <div class="panel" id="panel">
+        <div class="seam" id="p-seam"></div>
+        <div class="sig" id="p-sig"></div>
+        <div class="chunk-now" id="p-chunk"></div>
+        <div class="ko" id="p-ko"></div>
+        <div id="p-embedwrap"></div>
+        <div class="note" id="p-note"></div>
+        <div class="next" id="p-next"></div>
+        <div class="bar"><button class="btn btn-sky" id="cont">계속 ▶</button></div>
+      </div>
+
+      <!-- calibration -->
+      <div class="calib">
+        <div class="label" style="margin-bottom:8px">🔧 보정 모드 (타임스탬프 맞추기)</div>
+        <div class="row">
+          <label style="font-size:14px;font-weight:600"><input type="checkbox" id="calibchk" /> 보정 켜기 (자동정지 끔)</label>
+          <button class="btn btn-ghost" id="cap" disabled>⏺ 지금을 칼집으로 기록</button>
+          <button class="btn btn-ghost" id="apply" disabled>✓ 적용</button>
+          <button class="btn btn-ghost" id="clr" disabled>초기화</button>
+        </div>
+        <div class="hint">영상을 끝까지 재생하면서 각 칼집(아래 6곳)이 들리는 <b>순간</b>에 "⏺ 기록"을 누르세요. 6번 누른 뒤 "✓ 적용"하면 자동정지가 정확해집니다.</div>
+        <div class="hint">기록됨: <code id="caplist">[]</code></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    개인 학습용 프로토타입 · 영상 © TED (CC BY-NC-ND, 임베드) · 상업 출시 시 자체 콘텐츠로 교체 예정
+  </footer>
+</div>
+
+<script src="https://www.youtube.com/iframe_api"></script>
+<script>
+// ── 칼집(juncture) 정의: 각 항목 = 한 청크의 '끝(=정지 지점)' ──
+// time 은 추정값. 보정 모드로 정확히 맞출 수 있음.
+var MARKS = [
+  {t:13.0, en:"When I was 27 years old,", ko:"내가 27살이었을 때,", role:"종속 부사절(배경)",
+   sig:["Pause","Lengthening"], embed:null,
+   note:"문장 앞에 깔리는 배경절. 'old' 뒤를 살짝 늘이고 멈춰서 '여기까지 한 덩어리'를 알려요.",
+   next:"이제 진짜 주어·동사가 나옵니다."},
+  {t:15.6, en:"I left a very demanding job", ko:"나는 아주 고된 일을 떠났다", role:"주절 핵심 (S+V+O)",
+   sig:["Pitch reset"], embed:null,
+   note:"문장의 뼈대. 사실 여기서 이미 완결된 문장이에요. 뒤는 전부 '덤(embedding)'.",
+   next:"명사 'job'에 살을 붙이기 시작합니다."},
+  {t:17.4, en:"in management consulting", ko:"경영 컨설팅 분야의", role:"전치사구",
+   sig:["Lengthening"], embed:"전치사구 (③)",
+   note:"'in' 이 들리면 → 칼집. 앞의 job 을 뒤에서 꾸밉니다 (right-branching).",
+   next:"또 다른 전치사구가 옵니다."},
+  {t:18.7, en:"for a job", ko:"어떤 일자리를 위해", role:"전치사구",
+   sig:["Pause"], embed:"전치사구 (③)",
+   note:"'for' = 칼집. 새 명사 'a job' 이 등장 — 이게 다음 수식의 받침대가 돼요.",
+   next:"이 'job' 을 관계절로 꾸밉니다."},
+  {t:20.7, en:"that was even more demanding", ko:"훨씬 더 고된", role:"관계절",
+   sig:["Pitch reset"], embed:"관계절 (①)",
+   note:"'that' 이 들리면 → 칼집. 'a job' 을 뒤에서 수식하는 관계절입니다.",
+   next:"콜론(:) 뒤에서 그 job 의 정체가 밝혀집니다."},
+  {t:22.3, en:"teaching.", ko:"바로 — 가르치는 일.", role:"동격 (appositive)",
+   sig:["Pause","Lengthening"], embed:"동격 (④)",
+   note:"콜론 자리에서 길게 멈춘 뒤 'teaching'. 앞의 job 을 명사 하나로 다시 말해 정체를 공개해요.",
+   next:"문장 끝. 한 문장 안에 전치사구·관계절·동격이 모두 오른쪽으로 쌓였습니다."}
+];
+
+var player, ready=false, nextIdx=0, calib=false, captured=[];
+
+// build script chunks
+var scriptEl=document.getElementById('script');
+var seps=["", " ", " ", " ", " ", " "]; // spacing handled inline
+MARKS.forEach(function(m,i){
+  var sp=document.createElement('span');
+  sp.className='ck'; sp.id='ck'+i; sp.textContent=m.en+' ';
+  scriptEl.appendChild(sp);
+});
+
+var tEl=document.getElementById('t'), nexttEl=document.getElementById('nextt');
+function updNext(){ nexttEl.textContent = nextIdx<MARKS.length ? MARKS[nextIdx].t.toFixed(1) : '끝'; }
+updNext();
+
+function onYouTubeIframeAPIReady(){
+  player=new YT.Player('yt',{
+    videoId:'H14bBuluwB8',
+    playerVars:{rel:0,modestbranding:1,playsinline:1},
+    events:{onReady:function(){ready=true;}}
+  });
+}
+
+// poll loop
+setInterval(function(){
+  if(!ready||!player.getCurrentTime) return;
+  var t=player.getCurrentTime();
+  tEl.textContent=t.toFixed(1);
+  if(calib) return;                       // 보정 중엔 자동정지 안 함
+  if(nextIdx<MARKS.length && player.getPlayerState()===1 && t>=MARKS[nextIdx].t){
+    player.pauseVideo();
+    showPanel(nextIdx);
+    nextIdx++; updNext();
+  }
+},100);
+
+var panel=document.getElementById('panel');
+function showPanel(i){
+  var m=MARKS[i];
+  for(var k=0;k<MARKS.length;k++){
+    var c=document.getElementById('ck'+k);
+    c.className='ck'+(k<i?' done':k===i?' active':'');
+  }
+  document.getElementById('p-seam').textContent='✂️ 칼집 #'+(i+1)+' / '+MARKS.length+'  ·  '+m.role;
+  var sig=document.getElementById('p-sig'); sig.innerHTML='';
+  m.sig.forEach(function(s){var b=document.createElement('b');b.textContent='🔊 '+s;sig.appendChild(b);});
+  document.getElementById('p-chunk').textContent='“'+m.en+'”';
+  document.getElementById('p-ko').textContent=m.ko;
+  var ew=document.getElementById('p-embedwrap');
+  ew.innerHTML = m.embed ? '<span class="embed-tag">＋ Embedding · '+m.embed+'</span>' : '';
+  document.getElementById('p-note').textContent=m.note;
+  document.getElementById('p-next').innerHTML = m.next ? '👉 <b>'+m.next+'</b>' : '';
+  panel.className='panel show';
+}
+function hidePanel(){ panel.className='panel'; }
+
+document.getElementById('play').onclick=function(){ if(ready){hidePanel();player.playVideo();} };
+document.getElementById('cont').onclick=function(){ hidePanel(); player.playVideo(); };
+document.getElementById('restart').onclick=function(){
+  if(!ready)return; nextIdx=0; updNext(); hidePanel();
+  for(var k=0;k<MARKS.length;k++)document.getElementById('ck'+k).className='ck';
+  player.seekTo(Math.max(0,MARKS[0].t-3),true); player.playVideo();
+};
+
+// calibration
+var capBtn=document.getElementById('cap'), applyBtn=document.getElementById('apply'),
+    clrBtn=document.getElementById('clr'), capList=document.getElementById('caplist');
+document.getElementById('calibchk').onchange=function(e){
+  calib=e.target.checked;
+  capBtn.disabled=!calib; applyBtn.disabled=!calib; clrBtn.disabled=!calib;
+  if(calib){hidePanel();}
+};
+function renderCap(){ capList.textContent='['+captured.map(function(x){return x.toFixed(2)}).join(', ')+']  ('+captured.length+'/'+MARKS.length+')'; }
+capBtn.onclick=function(){ if(ready){captured.push(player.getCurrentTime()); renderCap();} };
+clrBtn.onclick=function(){ captured=[]; renderCap(); };
+applyBtn.onclick=function(){
+  for(var i=0;i<captured.length && i<MARKS.length;i++){ MARKS[i].t=captured[i]; }
+  nextIdx=0; updNext();
+  alert('적용됨! 이제 보정을 끄고 처음부터 재생하면 칼집마다 정확히 멈춥니다.');
+};
+</script>
+</body>
+</html>
