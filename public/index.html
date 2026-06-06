@@ -81,6 +81,22 @@
   .grid-3{grid-template-columns:repeat(3,1fr)}
   @media(max-width:720px){.grid-3{grid-template-columns:1fr}}
   .muted{color:var(--spine);font-weight:600}
+
+  /* glossary */
+  .gloss{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:40px}
+  @media(max-width:720px){.gloss{grid-template-columns:1fr}}
+  .gloss-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px}
+  .gloss-axis{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--spine)}
+  .gloss-card h3{font-size:24px;font-weight:700;letter-spacing:-0.02em;margin-top:8px}
+  .gloss-card h3 .ko{display:block;font-size:14px;font-weight:600;color:var(--ink-soft);margin-top:4px}
+  .gloss-def{margin-top:14px;font-size:15px;color:var(--ink-soft);font-weight:500;line-height:1.55}
+  .gloss-list{list-style:none;margin-top:16px;display:flex;flex-direction:column;gap:8px}
+  .gloss-list li{font-size:15px;font-weight:500}
+  .gloss-list li b{color:var(--ink);font-weight:700;margin-right:6px}
+  .gloss-list .add{background:var(--sky);border-radius:4px;padding:0 3px}
+  .gloss-mini{margin-top:16px;display:flex;flex-direction:column;gap:10px;background:var(--paper-2);border:1px solid var(--line);border-radius:16px;padding:22px}
+  .gloss-mini div{font-size:14px;color:var(--ink-soft);font-weight:500;line-height:1.5}
+  .gloss-mini b{color:var(--ink)}
   .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;transition:transform .18s,box-shadow .18s}
   .card:hover{transform:translateY(-3px);box-shadow:0 18px 40px -28px rgba(20,20,20,.4)}
   .card .num{font-size:12px;font-weight:700;color:var(--spine)}
@@ -137,6 +153,7 @@
       <a href="#devices">6가지 장치</a>
       <a href="#dlm">의존거리</a>
       <a href="#signals">소리 신호</a>
+      <a href="#glossary">용어</a>
       <a href="#library">학습 노트</a>
     </div>
     <a class="btn" href="#start">시작하기 →</a>
@@ -244,6 +261,42 @@
         <div class="dlm-head"><span class="dlm-flag">⚠️</span> 왜 한·일 학습자는 이 신호를 못 듣나</div>
         <div class="dlm-note" style="margin-top:8px">영어 = <b>강세박자</b>(한 음절만 강하고 길게, 나머진 뭉갬). 한국어 = <b>음절박자</b>, 일본어 = <b>모라박자</b>(모든 음절 균등). 균등 리듬에 길든 귀는 영어의 '늘이기·피치 리셋' 신호를 흘려버려서, 신호어가 생략되면 끊을 곳을 잃습니다.</div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section id="glossary">
+  <div class="wrap">
+    <div class="eyebrow">Our vocabulary</div>
+    <h2 class="tight">이 앱이 쓰는 용어</h2>
+    <p class="lead">영어 문장을 <b>두 개의 축</b>으로 다룹니다 — <b>만드는 쪽(Embedding)</b>과 <b>듣는 쪽(Juncture Signal)</b>. 이 둘이 앱의 양대 기둥이에요. <span class="muted">두 영어 용어는 번역하지 말고 그대로 외워두세요 — 전 세계 학습자가 같은 말로 씁니다.</span></p>
+    <div class="gloss">
+      <div class="gloss-card">
+        <div class="gloss-axis">Production · 만들기</div>
+        <h3>Embedding <span class="ko">임베딩 · 끼워넣기</span></h3>
+        <p class="gloss-def">핵심 명사 뒤에 정보를 계속 붙여 한 문장을 길게 늘리는 영어의 방식. 끝을 정하지 않아도 오른쪽으로 계속 이어붙일 수 있다. 붙이는 도구는 4가지:</p>
+        <ul class="gloss-list">
+          <li><b>관계절</b> the woman <span class="add">who lives here</span></li>
+          <li><b>분사</b> the woman <span class="add">standing there</span></li>
+          <li><b>전치사구</b> the woman <span class="add">in red</span></li>
+          <li><b>동격</b> the woman<span class="add">, my neighbor</span></li>
+        </ul>
+      </div>
+      <div class="gloss-card">
+        <div class="gloss-axis">Reception · 듣기</div>
+        <h3>Juncture Signal <span class="ko">이음매 신호 · 칼집</span></h3>
+        <p class="gloss-def">신호어(who·that)가 생략돼도 원어민이 문장을 끊어 듣게 해주는 3가지 '소리' 단서. <span class="muted">학술명: prosodic boundary cues.</span> 강세박자에 실려 있어 한·일 학습자의 사각지대:</p>
+        <ul class="gloss-list">
+          <li><b>① Pause</b> 덩어리 사이의 짧은 멈칫</li>
+          <li><b>② Lengthening</b> 경계 직전 음절을 쭉 늘임</li>
+          <li><b>③ Pitch reset</b> 음을 다시 위로 점프</li>
+        </ul>
+      </div>
+    </div>
+    <div class="gloss-mini">
+      <div><b>Right-branching</b> — 명사 <b>뒤(오른쪽)</b>로 수식을 뻗는 영어의 성향. 한국어·일본어는 반대(왼쪽).</div>
+      <div><b>DLM · 의존거리 최소화</b> — 연결된 두 단어는 가까이 두려는 보편 법칙. 길어도 '멀리 떨어진 연결(center-embedding)'은 피한다.</div>
+      <div><b>Domain &amp; Jargon pre-load</b> — 주제를 좁히고 전문어를 미리 학습해, 리스닝 때 머릿속 RAM을 <b>경계 듣기</b>에 쓰게 만드는 우리 앱의 핵심 전략.</div>
     </div>
   </div>
 </section>
