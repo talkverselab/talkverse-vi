@@ -7,17 +7,19 @@
 
 ```
 en/
-├── index.html      ← 홈페이지 (빌드 불필요, 단일 파일)
+├── public/
+│   └── index.html  ← 홈페이지 (빌드 불필요, 단일 파일)
+├── wrangler.jsonc  ← Cloudflare 정적 서빙 설정
 ├── .gitignore
 └── README.md
 ```
 
-## 배포
+## 배포 (Cloudflare Worker · assets-only)
 
-정적 사이트. **Cloudflare Pages** 연동 (git push → 자동 배포).
-- Build command: 없음
-- Output directory: `/` (루트)
+git push → Cloudflare Workers Build 가 `wrangler deploy` 실행 → 자동 배포.
+- Deploy command: `npx wrangler deploy`
+- 서빙 폴더: `public/` (wrangler.jsonc 의 `assets.directory`)
 
 ## 로컬 미리보기
 
-`index.html`을 브라우저로 바로 열면 됩니다.
+`public/index.html`을 브라우저로 바로 열면 됩니다.
