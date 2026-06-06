@@ -60,8 +60,7 @@
   .done-box{margin-top:16px;border:1px solid var(--line);border-radius:14px;background:var(--paper-2);padding:22px;display:none} .done-box.show{display:block}
   .speaker{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--sky);border:none;cursor:pointer;font-size:16px}
   .vidcard{margin-top:14px;border:1px solid var(--line);border-radius:14px;background:#fff;padding:16px}
-  .videobox{position:relative;border-radius:12px;overflow:hidden;background:#000;aspect-ratio:16/9;border:1px solid var(--line);margin-top:10px}
-  .videobox iframe{width:100%;height:100%;display:block;border:0}
+  .vid{width:100%;border-radius:12px;background:#000;margin-top:10px;display:block;aspect-ratio:16/9}
 </style>
 </head>
 <body>
@@ -134,12 +133,9 @@
 
     <div class="vidcard">
       <div class="label" style="margin-bottom:6px">📺 원음 영상 (개인 학습용)</div>
-      <div class="hint" style="margin-top:0">TTS로 칼집을 익힌 뒤, 원어민 원음으로 같은 부분을 들어보세요. TED 원본이라 개인 학습용입니다.</div>
-      <div class="bar" style="margin-top:12px">
-        <button class="btn btn-ghost" id="showvid">▶ 앱 안에서 보기</button>
-        <a class="btn btn-sky" id="extvid" target="_blank" rel="noopener">↗ 유튜브에서 열기</a>
-      </div>
-      <div class="videobox" id="vidwrap" style="display:none"></div>
+      <video id="vid" class="vid" src="./grit_intro.mp4" playsinline preload="metadata" controls></video>
+      <div class="bar" style="margin-top:12px"><button class="btn btn-sky" id="playvid">▶ 이 SET 원음 보기</button><span class="muted" id="vid-range"></span></div>
+      <div class="hint" style="margin-top:8px">TTS로 칼집을 익힌 뒤, 같은 부분을 원어민 원음으로. TED 도입부(개인 학습용).</div>
     </div>
   </div></section>
 
@@ -148,7 +144,7 @@
 
 <script>
 var LESSON={ youtubeId:"H14bBuluwB8", sets:[
- { id:1, title:"이직", dur:"~10초", vstart:11,
+ { id:1, title:"이직", dur:"~10초", vstart:11, vend:24,
    vocab:[
      {chunk:"(강연 주제)",term:"grit",ko:"끈기 · 투지",note:"열정+인내. 강연 핵심어.",role:"주제어",embedKey:null},
      {chunk:"I left a very demanding job",term:"demanding",ko:"고된, 힘든",note:"a very demanding job.",role:"문장의 뼈대",embedKey:null},
@@ -164,7 +160,7 @@ var LESSON={ youtubeId:"H14bBuluwB8", sets:[
      {en:"for a job",ko:"어떤 일자리를 위해",role:"전치사구",sig:["Pause"],embed:"전치사구 (③)",embedKey:"전치사구",note:"'for'=칼집. 새 명사 'a job'.",next:"관계절로 꾸밉니다."},
      {en:"that was even more demanding",ko:"훨씬 더 고된",role:"관계절",sig:["Pitch reset"],embed:"관계절 (①)",embedKey:"관계절",note:"'that'=칼집. a job 수식.",next:"콜론 뒤 정체 공개."},
      {en:"teaching.",ko:"바로 — 가르치는 일.",role:"동격",sig:["Pause","Lengthening"],embed:"동격 (④)",embedKey:"동격",note:"콜론에서 멈춘 뒤 teaching.",next:"전치사구·관계절·동격이 다 쌓였습니다."}]},
- { id:2, title:"교실", dur:"~12초", vstart:24,
+ { id:2, title:"교실", dur:"~12초", vstart:24, vend:38,
    vocab:[
      {chunk:"teach seventh graders math",term:"seventh graders",ko:"7학년(≈중1)",note:"중1 또래.",role:"문장의 뼈대",embedKey:null},
      {chunk:"in the New York City public schools",term:"public schools",ko:"공립학교",note:"'in'으로 장소.",role:"전치사구",embedKey:"전치사구"},
@@ -180,7 +176,7 @@ var LESSON={ youtubeId:"H14bBuluwB8", sets:[
      {en:"I made quizzes and tests.",ko:"쪽지시험과 시험을 냈다.",role:"주절 핵심",sig:["Pitch reset"],embed:null,embedKey:null,note:"뼈대.",next:"새 문장."},
      {en:"When the work came back,",ko:"답안이 돌아왔을 때,",role:"종속 부사절",sig:["Pause","Lengthening"],embed:null,embedKey:null,note:"'When'=칼집. 배경절.",next:"주절."},
      {en:"I calculated grades.",ko:"성적을 매겼다.",role:"주절 핵심",sig:["Pitch reset"],embed:null,embedKey:null,note:"뼈대.",next:"SET 끝."}]},
- { id:3, title:"발견", dur:"~14초", vstart:39,
+ { id:3, title:"발견", dur:"~14초", vstart:39, vend:53,
    vocab:[
      {chunk:"What struck me",term:"struck",ko:"인상 깊었다 (strike)",note:"나를 놀라게 한 것.",role:"명사절",embedKey:null},
      {chunk:"IQ was not the only difference",term:"IQ",ko:"지능지수",note:"명사절 보어 안.",role:"명사절",embedKey:null},
@@ -295,13 +291,10 @@ document.getElementById('nextset').onclick=function(){loadSet((setIdx+1)%LESSON.
 document.querySelectorAll('.spd').forEach(function(b){b.onclick=function(){rate=parseFloat(b.dataset.r);document.querySelectorAll('.spd').forEach(function(x){x.classList.remove('on');});b.classList.add('on');};});
 
 // 원음 영상
-var vidWrap=document.getElementById('vidwrap'), showVidBtn=document.getElementById('showvid'), extVid=document.getElementById('extvid');
-function resetVid(){ vidWrap.style.display='none'; vidWrap.innerHTML=''; showVidBtn.style.display='inline-flex'; var st=SET.vstart||10; extVid.href='https://www.youtube.com/watch?v='+LESSON.youtubeId+'&t='+st+'s'; }
-showVidBtn.onclick=function(){
-  var st=SET.vstart||10;
-  vidWrap.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+LESSON.youtubeId+'?start='+st+'&playsinline=1&rel=0&modestbranding=1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>';
-  vidWrap.style.display='block'; showVidBtn.style.display='none';
-};
+var vid=document.getElementById('vid');
+function resetVid(){ try{ vid.pause(); vid.currentTime=SET.vstart||0; }catch(e){} document.getElementById('vid-range').textContent='이 SET 구간 '+(SET.vstart||0)+'–'+(SET.vend||60)+'초'; }
+document.getElementById('playvid').onclick=function(){ try{ vid.currentTime=SET.vstart||0; }catch(e){} vid.play(); };
+vid.addEventListener('timeupdate', function(){ if(SET && SET.vend!=null && vid.currentTime>=SET.vend){ vid.pause(); } });
 
 function loadSet(i){
   setIdx=i;SET=LESSON.sets[i];vi=0;ci=0;

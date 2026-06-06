@@ -1,6 +1,10 @@
 # Claude Code local settings
 .claude/
 
+# TED 데이터/영상 (개인 학습용 — 라이선스상 공개 저장소·웹 금지, 앱 번들에만)
+data/
+media/
+
 # OS
 Thumbs.db
 .DS_Store
