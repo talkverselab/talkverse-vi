@@ -78,6 +78,9 @@
   /* device grid */
   .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:40px}
   @media(max-width:720px){.grid{grid-template-columns:1fr}}
+  .grid-3{grid-template-columns:repeat(3,1fr)}
+  @media(max-width:720px){.grid-3{grid-template-columns:1fr}}
+  .muted{color:var(--spine);font-weight:600}
   .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;transition:transform .18s,box-shadow .18s}
   .card:hover{transform:translateY(-3px);box-shadow:0 18px 40px -28px rgba(20,20,20,.4)}
   .card .num{font-size:12px;font-weight:700;color:var(--spine)}
@@ -133,6 +136,7 @@
       <a href="#why">왜 짧을까</a>
       <a href="#devices">6가지 장치</a>
       <a href="#dlm">의존거리</a>
+      <a href="#signals">소리 신호</a>
       <a href="#library">학습 노트</a>
     </div>
     <a class="btn" href="#start">시작하기 →</a>
@@ -222,6 +226,28 @@
   </div>
 </section>
 
+<section id="signals">
+  <div class="wrap">
+    <div class="eyebrow">Listening</div>
+    <h2 class="tight">원어민이 문장을 끊는 3가지 '소리' 신호</h2>
+    <p class="lead"><b>who·that·at</b> 같은 신호어가 <b>생략돼도</b> 원어민은 단어가 아니라 <b>소리(운율)</b>로 경계를 찍습니다. 문제는 이 소리가 <b>강세박자</b>에 실려 있어서, 음절박자(한국어)·모라박자(일본어) 귀에는 잘 안 들린다는 것 — 바로 여기가 사각지대예요.</p>
+    <div class="grid grid-3">
+      <div class="card"><div class="num">신호 ①</div><h3>Pause · 휴지</h3>
+        <div class="ex">덩어리 사이의 아주 짧은 멈칫.<br>…divides children <span class="add">‖</span> very young children</div></div>
+      <div class="card"><div class="num">신호 ②</div><h3>Lengthening · 늘이기</h3>
+        <div class="ex">경계 직전 음절을 쭉 늘임.<br>…divides chil<span class="add">drennn</span> ‖<br><span class="muted">늘이기 하나만으로도 원어민은 경계를 잡습니다.</span></div></div>
+      <div class="card"><div class="num">신호 ③</div><h3>Pitch reset · 피치 리셋</h3>
+        <div class="ex">음이 내려가다 새 덩어리에서 다시 점프.<br><span class="muted">↘</span> children ‖ <span class="add">↗ very</span> young…</div></div>
+    </div>
+    <div class="dlm-stack" style="margin-top:16px">
+      <div class="dlm-row dlm-bad">
+        <div class="dlm-head"><span class="dlm-flag">⚠️</span> 왜 한·일 학습자는 이 신호를 못 듣나</div>
+        <div class="dlm-note" style="margin-top:8px">영어 = <b>강세박자</b>(한 음절만 강하고 길게, 나머진 뭉갬). 한국어 = <b>음절박자</b>, 일본어 = <b>모라박자</b>(모든 음절 균등). 균등 리듬에 길든 귀는 영어의 '늘이기·피치 리셋' 신호를 흘려버려서, 신호어가 생략되면 끊을 곳을 잃습니다.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="library">
   <div class="wrap">
     <div class="eyebrow">The library</div>
@@ -229,14 +255,14 @@
     <p class="lead">검색하고 정리한 내용을 바로바로 여기에 올립니다. 연구 → 정리 → 발행.</p>
     <div class="notes">
       <article class="note"><div class="cover"></div><div class="body">
-        <div class="tag">Research</div><h4>왜 영어는 "right-branching"이고 한국어는 반대일까</h4>
-        <div class="meta">어순 차이로 본 확장의 방향</div></div></article>
+        <div class="tag">Research</div><h4>운율 3신호로 문장을 끊는다 — pause · 늘이기 · 피치 리셋</h4>
+        <div class="meta">Prosodic bootstrapping (IPB 경계 단서 연구)</div></div></article>
       <article class="note"><div class="cover" style="background:linear-gradient(135deg,#b7ccde,#8aa4b8)"></div><div class="body">
-        <div class="tag">Study</div><h4>분사구문으로 문장 앞머리를 여는 5가지 패턴</h4>
-        <div class="meta">Exhausted, Walking, Having finished…</div></div></article>
+        <div class="tag">Study</div><h4>왜 한·일 학습자는 영어 경계를 못 들을까</h4>
+        <div class="meta">강세박자 vs 음절·모라박자 리듬 전이</div></div></article>
       <article class="note"><div class="cover"></div><div class="body">
-        <div class="tag">Data</div><h4>Coupé 2019: 모든 언어는 초당 39비트로 수렴한다</h4>
-        <div class="meta">정보밀도 × 속도 트레이드오프</div></div></article>
+        <div class="tag">Concept</div><h4>임베딩 = 끼워넣기. 한국어도 한다, 방향만 반대</h4>
+        <div class="meta">명사 뒤(영어) vs 명사 앞(한국어) 수식</div></div></article>
     </div>
   </div>
 </section>
