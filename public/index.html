@@ -2,197 +2,457 @@
 <html lang="ko">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Longform — 긴 영어를 끊어 듣는 법</title>
-<meta name="description" content="영어를 길게 만드는 Embedding과 끊어 듣는 Juncture Signal. 언어학 연구 기반 영어 리스닝 훈련." />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="./styles.css" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+<title>Longform</title>
+<meta name="theme-color" content="#FFFCF6" />
 <link rel="manifest" href="./manifest.webmanifest" />
-<meta name="theme-color" content="#161512" />
+<link rel="apple-touch-icon" href="./icon-192.png" />
 <meta name="mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
-<meta name="apple-mobile-web-app-title" content="Longform" />
-<link rel="apple-touch-icon" href="./icon-192.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet" />
 <style>
-  .hero{padding:92px 0 64px;text-align:center}
-  .hero .cta{margin-top:34px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-  .hero .sub{margin:24px auto 0;max-width:600px;font-size:19px;color:var(--ink-soft);font-weight:500}
-  .demo{margin:52px auto 0;max-width:660px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px 26px;text-align:left;box-shadow:var(--shadow)}
-  .demo .l{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--spine)}
-  .demo .s{font-size:19px;font-weight:500;margin-top:6px;letter-spacing:-0.01em}
-  .demo .g{margin-top:16px;padding-top:16px;border-top:1px dashed var(--line)}
+:root{
+  --ink:#1f1f1f; --ink2:#7a746c; --paper:#FFFCF6; --card:#ffffff; --washed:#fff7f0;
+  --line:#ece6da; --sky:#d0f2ff; --blue:#b3eaff; --green:#c3f2d0; --orange:#ffecdb; --orange3:#f8d6b9; --purple:#eed1ff; --pink:#f7e1ea;
+  --r:18px; --r-sm:12px; --shadow:0 12px 34px -22px rgba(31,31,31,.5);
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}
+body{font-family:"Raleway","Noto Sans KR",system-ui,sans-serif;background:var(--paper);color:var(--ink);
+  -webkit-font-smoothing:antialiased;-webkit-user-select:none;user-select:none;overflow:hidden;overscroll-behavior:none}
+button{font-family:inherit;cursor:pointer}
+.tight{letter-spacing:-0.03em}
+.muted{color:var(--ink2)}
 
-  .proof{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:30px}
-  .proof .pill-soft{font-size:12px}
+.app{display:flex;flex-direction:column;height:100vh;height:100dvh}
+.screens{flex:1;position:relative;overflow:hidden}
+.screen{position:absolute;inset:0;overflow-y:auto;-webkit-overflow-scrolling:touch;
+  padding:calc(env(safe-area-inset-top) + 18px) 18px 96px;display:none}
+.screen.on{display:block;animation:fade .28s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 
-  .axis h3{font-size:22px;font-weight:700;letter-spacing:-0.02em;margin-top:8px}
-  .axis .ko{display:block;font-size:13px;color:var(--ink-soft);font-weight:600;margin-top:3px}
-  .axis p{margin-top:14px;font-size:15px;color:var(--ink-soft);font-weight:500;line-height:1.55}
-  .axis .tags{margin-top:14px;display:flex;gap:6px;flex-wrap:wrap}
-  .axis .tags span{font-size:12px;font-weight:600;background:var(--paper-2);border:1px solid var(--line);padding:4px 10px;border-radius:999px}
+/* top label */
+.kicker{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2)}
+h1.title{font-size:34px;font-weight:700;letter-spacing:-0.035em;line-height:1.04;margin-top:6px}
+h2.sec{font-size:21px;font-weight:700;letter-spacing:-0.02em;margin:26px 0 12px}
+.sub{color:var(--ink2);font-weight:500;font-size:15px;margin-top:8px;line-height:1.5}
 
-  .q{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px}
-  .q .mark{font-size:20px;line-height:1.2}
-  .q .qt{font-size:16px;font-weight:600;letter-spacing:-0.01em}
-  .q .qa{font-size:14px;color:var(--ink-soft);font-weight:500;margin-top:5px}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:var(--washed);
+  border:none;border-radius:999px;padding:13px 22px;font-weight:600;font-size:15px;transition:transform .12s,opacity .12s}
+.btn:active{transform:scale(.97)}
+.btn:disabled{opacity:.4}
+.btn-lg{width:100%;padding:16px;font-size:16px;border-radius:16px}
+.btn-soft{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.btn-accent{background:var(--sky);color:var(--ink)}
+.btn-sm{padding:9px 15px;font-size:13px}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;padding:6px 12px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--ink2)}
+.chip.dash{border-style:dashed;border-color:var(--ink);color:var(--ink)}
 
-  .results{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
-  @media(max-width:760px){.results{grid-template-columns:1fr}}
-  .res{background:var(--paper-2);border:1px solid var(--line);border-radius:16px;padding:24px}
-  .res .n{font-size:34px;font-weight:700;letter-spacing:-0.03em}
-  .res .t{font-size:14px;color:var(--ink-soft);font-weight:500;margin-top:6px}
+/* cards */
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.tile{border-radius:var(--r);padding:20px}
+.hero{border-radius:24px;padding:24px;background:var(--green);box-shadow:var(--shadow)}
+.hero .big{font-size:26px;font-weight:700;letter-spacing:-0.03em;line-height:1.1;margin-top:10px}
 
-  .pb{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
-  @media(max-width:760px){.pb{grid-template-columns:1fr}}
-  .play{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:transform .18s,box-shadow .18s}
-  .play.live:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
-  .play .cover{height:96px;background:linear-gradient(135deg,var(--sky),var(--sky-2));display:flex;align-items:center;justify-content:center;font-size:30px}
-  .play .b{padding:18px}
-  .play .tag{font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--spine)}
-  .play h4{font-size:16px;font-weight:700;letter-spacing:-0.01em;margin-top:8px}
-  .play .m{font-size:13px;color:var(--ink-soft);margin-top:8px;font-weight:500}
-  .play.soon{opacity:.6}
-  .play.soon .cover{background:var(--paper-2);color:var(--spine)}
+/* today */
+.row{display:flex;gap:12px}
+.stat{flex:1;background:var(--card);border:1px solid var(--line);border-radius:var(--r-sm);padding:16px}
+.stat .n{font-size:24px;font-weight:700;letter-spacing:-0.02em}
+.stat .l{font-size:12px;color:var(--ink2);font-weight:600;margin-top:2px}
 
-  .signup{margin-top:26px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
-  .signup input{padding:12px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);color:var(--paper);font-size:14px;min-width:260px;font-family:inherit}
-  .signup input::placeholder{color:rgba(255,255,251,.5)}
-  .signup .btn-sky{margin:0}
+/* library domain cards */
+.dom{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;margin-bottom:12px}
+.dom .cover{width:54px;height:54px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:26px;flex:0 0 auto}
+.dom .t{font-weight:700;font-size:16px;letter-spacing:-0.01em}
+.dom .d{font-size:13px;color:var(--ink2);font-weight:500;margin-top:2px}
+.dom.soon{opacity:.55}
+.dom .go{margin-left:auto;color:var(--ink2);font-weight:700}
+
+/* words */
+.wlist{display:flex;flex-direction:column;gap:10px}
+.witem{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:var(--r-sm);padding:14px 16px}
+.witem .term{font-weight:700;font-size:16px}
+.witem .ko{font-size:13px;color:var(--ink2);font-weight:500}
+.witem .spk{margin-left:auto;width:36px;height:36px;border-radius:50%;background:var(--sky);border:none;font-size:16px}
+.empty{text-align:center;color:var(--ink2);font-weight:500;padding:40px 0}
+
+/* tabbar */
+.tabbar{display:flex;background:var(--card);border-top:1px solid var(--line);padding:6px 6px calc(env(safe-area-inset-bottom) + 6px)}
+.tab{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11px;font-weight:700;color:var(--ink2);padding:7px 4px;border:none;background:none;border-radius:12px}
+.tab .ic{font-size:21px;line-height:1}
+.tab.on{color:var(--ink)}
+.tab.on .ic{transform:translateY(-1px)}
+
+/* ===== LEARN overlay ===== */
+#learn{position:absolute;inset:0;background:var(--paper);z-index:30;display:none;flex-direction:column}
+#learn.on{display:flex}
+.lt{display:flex;align-items:center;gap:12px;padding:calc(env(safe-area-inset-top) + 12px) 16px 10px}
+.lt .x{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--card);font-size:18px}
+.prog{flex:1;display:flex;gap:6px}
+.prog i{flex:1;height:5px;border-radius:99px;background:var(--line)}
+.prog i.on{background:var(--ink)}
+.lbody{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:6px 18px 16px}
+.lfoot{padding:12px 18px calc(env(safe-area-inset-bottom) + 12px);border-top:1px solid var(--line);background:var(--card);display:flex;gap:10px}
+.lstep{display:none} .lstep.on{display:block;animation:fade .2s}
+.steplabel{font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--ink2);margin:6px 0 14px}
+
+/* embedding bar */
+.ebar{display:flex;align-items:center;gap:7px;flex-wrap:wrap;background:var(--washed);border:1px solid var(--line);border-radius:14px;padding:10px 12px;font-size:12px;margin-bottom:14px}
+.ebar b.lab{font-weight:800;color:var(--ink)}
+.echip{font-size:11px;font-weight:700;color:var(--ink2);background:var(--card);border:1px solid var(--line);padding:4px 9px;border-radius:999px;transition:.2s}
+.echip.on{background:var(--sky);color:var(--ink);border-color:var(--sky)}
+
+/* vocab card */
+.vcard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px 22px;text-align:center}
+.vemb{display:inline-block;font-size:11px;font-weight:800;padding:5px 12px;border-radius:999px;margin-bottom:8px}
+.vemb.is{background:var(--sky);color:var(--ink)} .vemb.no{background:var(--washed);border:1px solid var(--line);color:var(--ink2)}
+.vchunk{font-size:11px;font-weight:700;color:var(--ink2)}
+.vterm{font-size:30px;font-weight:700;letter-spacing:-0.02em;margin-top:6px;display:flex;align-items:center;justify-content:center;gap:10px}
+.vterm .spk{width:34px;height:34px;border-radius:50%;background:var(--sky);border:none;font-size:15px}
+.vko{font-size:18px;font-weight:600;margin-top:8px} .vnote{font-size:14px;color:var(--ink2);font-weight:500;margin-top:10px;line-height:1.5}
+.vbtns{display:flex;gap:8px;justify-content:center;margin-top:18px}
+.vbtns .b{flex:1;max-width:160px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:11px;font-weight:700;font-size:13px}
+.vbtns .b.on{background:var(--sky);border-color:var(--sky)} .vbtns .b.on2{background:var(--orange);border-color:var(--orange3)}
+.vnav{display:flex;align-items:center;justify-content:space-between;margin-top:14px}
+.vdots{display:flex;gap:5px} .vdots i{width:7px;height:7px;border-radius:50%;background:var(--line)} .vdots i.on{background:var(--ink)}
+.vcount{text-align:center;font-size:12px;color:var(--ink2);margin-top:12px}
+
+/* sentence */
+.sent{font-size:24px;font-weight:600;letter-spacing:-0.01em;line-height:1.7}
+.sentko{margin-top:16px;padding-top:16px;border-top:1px dashed var(--line);font-size:16px;color:var(--ink2);font-weight:500;line-height:1.6}
+mark.hl{background:var(--orange);border-bottom:2px solid var(--orange3);border-radius:4px;padding:0 3px;color:var(--ink)}
+
+/* listen */
+.speed{display:flex;gap:7px;align-items:center;margin-bottom:12px}
+.speed .l{font-size:13px;font-weight:700;color:var(--ink2)}
+.spd{font-size:13px;font-weight:700;color:var(--ink2);background:var(--card);border:1px solid var(--line);padding:7px 13px;border-radius:999px}
+.spd.on{background:var(--ink);color:var(--washed);border-color:var(--ink)}
+.script{font-size:21px;font-weight:600;line-height:1.9;margin-top:6px}
+.ck{padding:2px 6px;border-radius:7px;color:var(--ink2);transition:.2s} .ck.done{color:var(--ink)} .ck.active{background:var(--sky);color:var(--ink)}
+.jpanel{margin-top:16px;border:1px solid var(--line);border-left:4px solid var(--sky);border-radius:16px;background:var(--card);padding:18px;display:none} .jpanel.show{display:block;animation:fade .18s}
+.jseam{font-size:12px;font-weight:800;color:var(--ink2)}
+.jsig{display:flex;gap:6px;flex-wrap:wrap;margin:9px 0} .jsig b{font-size:11px;font-weight:700;background:var(--washed);border:1px solid var(--line);padding:4px 10px;border-radius:999px}
+.jchunk{font-size:20px;font-weight:700;margin-top:4px} .jko{font-size:14px;color:var(--ink2);font-weight:500;margin-top:3px}
+.jemb{display:inline-block;margin-top:11px;font-size:12px;font-weight:800;background:var(--sky);color:var(--ink);padding:5px 12px;border-radius:999px}
+.jnote{margin-top:10px;font-size:14px;color:var(--ink2);font-weight:500;line-height:1.5}
+.jnext{margin-top:10px;font-size:14px} .jnext b{background:var(--orange);border-radius:5px;padding:1px 5px}
+.donebox{margin-top:16px;background:var(--green);border-radius:16px;padding:20px;display:none} .donebox.show{display:block}
+.vid{width:100%;border-radius:14px;background:#000;margin-top:12px;display:block;aspect-ratio:16/9}
+.vidlabel{font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--ink2);margin:20px 0 0}
 </style>
 </head>
 <body>
+<div class="app">
+  <div class="screens">
 
-<nav class="nav"><div class="wrap nav-in">
-  <a class="brand" href="./index.html"><span class="dot"></span>Longform</a>
-  <div class="nav-links">
-    <a href="./method.html">Method</a>
-    <a href="#library">Practice</a>
-    <a href="#library">Library</a>
-    <a href="#diagnose">진단</a>
-  </div>
-  <a class="btn" href="./practice.html">무료 체험 →</a>
-</div></nav>
-
-<!-- 1. HERO -->
-<header class="hero"><div class="wrap">
-  <a class="pill" href="./method.html">The Longform Method →</a>
-  <h1 class="tight" style="margin-top:24px">긴 영어는<br><span class="hl">안 들린다</span></h1>
-  <p class="sub">원어민은 안 끊고 길게 말합니다. 문제는 단어가 아니라 <b>어디서 끊기는지</b>예요. 영어를 잇는 <b>Embedding</b>과 끊어 듣는 <b>Juncture Signal</b> — 언어학 연구로 훈련합니다.</p>
-  <div class="cta">
-    <a class="btn" href="./practice.html">🎬 연습 체험하기</a>
-    <a class="btn btn-ghost" href="./method.html">방법론 보기</a>
-  </div>
-
-  <div class="demo">
-    <div class="l">한 문장, 31단어, 마침표 1개 — 안 끊고 이어감</div>
-    <div class="s g">the German education divides children <span class="add">‖ at</span> the age of 10 <span class="add">‖ , very young children, ‖</span> between those <span class="add">‖ who</span> would end up working… <span class="add">‖ , and that</span> paradigm is being challenged now too.</div>
-    <div class="l" style="margin-top:14px">‖ = 원어민이 운율로 찍는 칼집(Juncture Signal). 이걸 들으면 길어도 안 무너져요.</div>
-  </div>
-
-  <div class="proof">
-    <span class="pill pill-soft">📚 Gibson · 작업기억(DLT)</span>
-    <span class="pill pill-soft">📊 Futrell · 의존거리 최소화 37개 언어</span>
-    <span class="pill pill-soft">🔊 Coupé · 정보율 39bit/s</span>
-    <span class="pill pill-soft">⏱ Christiansen · Now-or-Never</span>
-  </div>
-</div></header>
-
-<!-- 2. OPERATING MODEL -->
-<section><div class="wrap">
-  <div class="eyebrow">Operating model</div>
-  <h2 class="tight">두 축으로 영어를 다룹니다</h2>
-  <p class="lead">만드는 쪽(Embedding)과 듣는 쪽(Juncture Signal). 이 둘이 앱의 양대 기둥이에요.</p>
-  <div class="grid grid-2">
-    <div class="card axis">
-      <div class="eyebrow" style="margin:0">Production · 만들기</div>
-      <h3>Embedding<span class="ko">임베딩 · 끼워넣기</span></h3>
-      <p>핵심 명사 뒤에 정보를 계속 붙여 문장을 길게 늘리는 영어의 방식. 끝을 몰라도 오른쪽으로 계속 이어붙일 수 있다.</p>
-      <div class="tags"><span>관계절</span><span>분사</span><span>전치사구</span><span>동격</span></div>
+    <!-- TODAY -->
+    <div class="screen on" id="s-today">
+      <div class="kicker">오늘의 학습</div>
+      <h1 class="title tight">안녕하세요 👋<br>오늘도 끊어 들어요</h1>
+      <div class="row" style="margin-top:18px">
+        <div class="stat"><div class="n" id="st-know">0</div><div class="l">아는 단어</div></div>
+        <div class="stat"><div class="n" id="st-save">0</div><div class="l">단어장</div></div>
+        <div class="stat"><div class="n">3</div><div class="l">오늘의 SET</div></div>
+      </div>
+      <h2 class="sec">이어서 하기</h2>
+      <div class="hero">
+        <span class="chip">🌱 자기계발 · TTS</span>
+        <div class="big tight">Grit — 끊어 듣기</div>
+        <div class="sub" style="color:#2c4a39">Angela Duckworth · SET <span id="hero-set">1</span> / 3 · 영어를 <b>끊어 듣는</b> 칼집 연습</div>
+        <button class="btn btn-lg" style="margin-top:18px" id="go-learn">▶ 시작하기</button>
+      </div>
+      <h2 class="sec">왜 끊어 들어야 할까</h2>
+      <div class="card">
+        <div class="sub" style="margin-top:0">원어민은 안 끊고 길게 말합니다. 핵심은 단어가 아니라 <b>어디서 끊기는지</b> — <b>Juncture Signal</b>(소리 칼집)과 <b>Embedding</b>(명사 뒤로 잇기)을 훈련해요.</div>
+        <button class="btn btn-soft btn-sm" style="margin-top:14px" onclick="nav('more')">방법 자세히 →</button>
+      </div>
     </div>
-    <div class="card axis">
-      <div class="eyebrow" style="margin:0">Reception · 듣기</div>
-      <h3>Juncture Signal<span class="ko">이음매 신호 · 칼집</span></h3>
-      <p>신호어가 생략돼도 원어민이 문장을 끊어 듣게 해주는 3가지 '소리' 단서. 강세박자에 실려 한·일 학습자의 사각지대.</p>
-      <div class="tags"><span>① Pause</span><span>② Lengthening</span><span>③ Pitch reset</span></div>
+
+    <!-- LIBRARY -->
+    <div class="screen" id="s-library">
+      <div class="kicker">라이브러리</div>
+      <h1 class="title tight">도메인 Playbook</h1>
+      <div class="sub">주제를 좁히면 단어가 예측돼 칼집에 집중할 수 있어요.</div>
+      <div style="margin-top:22px">
+        <div class="dom" id="dom-grit"><div class="cover" style="background:var(--green)">🌱</div><div><div class="t">자기계발 · Grit</div><div class="d">Angela Duckworth · SET 3개</div></div><div class="go">›</div></div>
+        <div class="dom soon"><div class="cover" style="background:var(--blue)">💼</div><div><div class="t">비즈니스</div><div class="d">준비 중</div></div></div>
+        <div class="dom soon"><div class="cover" style="background:var(--purple)">🧠</div><div><div class="t">심리학</div><div class="d">준비 중</div></div></div>
+        <div class="dom soon"><div class="cover" style="background:var(--orange)">🔬</div><div><div class="t">과학</div><div class="d">준비 중</div></div></div>
+      </div>
+    </div>
+
+    <!-- WORDS -->
+    <div class="screen" id="s-words">
+      <div class="kicker">단어장</div>
+      <h1 class="title tight">저장한 단어</h1>
+      <div class="sub">단어 단계에서 🔖 저장한 단어들이에요.</div>
+      <div class="wlist" id="wlist" style="margin-top:22px"></div>
+    </div>
+
+    <!-- MORE / METHOD -->
+    <div class="screen" id="s-more">
+      <div class="kicker">방법론</div>
+      <h1 class="title tight">두 개의 축</h1>
+      <div class="card" style="margin-top:20px;border-left:4px solid var(--sky)">
+        <div class="kicker">Production · 만들기</div>
+        <div style="font-size:20px;font-weight:700;margin-top:6px">Embedding <span class="muted" style="font-size:13px">임베딩 · 끼워넣기</span></div>
+        <div class="sub">명사 뒤로 정보를 계속 붙여 문장을 길게. 도구 4가지: <b>관계절 · 분사 · 전치사구 · 동격</b>.</div>
+      </div>
+      <div class="card" style="margin-top:12px;border-left:4px solid var(--orange3)">
+        <div class="kicker">Reception · 듣기</div>
+        <div style="font-size:20px;font-weight:700;margin-top:6px">Juncture Signal <span class="muted" style="font-size:13px">이음매 신호 · 칼집</span></div>
+        <div class="sub">신호어가 생략돼도 끊어 듣게 하는 3가지 소리: <b>① Pause ② Lengthening ③ Pitch reset</b>.</div>
+      </div>
+      <div class="card" style="margin-top:12px">
+        <div class="sub" style="margin-top:0">영어는 핵심(주어·동사)을 먼저 끝내고 <b>오른쪽으로</b> 계속 잇는 <b>right-branching</b> 구조라, 끊어 듣는 귀만 생기면 길어도 들립니다. (근거: Gibson DLT · Futrell DLM · Coupé 2019)</div>
+      </div>
+      <div class="muted" style="text-align:center;font-size:12px;margin-top:24px">Longform · 개인 학습 프로토타입 · 2026</div>
+    </div>
+
+  </div>
+
+  <!-- LEARN overlay -->
+  <div id="learn">
+    <div class="lt">
+      <button class="x" id="l-close">✕</button>
+      <div class="prog"><i id="pg1"></i><i id="pg2"></i><i id="pg3"></i><i id="pg4"></i></div>
+      <button class="x" id="l-prev" style="font-size:20px">‹</button>
+    </div>
+    <div class="lbody">
+      <div class="ebar">
+        <b class="lab">📌 Embedding 4</b>
+        <span class="echip" data-k="관계절">관계절</span><span class="echip" data-k="분사">분사</span><span class="echip" data-k="전치사구">전치사구</span><span class="echip" data-k="동격">동격</span>
+      </div>
+
+      <!-- step 1 vocab -->
+      <div class="lstep on" id="ls1">
+        <div class="steplabel">Step 1 · 청크 단어 미리보기</div>
+        <div class="vcard">
+          <div id="v-emb"></div><div class="vchunk" id="v-chunk"></div>
+          <div class="vterm"><span id="v-term"></span><button class="spk" id="v-spk">🔊</button></div>
+          <div class="vko" id="v-ko"></div><div class="vnote" id="v-note"></div>
+          <div class="vbtns"><button class="b" id="v-know">✓ 알고있음</button><button class="b" id="v-save">🔖 단어장</button></div>
+        </div>
+        <div class="vnav"><button class="btn btn-soft btn-sm" id="v-prev">‹ 이전</button><div class="vdots" id="v-dots"></div><button class="btn btn-soft btn-sm" id="v-next">다음 ›</button></div>
+        <div class="vcount" id="v-count"></div>
+      </div>
+
+      <!-- step 2 sentence -->
+      <div class="lstep" id="ls2">
+        <div class="steplabel">Step 2 · 문장 + 한국어</div>
+        <div class="card"><div class="sent" id="s2en"></div><div class="sentko" id="s2ko"></div>
+          <button class="btn btn-accent btn-sm" id="s2say" style="margin-top:16px">🔊 들어보기</button></div>
+      </div>
+
+      <!-- step 3 english only -->
+      <div class="lstep" id="ls3">
+        <div class="steplabel">Step 3 · 영어로만 (모르는 단어만)</div>
+        <div class="card"><div class="sent" id="s3en"></div>
+          <div class="sub" style="font-size:13px">노란 단어 = 아직 ‘알고있음’ 안 한 jargon.</div></div>
+      </div>
+
+      <!-- step 4 listen -->
+      <div class="lstep" id="ls4">
+        <div class="steplabel">Step 4 · 청크별 듣기 → 칼집에서 정지</div>
+        <div class="speed"><span class="l">속도</span><button class="spd" data-r="0.7">느리게</button><button class="spd on" data-r="0.85">보통</button><button class="spd" data-r="1">빠르게</button></div>
+        <button class="btn btn-lg" id="l-start">▶ 처음부터 듣기</button>
+        <div class="script" id="script"></div>
+        <div class="jpanel" id="jp">
+          <div class="jseam" id="jp-seam"></div><div class="jsig" id="jp-sig"></div>
+          <div class="jchunk" id="jp-chunk"></div><div class="jko" id="jp-ko"></div>
+          <div id="jp-emb"></div><div class="jnote" id="jp-note"></div><div class="jnext" id="jp-next"></div>
+          <div style="display:flex;gap:8px;margin-top:14px"><button class="btn btn-soft btn-sm" id="jp-replay">🔊 다시</button><button class="btn btn-accent btn-sm" id="jp-cont" style="flex:1">계속 ▶</button></div>
+        </div>
+        <div class="donebox" id="donebox">
+          <div style="font-weight:700;font-size:16px">✅ 칼집 끝! 한 호흡으로</div>
+          <div class="sub" style="color:#2c4a39">정지 없이 통으로 들으며 칼집을 ‘소리’로 느껴보세요.</div>
+          <div style="display:flex;gap:8px;margin-top:14px"><button class="btn btn-sm" id="fluent">🎧 끊지 않고</button><button class="btn btn-soft btn-sm" id="nextset">다음 SET →</button></div>
+        </div>
+        <div class="vidlabel">📺 원음 영상 (개인 학습용)</div>
+        <video id="vid" class="vid" src="./grit_intro.mp4" playsinline preload="metadata" controls></video>
+        <button class="btn btn-accent btn-sm" id="playvid" style="margin-top:10px">▶ 이 SET 원음 보기 <span class="muted" id="vrange" style="font-weight:600"></span></button>
+      </div>
+    </div>
+    <div class="lfoot">
+      <button class="btn btn-soft" id="l-back" style="flex:0 0 auto">‹</button>
+      <button class="btn" id="l-next" style="flex:1">다음 →</button>
     </div>
   </div>
-  <div style="margin-top:18px"><a class="btn btn-ghost" href="./method.html">Method 자세히 보기 →</a></div>
-</div></section>
 
-<!-- 3. PAIN QUESTIONS -->
-<section><div class="wrap">
-  <div class="eyebrow">이게 안 되시죠?</div>
-  <h2 class="tight">긴 영어 앞에서 무너지는 순간들</h2>
-  <div class="grid grid-2">
-    <div class="q"><div class="mark">🤯</div><div><div class="qt">"원어민은 왜 안 끊고 계속 말하지?"</div><div class="qa">→ right-branching: 핵심을 먼저 끝내고 오른쪽에 계속 매답니다.</div></div></div>
-    <div class="q"><div class="mark">👂</div><div><div class="qt">"that·who가 생략되면 어디서 끊을지 몰라요"</div><div class="qa">→ 단어가 사라지면 운율(Juncture Signal)이 경계를 알립니다.</div></div></div>
-    <div class="q"><div class="mark">🧱</div><div><div class="qt">"단어는 아는데 문장이 길어지면 무너져요"</div><div class="qa">→ 4가지 Embedding 도구로 구조를 보면 안 무너집니다.</div></div></div>
-    <div class="q"><div class="mark">🌀</div><div><div class="qt">"전문용어 때문에 정신없어서 구조가 안 들려요"</div><div class="qa">→ Jargon을 미리 학습해 RAM을 경계 듣기에 씁니다.</div></div></div>
+  <!-- TABBAR -->
+  <div class="tabbar">
+    <button class="tab on" data-s="today"><span class="ic">🏠</span>오늘</button>
+    <button class="tab" data-s="library"><span class="ic">📚</span>라이브러리</button>
+    <button class="tab" data-s="words"><span class="ic">🔖</span>단어장</button>
+    <button class="tab" data-s="more"><span class="ic">✦</span>방법</button>
   </div>
-</div></section>
-
-<!-- 4. RESULTS -->
-<section><div class="wrap">
-  <div class="eyebrow">The results · 목표</div>
-  <h2 class="tight">끊어 들으면, 길어도 들린다</h2>
-  <p class="lead">프로토타입 단계의 목표 지표입니다. 학습 데이터가 쌓이면 실제 수치로 채워집니다.</p>
-  <div class="results">
-    <div class="res"><div class="n">3×</div><div class="t">정지 없이 한 호흡으로 듣는 문장 길이</div></div>
-    <div class="res"><div class="n">39<span style="font-size:17px"> bit/s</span></div><div class="t">언어 무관 정보율 — 영어는 늘여도 리듬 유지</div></div>
-    <div class="res"><div class="n">4</div><div class="t">귀로 잡아야 할 Embedding 도구</div></div>
-  </div>
-</div></section>
-
-<!-- 5. CTA BAND -->
-<section><div class="wrap">
-  <div class="band">
-    <h2 class="tight">먼저 한 문장으로 체험해보세요</h2>
-    <p class="lead">자기계발 TED 한 편 — Juncture Signal마다 영상이 멈추고, 구조가 보입니다.</p>
-    <div style="margin-top:26px"><a class="btn btn-sky" href="./practice.html">🎬 Grit 연습 시작 →</a></div>
-  </div>
-</div></section>
-
-<!-- 6. LIBRARY / PLAYBOOKS -->
-<section id="library"><div class="wrap">
-  <div class="eyebrow">Browse the library</div>
-  <h2 class="tight">도메인 Playbook</h2>
-  <p class="lead">관심 주제로 고르세요. 도메인을 좁히면 Jargon이 예측돼서 경계 듣기에 집중할 수 있어요.</p>
-  <div class="pb">
-    <a class="play live" href="./practice.html"><div class="cover">🌱</div><div class="b">
-      <div class="tag">자기계발 · Playbook</div><h4>Grit — Angela Duckworth</h4>
-      <div class="m">전치사구·관계절·동격이 한 문장에. 6개 칼집 연습 →</div></div></a>
-    <div class="play soon"><div class="cover">💼</div><div class="b">
-      <div class="tag">비즈니스</div><h4>Start With Why — Simon Sinek</h4>
-      <div class="m">준비 중</div></div></div>
-    <div class="play soon"><div class="cover">🔬</div><div class="b">
-      <div class="tag">과학</div><h4>준비 중인 TED 과학 토크</h4>
-      <div class="m">준비 중</div></div></div>
-  </div>
-</div></section>
-
-<!-- 7. JOURNAL -->
-<section id="diagnose"><div class="wrap">
-  <div class="band">
-    <h2 class="tight">새 Playbook·연구 노트를 받아보세요</h2>
-    <p class="lead">도메인이 추가되고 학습 노트가 올라오면 메일로 알려드려요.</p>
-    <div class="signup">
-      <input type="email" placeholder="you@email.com" />
-      <button class="btn btn-sky">구독 →</button>
-    </div>
-  </div>
-</div></section>
-
-<footer class="footer"><div class="wrap footer-in">
-  <div><b>Longform</b> · 영어, 길게 듣기</div>
-  <div>개인 학습용 프로토타입 · 2026</div>
-</div></footer>
+</div>
 
 <script>
-  if ('serviceWorker' in navigator) {
-    window.addEventListener('load', function(){ navigator.serviceWorker.register('./sw.js').catch(function(){}); });
-  }
+var LESSON={ sets:[
+ {id:1,title:"이직",vstart:11,vend:24,
+  vocab:[{chunk:"(강연 주제)",term:"grit",ko:"끈기 · 투지",note:"열정+인내. 강연 핵심어.",role:"주제어",embedKey:null},
+   {chunk:"a very demanding job",term:"demanding",ko:"고된, 힘든",note:"a very demanding job.",role:"문장의 뼈대",embedKey:null},
+   {chunk:"in management consulting",term:"management consulting",ko:"경영 컨설팅",note:"'in'으로 job에 붙음.",role:"전치사구",embedKey:"전치사구"},
+   {chunk:"that was even more demanding",term:"even more demanding",ko:"훨씬 더 고된",note:"'that'으로 a job 수식.",role:"관계절",embedKey:"관계절"},
+   {chunk:": teaching",term:"teaching",ko:"가르치는 일·교직",note:"콜론 뒤. job의 정체.",role:"동격",embedKey:"동격"}],
+  sentence:"When I was 27 years old, I left a very demanding job in management consulting for a job that was even more demanding: teaching.",
+  sentenceKo:"내가 27살이었을 때, 나는 경영 컨설팅이라는 아주 고된 일을 떠나 훨씬 더 고된 일 — 바로 교직 — 을 택했다.",
+  marks:[{en:"When I was 27 years old,",ko:"내가 27살이었을 때,",role:"종속 부사절",sig:["Pause","Lengthening"],emb:null,embedKey:null,note:"배경절. 'old' 뒤를 늘이고 멈춤.",next:"이제 주어·동사."},
+   {en:"I left a very demanding job",ko:"나는 아주 고된 일을 떠났다",role:"주절 핵심",sig:["Pitch reset"],emb:null,embedKey:null,note:"뼈대. 여기서 이미 완결.",next:"job에 살을 붙입니다."},
+   {en:"in management consulting",ko:"경영 컨설팅 분야의",role:"전치사구",sig:["Lengthening"],emb:"전치사구 (③)",embedKey:"전치사구",note:"'in'=칼집. job 수식.",next:"또 전치사구."},
+   {en:"for a job",ko:"어떤 일자리를 위해",role:"전치사구",sig:["Pause"],emb:"전치사구 (③)",embedKey:"전치사구",note:"'for'=칼집. 새 명사 a job.",next:"관계절로 꾸밉니다."},
+   {en:"that was even more demanding",ko:"훨씬 더 고된",role:"관계절",sig:["Pitch reset"],emb:"관계절 (①)",embedKey:"관계절",note:"'that'=칼집. a job 수식.",next:"콜론 뒤 정체 공개."},
+   {en:"teaching.",ko:"바로 — 가르치는 일.",role:"동격",sig:["Pause","Lengthening"],emb:"동격 (④)",embedKey:"동격",note:"콜론에서 멈춘 뒤 teaching.",next:"전치사구·관계절·동격이 다 쌓였습니다."}]},
+ {id:2,title:"교실",vstart:24,vend:38,
+  vocab:[{chunk:"seventh graders",term:"seventh graders",ko:"7학년(≈중1)",note:"중1 또래.",role:"문장의 뼈대",embedKey:null},
+   {chunk:"in the public schools",term:"public schools",ko:"공립학교",note:"'in'으로 장소.",role:"전치사구",embedKey:"전치사구"},
+   {chunk:"like any teacher",term:"like any teacher",ko:"여느 교사처럼",note:"'like'=전치사.",role:"전치사구",embedKey:"전치사구"},
+   {chunk:"quizzes and tests",term:"quizzes",ko:"쪽지시험",note:"작은 시험들.",role:"문장의 뼈대",embedKey:null},
+   {chunk:"calculated grades",term:"grades",ko:"성적",note:"점수를 매김.",role:"문장의 뼈대",embedKey:null}],
+  sentence:"I went to teach seventh graders math in the New York City public schools. And like any teacher, I made quizzes and tests. When the work came back, I calculated grades.",
+  sentenceKo:"나는 뉴욕시 공립학교에서 7학년에게 수학을 가르치게 됐다. 여느 교사처럼 쪽지시험과 시험을 냈다. 답안이 돌아오면 성적을 매겼다.",
+  marks:[{en:"I went to teach seventh graders math",ko:"7학년에게 수학을 가르치러 갔다",role:"주절 핵심",sig:["Pitch reset"],emb:null,embedKey:null,note:"문장 뼈대.",next:"장소 전치사구."},
+   {en:"in the New York City public schools.",ko:"뉴욕시 공립학교에서.",role:"전치사구",sig:["Pause","Lengthening"],emb:"전치사구 (③)",embedKey:"전치사구",note:"'in'=칼집.",next:"새 문장."},
+   {en:"And like any teacher,",ko:"여느 교사처럼,",role:"전치사구(배경)",sig:["Pause"],emb:"전치사구 (③)",embedKey:"전치사구",note:"'like'=칼집. 배경.",next:"주절."},
+   {en:"I made quizzes and tests.",ko:"쪽지시험과 시험을 냈다.",role:"주절 핵심",sig:["Pitch reset"],emb:null,embedKey:null,note:"뼈대.",next:"새 문장."},
+   {en:"When the work came back,",ko:"답안이 돌아왔을 때,",role:"종속 부사절",sig:["Pause","Lengthening"],emb:null,embedKey:null,note:"'When'=칼집.",next:"주절."},
+   {en:"I calculated grades.",ko:"성적을 매겼다.",role:"주절 핵심",sig:["Pitch reset"],emb:null,embedKey:null,note:"뼈대.",next:"SET 끝."}]},
+ {id:3,title:"발견",vstart:39,vend:53,
+  vocab:[{chunk:"What struck me",term:"struck",ko:"인상 깊었다(strike)",note:"나를 놀라게 한 것.",role:"명사절",embedKey:null},
+   {chunk:"the only difference",term:"IQ",ko:"지능지수",note:"명사절 보어 안.",role:"명사절",embedKey:null},
+   {chunk:"between A and B",term:"between A and B",ko:"A와 B 사이의",note:"전치사구로 difference 수식.",role:"전치사구",embedKey:"전치사구"},
+   {chunk:"stratospheric IQ",term:"stratospheric",ko:"(비유) 엄청 높은",note:"초고지능.",role:"문장의 뼈대",embedKey:null},
+   {chunk:"Some of my…",term:"some of",ko:"~ 중 일부",note:"'of'로 Some 한정.",role:"전치사구",embedKey:"전치사구"}],
+  sentence:"What struck me was that IQ was not the only difference between my best and my worst students. Some of my strongest performers did not have stratospheric IQ scores.",
+  sentenceKo:"나를 놀라게 한 건, IQ가 최우수와 최하위 학생을 가르는 유일한 차이가 아니라는 점이었다. 가장 뛰어난 학생 일부는 초고지능이 아니었다.",
+  marks:[{en:"What struck me",ko:"나를 놀라게 한 것은",role:"명사절(주어)",sig:["Pause"],emb:null,embedKey:null,note:"'What~'가 통째로 주어. 명사절.",next:"동사 was."},
+   {en:"was that IQ was not the only difference",ko:"IQ가 유일한 차이가 아니라는 것이었다",role:"명사절(보어)",sig:["Pitch reset"],emb:null,embedKey:null,note:"'that~'=보어 명사절.",next:"difference를 전치사구로 수식."},
+   {en:"between my best and my worst students.",ko:"최우수와 최하위 학생 사이의.",role:"전치사구",sig:["Pause","Lengthening"],emb:"전치사구 (③)",embedKey:"전치사구",note:"'between A and B'=칼집.",next:"새 문장."},
+   {en:"Some of my strongest performers",ko:"가장 뛰어난 학생 일부는",role:"전치사구(of)",sig:["Pause"],emb:"전치사구 (③)",embedKey:"전치사구",note:"'of'=칼집. Some 한정.",next:"주절."},
+   {en:"did not have stratospheric IQ scores.",ko:"초고지능이 아니었다.",role:"주절 핵심",sig:["Pitch reset"],emb:null,embedKey:null,note:"뼈대.",next:"SET 끝."}]}
+]};
+
+// state
+var known=new Set(JSON.parse(localStorage.getItem('lf_known')||'[]'));
+var savedW=JSON.parse(localStorage.getItem('lf_savedw')||'[]'); // [{term,ko}]
+function savedHas(t){return savedW.some(function(x){return x.term===t;});}
+function persist(){localStorage.setItem('lf_known',JSON.stringify([...known]));localStorage.setItem('lf_savedw',JSON.stringify(savedW));}
+
+// TTS
+var enVoice=null, rate=0.85;
+function pickVoice(){try{var vs=speechSynthesis.getVoices();enVoice=vs.find(function(v){return /en[-_]US/i.test(v.lang);})||vs.find(function(v){return /^en/i.test(v.lang);})||null;}catch(e){}}
+if('speechSynthesis' in window){pickVoice();speechSynthesis.onvoiceschanged=pickVoice;}
+function nativeTTS(){return (window.Capacitor&&window.Capacitor.Plugins&&window.Capacitor.Plugins.TextToSpeech)||null;}
+function say(text,onend){
+  var done=false;function fin(){if(!done){done=true;onend&&onend();}}
+  var t=nativeTTS();
+  if(t){try{t.stop();}catch(e){}t.speak({text:text,lang:'en-US',rate:rate,pitch:1,volume:1}).then(fin).catch(fin);return;}
+  if('speechSynthesis' in window){try{speechSynthesis.cancel();}catch(e){}var u=new SpeechSynthesisUtterance(text);u.lang='en-US';u.rate=rate;if(enVoice)u.voice=enVoice;u.onend=fin;u.onerror=fin;speechSynthesis.speak(u);return;}
+  fin();
+}
+
+// nav
+function nav(s){
+  ['today','library','words','more'].forEach(function(k){document.getElementById('s-'+k).classList.toggle('on',k===s);});
+  document.querySelectorAll('.tab').forEach(function(t){t.classList.toggle('on',t.dataset.s===s);});
+  if(s==='words') renderWords();
+  if(s==='today') refreshToday();
+  document.querySelector('.screen.on').scrollTop=0;
+}
+document.querySelectorAll('.tab').forEach(function(t){t.onclick=function(){nav(t.dataset.s);};});
+document.getElementById('dom-grit').onclick=function(){openLearn(0);};
+document.getElementById('go-learn').onclick=function(){openLearn(curSet);};
+
+function refreshToday(){document.getElementById('st-know').textContent=known.size;document.getElementById('st-save').textContent=savedW.length;document.getElementById('hero-set').textContent=(curSet+1);}
+function renderWords(){
+  var el=document.getElementById('wlist');
+  if(!savedW.length){el.innerHTML='<div class="empty">아직 저장한 단어가 없어요.<br>학습 중 🔖 단어장을 눌러보세요.</div>';return;}
+  el.innerHTML='';
+  savedW.forEach(function(w){var d=document.createElement('div');d.className='witem';
+    d.innerHTML='<div><div class="term">'+w.term+'</div><div class="ko">'+w.ko+'</div></div><button class="spk">🔊</button>';
+    d.querySelector('.spk').onclick=function(){say(w.term);};el.appendChild(d);});
+}
+
+// ===== LEARN =====
+var curSet=0, SET=LESSON.sets[0], vi=0, ci=0, step=1;
+function highlightEmbed(key){document.querySelectorAll('.echip').forEach(function(c){c.classList.toggle('on',c.dataset.k===key);});}
+function esc(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');}
+function hlSent(only){var h=SET.sentence;SET.vocab.forEach(function(v){if(SET.sentence.toLowerCase().indexOf(v.term.toLowerCase())<0)return;if(only&&known.has(v.term))return;h=h.replace(new RegExp('('+esc(v.term)+')','ig'),'<mark class="hl">$1</mark>');});return h;}
+
+function openLearn(i){ curSet=i; SET=LESSON.sets[i]; vi=0; ci=0; document.getElementById('learn').classList.add('on'); buildScript(); buildDots(); gotoStep(1); }
+document.getElementById('l-close').onclick=function(){try{speechSynthesis.cancel();}catch(e){}var t=nativeTTS();if(t)try{t.stop();}catch(e){}document.getElementById('learn').classList.remove('on');refreshToday();};
+
+function buildDots(){var d=document.getElementById('v-dots');d.innerHTML='';SET.vocab.forEach(function(){d.appendChild(document.createElement('i'));});}
+function gotoStep(n){
+  step=n;
+  [1,2,3,4].forEach(function(k){document.getElementById('ls'+k).classList.toggle('on',k===n);document.getElementById('pg'+k).classList.toggle('on',k<=n);});
+  if(n===1)renderVocab();
+  if(n===2){document.getElementById('s2en').innerHTML=hlSent(false);document.getElementById('s2ko').textContent=SET.sentenceKo;}
+  if(n===3){document.getElementById('s3en').innerHTML=hlSent(true);}
+  if(n===4){enterListen();}
+  document.getElementById('l-next').textContent=(n===4?'완료':'다음 →');
+  document.querySelector('.lbody').scrollTop=0;
+}
+document.getElementById('l-next').onclick=function(){ if(step<4)gotoStep(step+1); else {document.getElementById('l-close').click();} };
+document.getElementById('l-back').onclick=function(){ if(step>1)gotoStep(step-1); };
+document.getElementById('l-prev').onclick=function(){ if(step>1)gotoStep(step-1); };
+
+// vocab
+function renderVocab(){
+  var v=SET.vocab[vi],eb=document.getElementById('v-emb');
+  if(v.embedKey){eb.className='vemb is';eb.textContent='＋ Embedding · '+v.role;}else{eb.className='vemb no';eb.textContent=v.role;}
+  highlightEmbed(v.embedKey);
+  document.getElementById('v-chunk').textContent='청크 · '+v.chunk;
+  document.getElementById('v-term').textContent=v.term;
+  document.getElementById('v-ko').textContent=v.ko;document.getElementById('v-note').textContent=v.note;
+  var bk=document.getElementById('v-know');bk.className='b'+(known.has(v.term)?' on':'');bk.textContent=known.has(v.term)?'✓ 알고있음':'✓ 알고있음';
+  var bs=document.getElementById('v-save');bs.className='b'+(savedHas(v.term)?' on2':'');bs.textContent=savedHas(v.term)?'🔖 저장됨':'🔖 단어장';
+  document.getElementById('v-count').textContent=(vi+1)+' / '+SET.vocab.length;
+  var dots=document.getElementById('v-dots').children;for(var k=0;k<dots.length;k++)dots[k].className=(k===vi?'on':'');
+}
+document.getElementById('v-spk').onclick=function(){say(SET.vocab[vi].term);};
+document.getElementById('v-prev').onclick=function(){vi=(vi-1+SET.vocab.length)%SET.vocab.length;renderVocab();};
+document.getElementById('v-next').onclick=function(){vi=(vi+1)%SET.vocab.length;renderVocab();};
+document.getElementById('v-know').onclick=function(){var t=SET.vocab[vi].term;known.has(t)?known.delete(t):known.add(t);persist();renderVocab();};
+document.getElementById('v-save').onclick=function(){var v=SET.vocab[vi];if(savedHas(v.term)){savedW=savedW.filter(function(x){return x.term!==v.term;});}else{savedW.push({term:v.term,ko:v.ko});}persist();renderVocab();};
+document.getElementById('s2say').onclick=function(){say(SET.sentence);};
+
+// listen (TTS)
+var scriptEl=document.getElementById('script'),jp=document.getElementById('jp');
+function buildScript(){scriptEl.innerHTML='';SET.marks.forEach(function(m,i){var sp=document.createElement('span');sp.className='ck';sp.id='ck'+i;sp.textContent=m.en+' ';scriptEl.appendChild(sp);});}
+function markPos(i){for(var k=0;k<SET.marks.length;k++){document.getElementById('ck'+k).className='ck'+(k<i?' done':k===i?' active':'');}}
+function hideJP(){jp.classList.remove('show');}
+function hideDone(){document.getElementById('donebox').classList.remove('show');}
+function enterListen(){ci=0;markPos(-1);hideJP();hideDone();resetVid();}
+function speakChunk(i){ci=i;markPos(i);hideJP();say(SET.marks[i].en,function(){showJP(i);});}
+function showJP(i){var m=SET.marks[i];markPos(i);
+  document.getElementById('jp-seam').textContent='✂️ 칼집 '+(i+1)+'/'+SET.marks.length+' · '+m.role;
+  var sg=document.getElementById('jp-sig');sg.innerHTML='';m.sig.forEach(function(s){var b=document.createElement('b');b.textContent='🔊 '+s;sg.appendChild(b);});
+  document.getElementById('jp-chunk').textContent='“'+m.en+'”';document.getElementById('jp-ko').textContent=m.ko;
+  document.getElementById('jp-emb').innerHTML=m.emb?'<span class="jemb">＋ Embedding · '+m.emb+'</span>':'';
+  highlightEmbed(m.embedKey);
+  document.getElementById('jp-note').textContent=m.note;document.getElementById('jp-next').innerHTML=m.next?'👉 <b>'+m.next+'</b>':'';
+  jp.classList.add('show');
+}
+function showDone(){for(var k=0;k<SET.marks.length;k++)document.getElementById('ck'+k).className='ck done';hideJP();document.getElementById('donebox').classList.add('show');}
+document.getElementById('l-start').onclick=function(){enterListen();speakChunk(0);};
+document.getElementById('jp-replay').onclick=function(){say(SET.marks[ci].en);};
+document.getElementById('jp-cont').onclick=function(){if(ci+1>=SET.marks.length){showDone();}else{speakChunk(ci+1);}};
+document.getElementById('fluent').onclick=function(){hideDone();markPos(-1);say(SET.sentence);};
+document.getElementById('nextset').onclick=function(){openLearn((curSet+1)%LESSON.sets.length);};
+document.querySelectorAll('.spd').forEach(function(b){b.onclick=function(){rate=parseFloat(b.dataset.r);document.querySelectorAll('.spd').forEach(function(x){x.classList.remove('on');});b.classList.add('on');};});
+
+// video
+var vid=document.getElementById('vid');
+function resetVid(){try{vid.pause();vid.currentTime=SET.vstart||0;}catch(e){}document.getElementById('vrange').textContent='('+(SET.vstart)+'–'+(SET.vend)+'초)';}
+document.getElementById('playvid').onclick=function(){try{vid.currentTime=SET.vstart||0;}catch(e){}vid.play();};
+vid.addEventListener('timeupdate',function(){if(SET&&SET.vend!=null&&vid.currentTime>=SET.vend)vid.pause();});
+
+refreshToday();
+if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('./sw.js').catch(function(){});});}
 </script>
 </body>
 </html>
