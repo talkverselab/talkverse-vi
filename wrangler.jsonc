@@ -1,0 +1,9 @@
+{
+  // Cloudflare Worker — 정적 사이트(assets-only) 서빙
+  // 빌드 없이 public/ 폴더의 파일을 그대로 배포합니다.
+  "name": "talkverse-app",
+  "compatibility_date": "2025-09-01",
+  "assets": {
+    "directory": "./public"
+  }
+}
