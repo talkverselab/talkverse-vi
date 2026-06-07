@@ -255,6 +255,13 @@ body{
 #cueCard .ch b{font-size:16px;font-weight:800;letter-spacing:-.02em}
 #cueCard .nextw{font-size:12.5px;color:var(--muted);font-weight:500;margin-bottom:14px}
 #cueCard .nextw b{color:var(--ink)}
+#cueCard .cc-label{font-family:var(--mono);font-size:10px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+#cueCard .cc-heard{font-size:15px;font-weight:600;line-height:1.45;color:var(--ink);background:var(--green-2);border-radius:var(--r-md);padding:9px 11px;margin-bottom:9px}
+#cueCard .cc-check{font-size:12.5px;color:var(--ink-2);font-weight:500;margin-bottom:14px;line-height:1.5}
+#cueCard .cc-div{height:1px;background:var(--line);margin:0 0 13px}
+#cueCard .cc-emb{font-size:13.5px;color:var(--ink-2);font-weight:600;margin-bottom:9px}
+#cueCard .cc-emb b{color:var(--ink)}
+#cueCard .cc-sig{font-family:var(--mono);font-size:10.5px;color:var(--muted);margin:0 0 14px}
 .meter{margin-bottom:11px}
 .meter .ml{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:4px}
 .meter .ml .name{font-size:11.5px;font-weight:700;color:var(--ink-2)}
@@ -291,7 +298,7 @@ body{
         <div class="blob"></div>
         <div class="tag">원음 영상 · 자기계발</div>
         <h2>Grit</h2>
-        <div class="meta">60초 · 실제 운율로 칼집 듣기</div>
+        <div class="meta">41초 · 실제 운율로 칼집 듣기</div>
         <div class="go">▶ 영상으로 듣기</div>
         <div class="emoji">🎬</div>
       </div>
@@ -400,7 +407,7 @@ body{
         <span>칼집</span><span class="sw"><i></i></span>
       </div>
     </div>
-    <div id="vidwrap" style="position:relative;background:#000;line-height:0">
+    <div id="vidwrap" onclick="togglePlay()" style="position:relative;background:#000;line-height:0;cursor:pointer">
       <video id="vid" playsinline webkit-playsinline preload="auto"
         style="width:100%;aspect-ratio:16/9;max-height:38vh;background:#000;display:block;object-fit:contain"></video>
       <div id="vidNote" style="display:none;position:absolute;inset:0;flex-direction:column;align-items:center;
@@ -475,14 +482,16 @@ const SET = {
 let vocab = []; // {en,ipa,ko}
 const known = new Set();
 
-/* ============ tts ============ */
+/* ============ tts (WebView엔 speechSynthesis가 없을 수 있음 → 전부 가드) ============ */
 let voice=null;
-function pickVoice(){const vs=speechSynthesis.getVoices();
-  voice=vs.find(v=>/en[-_]US/i.test(v.lang)&&/female|samantha|zira|google/i.test(v.name))||vs.find(v=>/^en/i.test(v.lang))||vs[0];}
-speechSynthesis.onvoiceschanged=pickVoice; pickVoice();
+const TTS = (typeof speechSynthesis!=='undefined') ? speechSynthesis : null;
+function pickVoice(){ if(!TTS)return; try{const vs=TTS.getVoices();
+  voice=vs.find(v=>/en[-_]US/i.test(v.lang)&&/female|samantha|zira|google/i.test(v.name))||vs.find(v=>/^en/i.test(v.lang))||vs[0];}catch(e){} }
+if(TTS){ try{ TTS.onvoiceschanged=pickVoice; }catch(e){} pickVoice(); }
 function say(text,rate=.92){return new Promise(res=>{
-  try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);
-  u.lang='en-US';u.rate=rate;if(voice)u.voice=voice;u.onend=res;u.onerror=res;speechSynthesis.speak(u);}
+  if(!TTS){ res(); return; }
+  try{TTS.cancel();const u=new SpeechSynthesisUtterance(text);
+  u.lang='en-US';u.rate=rate;if(voice)u.voice=voice;u.onend=res;u.onerror=res;TTS.speak(u);}
   catch(e){res();}});}
 
 /* ============ navigation ============ */
@@ -499,7 +508,7 @@ function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t
 const STEPS=["SET","단어","문장","영어","듣기"];
 let step=0;
 function openFlow(s){step=s||0;document.getElementById('flow').classList.add('active');renderStep();}
-function closeFlow(){speechSynthesis.cancel();document.getElementById('flow').classList.remove('active');}
+function closeFlow(){if(TTS)try{TTS.cancel();}catch(e){}document.getElementById('flow').classList.remove('active');}
 function nextStep(){ if(step>=STEPS.length-1){closeFlow();toast('오늘의 SET 완료 🎯 내일 또 좁게 반복!');return;} step++;renderStep();}
 function renderStep(){
   document.getElementById('bar').style.width=((step+1)/STEPS.length*100)+'%';
@@ -629,145 +638,160 @@ function renderVocab(){
     <button class="speak" onclick="say('${w.en}')">🔊</button></div>`).join('');
 }
 
-/* ============ VIDEO PLAYER + 실시간 Juncture 표시 ============ */
-/* 영상 소스: Supabase Storage 공개 URL (range 지원 → seek OK). 비우면 번들 폴백. */
+/* ===================== VIDEO PLAYER MODULE (v2 — 새로 작성) ===================== */
+/* 영상 소스: 비우면 juncture.json 의 video(번들/Range서빙). 나중에 Supabase URL 한 줄. */
 const VIDEO_SRC = "";
-let J=null, seamMode=true, raf=null, lastT=0, atSeam=-1, speed=1;
-const SPEEDS=[1,0.75,0.6,1.25];
-const V=()=>document.getElementById('vid');
+const el = id => document.getElementById(id);
+const V  = () => el('vid');
+let J=null, ready=false, seamMode=true, raf=0, lastT=0, atSeam=-1, speed=1;
+const SPEEDS=[1,0.8,0.65,1.25];
 
 async function openPlayer(){
-  document.getElementById('player').classList.add('active');
-  if(!J){
-    try{ J=await (await fetch('juncture.json',{cache:'no-store'})).json(); }
-    catch(e){ toast('juncture.json 로드 실패'); return; }
-    const _v=V(); _v.src=VIDEO_SRC||J.video;
-    _v.onerror=()=>{ const n=document.getElementById('vidNote'); if(n)n.style.display='flex'; };
-    buildTranscript(); sizeCanvas();
+  el('player').classList.add('active');
+  if(!ready){
+    el('transcript').innerHTML='<div style="color:var(--muted);font-size:13px;padding:6px">불러오는 중…</div>';
+    try{
+      const r=await fetch('juncture.json',{cache:'no-store'});
+      if(!r.ok) throw new Error('HTTP '+r.status);
+      J=await r.json();
+    }catch(e){
+      el('transcript').innerHTML='<div style="color:#c0392b;font-size:12px;padding:6px;line-height:1.5">'
+        +'juncture.json 로드 실패<br>'+e.message+'</div>';
+      return;
+    }
+    const v=V();
+    v.src=VIDEO_SRC||J.video;
+    v.addEventListener('error',()=>{ const n=el('vidNote'); if(n)n.style.display='flex'; });
+    v.addEventListener('ended',()=>{ stopRaf(); setPP('▶'); });
+    buildTranscript();
+    ready=true;
   }
-  resetView();
+  requestAnimationFrame(()=>{ sizeCanvas(); reset(); });
+  if(location.hash.indexOf('auto')>=0){ setTimeout(()=>{ try{V().muted=true;}catch(e){} play(); }, 500); }
+  if(location.hash.indexOf('cue')>=0){ setTimeout(()=>{ try{V().pause();}catch(e){} hideCue(); showCue(1); }, 700); }
 }
-function closePlayer(){ const v=V(); v.pause(); cancelAnimationFrame(raf);
-  document.getElementById('player').classList.remove('active'); hideCue(); }
-function resetView(){ const v=V(); v.currentTime=J.chunks[0].start||0; lastT=0; atSeam=-1;
-  drawContour(v.currentTime); paintTranscript(v.currentTime); }
+function reset(){
+  const t0=(J.chunks[0]&&J.chunks[0].start)||0;
+  const v=V();
+  if(v.readyState>=1){ try{v.currentTime=t0;}catch(e){} }
+  else v.addEventListener('loadedmetadata',()=>{ try{v.currentTime=t0;}catch(e){} drawContour(t0); }, {once:true});
+  lastT=t0; atSeam=-1;
+  drawContour(t0); paintTranscript(t0); setTime(t0);
+}
+function closePlayer(){ try{V().pause();}catch(e){} stopRaf(); el('player').classList.remove('active'); hideCue(); }
 
+/* ---- transcript ---- */
 function buildTranscript(){
-  const el=document.getElementById('transcript'); let h='';
+  let h='';
   J.chunks.forEach((c,i)=>{
-    h+=`<span class="pchunk" id="pc${i}" data-t="${c.start}" onclick="seek(${c.start})">${c.text}</span>`;
-    if(i<J.seams.length){ const s=J.seams[i];
-      const three=(s.cue_labels||[]).length>=3?'three':'';
-      h+=` <span class="pseam ${three}" id="ps${i}" data-t="${s.at}" onclick="seek(${s.at},${i})">✂</span> `;
+    h+=`<span class="pchunk" id="pc${i}" onclick="seek(${c.start})">${c.text}</span>`;
+    if(i<J.seams.length){ const s=J.seams[i], three=(s.cue_labels||[]).length>=3?'three':'';
+      h+=` <span class="pseam ${three}" id="ps${i}" onclick="seek(${s.at},${i})">✂</span> `;
     }
   });
-  el.innerHTML=h;
+  el('transcript').innerHTML=h;
+}
+function paintTranscript(t){
+  let cur=0; for(let i=0;i<J.chunks.length;i++){ if(t>=J.chunks[i].start-0.05) cur=i; }
+  J.chunks.forEach((c,i)=>{ const e=el('pc'+i); if(e){ e.classList.toggle('cur',i===cur); e.classList.toggle('past',i<cur); }});
+  J.seams.forEach((s,i)=>{ const e=el('ps'+i); if(e) e.classList.toggle('hot', Math.abs(t-s.at)<0.25); });
 }
 
-/* ---- contour canvas (피치 + 에너지 + 칼집 + 플레이헤드) ---- */
+/* ---- contour (피치·에너지·칼집·플레이헤드) ---- */
 function sizeCanvas(){
-  const c=document.getElementById('contour'), dpr=window.devicePixelRatio||1;
-  const w=c.clientWidth||c.parentElement.clientWidth, h=74;
-  c.width=w*dpr; c.height=h*dpr; const x=c.getContext('2d'); x.scale(dpr,dpr);
+  const c=el('contour'), dpr=window.devicePixelRatio||1;
+  const w=c.clientWidth||c.parentElement.clientWidth||360, h=74;
+  c.width=Math.round(w*dpr); c.height=Math.round(h*dpr);
+  c.getContext('2d').setTransform(dpr,0,0,dpr,0,0);
   c._w=w; c._h=h;
 }
 function drawContour(t){
-  const c=document.getElementById('contour'); if(!c._w)sizeCanvas();
-  const x=c.getContext('2d'), W=c._w, H=c._h, D=J.duration;
-  const ct=J.contour; x.clearRect(0,0,W,H);
-  // energy area
-  x.beginPath(); x.moveTo(0,H);
-  ct.t.forEach((tt,i)=>{ const px=tt/D*W, py=H-(ct.e[i]||0)*(H-8)-2; x.lineTo(px,py); });
-  x.lineTo(W,H); x.closePath(); x.fillStyle='rgba(183,235,255,.10)'; x.fill();
-  // f0 line (gaps at unvoiced)
-  const F0MIN=80,F0MAX=320; let pen=false;
-  x.lineWidth=2; x.strokeStyle='#c3f2d0'; x.beginPath();
-  ct.t.forEach((tt,i)=>{ const f=ct.f0[i];
-    if(f==null){ pen=false; return; }
-    const px=tt/D*W, py=H-((Math.min(F0MAX,Math.max(F0MIN,f))-F0MIN)/(F0MAX-F0MIN))*(H-14)-7;
-    if(!pen){ x.moveTo(px,py); pen=true; } else x.lineTo(px,py);
-  }); x.stroke();
-  // seams
-  J.seams.forEach(s=>{ const px=s.at/D*W;
-    const three=(s.cue_labels||[]).length>=3;
+  const c=el('contour'); if(!c._w) sizeCanvas();
+  const x=c.getContext('2d'), W=c._w, H=c._h, D=J.duration, ct=J.contour;
+  x.clearRect(0,0,W,H);
+  if(ct){
+    x.beginPath(); x.moveTo(0,H);
+    ct.t.forEach((tt,i)=>{ x.lineTo(tt/D*W, H-(ct.e[i]||0)*(H-8)-2); });
+    x.lineTo(W,H); x.closePath(); x.fillStyle='rgba(183,235,255,.10)'; x.fill();
+    const LO=80,HI=320; let pen=false; x.lineWidth=2; x.strokeStyle='#c3f2d0'; x.beginPath();
+    ct.t.forEach((tt,i)=>{ const f=ct.f0[i]; if(f==null){pen=false;return;}
+      const px=tt/D*W, py=H-((Math.min(HI,Math.max(LO,f))-LO)/(HI-LO))*(H-14)-7;
+      if(!pen){x.moveTo(px,py);pen=true;}else x.lineTo(px,py); }); x.stroke();
+  }
+  J.seams.forEach(s=>{ const px=s.at/D*W, three=(s.cue_labels||[]).length>=3;
     x.strokeStyle=three?'#ff8a3d':'rgba(255,210,171,.6)'; x.lineWidth=three?2:1;
     x.beginPath(); x.moveTo(px,0); x.lineTo(px,H); x.stroke(); });
-  // playhead
   const hx=t/D*W; x.strokeStyle='#fffffb'; x.lineWidth=1.5;
   x.beginPath(); x.moveTo(hx,0); x.lineTo(hx,H); x.stroke();
 }
 
-/* ---- sync loop ---- */
-function loop(){
-  const v=V(), t=v.currentTime;
-  drawContour(t); paintTranscript(t);
-  document.getElementById('plTime').textContent=fmt(t)+' / '+fmt(J.duration);
-  // seam crossing
+/* ---- playback loop ---- */
+function tick(){
+  const v=V(), t=v.currentTime||0;
+  drawContour(t); paintTranscript(t); setTime(t);
   if(seamMode){
-    for(let i=0;i<J.seams.length;i++){ const at=J.seams[i].at;
-      if(lastT < at && t >= at-0.02 && i!==atSeam){ hitSeam(i); break; }
-    }
+    /* 방금 들은 청크가 '끝나는' 지점에서 정지(침묵 전) → 끊김이 정확 */
+    for(let i=0;i<J.seams.length;i++){ const at=J.chunks[i].end;
+      if(lastT<at && t>=at && i!==atSeam){ hitSeam(i); return; } }
   }
   lastT=t;
-  if(!v.paused) raf=requestAnimationFrame(loop);
+  if(!v.paused && !v.ended) raf=requestAnimationFrame(tick);
 }
-function paintTranscript(t){
-  let curI=0; J.chunks.forEach((c,i)=>{ if(t>=c.start-0.05) curI=i; });
-  J.chunks.forEach((c,i)=>{ const el=document.getElementById('pc'+i); if(!el)return;
-    el.classList.toggle('cur', i===curI);
-    el.classList.toggle('past', i<curI);
-  });
-  J.seams.forEach((s,i)=>{ const el=document.getElementById('ps'+i); if(el)
-    el.classList.toggle('hot', Math.abs(t-s.at)<0.25); });
-}
-function hitSeam(i){ const v=V(); atSeam=i; v.pause(); cancelAnimationFrame(raf);
-  drawContour(v.currentTime); paintTranscript(v.currentTime); showCue(i);
-  document.getElementById('ppBtn').textContent='▶'; }
+function startRaf(){ stopRaf(); raf=requestAnimationFrame(tick); }
+function stopRaf(){ if(raf){ cancelAnimationFrame(raf); raf=0; } }
+function play(){ const v=V(); hideCue(); lastT=v.currentTime||0;
+  const p=v.play(); if(p&&p.catch) p.catch(()=>{}); setPP('⏸'); startRaf(); }
+function pause(){ try{V().pause();}catch(e){} stopRaf(); setPP('▶'); }
+function togglePlay(){ if(!ready) return; const v=V(); (v.paused||v.ended)?play():pause(); }
 
-/* ---- seam cue card (측정값 표시) ---- */
-function showCue(i){
-  const s=J.seams[i], nextChunk=J.chunks[i+1]?J.chunks[i+1].text:'';
-  const on=l=>(s.cue_labels||[]).includes(l);
-  const bar=(active,frac)=>`<div class="track"><i class="${active?'on':'dim'}" style="width:${Math.round(Math.min(1,frac)*100)}%"></i></div>`;
-  const reset=s.pitch_reset_hz;
-  document.getElementById('cueCard').innerHTML=`
-    <div class="ch"><div class="scis">✂</div><b>Hinge — 이음매 신호</b></div>
-    <div class="nextw">다음 청크: <b>${nextChunk}</b></div>
-    <div class="meter">
-      <div class="ml"><span class="name ${on('pause')?'':'off'}">멈춤 Pause</span><span class="val">${s.pause_ms} ms</span></div>
-      ${bar(on('pause'), s.pause_ms/1500)}</div>
-    <div class="meter">
-      <div class="ml"><span class="name ${on('lengthening')?'':'off'}">길이 Lengthening</span><span class="val">×${s.lengthening}</span></div>
-      ${bar(on('lengthening'), (s.lengthening-1)/2)}</div>
-    <div class="meter">
-      <div class="ml"><span class="name ${on('pitch reset')?'':'off'}">피치 리셋 Pitch reset</span><span class="val">${reset==null?'—':(reset>0?'+':'')+reset+' Hz'}</span></div>
-      ${bar(on('pitch reset'), Math.abs(reset||0)/150)}</div>
-    <span class="tool-tag">🧩 ${s.tool}</span>
-    <button class="resume" onclick="resumeSeam()">▶ 한 호흡으로 이어 듣기</button>`;
-  document.getElementById('cueCard').classList.add('show');
-}
-function hideCue(){ document.getElementById('cueCard').classList.remove('show'); }
-function resumeSeam(){ hideCue(); const v=V(); lastT=v.currentTime; v.play();
-  document.getElementById('ppBtn').textContent='⏸'; raf=requestAnimationFrame(loop); }
+function hitSeam(i){ atSeam=i; const v=V(); v.pause(); stopRaf();
+  drawContour(v.currentTime); paintTranscript(v.currentTime); setTime(v.currentTime);
+  showCue(i); setPP('▶'); }
+function resumeSeam(){ hideCue(); play(); }
 
-/* ---- transport ---- */
-function togglePlay(){ const v=V();
-  if(v.paused){ hideCue(); lastT=v.currentTime; v.play();
-    document.getElementById('ppBtn').textContent='⏸'; raf=requestAnimationFrame(loop); }
-  else { v.pause(); cancelAnimationFrame(raf); document.getElementById('ppBtn').textContent='▶'; } }
-function seek(t,seamIdx){ const v=V(); v.currentTime=t; lastT=t-0.001;
-  atSeam=(seamIdx!=null?seamIdx:-1); hideCue(); drawContour(t); paintTranscript(t); }
-function jumpSeam(dir){ const v=V(), t=v.currentTime; let target=null;
-  if(dir>0){ for(const s of J.seams) if(s.at>t+0.05){target=s.at;break;} }
-  else { for(let i=J.seams.length-1;i>=0;i--) if(J.seams[i].at<t-0.3){target=J.seams[i].at;break;} }
-  if(target!=null){ seek(target); } }
+/* ---- seek / transport ---- */
+function seek(t,seamIdx){ const v=V(); try{ v.currentTime=t; }catch(e){}
+  lastT=t-0.001; atSeam=(seamIdx!=null?seamIdx:-1); hideCue();
+  drawContour(t); paintTranscript(t); setTime(t); }
+function jumpSeam(dir){ const t=V().currentTime||0; let tg=null;
+  if(dir>0){ for(const s of J.seams) if(s.at>t+0.1){tg=s.at;break;} }
+  else { for(let i=J.seams.length-1;i>=0;i--) if(J.seams[i].at<t-0.4){tg=J.seams[i].at;break;} }
+  if(tg!=null) seek(tg); }
 function toggleSeamMode(){ seamMode=!seamMode;
-  document.getElementById('seamToggle').classList.toggle('on',seamMode);
-  toast(seamMode?'칼집 모드 ON — 이음매에서 정지':'칼집 모드 OFF — 통째로 재생'); if(seamMode===false)hideCue(); }
+  el('seamToggle').classList.toggle('on',seamMode);
+  toast(seamMode?'칼집 모드 ON — 이음매에서 정지':'칼집 모드 OFF — 통째로 재생'); if(!seamMode)hideCue(); }
 function cycleSpeed(){ speed=SPEEDS[(SPEEDS.indexOf(speed)+1)%SPEEDS.length];
-  V().playbackRate=speed; document.getElementById('spdBtn').textContent=speed.toFixed(2).replace(/0$/,'')+'×'; }
+  try{V().playbackRate=speed;}catch(e){} el('spdBtn').textContent=speed.toFixed(2).replace(/0$/,'')+'×'; }
+
+/* ---- cue card (측정 단서) ---- */
+function showCue(i){
+  const s=J.seams[i];
+  const heard=J.chunks[i]?J.chunks[i].text:'';
+  const sig=[];
+  if((s.cue_labels||[]).includes('pause')) sig.push(`멈춤 ${s.pause_ms}ms`);
+  if((s.cue_labels||[]).includes('lengthening')) sig.push(`길이 ×${s.lengthening}`);
+  if((s.cue_labels||[]).includes('pitch reset')) sig.push(`피치 ${s.pitch_reset_hz>0?'+':''}${s.pitch_reset_hz}Hz`);
+  el('cueCard').innerHTML=`
+    <div class="ch"><div class="scis">✂</div><b>여기서 한 번 끊어요</b></div>
+    <div class="cc-label">방금 들은 덩어리</div>
+    <div class="cc-heard">${heard}</div>
+    <div class="cc-check">잘 들렸나요? 여기까지 한 덩어리로 담아두세요.</div>
+    <div class="cc-div"></div>
+    <div class="cc-label">다음 이음</div>
+    <div class="cc-emb">다음은 <b>${s.tool}</b> 로 시작해요 — 그 신호를 듣고 이어가세요.</div>
+    <div class="cc-sig">원음 운율 신호 · ${sig.join(' · ')||'—'}</div>
+    <button class="resume" onclick="resumeSeam()">▶ 이어 듣기</button>`;
+  el('cueCard').classList.add('show');
+}
+function hideCue(){ el('cueCard').classList.remove('show'); }
+
+/* ---- helpers ---- */
+function setPP(s){ el('ppBtn').textContent=s; }
+function setTime(t){ el('plTime').textContent=fmt(t)+' / '+fmt(J?J.duration:0); }
 function fmt(s){ s=Math.max(0,s|0); return (s/60|0)+':'+String(s%60).padStart(2,'0'); }
-window.addEventListener('resize',()=>{ if(J){sizeCanvas();drawContour(V().currentTime);} });
+window.addEventListener('resize',()=>{ if(ready){ sizeCanvas(); drawContour(V().currentTime||0); } });
+/* 딥링크/헤드리스: #player 로 진입하면 자동으로 플레이어 오픈 */
+if(location.hash.indexOf('player')>=0){ window.addEventListener('load',()=>openPlayer()); }
 </script>
 </body>
 </html>
