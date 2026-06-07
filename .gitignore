@@ -13,3 +13,21 @@ Thumbs.db
 node_modules/
 dist/
 .vercel/
+
+# Android build outputs / machine-specific
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.apk
+
+# Downloaded Gradle distribution (~130MB)
+tools/gradle/
+
+# Scratch / generated artifacts
+tools/frames/
+tools/_*.png
+tools/_*.log
+tools/icon/*.png
+__pycache__/
+*.pyc
