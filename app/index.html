@@ -1,0 +1,773 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+<meta name="theme-color" content="#fff7f0" />
+<title>English Hinge</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800&family=Source+Code+Pro:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+/* ============ daydream design tokens ============ */
+:root{
+  --ink:#232323; --ink-2:#3a3633; --muted:#a9a39e; --line:#ededea;
+  --washed:#fff7f0; --paper:#fffffb; --card:#fcfcf8; --white:#fff;
+  --sky:#b7ebff; --blue:#b3eaff; --green:#c3f2d0; --green-2:#c7ffd6;
+  --orange:#fee3cc; --orange-2:#ffd2ab; --purple:#eed1ff; --pink:#ffcadf;
+  --r-sm:6px; --r-md:8px; --r-lg:12px; --r-xl:18px; --r-pill:999px;
+  --font:'Raleway',system-ui,-apple-system,sans-serif;
+  --mono:'Source Code Pro',ui-monospace,monospace;
+  --shadow:0 1px 2px rgba(35,35,35,.04),0 8px 24px rgba(35,35,35,.06);
+  --shadow-lg:0 12px 40px rgba(35,35,35,.14);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;height:100dvh}
+body{
+  font-family:var(--font); color:var(--ink); background:#e9e2da;
+  display:flex; align-items:center; justify-content:center;
+  -webkit-font-smoothing:antialiased; overflow:hidden;
+}
+/* phone frame (desktop preview) */
+#phone{
+  position:relative; width:100%; max-width:420px; height:100dvh; max-height:920px;
+  background:var(--washed); overflow:hidden;
+  display:flex; flex-direction:column;
+  border-radius:0; box-shadow:var(--shadow-lg);
+}
+@media(min-width:460px){ #phone{ border-radius:40px; height:880px; } body{padding:20px} }
+
+/* ============ app chrome ============ */
+.topbar{
+  flex:0 0 auto; padding:max(14px,env(safe-area-inset-top)) 20px 10px;
+  display:flex; align-items:center; justify-content:space-between; gap:10px;
+}
+.brand{font-weight:800; letter-spacing:-.04em; font-size:21px; display:flex; align-items:center; gap:7px}
+.brand .dot{width:9px;height:9px;border-radius:50%;background:var(--ink);display:inline-block}
+.domain-chip{
+  font-family:var(--mono); font-size:11px; font-weight:600; color:var(--ink-2);
+  background:var(--orange); padding:6px 11px; border-radius:var(--r-pill);
+  display:inline-flex; align-items:center; gap:6px; border:1px solid rgba(35,35,35,.06);
+}
+.icon-btn{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--paper);
+  display:grid;place-items:center;font-size:16px;cursor:pointer}
+
+/* scroll area per screen */
+.scroll{flex:1 1 auto; overflow-y:auto; overflow-x:hidden; -webkit-overflow-scrolling:touch;
+  padding:4px 20px 96px; scrollbar-width:none}
+.scroll::-webkit-scrollbar{display:none}
+
+/* ============ screens (SPA) ============ */
+.screen{display:none; flex-direction:column; height:100%; animation:fade .28s ease both}
+.screen.active{display:flex}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* greeting */
+.hello{margin:6px 2px 16px}
+.hello h1{margin:0;font-size:27px;font-weight:800;letter-spacing:-.035em;line-height:1.18}
+.hello p{margin:7px 0 0;color:var(--muted);font-size:13.5px;font-weight:500}
+
+/* hero today card */
+.hero{
+  position:relative; border-radius:var(--r-xl); padding:20px; margin-bottom:18px;
+  background:linear-gradient(135deg,var(--green-2),var(--sky)); color:var(--ink);
+  box-shadow:var(--shadow); overflow:hidden; cursor:pointer;
+}
+.hero:active{transform:scale(.985)}
+.hero .tag{font-family:var(--mono);font-size:10.5px;font-weight:600;letter-spacing:.04em;
+  text-transform:uppercase;opacity:.7}
+.hero h2{margin:8px 0 4px;font-size:24px;font-weight:800;letter-spacing:-.03em}
+.hero .meta{font-size:12.5px;font-weight:600;opacity:.78}
+.hero .go{margin-top:16px;display:inline-flex;align-items:center;gap:7px;
+  background:var(--ink);color:var(--washed);font-weight:700;font-size:13.5px;
+  padding:11px 17px;border-radius:var(--r-pill)}
+.hero .blob{position:absolute;right:-30px;top:-30px;width:130px;height:130px;border-radius:50%;
+  background:rgba(255,255,255,.35);filter:blur(2px)}
+.hero .emoji{position:absolute;right:18px;bottom:14px;font-size:46px;opacity:.9}
+
+/* section label */
+.sec{display:flex;align-items:baseline;justify-content:space-between;margin:6px 2px 12px}
+.sec h3{margin:0;font-size:13px;font-weight:700;letter-spacing:.02em;text-transform:uppercase;color:var(--ink-2)}
+.sec span{font-family:var(--mono);font-size:11px;color:var(--muted)}
+
+/* ===== daydream icon GRID = app UX structure ===== */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tile{
+  position:relative; border-radius:var(--r-lg); padding:15px 14px 16px; min-height:118px;
+  background:var(--card); border:1px solid rgba(35,35,35,.05); box-shadow:var(--shadow);
+  display:flex; flex-direction:column; justify-content:space-between; cursor:pointer;
+  transition:transform .12s ease, box-shadow .2s ease;
+}
+.tile:active{transform:scale(.96)}
+.tile .ic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-size:22px}
+.tile .step{position:absolute;top:13px;right:13px;font-family:var(--mono);font-size:10px;font-weight:600;
+  color:var(--ink);background:rgba(255,255,255,.6);border:1px solid rgba(35,35,35,.08);
+  width:20px;height:20px;border-radius:50%;display:grid;place-items:center}
+.tile h4{margin:14px 0 2px;font-size:15.5px;font-weight:700;letter-spacing:-.02em}
+.tile p{margin:0;font-size:11.5px;font-weight:500;color:var(--muted);line-height:1.35}
+.tile.lg{grid-column:span 2;min-height:auto;flex-direction:row;align-items:center;gap:14px}
+.tile.lg .ic{flex:0 0 auto}
+.tile.lg .txt{flex:1}
+.bg-sky{background:var(--sky)} .bg-grn{background:var(--green)} .bg-org{background:var(--orange)}
+.bg-pur{background:var(--purple)} .bg-pnk{background:var(--pink)} .bg-blu{background:var(--blue)}
+
+/* ============ bottom tab bar ============ */
+.tabbar{
+  flex:0 0 auto; display:flex; justify-content:space-around; align-items:center;
+  padding:8px 8px max(10px,env(safe-area-inset-bottom)); gap:2px;
+  background:rgba(255,251,247,.92); backdrop-filter:saturate(1.4) blur(14px);
+  border-top:1px solid var(--line);
+}
+.tab{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 0;border:0;
+  background:none;cursor:pointer;color:var(--muted);font-family:var(--font)}
+.tab .ti{font-size:20px;line-height:1}
+.tab span{font-size:10px;font-weight:600;letter-spacing:.01em}
+.tab.active{color:var(--ink)}
+.tab.active .ti{transform:translateY(-1px)}
+
+/* ============ learning flow (overlay) ============ */
+#flow{position:absolute;inset:0;background:var(--washed);z-index:30;display:none;flex-direction:column}
+#flow.active{display:flex;animation:slideup .3s cubic-bezier(.2,.8,.2,1) both}
+@keyframes slideup{from{transform:translateY(100%)}to{transform:none}}
+.flow-top{flex:0 0 auto;padding:max(14px,env(safe-area-inset-top)) 18px 8px;
+  display:flex;align-items:center;gap:12px}
+.flow-top .x{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--paper);
+  font-size:17px;display:grid;place-items:center;cursor:pointer}
+.progress{flex:1;height:6px;border-radius:99px;background:#eee4da;overflow:hidden}
+.progress i{display:block;height:100%;background:var(--ink);border-radius:99px;transition:width .35s ease}
+.flow-step-name{font-family:var(--mono);font-size:11px;color:var(--muted);min-width:42px;text-align:right}
+.flow-body{flex:1;overflow-y:auto;padding:10px 22px 20px;scrollbar-width:none}
+.flow-body::-webkit-scrollbar{display:none}
+.flow-foot{flex:0 0 auto;padding:12px 20px max(16px,env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+.btn{width:100%;border:0;border-radius:var(--r-pill);padding:16px;font-family:var(--font);
+  font-weight:700;font-size:15px;cursor:pointer;transition:transform .1s}
+.btn:active{transform:scale(.98)}
+.btn-primary{background:var(--ink);color:var(--washed)}
+.btn-ghost{background:var(--paper);color:var(--ink);border:1px solid var(--line)}
+.kicker{font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.05em;
+  text-transform:uppercase;color:var(--muted)}
+.flow-h{font-size:23px;font-weight:800;letter-spacing:-.03em;margin:6px 0 4px;line-height:1.2}
+.flow-sub{color:var(--muted);font-size:13.5px;font-weight:500;margin:0 0 18px;line-height:1.5}
+
+/* jargon cards (step1) */
+.word-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r-lg);
+  padding:14px 15px;margin-bottom:11px;box-shadow:var(--shadow);display:flex;align-items:center;gap:12px}
+.word-card .wmain{flex:1}
+.word-card .en{font-size:17px;font-weight:700;letter-spacing:-.01em}
+.word-card .ipa{font-family:var(--mono);font-size:11.5px;color:var(--muted);margin-top:1px}
+.word-card .ko{font-size:13px;color:var(--ink-2);font-weight:500;margin-top:3px}
+.word-card .speak{width:34px;height:34px;border-radius:50%;background:var(--sky);border:0;
+  display:grid;place-items:center;font-size:15px;cursor:pointer;flex:0 0 auto}
+.chip-row{display:flex;gap:8px;margin-top:10px}
+.chip{flex:1;border-radius:var(--r-pill);border:1px solid var(--line);background:var(--card);
+  padding:8px;font-size:12px;font-weight:600;cursor:pointer;font-family:var(--font);color:var(--ink-2)}
+.chip.on-know{background:var(--green);border-color:transparent;color:var(--ink)}
+.chip.on-save{background:var(--purple);border-color:transparent;color:var(--ink)}
+
+/* sentence + korean (step2) */
+.sent-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r-lg);
+  padding:16px;margin-bottom:13px;box-shadow:var(--shadow)}
+.sent-en{font-size:18px;font-weight:600;letter-spacing:-.01em;line-height:1.5}
+.sent-ko{font-size:13.5px;color:var(--muted);font-weight:500;margin-top:9px;line-height:1.5}
+.seam-mark{color:var(--orange-2);font-weight:800;padding:0 2px}
+.known-word{color:var(--muted);opacity:.55}
+
+/* listening (step4) */
+.listen-sent{font-size:20px;font-weight:600;line-height:1.6;letter-spacing:-.01em;margin-bottom:6px}
+.chunk{display:inline;border-radius:6px;padding:2px 3px;transition:background .2s}
+.chunk.playing{background:var(--green-2)}
+.chunk.done{color:var(--ink)}
+.seam{display:inline-flex;align-items:center;justify-content:center;vertical-align:middle;
+  width:22px;height:24px;margin:0 1px;color:var(--orange-2);font-weight:900;cursor:pointer}
+.anno{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--orange-2);
+  border-radius:var(--r-md);padding:13px 15px;margin:14px 0;animation:fade .25s both}
+.anno .t{font-family:var(--mono);font-size:10.5px;font-weight:600;text-transform:uppercase;
+  letter-spacing:.04em;color:var(--orange-2);margin-bottom:6px}
+.anno .row{display:flex;gap:8px;margin-bottom:5px;font-size:13px;align-items:flex-start}
+.anno .row b{min-width:88px;font-weight:700;font-size:11.5px;color:var(--ink-2);flex:0 0 auto;padding-top:1px}
+.anno .row span{color:var(--ink-2);font-weight:500;line-height:1.4}
+.tool-tag{display:inline-block;background:var(--purple);border-radius:var(--r-pill);
+  padding:3px 10px;font-size:11px;font-weight:700;margin-top:4px}
+.play-controls{display:flex;gap:10px;margin-top:18px}
+.play-controls .btn{flex:1}
+
+/* vocab + me */
+.list-row{display:flex;align-items:center;gap:13px;background:var(--paper);border:1px solid var(--line);
+  border-radius:var(--r-lg);padding:13px 15px;margin-bottom:10px;box-shadow:var(--shadow)}
+.list-row .ic{width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:19px;flex:0 0 auto}
+.list-row .lt{flex:1}.list-row .lt .a{font-weight:700;font-size:15px}.list-row .lt .b{font-size:12px;color:var(--muted);font-weight:500;margin-top:2px}
+.list-row .speak{width:32px;height:32px;border-radius:50%;background:var(--sky);border:0;display:grid;place-items:center;cursor:pointer}
+.empty{text-align:center;color:var(--muted);font-size:13.5px;padding:50px 20px;font-weight:500}
+.stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:var(--r-lg);padding:16px;box-shadow:var(--shadow)}
+.stat .n{font-size:30px;font-weight:800;letter-spacing:-.04em}
+.stat .l{font-size:12px;color:var(--muted);font-weight:600;margin-top:2px}
+.rhythm{background:linear-gradient(135deg,var(--orange),var(--pink));border-radius:var(--r-xl);
+  padding:20px;box-shadow:var(--shadow);margin-bottom:18px}
+.rhythm h3{margin:0 0 4px;font-size:17px;font-weight:800;letter-spacing:-.02em}
+.rhythm p{margin:0;font-size:13px;color:var(--ink-2);font-weight:500;line-height:1.5}
+.bars{display:flex;gap:6px;margin-top:14px;align-items:flex-end;height:46px}
+.bars i{flex:1;background:rgba(35,35,35,.18);border-radius:4px}
+.bars i.f{background:var(--ink)}
+/* ============ VIDEO PLAYER (영상 메인) ============ */
+#player{position:absolute;inset:0;background:#1a1a1a;z-index:40;display:none;flex-direction:column}
+#player.active{display:flex;animation:slideup .3s cubic-bezier(.2,.8,.2,1) both}
+.pl-top{flex:0 0 auto;padding:max(12px,env(safe-area-inset-top)) 16px 10px;display:flex;align-items:center;gap:12px;color:var(--washed)}
+.pl-top .x{width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.12);display:grid;place-items:center;font-size:16px;cursor:pointer}
+.pl-top .ti{flex:1}.pl-top .ti b{font-weight:800;font-size:16px;letter-spacing:-.02em}
+.pl-top .ti small{display:block;font-family:var(--mono);font-size:10px;opacity:.6}
+.seam-toggle{display:flex;align-items:center;gap:7px;font-size:11px;font-weight:700;cursor:pointer;
+  background:rgba(255,255,255,.1);padding:7px 11px;border-radius:var(--r-pill)}
+.seam-toggle .sw{width:34px;height:20px;border-radius:99px;background:rgba(255,255,255,.25);position:relative;transition:.2s}
+.seam-toggle .sw i{position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:#fff;transition:.2s}
+.seam-toggle.on .sw{background:var(--green)}.seam-toggle.on .sw i{left:16px}
+#vid{width:100%;background:#000;display:block;max-height:38vh;object-fit:contain}
+.contour-wrap{position:relative;background:#202020;padding:6px 0 4px}
+#contour{display:block;width:100%;height:74px}
+.contour-leg{position:absolute;top:6px;left:12px;font-family:var(--mono);font-size:9px;color:rgba(255,255,255,.45);line-height:1.5}
+.contour-leg b{color:var(--green)}.contour-leg em{color:var(--orange-2);font-style:normal}
+.pl-body{flex:1;overflow-y:auto;background:var(--washed);padding:16px 18px 120px;scrollbar-width:none}
+.pl-body::-webkit-scrollbar{display:none}
+.pl-hint{font-size:12px;color:var(--muted);font-weight:500;margin:0 0 12px;line-height:1.5}
+.transcript{font-size:17px;line-height:1.95;letter-spacing:-.01em;font-weight:500}
+.pchunk{cursor:pointer;border-radius:6px;padding:2px 3px;transition:background .15s,color .15s;color:var(--ink-2)}
+.pchunk.cur{background:var(--green-2);color:var(--ink);font-weight:600}
+.pchunk.past{color:var(--muted)}
+.pseam{display:inline-block;color:var(--orange-2);font-weight:900;cursor:pointer;padding:0 2px;
+  transform:translateY(1px);transition:transform .15s}
+.pseam.hot{transform:translateY(1px) scale(1.5)}
+.pseam.three{color:#ff8a3d}
+/* footer transport */
+.pl-foot{position:absolute;left:0;right:0;bottom:0;background:rgba(26,26,26,.96);backdrop-filter:blur(8px);
+  padding:12px 18px max(14px,env(safe-area-inset-bottom));display:flex;align-items:center;gap:14px}
+.pl-foot button{background:rgba(255,255,255,.1);border:0;color:#fff;border-radius:50%;cursor:pointer}
+.pl-foot .nav{width:42px;height:42px;font-size:16px;display:grid;place-items:center}
+.pl-foot .pp{width:54px;height:54px;font-size:22px;background:var(--washed);color:var(--ink);display:grid;place-items:center}
+.pl-foot .time{font-family:var(--mono);font-size:11px;color:rgba(255,255,255,.7);margin-left:auto}
+.pl-foot .spd{width:auto;padding:0 12px;height:34px;border-radius:99px;font-size:12px;font-weight:700;font-family:var(--mono)}
+/* seam cue card */
+#cueCard{position:absolute;left:14px;right:14px;bottom:96px;z-index:45;
+  background:var(--paper);border-radius:var(--r-xl);box-shadow:var(--shadow-lg);
+  padding:18px;transform:translateY(30px);opacity:0;pointer-events:none;transition:.25s cubic-bezier(.2,.8,.2,1)}
+#cueCard.show{transform:none;opacity:1;pointer-events:auto}
+#cueCard .ch{display:flex;align-items:center;gap:9px;margin-bottom:4px}
+#cueCard .scis{width:32px;height:32px;border-radius:9px;background:var(--orange);display:grid;place-items:center;font-size:17px}
+#cueCard .ch b{font-size:16px;font-weight:800;letter-spacing:-.02em}
+#cueCard .nextw{font-size:12.5px;color:var(--muted);font-weight:500;margin-bottom:14px}
+#cueCard .nextw b{color:var(--ink)}
+.meter{margin-bottom:11px}
+.meter .ml{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:4px}
+.meter .ml .name{font-size:11.5px;font-weight:700;color:var(--ink-2)}
+.meter .ml .name.off{color:var(--muted);opacity:.5}
+.meter .ml .val{font-family:var(--mono);font-size:12px;font-weight:600}
+.meter .track{height:8px;border-radius:99px;background:#eee4da;overflow:hidden}
+.meter .track i{display:block;height:100%;border-radius:99px;transition:width .4s ease}
+.meter .track i.on{background:var(--orange-2)}.meter .track i.dim{background:#d8cfc6}
+#cueCard .tool-tag{margin:6px 0 14px}
+#cueCard .resume{width:100%;border:0;border-radius:var(--r-pill);padding:14px;background:var(--ink);
+  color:var(--washed);font-family:var(--font);font-weight:700;font-size:14.5px;cursor:pointer}
+.toast{position:absolute;left:50%;bottom:96px;transform:translateX(-50%) translateY(20px);
+  background:var(--ink);color:var(--washed);font-size:13px;font-weight:600;padding:11px 18px;
+  border-radius:var(--r-pill);opacity:0;pointer-events:none;transition:.3s;z-index:50;white-space:nowrap}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+</style>
+</head>
+<body>
+<div id="phone">
+
+  <!-- ===== HOME ===== -->
+  <section class="screen active" data-screen="home">
+    <div class="topbar">
+      <div class="brand"><span class="dot"></span>English Hinge</div>
+      <div class="domain-chip">📚 자기계발</div>
+    </div>
+    <div class="scroll">
+      <div class="hello">
+        <h1>경계를 듣는<br/>오늘의 5분.</h1>
+        <p>긴 문장이 무너지지 않게, 칼집부터 들어요.</p>
+      </div>
+
+      <div class="hero" onclick="openPlayer()">
+        <div class="blob"></div>
+        <div class="tag">원음 영상 · 자기계발</div>
+        <h2>Grit</h2>
+        <div class="meta">60초 · 실제 운율로 칼집 듣기</div>
+        <div class="go">▶ 영상으로 듣기</div>
+        <div class="emoji">🎬</div>
+      </div>
+
+      <div class="sec"><h3>학습 루프</h3><span>4 steps</span></div>
+      <div class="grid">
+        <div class="tile" onclick="openFlow(1)">
+          <div class="ic bg-org">🧠</div><div class="step">1</div>
+          <div><h4>Jargon 선학습</h4><p>도메인 단어로 RAM 비우기</p></div>
+        </div>
+        <div class="tile" onclick="openFlow(2)">
+          <div class="ic bg-sky">📖</div><div class="step">2</div>
+          <div><h4>문장 + 한국어</h4><p>의미 먼저 붙잡기</p></div>
+        </div>
+        <div class="tile" onclick="openFlow(3)">
+          <div class="ic bg-grn">🇬🇧</div><div class="step">3</div>
+          <div><h4>영어로만</h4><p>아는 단어는 흐리게</p></div>
+        </div>
+        <div class="tile" onclick="openFlow(4)">
+          <div class="ic bg-pur">✂️</div><div class="step">4</div>
+          <div><h4>칼집 듣기</h4><p>이음매에서 끊어 듣기</p></div>
+        </div>
+        <div class="tile lg" onclick="openFlow(4)">
+          <div class="ic bg-pnk">🧩</div>
+          <div class="txt"><h4>Embedding 재조립</h4><p>관계절·분사·전치사구·동격으로 한 호흡에 다시 잇기</p></div>
+        </div>
+      </div>
+
+      <div class="sec" style="margin-top:22px"><h3>도구함</h3><span>tools</span></div>
+      <div class="grid">
+        <div class="tile" onclick="go('vocab')">
+          <div class="ic bg-pur">📓</div>
+          <div><h4>단어장</h4><p id="vocabCount">저장한 단어</p></div>
+        </div>
+        <div class="tile" onclick="toast('도메인: 건강·경제·과학 곧 추가')">
+          <div class="ic bg-blu">📚</div>
+          <div><h4>도메인</h4><p>자기계발 (1/4)</p></div>
+        </div>
+        <div class="tile lg" onclick="go('me')">
+          <div class="ic bg-org">🔥</div>
+          <div class="txt"><h4>오늘의 리듬</h4><p>같은 SET을 5~7일, 매일 5분 좁게 반복</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== VOCAB ===== -->
+  <section class="screen" data-screen="vocab">
+    <div class="topbar"><div class="brand"><span class="dot"></span>단어장</div>
+      <div class="domain-chip">📚 자기계발</div></div>
+    <div class="scroll" id="vocabList"></div>
+  </section>
+
+  <!-- ===== ME ===== -->
+  <section class="screen" data-screen="me">
+    <div class="topbar"><div class="brand"><span class="dot"></span>나의 리듬</div>
+      <div class="icon-btn">⚙️</div></div>
+    <div class="scroll">
+      <div class="rhythm">
+        <h3>🔥 3일 연속</h3>
+        <p>같은 SET을 좁게 반복할수록 경계 신호가 또렷해져요. 암기가 아니라 익숙해지기예요.</p>
+        <div class="bars">
+          <i class="f"></i><i class="f"></i><i class="f"></i><i style="height:60%"></i>
+          <i style="height:30%"></i><i style="height:45%"></i><i style="height:20%"></i>
+        </div>
+      </div>
+      <div class="stat-grid">
+        <div class="stat"><div class="n">3</div><div class="l">연속 학습일</div></div>
+        <div class="stat"><div class="n" id="meVocab">0</div><div class="l">단어장</div></div>
+        <div class="stat"><div class="n">1</div><div class="l">진행 SET</div></div>
+        <div class="stat"><div class="n">12</div><div class="l">들은 칼집</div></div>
+      </div>
+      <div class="sec"><h3>두 축</h3><span>method</span></div>
+      <div class="list-row"><div class="ic bg-grn">🧩</div><div class="lt">
+        <div class="a">Embedding · 만들기</div><div class="b">명사 뒤로 정보를 붙여 길게 (right-branching)</div></div></div>
+      <div class="list-row"><div class="ic bg-pur">✂️</div><div class="lt">
+        <div class="a">Juncture Signal · 듣기</div><div class="b">pause · 길이 · 피치로 경계 잡기</div></div></div>
+    </div>
+  </section>
+
+  <!-- ===== TAB BAR ===== -->
+  <nav class="tabbar">
+    <button class="tab active" data-tab="home" onclick="go('home')"><span class="ti">🏠</span><span>홈</span></button>
+    <button class="tab" data-tab="learn" onclick="openPlayer()"><span class="ti">🎬</span><span>영상</span></button>
+    <button class="tab" data-tab="vocab" onclick="go('vocab')"><span class="ti">📓</span><span>단어장</span></button>
+    <button class="tab" data-tab="me" onclick="go('me')"><span class="ti">🔥</span><span>나</span></button>
+  </nav>
+
+  <!-- ===== LEARNING FLOW OVERLAY ===== -->
+  <div id="flow">
+    <div class="flow-top">
+      <div class="x" onclick="closeFlow()">✕</div>
+      <div class="progress"><i id="bar" style="width:20%"></i></div>
+      <div class="flow-step-name" id="stepName">SET</div>
+    </div>
+    <div class="flow-body" id="flowBody"></div>
+    <div class="flow-foot"><button class="btn btn-primary" id="nextBtn" onclick="nextStep()">다음 →</button></div>
+  </div>
+
+  <!-- ===== VIDEO PLAYER (영상 메인) ===== -->
+  <div id="player">
+    <div class="pl-top">
+      <div class="x" onclick="closePlayer()">✕</div>
+      <div class="ti"><b>Grit</b><small>원음 영상 · 자기계발</small></div>
+      <div class="seam-toggle on" id="seamToggle" onclick="toggleSeamMode()">
+        <span>칼집</span><span class="sw"><i></i></span>
+      </div>
+    </div>
+    <div id="vidwrap" style="position:relative;background:#000;line-height:0">
+      <video id="vid" playsinline webkit-playsinline preload="auto"
+        style="width:100%;aspect-ratio:16/9;max-height:38vh;background:#000;display:block;object-fit:contain"></video>
+      <div id="vidNote" style="display:none;position:absolute;inset:0;flex-direction:column;align-items:center;
+        justify-content:center;gap:6px;background:#1a1a1a;color:#fff7f0;text-align:center;padding:18px;line-height:1.5">
+        <div style="font-size:30px">🎬</div>
+        <div style="font-size:13px;font-weight:700">영상 연결 대기</div>
+        <div style="font-size:11px;opacity:.6">Supabase Storage URL을 설정하면 재생됩니다<br/>(아래 자막·곡선·hinge는 지금도 동작)</div>
+      </div>
+    </div>
+    <div class="contour-wrap">
+      <canvas id="contour"></canvas>
+      <div class="contour-leg"><b>━ 피치(F0)</b> &nbsp; <em>┃ 칼집</em></div>
+    </div>
+    <div class="pl-body">
+      <p class="pl-hint">긴 문장이 임베딩을 매달며 접히는 <b>hinge(칼집 ✂)</b>에서 멈춰요. 원음에서 <b>실제 측정한</b> 멈춤·길이·피치 리셋을 확인하고 한 호흡으로 이어 들어요. 청크/hinge를 탭하면 그 지점으로 이동합니다.</p>
+      <div class="transcript" id="transcript"></div>
+    </div>
+    <div id="cueCard"></div>
+    <div class="pl-foot">
+      <button class="nav" onclick="jumpSeam(-1)">⏮</button>
+      <button class="pp" id="ppBtn" onclick="togglePlay()">▶</button>
+      <button class="nav" onclick="jumpSeam(1)">⏭</button>
+      <button class="spd" id="spdBtn" onclick="cycleSpeed()">1.0×</button>
+      <span class="time" id="plTime">0:00</span>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+</div>
+
+<script>
+/* ============ CONTENT: Grit SET (자기계발, 자체 생성 — 상업 안전) ============ */
+const SET = {
+  title:"Grit", domain:"자기계발",
+  jargon:[
+    {en:"grit", ipa:"/ɡrɪt/", ko:"끈기 · 투지"},
+    {en:"passion", ipa:"/ˈpæʃ.ən/", ko:"열정"},
+    {en:"perseverance", ipa:"/ˌpɝː.səˈvɪr.əns/", ko:"끈질긴 노력"},
+    {en:"long-term", ipa:"/ˌlɔːŋˈtɝːm/", ko:"장기적인"},
+    {en:"effort", ipa:"/ˈef.ɚt/", ko:"노력"},
+  ],
+  sentences:[
+    {
+      chunks:["Grit is passion and perseverance", "for very long-term goals"],
+      ko:"끈기란 아주 장기적인 목표를 향한 열정과 끈질긴 노력이다.",
+      seams:[{
+        cue:["살짝 멈춤(pause)","perseverance를 길게 끌기","피치 리셋"],
+        tool:"전치사구 (prepositional phrase)",
+        note:"명사 뒤에 'for ...'를 붙여 정보를 오른쪽으로 확장해요. 신호어가 없어 운율로만 경계가 표시돼요."
+      }]
+    },
+    {
+      chunks:["The people", "who keep going", "are the ones", "who succeed"],
+      ko:"계속 나아가는 사람들이 결국 성공하는 사람들이다.",
+      seams:[
+        {cue:["who 앞 피치 리셋","사이 멈춤"],tool:"관계절 (relative clause)",
+         note:"'who keep going'이 The people을 꾸며요. who는 약하게 발음돼 놓치기 쉬워요."},
+        {cue:["ones를 길게","who 앞 멈춤"],tool:"관계절 (relative clause)",
+         note:"'who succeed'가 the ones를 꾸며요. 같은 신호어 who가 또 경계를 엽니다."}
+      ]
+    },
+    {
+      chunks:["Talent counts,", "but effort counts twice"],
+      ko:"재능도 중요하다, 그러나 노력은 두 배로 중요하다.",
+      seams:[{cue:["counts 뒤 멈춤","but에 강세"],tool:"등위접속 (coordination)",
+        note:"but으로 두 절을 나란히 이어요. 강세박자에서 but이 또렷한 경계 신호가 돼요."}]
+    }
+  ]
+};
+
+/* ============ state ============ */
+let vocab = []; // {en,ipa,ko}
+const known = new Set();
+
+/* ============ tts ============ */
+let voice=null;
+function pickVoice(){const vs=speechSynthesis.getVoices();
+  voice=vs.find(v=>/en[-_]US/i.test(v.lang)&&/female|samantha|zira|google/i.test(v.name))||vs.find(v=>/^en/i.test(v.lang))||vs[0];}
+speechSynthesis.onvoiceschanged=pickVoice; pickVoice();
+function say(text,rate=.92){return new Promise(res=>{
+  try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);
+  u.lang='en-US';u.rate=rate;if(voice)u.voice=voice;u.onend=res;u.onerror=res;speechSynthesis.speak(u);}
+  catch(e){res();}});}
+
+/* ============ navigation ============ */
+function go(name){
+  document.querySelectorAll('.screen').forEach(s=>s.classList.toggle('active',s.dataset.screen===name));
+  document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('active',t.dataset.tab===name));
+  if(name==='vocab')renderVocab();
+  if(name==='me')document.getElementById('meVocab').textContent=vocab.length;
+}
+function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');
+  clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('show'),1900);}
+
+/* ============ learning flow ============ */
+const STEPS=["SET","단어","문장","영어","듣기"];
+let step=0;
+function openFlow(s){step=s||0;document.getElementById('flow').classList.add('active');renderStep();}
+function closeFlow(){speechSynthesis.cancel();document.getElementById('flow').classList.remove('active');}
+function nextStep(){ if(step>=STEPS.length-1){closeFlow();toast('오늘의 SET 완료 🎯 내일 또 좁게 반복!');return;} step++;renderStep();}
+function renderStep(){
+  document.getElementById('bar').style.width=((step+1)/STEPS.length*100)+'%';
+  document.getElementById('stepName').textContent=STEPS[step];
+  const nb=document.getElementById('nextBtn');
+  nb.textContent = step>=STEPS.length-1 ? '완료 ✓' : '다음 →';
+  const b=document.getElementById('flowBody');
+  b.scrollTop=0;
+  if(step===0)b.innerHTML=tplIntro();
+  else if(step===1)b.innerHTML=tplJargon();
+  else if(step===2)b.innerHTML=tplSentences(false);
+  else if(step===3)b.innerHTML=tplSentences(true);
+  else if(step===4){b.innerHTML=tplListen();}
+}
+
+function tplIntro(){return `
+  <div class="kicker">Today's SET · ${SET.domain}</div>
+  <div class="flow-h">${SET.title}</div>
+  <p class="flow-sub">3문장(약 30초)을 좁게 반복해요. 외우는 게 아니라, 긴 문장의 <b>이음매(칼집)</b>를 귀가 알아채게 만드는 게 목표예요.</p>
+  <div class="word-card" style="background:linear-gradient(135deg,var(--green-2),var(--sky))">
+    <div class="wmain"><div class="en">4단계 루프</div>
+    <div class="ko" style="color:var(--ink-2)">단어 비우기 → 의미 → 영어 → 칼집 듣기 → 재조립</div></div>
+    <div style="font-size:30px">🎯</div></div>
+  <div class="word-card"><div class="speak" onclick="say('${SET.sentences.map(s=>s.chunks.join(' ')).join('. ')}')">🔊</div>
+    <div class="wmain"><div class="en" style="font-size:14px">전체 한 번 들어보기</div>
+    <div class="ko">먼저 통째로 — 어디서 끊기는지 느껴보세요</div></div></div>`;
+}
+function tplJargon(){
+  return `<div class="kicker">Step 1 · RAM 비우기</div>
+  <div class="flow-h">Jargon 선학습</div>
+  <p class="flow-sub">모르는 단어가 작업기억을 다 먹으면 경계를 들을 여유가 없어요. 도메인 단어를 먼저 비워둬요.</p>`
+  + SET.jargon.map((w,i)=>`
+    <div class="word-card">
+      <button class="speak" onclick="say('${w.en}')">🔊</button>
+      <div class="wmain">
+        <div class="en">${w.en}</div><div class="ipa">${w.ipa}</div><div class="ko">${w.ko}</div>
+        <div class="chip-row">
+          <button class="chip ${known.has(w.en)?'on-know':''}" id="k${i}" onclick="toggleKnow('${w.en}',${i})">알고 있음</button>
+          <button class="chip ${vocab.find(v=>v.en===w.en)?'on-save':''}" id="s${i}" onclick="saveWord(${i})">＋ 단어장</button>
+        </div>
+      </div>
+    </div>`).join('');
+}
+function toggleKnow(en,i){ if(known.has(en))known.delete(en); else known.add(en);
+  document.getElementById('k'+i).classList.toggle('on-know',known.has(en)); }
+function saveWord(i){const w=SET.jargon[i];
+  if(!vocab.find(v=>v.en===w.en)){vocab.push(w);toast('단어장에 저장됨 📓');}
+  document.getElementById('s'+i).classList.add('on-save');
+  document.getElementById('vocabCount').textContent=`저장한 단어 ${vocab.length}개`;}
+
+function tplSentences(englishOnly){
+  const head = englishOnly
+    ? `<div class="kicker">Step 3 · 영어로만</div><div class="flow-h">영어만 보기</div>
+       <p class="flow-sub">'알고 있음'으로 표시한 단어는 흐리게. 핵심 구조에만 눈이 가요.</p>`
+    : `<div class="kicker">Step 2 · 의미 먼저</div><div class="flow-h">문장 + 한국어</div>
+       <p class="flow-sub">칼집(<span class="seam-mark">∣</span>) 위치를 눈으로 먼저 익혀요. 신호어가 없어도 거기서 끊겨요.</p>`;
+  return head + SET.sentences.map(s=>{
+    const en = s.chunks.map(c=>englishOnly?dim(c):c).join(' <span class="seam-mark">∣</span> ');
+    return `<div class="sent-card"><div class="sent-en">${en}</div>
+      ${englishOnly?'':`<div class="sent-ko">${s.ko}</div>`}</div>`;
+  }).join('');
+}
+function dim(chunk){return chunk.split(/(\s+)/).map(tok=>{
+  const bare=tok.toLowerCase().replace(/[^a-z-]/g,'');
+  return known.has(bare)?`<span class="known-word">${tok}</span>`:tok;}).join('');}
+
+/* ----- step 4: listening with seams ----- */
+function tplListen(){
+  let h=`<div class="kicker">Step 4 · 칼집 듣기</div><div class="flow-h">이음매에서 끊어 듣기</div>
+    <p class="flow-sub">청크별로 들려주고 <b>칼집(✂)</b>에서 멈춰요. 운율 신호와 Embedding 도구를 확인한 뒤, 한 호흡으로 다시 들어요.</p>`;
+  SET.sentences.forEach((s,si)=>{
+    let line='';
+    s.chunks.forEach((c,ci)=>{
+      line+=`<span class="chunk" id="c${si}_${ci}">${c}</span>`;
+      if(ci<s.chunks.length-1) line+=`<span class="seam" onclick="showAnno(${si},${ci})">✂</span>`;
+    });
+    h+=`<div class="sent-card"><div class="listen-sent" id="sent${si}">${line}</div>
+        <button class="btn btn-ghost" style="margin-top:6px;padding:11px" onclick="playSentence(${si})">▶ 이 문장 칼집 듣기</button>
+        <div id="anno${si}"></div></div>`;
+  });
+  h+=`<div class="play-controls">
+        <button class="btn btn-ghost" onclick="playAll(true)">✂ 칼집 듣기</button>
+        <button class="btn btn-primary" onclick="playAll(false)">한 호흡으로 ▶</button>
+      </div>`;
+  return h;
+}
+function showAnno(si,ci){
+  const s=SET.sentences[si], seam=s.seams[ci]; if(!seam)return;
+  const box=document.getElementById('anno'+si);
+  box.innerHTML=`<div class="anno">
+    <div class="t">Juncture Signal · 칼집 신호</div>
+    <div class="row"><b>운율 단서</b><span>${seam.cue.join(' · ')}</span></div>
+    <div class="row"><b>Embedding</b><span>${seam.note}</span></div>
+    <span class="tool-tag">🧩 ${seam.tool}</span>
+  </div>`;
+}
+async function playSentence(si){
+  const s=SET.sentences[si];
+  for(let ci=0;ci<s.chunks.length;ci++){
+    const el=document.getElementById(`c${si}_${ci}`);
+    el.classList.add('playing');
+    await say(s.chunks[ci]);
+    el.classList.remove('playing');el.classList.add('done');
+    if(ci<s.chunks.length-1){showAnno(si,ci);await pause(650);} // stop at seam
+  }
+}
+async function playAll(withSeams){
+  for(let si=0;si<SET.sentences.length;si++){
+    const s=SET.sentences[si];
+    if(withSeams){await playSentence(si);await pause(400);}
+    else{ // one breath
+      const el=document.getElementById('sent'+si);el.style.background='var(--green-2)';
+      await say(s.chunks.join(' '),.96);el.style.background='';await pause(250);
+    }
+  }
+}
+function pause(ms){return new Promise(r=>setTimeout(r,ms));}
+
+/* ============ vocab screen ============ */
+function renderVocab(){
+  const el=document.getElementById('vocabList');
+  document.getElementById('vocabCount').textContent=`저장한 단어 ${vocab.length}개`;
+  if(!vocab.length){el.innerHTML='<div class="empty">아직 저장한 단어가 없어요.<br/>학습 1단계에서 단어를 담아보세요 📓</div>';return;}
+  el.innerHTML=vocab.map(w=>`<div class="list-row">
+    <div class="ic bg-pur">📓</div>
+    <div class="lt"><div class="a">${w.en}</div><div class="b">${w.ipa} · ${w.ko}</div></div>
+    <button class="speak" onclick="say('${w.en}')">🔊</button></div>`).join('');
+}
+
+/* ============ VIDEO PLAYER + 실시간 Juncture 표시 ============ */
+/* 영상 소스: Supabase Storage 공개 URL (range 지원 → seek OK). 비우면 번들 폴백. */
+const VIDEO_SRC = "";
+let J=null, seamMode=true, raf=null, lastT=0, atSeam=-1, speed=1;
+const SPEEDS=[1,0.75,0.6,1.25];
+const V=()=>document.getElementById('vid');
+
+async function openPlayer(){
+  document.getElementById('player').classList.add('active');
+  if(!J){
+    try{ J=await (await fetch('juncture.json',{cache:'no-store'})).json(); }
+    catch(e){ toast('juncture.json 로드 실패'); return; }
+    const _v=V(); _v.src=VIDEO_SRC||J.video;
+    _v.onerror=()=>{ const n=document.getElementById('vidNote'); if(n)n.style.display='flex'; };
+    buildTranscript(); sizeCanvas();
+  }
+  resetView();
+}
+function closePlayer(){ const v=V(); v.pause(); cancelAnimationFrame(raf);
+  document.getElementById('player').classList.remove('active'); hideCue(); }
+function resetView(){ const v=V(); v.currentTime=J.chunks[0].start||0; lastT=0; atSeam=-1;
+  drawContour(v.currentTime); paintTranscript(v.currentTime); }
+
+function buildTranscript(){
+  const el=document.getElementById('transcript'); let h='';
+  J.chunks.forEach((c,i)=>{
+    h+=`<span class="pchunk" id="pc${i}" data-t="${c.start}" onclick="seek(${c.start})">${c.text}</span>`;
+    if(i<J.seams.length){ const s=J.seams[i];
+      const three=(s.cue_labels||[]).length>=3?'three':'';
+      h+=` <span class="pseam ${three}" id="ps${i}" data-t="${s.at}" onclick="seek(${s.at},${i})">✂</span> `;
+    }
+  });
+  el.innerHTML=h;
+}
+
+/* ---- contour canvas (피치 + 에너지 + 칼집 + 플레이헤드) ---- */
+function sizeCanvas(){
+  const c=document.getElementById('contour'), dpr=window.devicePixelRatio||1;
+  const w=c.clientWidth||c.parentElement.clientWidth, h=74;
+  c.width=w*dpr; c.height=h*dpr; const x=c.getContext('2d'); x.scale(dpr,dpr);
+  c._w=w; c._h=h;
+}
+function drawContour(t){
+  const c=document.getElementById('contour'); if(!c._w)sizeCanvas();
+  const x=c.getContext('2d'), W=c._w, H=c._h, D=J.duration;
+  const ct=J.contour; x.clearRect(0,0,W,H);
+  // energy area
+  x.beginPath(); x.moveTo(0,H);
+  ct.t.forEach((tt,i)=>{ const px=tt/D*W, py=H-(ct.e[i]||0)*(H-8)-2; x.lineTo(px,py); });
+  x.lineTo(W,H); x.closePath(); x.fillStyle='rgba(183,235,255,.10)'; x.fill();
+  // f0 line (gaps at unvoiced)
+  const F0MIN=80,F0MAX=320; let pen=false;
+  x.lineWidth=2; x.strokeStyle='#c3f2d0'; x.beginPath();
+  ct.t.forEach((tt,i)=>{ const f=ct.f0[i];
+    if(f==null){ pen=false; return; }
+    const px=tt/D*W, py=H-((Math.min(F0MAX,Math.max(F0MIN,f))-F0MIN)/(F0MAX-F0MIN))*(H-14)-7;
+    if(!pen){ x.moveTo(px,py); pen=true; } else x.lineTo(px,py);
+  }); x.stroke();
+  // seams
+  J.seams.forEach(s=>{ const px=s.at/D*W;
+    const three=(s.cue_labels||[]).length>=3;
+    x.strokeStyle=three?'#ff8a3d':'rgba(255,210,171,.6)'; x.lineWidth=three?2:1;
+    x.beginPath(); x.moveTo(px,0); x.lineTo(px,H); x.stroke(); });
+  // playhead
+  const hx=t/D*W; x.strokeStyle='#fffffb'; x.lineWidth=1.5;
+  x.beginPath(); x.moveTo(hx,0); x.lineTo(hx,H); x.stroke();
+}
+
+/* ---- sync loop ---- */
+function loop(){
+  const v=V(), t=v.currentTime;
+  drawContour(t); paintTranscript(t);
+  document.getElementById('plTime').textContent=fmt(t)+' / '+fmt(J.duration);
+  // seam crossing
+  if(seamMode){
+    for(let i=0;i<J.seams.length;i++){ const at=J.seams[i].at;
+      if(lastT < at && t >= at-0.02 && i!==atSeam){ hitSeam(i); break; }
+    }
+  }
+  lastT=t;
+  if(!v.paused) raf=requestAnimationFrame(loop);
+}
+function paintTranscript(t){
+  let curI=0; J.chunks.forEach((c,i)=>{ if(t>=c.start-0.05) curI=i; });
+  J.chunks.forEach((c,i)=>{ const el=document.getElementById('pc'+i); if(!el)return;
+    el.classList.toggle('cur', i===curI);
+    el.classList.toggle('past', i<curI);
+  });
+  J.seams.forEach((s,i)=>{ const el=document.getElementById('ps'+i); if(el)
+    el.classList.toggle('hot', Math.abs(t-s.at)<0.25); });
+}
+function hitSeam(i){ const v=V(); atSeam=i; v.pause(); cancelAnimationFrame(raf);
+  drawContour(v.currentTime); paintTranscript(v.currentTime); showCue(i);
+  document.getElementById('ppBtn').textContent='▶'; }
+
+/* ---- seam cue card (측정값 표시) ---- */
+function showCue(i){
+  const s=J.seams[i], nextChunk=J.chunks[i+1]?J.chunks[i+1].text:'';
+  const on=l=>(s.cue_labels||[]).includes(l);
+  const bar=(active,frac)=>`<div class="track"><i class="${active?'on':'dim'}" style="width:${Math.round(Math.min(1,frac)*100)}%"></i></div>`;
+  const reset=s.pitch_reset_hz;
+  document.getElementById('cueCard').innerHTML=`
+    <div class="ch"><div class="scis">✂</div><b>Hinge — 이음매 신호</b></div>
+    <div class="nextw">다음 청크: <b>${nextChunk}</b></div>
+    <div class="meter">
+      <div class="ml"><span class="name ${on('pause')?'':'off'}">멈춤 Pause</span><span class="val">${s.pause_ms} ms</span></div>
+      ${bar(on('pause'), s.pause_ms/1500)}</div>
+    <div class="meter">
+      <div class="ml"><span class="name ${on('lengthening')?'':'off'}">길이 Lengthening</span><span class="val">×${s.lengthening}</span></div>
+      ${bar(on('lengthening'), (s.lengthening-1)/2)}</div>
+    <div class="meter">
+      <div class="ml"><span class="name ${on('pitch reset')?'':'off'}">피치 리셋 Pitch reset</span><span class="val">${reset==null?'—':(reset>0?'+':'')+reset+' Hz'}</span></div>
+      ${bar(on('pitch reset'), Math.abs(reset||0)/150)}</div>
+    <span class="tool-tag">🧩 ${s.tool}</span>
+    <button class="resume" onclick="resumeSeam()">▶ 한 호흡으로 이어 듣기</button>`;
+  document.getElementById('cueCard').classList.add('show');
+}
+function hideCue(){ document.getElementById('cueCard').classList.remove('show'); }
+function resumeSeam(){ hideCue(); const v=V(); lastT=v.currentTime; v.play();
+  document.getElementById('ppBtn').textContent='⏸'; raf=requestAnimationFrame(loop); }
+
+/* ---- transport ---- */
+function togglePlay(){ const v=V();
+  if(v.paused){ hideCue(); lastT=v.currentTime; v.play();
+    document.getElementById('ppBtn').textContent='⏸'; raf=requestAnimationFrame(loop); }
+  else { v.pause(); cancelAnimationFrame(raf); document.getElementById('ppBtn').textContent='▶'; } }
+function seek(t,seamIdx){ const v=V(); v.currentTime=t; lastT=t-0.001;
+  atSeam=(seamIdx!=null?seamIdx:-1); hideCue(); drawContour(t); paintTranscript(t); }
+function jumpSeam(dir){ const v=V(), t=v.currentTime; let target=null;
+  if(dir>0){ for(const s of J.seams) if(s.at>t+0.05){target=s.at;break;} }
+  else { for(let i=J.seams.length-1;i>=0;i--) if(J.seams[i].at<t-0.3){target=J.seams[i].at;break;} }
+  if(target!=null){ seek(target); } }
+function toggleSeamMode(){ seamMode=!seamMode;
+  document.getElementById('seamToggle').classList.toggle('on',seamMode);
+  toast(seamMode?'칼집 모드 ON — 이음매에서 정지':'칼집 모드 OFF — 통째로 재생'); if(seamMode===false)hideCue(); }
+function cycleSpeed(){ speed=SPEEDS[(SPEEDS.indexOf(speed)+1)%SPEEDS.length];
+  V().playbackRate=speed; document.getElementById('spdBtn').textContent=speed.toFixed(2).replace(/0$/,'')+'×'; }
+function fmt(s){ s=Math.max(0,s|0); return (s/60|0)+':'+String(s%60).padStart(2,'0'); }
+window.addEventListener('resize',()=>{ if(J){sizeCanvas();drawContour(V().currentTime);} });
+</script>
+</body>
+</html>
