@@ -3,12 +3,12 @@ plugins {
 }
 
 android {
-    namespace 'com.englishhinge.app'
+    namespace 'com.grablanguage.app'
     compileSdk 35
     buildToolsVersion '35.0.0'
 
     defaultConfig {
-        applicationId "com.englishhinge.app"
+        applicationId "com.grablanguage.app"
         minSdk 26
         targetSdk 34
         versionCode 1
@@ -28,5 +28,5 @@ android {
 }
 
 dependencies {
-    implementation 'androidx.webkit:webkit:1.11.0'
+    implementation 'org.nanohttpd:nanohttpd:2.3.1'
 }

@@ -31,3 +31,9 @@ tools/_*.log
 tools/icon/*.png
 __pycache__/
 *.pyc
+
+# Prepared content (caption-derived transcripts) & audio cache — local only
+app/content/
+android/app/src/main/assets/web/content/
+android/app/src/main/assets/web/media/
+media/cache/
