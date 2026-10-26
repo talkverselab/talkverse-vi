@@ -19,6 +19,10 @@ android/.gradle/
 android/build/
 android/app/build/
 android/local.properties
+# 릴리스 서명 키 — 커밋 금지(백업: PC D:\keys\talkverse-en, Doppler keys/prd SIGNKEY_TALKVERSE_EN_*)
+android/key.properties
+*.jks
+*.keystore
 *.apk
 
 # Downloaded Gradle distribution (~130MB)
