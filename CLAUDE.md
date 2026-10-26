@@ -1,0 +1,14 @@
+# Grab (구 English Hinge)
+
+유튜브 링크 기반 다국어 "칼집 듣기" 안드로이드 앱. 이어서 할 일·주의점은 `HANDOFF.md`.
+
+- 패키지 `com.grablanguage.app`, 브랜치 `master`. 원격 `talkverselab/talkverse-app` 은 GitHub 에서 **`talkverse-vi` 로 이름이 바뀌어**(2026-10-26 확인) 베트남어앱이 `main` 브랜치로 쓰고 있다 — 이 앱 기록은 같은 저장소의 `master` 에만 있다. 이 앱 전용 저장소를 따로 둘지는 사용자 결정 대기.
+- 구조: 단일 파일 앱 `app/index.html` → `tools/sync_android.py` 로 `android/app/src/main/assets/web/` 에 복사 → 네이티브 Gradle 빌드(Flutter 아님, `pubspec.yaml` 없음). 두 `index.html` 을 따로 편집하지 말 것.
+- 콘텐츠: `tools/prepare_link.py <유튜브 링크>` → `app/content/<id>.json`(git 제외, 기계마다 다시 생성).
+
+## 배포
+- **Zealot 앱이름: Grab** (2026-10-11 정함 — 그전에 Zealot 에 올린 적 없음. 앱 표시 이름 `app_name` 과 같음)
+- 업로드: `tools/zealot_push.sh ["변경 한 줄"]` — `android/app/build/outputs/apk/release/` 의 가장 최근 서명된 APK 를 `~/bin/zealot-upload` 로 올린다(변경 내용 생략 시 최근 커밋 제목). 빌드는 하지 않는다.
+- **서명(2026-10-26 새로 만듦)**: `android/key.properties` + `android/app/signing-key.jks`(alias `grab`, 인증서 SHA-256 `7da1fa6b936e47fa…`) — git 제외, 커밋 금지. 백업 = PC `D:\keys\talkverse-en\` + Doppler `keys/prd` 의 `SIGNKEY_TALKVERSE_EN_ANDROID_APP_SIGNING_KEY_JKS`·`SIGNKEY_TALKVERSE_EN_ANDROID_KEY_PROPERTIES`(base64). 다른 맥에서는 이 둘을 복원해 같은 경로에 둔다. `android/app/build.gradle` 은 `key.properties` 가 있을 때만 release 를 서명한다.
+- **버전**: `android/app/build.gradle` 의 `versionCode`(2026-10-26 = 2 / `0.2`) — 올릴 때마다 올려야 덮어 설치된다.
+- 빌드(맥): `android/local.properties` 에 `sdk.dir=~/Library/Android/sdk`(기계별, git 제외) → `python3 tools/sync_android.py` → `cd android && JAVA_HOME=$(brew --prefix openjdk@17)/libexec/openjdk.jdk/Contents/Home ../tools/gradle/gradle-8.9/bin/gradle assembleRelease` → `tools/zealot_push.sh` + PC `D:\OneDrive\app project\Grab\Grab-latest.apk` 백업.
