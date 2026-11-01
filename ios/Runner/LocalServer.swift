@@ -57,10 +57,13 @@ final class LocalServer {
         path = path.removingPercentEncoding ?? path
         if path.hasSuffix("/") { path += "index.html" }
         let file = root.appendingPathComponent(String(path.drop(while: { $0 == "/" }))).standardizedFileURL
-        guard file.path.hasPrefix(root.path), let body = try? Data(contentsOf: file) else {
+        guard file.path.hasPrefix(root.path), file.lastPathComponent != "Info.plist", let body = try? Data(contentsOf: file) else {
             return send(conn, 404, "text/plain", Data("not found".utf8))
         }
-        let type = Self.mime[file.pathExtension.lowercased()] ?? "application/octet-stream"
+        // 번들 최상위를 서빙하므로 웹 파일 형식만 내준다(실행 파일·Info.plist 등은 404)
+        guard let type = Self.mime[file.pathExtension.lowercased()] else {
+            return send(conn, 404, "text/plain", Data("not found".utf8))
+        }
         let isHead = parts[0] == "HEAD"
         if let range = lines.first(where: { $0.lowercased().hasPrefix("range:") }),
            let r = Self.parseRange(range, size: body.count) {

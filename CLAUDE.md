@@ -4,7 +4,8 @@
 
 - 패키지 `com.grablanguage.app`, 브랜치 `master`. 원격 `talkverselab/talkverse-app` 은 GitHub 에서 **`talkverse-vi` 로 이름이 바뀌어**(2026-10-26 확인) 베트남어앱이 `main` 브랜치로 쓰고 있다 — 이 앱 기록은 같은 저장소의 `master` 에만 있다. 이 앱 전용 저장소를 따로 둘지는 사용자 결정 대기.
 - 구조: 단일 파일 앱 `app/index.html` → `tools/sync_android.py` 로 `android/app/src/main/assets/web/` 에 복사 → 네이티브 Gradle 빌드(Flutter 아님, `pubspec.yaml` 없음). 두 `index.html` 을 따로 편집하지 말 것.
-- 콘텐츠: `tools/prepare_link.py <유튜브 링크>` → `app/content/<id>.json`(git 제외, 기계마다 다시 생성).
+- 콘텐츠: `tools/prepare_link.py <유튜브 링크>` → `app/content/<id>.json`(git 제외, 브라우저 미리보기 전용). **영상 자막에서 만든 content 는 외부 저작물이라 앱 번들(안드로이드·iOS)에 넣지 않는다**(2026-11-02 사용자 결정) — 앱은 라이브러리가 빈 채로 시작하고, 콘텐츠는 나중에 서버(talkverse-api)에서 받는다.
+- 저작권: 저장소에 외부 문장·자막·출처 이름을 두지 않는다. 2026-11-02 `master` 이력을 git filter-repo 로 정리하고 강제 push 했다(옛 강연 대본 json·프로토타입·인용 문장 제거).
 
 ## 배포
 - **Zealot 앱이름: Grab** (2026-10-11 정함 — 그전에 Zealot 에 올린 적 없음. 앱 표시 이름 `app_name` 과 같음)
@@ -14,7 +15,7 @@
 - 빌드(맥): `android/local.properties` 에 `sdk.dir=~/Library/Android/sdk`(기계별, git 제외) → `python3 tools/sync_android.py` → `cd android && JAVA_HOME=$(brew --prefix openjdk@17)/libexec/openjdk.jdk/Contents/Home ../tools/gradle/gradle-8.9/bin/gradle assembleRelease` → `tools/zealot_push.sh` + PC `D:\OneDrive\app project\Grab\Grab-latest.apk` 백업.
 
 ## iOS (2026-11-01 신규)
-- 네이티브 SwiftUI + WKWebView(Flutter 아님). 프로젝트 정의 `ios/project.yml`(XcodeGen, `brew install xcodegen`) → `ios/Runner.xcodeproj` 는 생성물이지만 커밋해 둔다. 웹 앱 `app/`(index.html + content/)을 번들에 폴더째 넣고 `LocalServer.swift`(127.0.0.1 정적 서버)로 띄운다 — 안드로이드 NanoHTTPD 와 같은 방식(유튜브 IFrame 이 http 출처 필요).
+- 네이티브 SwiftUI + WKWebView(Flutter 아님). 프로젝트 정의 `ios/project.yml`(XcodeGen, `brew install xcodegen`) → `ios/Runner.xcodeproj` 는 생성물이지만 커밋해 둔다. 웹 앱 `app/index.html` 만 번들 최상위에 넣고 `LocalServer.swift`(127.0.0.1 정적 서버, 웹 파일 형식만)로 띄운다 — 안드로이드 NanoHTTPD 와 같은 방식(유튜브 IFrame 이 http 출처 필요).
 - 번들 ID `com.talkverse.grab`, 팀 `QP8QRMA9CC`, 버전 = `project.yml` 의 `MARKETING_VERSION`, 빌드 번호 = 배포 시 KST `yymmddHHMM`.
 - 아이콘: `make_icon.py`(TONE.md §2-1) 가 `ios/Runner/Assets.xcassets/AppIcon.appiconset` 에 1024 기본·다크·틴티드를 쓴다.
 - 배포: `bash tools/ios_release.sh [--no-build]` → 아카이브 → 자동 서명 export → PC `D:\OneDrive\app project\Grab\ios\` 백업 → App Store Connect 업로드 → TestFlight.

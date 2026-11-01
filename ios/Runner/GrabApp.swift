@@ -14,7 +14,7 @@ struct GrabApp: App {
 
 struct WebView: UIViewRepresentable {
     private static let server: LocalServer? = {
-        guard let root = Bundle.main.url(forResource: "app", withExtension: nil) else { return nil }
+        guard let root = Bundle.main.resourceURL else { return nil }  // 번들 최상위의 index.html
         return try? LocalServer(root: root)
     }()
 

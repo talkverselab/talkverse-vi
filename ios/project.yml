@@ -1,5 +1,5 @@
 # iOS 판 Grab — XcodeGen 정의(`cd ios && xcodegen` 으로 Runner.xcodeproj 재생성).
-# 웹 앱(../app: index.html + content/)을 번들에 넣고, 앱 안 로컬 HTTP 서버(127.0.0.1)로 WKWebView 에 띄운다(안드로이드 NanoHTTPD 와 같은 방식 — 유튜브 IFrame 이 http 출처를 요구).
+# 웹 앱(../app/index.html 만 — 영상 자막 content/ 는 외부 저작물이라 번들 제외, 2026-11-02)을 번들에 넣고, 앱 안 로컬 HTTP 서버(127.0.0.1)로 WKWebView 에 띄운다(안드로이드 NanoHTTPD 와 같은 방식 — 유튜브 IFrame 이 http 출처를 요구).
 name: Runner
 options:
   bundleIdPrefix: com.talkverse
@@ -18,8 +18,7 @@ targets:
     platform: iOS
     sources:
       - path: Runner
-      - path: ../app
-        type: folder
+      - path: ../app/index.html
         buildPhase: resources
     settings:
       base:
