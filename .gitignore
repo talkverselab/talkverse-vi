@@ -1,7 +1,7 @@
 # Claude Code local settings
 .claude/
 
-# 외부 강연 데이터/영상 (개인 학습용 — 라이선스상 공개 저장소·웹 금지, 앱 번들에만)
+# 외부 말뭉치·영상 (개인 학습용 — 저장소·웹·앱 번들 금지)
 data/
 media/
 

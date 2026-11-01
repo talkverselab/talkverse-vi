@@ -11,7 +11,7 @@ _세션 정리용 점검 메모. 이 폴더의 git 기록·작업 트리만 읽�
 ## 현재 상태
 - 앱 = **Grab**(구 English Hinge), 안드로이드 `com.grablanguage.app`. 저장소 `talkverselab/talkverse-app`(HTTPS 원격), 브랜치 `master` = `origin/master` 와 같음(밀린 커밋 없음).
 - 마지막 커밋 `5d47624`(2026-08-17) — 유튜브 링크 기반·다국어 "칼집 듣기"로 피벗:
-  - 외부 강연 번들 mp4·`juncture.json` 제거(저작권), 영상은 YouTube IFrame Player 로 직접 재생하고 앱은 칼집 오버레이만.
+  - 예전 번들 영상·`juncture.json` 제거(저작권), 영상은 YouTube IFrame Player 로 직접 재생하고 앱은 칼집 오버레이만.
   - `tools/prepare_link.py`: 링크 → 자막(json3) 단어 타이밍 → 칼집 분석 → `app/content/<id>.json`. 코어는 `tools/juncture_core.py`, 에셋 복사는 `tools/sync_android.py`.
   - 앱(`app/index.html` 단일 파일): 영상 탭(링크 입력 + 라이브러리), LocalMedia/YouTubeMedia 추상화, 구간 재생, localStorage 저장.
   - Android: NanoHTTPD 로컬 서버(`WebServer.java`) + WebView. `android/app/src/main/assets/web/index.html` 은 `app/index.html` 의 사본.
@@ -27,7 +27,7 @@ _세션 정리용 점검 메모. 이 폴더의 git 기록·작업 트리만 읽�
 6. 그다음 기능 작업은 사용자 지시를 받아 정한다 — 피벗 커밋 이후의 계획 문서는 저장소에 없다.
 
 ## 주의할 점
-- `data/`(외부 강연 병렬 말뭉치 parquet)·`media/`(외부 강연 mp4)는 **개인 학습용 — 공개 저장소·웹 금지**(`.gitignore` 주석). 커밋·업로드하지 말 것.
+- `data/`(외부 병렬 말뭉치)·`media/`(외부 영상)는 **개인 학습용 — 공개 저장소·웹 금지**(`.gitignore` 주석). 커밋·업로드하지 말 것.
 - 자막에서 만든 `content/*.json` 도 로컬 전용(git 제외)이다.
 - `app/index.html` 을 고치면 `tools/sync_android.py` 로 안드로이드 에셋 사본을 맞춘다 — 두 파일을 따로 편집하지 말 것.
 - 패키지명이 `com.englishhinge.app` → `com.grablanguage.app` 으로 바뀌었다. 폰에 옛 앱이 남아 있으면 별개 앱으로 설치된다. 서명 키 위치는 확인하지 못했다 — 키가 바뀌면 덮어 설치가 안 되니 빌드 전에 확인.

@@ -26,10 +26,10 @@ def main():
             j["video"] = "media/" + os.path.basename(src)
         json.dump(j, open(os.path.join(ddir, os.path.basename(f)), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         n += 1
-    # 오래된 번들 영상 정리(유튜브 전환 후 불필요)
-    stale = os.path.join(DST, "media", "clip_trim.mp4")
-    if os.path.exists(stale) and not any(json.load(open(f, encoding="utf-8")).get("video", "").endswith("clip_trim.mp4") for f in glob.glob(os.path.join(cdir, "*.json")) if os.path.basename(f) != "library.json"):
-        os.remove(stale)
+    # 콘텐츠가 참조하지 않는 번들 영상 정리(유튜브 전환 후 불필요)
+    used = {os.path.basename(json.load(open(f, encoding="utf-8")).get("video", "")) for f in glob.glob(os.path.join(ddir, "*.json")) if os.path.basename(f) != "library.json"}
+    for v in glob.glob(os.path.join(DST, "media", "*")):
+        if os.path.basename(v) not in used: os.remove(v)
     old = os.path.join(DST, "juncture.json")
     if os.path.exists(old): os.remove(old)
     print(f"[ok] synced index.html + {n} content files → {os.path.relpath(DST, ROOT)}")
