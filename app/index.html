@@ -1,0 +1,963 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+<meta name="theme-color" content="#ffffff" />
+<title>Grab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+/* ============ talkverse.uk 톤 (사이트 assets/en.css 토큰 — ~/talkverse/branding/TONE.md) ============ */
+:root{
+  --ink:#0a2540; --ink-2:#425466; --muted:#6b7c93; --line:#e6ebf1;
+  --washed:#ffffff; --paper:#ffffff; --card:#f6f9fc; --white:#fff; --soft:#f6f9fc;
+  --accent:#635bff; --accent-ink:#4b44d6; --grad:linear-gradient(90deg,#635bff,#00b3ff);
+  --lang:#4fc1ff; /* 사이트 메인 English 카드 색 — 언어 배지에만 */
+  --sky:#e3f6ff; --blue:#e3f6ff; --green:#e6f6ec; --green-2:#ecebff;
+  --orange:#fff1e0; --orange-2:#635bff; --purple:#efeeff; --pink:#fdeef9;
+  --r-sm:6px; --r-md:8px; --r-lg:12px; --r-xl:18px; --r-pill:999px;
+  --font:-apple-system,BlinkMacSystemFont,"Segoe UI","Pretendard","Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;
+  --mono:'Source Code Pro',ui-monospace,monospace;
+  --shadow:0 2px 5px -1px rgba(50,50,93,.1),0 1px 3px -1px rgba(0,0,0,.1);
+  --shadow-lg:0 13px 27px -5px rgba(50,50,93,.25),0 8px 16px -8px rgba(0,0,0,.3);
+  --mesh:linear-gradient(180deg,rgba(255,255,255,.15),rgba(255,255,255,.55)),
+    radial-gradient(60% 70% at 10% 30%,#ffd39b,transparent 70%),
+    radial-gradient(55% 60% at 45% 0%,#f5b8e6,transparent 70%),
+    radial-gradient(65% 70% at 88% 35%,#a9a4ff,transparent 70%),
+    radial-gradient(60% 65% at 80% 100%,#8fe3ff,transparent 70%),#fff;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;height:100dvh}
+body{
+  font-family:var(--font); color:var(--ink); background:#f6f9fc;
+  display:flex; align-items:center; justify-content:center;
+  -webkit-font-smoothing:antialiased; overflow:hidden;
+}
+/* phone frame (desktop preview) */
+#phone{
+  position:relative; width:100%; max-width:420px; height:100dvh; max-height:920px;
+  background:var(--washed); overflow:hidden;
+  display:flex; flex-direction:column;
+  border-radius:0; box-shadow:var(--shadow-lg);
+}
+@media(min-width:460px){ #phone{ border-radius:40px; height:880px; } body{padding:20px} }
+
+/* ============ app chrome ============ */
+.topbar{
+  flex:0 0 auto; padding:max(14px,env(safe-area-inset-top)) 20px 10px;
+  display:flex; align-items:center; justify-content:space-between; gap:10px;
+  background:#fff; border-bottom:1px solid var(--line);
+}
+.brand{font-weight:600; letter-spacing:-.02em; font-size:17px; display:flex; align-items:center; gap:7px}
+.brand .dot{width:9px;height:9px;border-radius:50%;background:var(--grad);display:inline-block}
+.domain-chip{
+  font-family:var(--mono); font-size:11px; font-weight:600; color:var(--ink-2);
+  background:var(--soft); padding:6px 11px; border-radius:var(--r-pill);
+  display:inline-flex; align-items:center; gap:6px; border:1px solid var(--line);
+}
+.icon-btn{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--paper);
+  display:grid;place-items:center;font-size:16px;cursor:pointer}
+
+/* scroll area per screen */
+.scroll{flex:1 1 auto; overflow-y:auto; overflow-x:hidden; -webkit-overflow-scrolling:touch;
+  padding:14px 20px 96px; scrollbar-width:none}
+.scroll::-webkit-scrollbar{display:none}
+
+/* ============ screens (SPA) ============ */
+.screen{display:none; flex-direction:column; height:100%; animation:fade .28s ease both}
+.screen.active{display:flex}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* greeting */
+.hello{margin:6px 2px 16px}
+.hello h1{margin:0;font-size:26px;font-weight:700;letter-spacing:-.03em;line-height:1.18}
+.hello p{margin:7px 0 0;color:var(--muted);font-size:13.5px;font-weight:500}
+
+/* hero today card */
+.hero{
+  position:relative; border-radius:var(--r-xl); padding:20px; margin-bottom:18px;
+  background:var(--mesh); color:var(--ink);
+  border:1px solid var(--line); box-shadow:var(--shadow); overflow:hidden; cursor:pointer;
+}
+.hero:active{transform:scale(.985)}
+.hero .tag{font-family:var(--mono);font-size:10.5px;font-weight:600;letter-spacing:.04em;
+  text-transform:uppercase;opacity:.7}
+.hero h2{margin:8px 0 4px;font-size:23px;font-weight:700;letter-spacing:-.03em}
+.hero .meta{font-size:12.5px;font-weight:600;opacity:.78}
+.hero .go{margin-top:16px;display:inline-flex;align-items:center;gap:7px;
+  background:var(--accent);color:#fff;font-weight:600;font-size:13.5px;
+  padding:11px 17px;border-radius:var(--r-pill)}
+.hero .blob{position:absolute;right:-30px;top:-30px;width:130px;height:130px;border-radius:50%;
+  background:rgba(255,255,255,.35);filter:blur(2px)}
+.hero .emoji{position:absolute;right:18px;bottom:14px;font-size:46px;opacity:.9}
+
+/* section label */
+.sec{display:flex;align-items:baseline;justify-content:space-between;margin:6px 2px 12px}
+.sec h3{margin:0;font-size:13px;font-weight:600;letter-spacing:.02em;text-transform:uppercase;color:var(--ink)}
+.sec span{font-family:var(--mono);font-size:11px;color:var(--muted)}
+
+/* ===== daydream icon GRID = app UX structure ===== */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tile{
+  position:relative; border-radius:var(--r-lg); padding:15px 14px 16px; min-height:118px;
+  background:#fff; border:1px solid var(--line); box-shadow:var(--shadow);
+  display:flex; flex-direction:column; justify-content:space-between; cursor:pointer;
+  transition:transform .12s ease, box-shadow .2s ease;
+}
+.tile:active{transform:scale(.96)}
+.tile .ic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-size:22px}
+.tile .step{position:absolute;top:13px;right:13px;font-family:var(--mono);font-size:10px;font-weight:600;
+  color:var(--ink);background:#fff;border:1px solid var(--line);
+  width:20px;height:20px;border-radius:50%;display:grid;place-items:center}
+.tile h4{margin:14px 0 2px;font-size:15.5px;font-weight:600;letter-spacing:-.02em}
+.tile p{margin:0;font-size:11.5px;font-weight:500;color:var(--muted);line-height:1.35}
+.tile.lg{grid-column:span 2;min-height:auto;flex-direction:row;align-items:center;gap:14px}
+.tile.lg .ic{flex:0 0 auto}
+.tile.lg .txt{flex:1}
+.bg-sky{background:var(--sky)} .bg-grn{background:var(--green)} .bg-org{background:var(--orange)}
+.bg-pur{background:var(--purple)} .bg-pnk{background:var(--pink)} .bg-blu{background:var(--blue)}
+
+/* ============ bottom tab bar ============ */
+.tabbar{
+  flex:0 0 auto; display:flex; justify-content:space-around; align-items:center;
+  padding:8px 8px max(10px,env(safe-area-inset-bottom)); gap:2px;
+  background:rgba(255,255,255,.94); backdrop-filter:saturate(1.4) blur(14px);
+  border-top:1px solid var(--line);
+}
+.tab{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 0;border:0;
+  background:none;cursor:pointer;color:var(--muted);font-family:var(--font)}
+.tab .ti{font-size:20px;line-height:1}
+.tab span{font-size:10px;font-weight:600;letter-spacing:.01em}
+.tab.active{color:var(--accent)}
+.tab.active .ti{transform:translateY(-1px)}
+
+/* ============ learning flow (overlay) ============ */
+#flow{position:absolute;inset:0;background:var(--washed);z-index:30;display:none;flex-direction:column}
+#flow.active{display:flex;animation:slideup .3s cubic-bezier(.2,.8,.2,1) both}
+@keyframes slideup{from{transform:translateY(100%)}to{transform:none}}
+.flow-top{flex:0 0 auto;padding:max(14px,env(safe-area-inset-top)) 18px 8px;
+  display:flex;align-items:center;gap:12px}
+.flow-top .x{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--paper);
+  font-size:17px;display:grid;place-items:center;cursor:pointer}
+.progress{flex:1;height:6px;border-radius:99px;background:var(--line);overflow:hidden}
+.progress i{display:block;height:100%;background:var(--grad);border-radius:99px;transition:width .35s ease}
+.flow-step-name{font-family:var(--mono);font-size:11px;color:var(--muted);min-width:42px;text-align:right}
+.flow-body{flex:1;overflow-y:auto;padding:10px 22px 20px;scrollbar-width:none}
+.flow-body::-webkit-scrollbar{display:none}
+.flow-foot{flex:0 0 auto;padding:12px 20px max(16px,env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+.btn{width:100%;border:0;border-radius:var(--r-pill);padding:16px;font-family:var(--font);
+  font-weight:600;font-size:15px;cursor:pointer;transition:transform .1s}
+.btn:active{transform:scale(.98)}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:active{background:var(--accent-ink)}
+.btn-ghost{background:var(--paper);color:var(--ink);border:1px solid var(--line)}
+.kicker{font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.05em;
+  text-transform:uppercase;color:var(--muted)}
+.flow-h{font-size:23px;font-weight:700;letter-spacing:-.03em;margin:6px 0 4px;line-height:1.2}
+.flow-sub{color:var(--muted);font-size:13.5px;font-weight:500;margin:0 0 18px;line-height:1.5}
+
+/* jargon cards (step1) */
+.word-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r-lg);
+  padding:14px 15px;margin-bottom:11px;box-shadow:var(--shadow);display:flex;align-items:center;gap:12px}
+.word-card .wmain{flex:1}
+.word-card .en{font-size:17px;font-weight:700;letter-spacing:-.01em}
+.word-card .ipa{font-family:var(--mono);font-size:11.5px;color:var(--muted);margin-top:1px}
+.word-card .ko{font-size:13px;color:var(--ink-2);font-weight:500;margin-top:3px}
+.word-card .speak{width:34px;height:34px;border-radius:50%;background:var(--sky);border:0;
+  display:grid;place-items:center;font-size:15px;cursor:pointer;flex:0 0 auto}
+.chip-row{display:flex;gap:8px;margin-top:10px}
+.chip{flex:1;border-radius:var(--r-pill);border:1px solid var(--line);background:var(--card);
+  padding:8px;font-size:12px;font-weight:600;cursor:pointer;font-family:var(--font);color:var(--ink-2)}
+.chip.on-know{background:var(--green);border-color:transparent;color:var(--ink)}
+.chip.on-save{background:var(--purple);border-color:transparent;color:var(--accent-ink)}
+
+/* sentence + korean (step2) */
+.sent-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r-lg);
+  padding:16px;margin-bottom:13px;box-shadow:var(--shadow)}
+.sent-en{font-size:18px;font-weight:600;letter-spacing:-.01em;line-height:1.5}
+.sent-ko{font-size:13.5px;color:var(--muted);font-weight:500;margin-top:9px;line-height:1.5}
+.seam-mark{color:var(--orange-2);font-weight:800;padding:0 2px}
+.known-word{color:var(--muted);opacity:.55}
+
+/* listening (step4) */
+.listen-sent{font-size:20px;font-weight:600;line-height:1.6;letter-spacing:-.01em;margin-bottom:6px}
+.chunk{display:inline;border-radius:6px;padding:2px 3px;transition:background .2s}
+.chunk.playing{background:var(--green-2)}
+.chunk.done{color:var(--ink)}
+.seam{display:inline-flex;align-items:center;justify-content:center;vertical-align:middle;
+  width:22px;height:24px;margin:0 1px;color:var(--orange-2);font-weight:900;cursor:pointer}
+.anno{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--orange-2);
+  border-radius:var(--r-md);padding:13px 15px;margin:14px 0;animation:fade .25s both}
+.anno .t{font-family:var(--mono);font-size:10.5px;font-weight:600;text-transform:uppercase;
+  letter-spacing:.04em;color:var(--orange-2);margin-bottom:6px}
+.anno .row{display:flex;gap:8px;margin-bottom:5px;font-size:13px;align-items:flex-start}
+.anno .row b{min-width:88px;font-weight:700;font-size:11.5px;color:var(--ink-2);flex:0 0 auto;padding-top:1px}
+.anno .row span{color:var(--ink-2);font-weight:500;line-height:1.4}
+.tool-tag{display:inline-block;background:var(--purple);border-radius:var(--r-pill);
+  padding:3px 10px;font-size:11px;font-weight:700;margin-top:4px}
+.play-controls{display:flex;gap:10px;margin-top:18px}
+.play-controls .btn{flex:1}
+
+/* vocab + me */
+.list-row{display:flex;align-items:center;gap:13px;background:var(--paper);border:1px solid var(--line);
+  border-radius:var(--r-lg);padding:13px 15px;margin-bottom:10px;box-shadow:var(--shadow)}
+.list-row .ic{width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:19px;flex:0 0 auto}
+.list-row .lt{flex:1}.list-row .lt .a{font-weight:700;font-size:15px}.list-row .lt .b{font-size:12px;color:var(--muted);font-weight:500;margin-top:2px}
+.list-row .speak{width:32px;height:32px;border-radius:50%;background:var(--sky);border:0;display:grid;place-items:center;cursor:pointer}
+.empty{text-align:center;color:var(--muted);font-size:13.5px;padding:50px 20px;font-weight:500}
+.stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:var(--r-lg);padding:16px;box-shadow:var(--shadow)}
+.stat .n{font-size:30px;font-weight:700;letter-spacing:-.04em}
+.stat .l{font-size:12px;color:var(--muted);font-weight:600;margin-top:2px}
+.rhythm{background:var(--mesh);border:1px solid var(--line);border-radius:var(--r-xl);
+  padding:20px;box-shadow:var(--shadow);margin-bottom:18px}
+.rhythm h3{margin:0 0 4px;font-size:17px;font-weight:600;letter-spacing:-.02em}
+.rhythm p{margin:0;font-size:13px;color:var(--ink-2);font-weight:500;line-height:1.5}
+.bars{display:flex;gap:6px;margin-top:14px;align-items:flex-end;height:46px}
+.bars i{flex:1;background:rgba(10,37,64,.14);border-radius:4px}
+.bars i.f{background:linear-gradient(0deg,#635bff,#00b3ff)}
+/* ============ VIDEO PLAYER (영상 메인) ============ */
+#player{position:absolute;inset:0;background:#0a2540;z-index:40;display:none;flex-direction:column}
+#player.active{display:flex;animation:slideup .3s cubic-bezier(.2,.8,.2,1) both}
+.pl-top{flex:0 0 auto;padding:max(12px,env(safe-area-inset-top)) 16px 10px;display:flex;align-items:center;gap:12px;color:var(--washed)}
+.pl-top .x{width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.12);display:grid;place-items:center;font-size:16px;cursor:pointer}
+.pl-top .ti{flex:1;min-width:0}.pl-top .ti b{display:block;font-weight:600;font-size:15px;letter-spacing:-.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pl-top .ti small{display:block;font-family:var(--mono);font-size:10px;opacity:.6}
+.seam-toggle{display:flex;align-items:center;gap:7px;font-size:11px;font-weight:700;cursor:pointer;
+  background:rgba(255,255,255,.1);padding:7px 11px;border-radius:var(--r-pill)}
+.seam-toggle .sw{width:34px;height:20px;border-radius:99px;background:rgba(255,255,255,.25);position:relative;transition:.2s}
+.seam-toggle .sw i{position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:#fff;transition:.2s}
+.seam-toggle.on .sw{background:var(--accent)}.seam-toggle.on .sw i{left:16px}
+#vid{width:100%;background:#000;display:block;max-height:38vh;object-fit:contain}
+.contour-wrap{position:relative;background:#0f2d4d;padding:6px 0 4px}
+#contour{display:block;width:100%;height:74px}
+.contour-leg{position:absolute;top:6px;left:12px;font-family:var(--mono);font-size:9px;color:rgba(255,255,255,.45);line-height:1.5}
+.contour-leg b{color:#8fe3ff}.contour-leg em{color:#a9a4ff;font-style:normal}
+.pl-body{flex:1;overflow-y:auto;background:var(--washed);padding:16px 18px 120px;scrollbar-width:none}
+.pl-body::-webkit-scrollbar{display:none}
+.pl-hint{font-size:12px;color:var(--muted);font-weight:500;margin:0 0 12px;line-height:1.5}
+.transcript{font-size:17px;line-height:1.95;letter-spacing:-.01em;font-weight:500}
+.pchunk{cursor:pointer;border-radius:6px;padding:2px 3px;transition:background .15s,color .15s;color:var(--ink-2)}
+.pchunk.cur{background:var(--green-2);color:var(--ink);font-weight:600}
+.pchunk.past{color:var(--muted)}
+.pseam{display:inline-block;color:var(--orange-2);font-weight:900;cursor:pointer;padding:0 2px;
+  transform:translateY(1px);transition:transform .15s}
+.pseam.hot{transform:translateY(1px) scale(1.5)}
+.pseam.three{color:#00b3ff}
+/* footer transport */
+.pl-foot{position:absolute;left:0;right:0;bottom:0;background:rgba(10,37,64,.96);backdrop-filter:blur(8px);
+  padding:12px 18px max(14px,env(safe-area-inset-bottom));display:flex;align-items:center;gap:14px}
+.pl-foot button{background:rgba(255,255,255,.1);border:0;color:#fff;border-radius:50%;cursor:pointer}
+.pl-foot .nav{width:42px;height:42px;font-size:16px;display:grid;place-items:center}
+.pl-foot .pp{width:54px;height:54px;font-size:22px;background:var(--washed);color:var(--ink);display:grid;place-items:center}
+.pl-foot .time{font-family:var(--mono);font-size:11px;color:rgba(255,255,255,.7);margin-left:auto}
+.pl-foot .spd{width:auto;padding:0 12px;height:34px;border-radius:99px;font-size:12px;font-weight:700;font-family:var(--mono)}
+/* seam cue card */
+#cueCard{position:absolute;left:14px;right:14px;bottom:96px;z-index:45;
+  background:var(--paper);border-radius:var(--r-xl);box-shadow:var(--shadow-lg);
+  padding:18px;transform:translateY(30px);opacity:0;pointer-events:none;transition:.25s cubic-bezier(.2,.8,.2,1)}
+#cueCard.show{transform:none;opacity:1;pointer-events:auto}
+#cueCard .ch{display:flex;align-items:center;gap:9px;margin-bottom:4px}
+#cueCard .scis{width:32px;height:32px;border-radius:9px;background:var(--orange);display:grid;place-items:center;font-size:17px}
+#cueCard .ch b{font-size:16px;font-weight:600;letter-spacing:-.02em}
+#cueCard .nextw{font-size:12.5px;color:var(--muted);font-weight:500;margin-bottom:14px}
+#cueCard .nextw b{color:var(--ink)}
+#cueCard .cc-label{font-family:var(--mono);font-size:10px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+#cueCard .cc-heard{font-size:15px;font-weight:600;line-height:1.45;color:var(--ink);background:var(--green-2);border-radius:var(--r-md);padding:9px 11px;margin-bottom:9px}
+#cueCard .cc-check{font-size:12.5px;color:var(--ink-2);font-weight:500;margin-bottom:14px;line-height:1.5}
+#cueCard .cc-div{height:1px;background:var(--line);margin:0 0 13px}
+#cueCard .cc-emb{font-size:13.5px;color:var(--ink-2);font-weight:600;margin-bottom:9px}
+#cueCard .cc-emb b{color:var(--ink)}
+#cueCard .cc-sig{font-family:var(--mono);font-size:10.5px;color:var(--muted);margin:0 0 14px}
+.meter{margin-bottom:11px}
+.meter .ml{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:4px}
+.meter .ml .name{font-size:11.5px;font-weight:700;color:var(--ink-2)}
+.meter .ml .name.off{color:var(--muted);opacity:.5}
+.meter .ml .val{font-family:var(--mono);font-size:12px;font-weight:600}
+.meter .track{height:8px;border-radius:99px;background:var(--line);overflow:hidden}
+.meter .track i{display:block;height:100%;border-radius:99px;transition:width .4s ease}
+.meter .track i.on{background:var(--grad)}.meter .track i.dim{background:#c9d3df}
+#cueCard .tool-tag{margin:6px 0 14px}
+#cueCard .resume{width:100%;border:0;border-radius:var(--r-pill);padding:14px;background:var(--accent);
+  color:#fff;font-family:var(--font);font-weight:600;font-size:14.5px;cursor:pointer}
+.toast{position:absolute;left:50%;bottom:96px;transform:translateX(-50%) translateY(20px);
+  background:var(--ink);color:#fff;font-size:13px;font-weight:600;padding:11px 18px;
+  border-radius:var(--r-pill);opacity:0;pointer-events:none;transition:.3s;z-index:50;white-space:nowrap}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* ============ library (영상 탭) ============ */
+.linkbox{display:flex;gap:8px;margin:4px 0 16px}
+.linkbox input{flex:1;min-width:0;border:1px solid var(--line);background:var(--soft);border-radius:var(--r-pill);
+  padding:12px 16px;font-family:var(--font);font-size:13.5px;color:var(--ink);outline:none}
+.linkbox input:focus{border-color:var(--accent);background:#fff}
+.linkbox button{flex:0 0 auto;border:0;border-radius:var(--r-pill);padding:0 18px;background:var(--accent);color:#fff;
+  font-family:var(--font);font-weight:600;font-size:13.5px;cursor:pointer}
+.lib-item{display:flex;gap:12px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:var(--r-lg);
+  padding:10px;margin-bottom:10px;cursor:pointer;transition:transform .12s;box-shadow:var(--shadow)}
+.lib-item:active{transform:scale(.98)}
+.lib-item .th{width:96px;height:54px;border-radius:8px;background:#0a2540 center/cover no-repeat;flex:0 0 auto;display:grid;place-items:center;font-size:22px;color:#fff}
+.lib-item .lt{flex:1;min-width:0}
+.lib-item .lt .a{font-weight:700;font-size:14px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.lib-item .lt .b{font-family:var(--mono);font-size:10.5px;color:var(--muted);margin-top:4px;display:flex;gap:6px;flex-wrap:wrap}
+.lib-item .lt .b i{font-style:normal;background:var(--soft);border:1px solid var(--line);color:var(--ink-2);padding:0 6px;border-radius:99px}
+.lib-item .lt .b i.lang{background:rgba(79,193,255,.14);border-color:var(--lang);color:var(--ink)}
+.lib-item .lt .b i.dim{background:transparent;color:var(--muted)}
+.lib-item .del{width:28px;height:28px;border-radius:50%;border:0;background:transparent;color:var(--muted);font-size:14px;cursor:pointer}
+.empty{color:var(--muted);font-size:13px;line-height:1.6;padding:24px 8px;text-align:center}
+.empty code{font-family:var(--mono);font-size:11px;background:var(--card);border:1px solid var(--line);padding:2px 6px;border-radius:6px}
+#vidwrap{position:relative;background:#000;line-height:0;cursor:pointer;width:100%;aspect-ratio:16/9;max-height:38vh}
+#vid,#yt{position:absolute;inset:0;width:100%;height:100%;background:#000;display:block;object-fit:contain}
+#yt iframe{width:100%;height:100%;display:block}
+#ytShield{position:absolute;inset:0;z-index:2}   /* iframe 위 터치 가로채기 → 앱의 재생/정지로 */
+#vidNote{display:none;position:absolute;inset:0;z-index:3;flex-direction:column;align-items:center;justify-content:center;gap:6px;
+  background:#0a2540;color:#fff;text-align:center;padding:18px;line-height:1.5}
+#vidNote a{color:#8fe3ff;font-weight:700;font-size:13px}
+</style>
+</head>
+<body>
+<div id="phone">
+
+  <!-- ===== HOME ===== -->
+  <section class="screen active" data-screen="home">
+    <div class="topbar">
+      <div class="brand"><span class="dot"></span>Grab</div>
+      <div class="domain-chip">🌐 모든 언어</div>
+    </div>
+    <div class="scroll">
+      <div class="hello">
+        <h1>경계를 듣는<br/>오늘의 5분.</h1>
+        <p>내가 고른 영상 그대로 — 어떤 언어든, 긴 문장이 무너지지 않게 칼집부터.</p>
+      </div>
+
+      <div class="hero" id="hero" onclick="heroTap()">
+        <div class="blob"></div>
+        <div class="tag" id="heroTag">내 영상 · 링크로 추가</div>
+        <h2 id="heroTitle">유튜브 링크를 넣어보세요</h2>
+        <div class="meta" id="heroMeta">Shorts·강연·인터뷰 — 그 영상 그대로 칼집 듣기</div>
+        <div class="go" id="heroGo">＋ 링크 추가</div>
+        <div class="emoji">🎬</div>
+      </div>
+
+      <div class="sec"><h3>학습 루프</h3><span>4 steps</span></div>
+      <div class="grid">
+        <div class="tile" onclick="openFlow(1)">
+          <div class="ic bg-org">🧠</div><div class="step">1</div>
+          <div><h4>Jargon 선학습</h4><p>도메인 단어로 RAM 비우기</p></div>
+        </div>
+        <div class="tile" onclick="openFlow(2)">
+          <div class="ic bg-sky">📖</div><div class="step">2</div>
+          <div><h4>문장 + 한국어</h4><p>의미 먼저 붙잡기</p></div>
+        </div>
+        <div class="tile" onclick="openFlow(3)">
+          <div class="ic bg-grn">🇬🇧</div><div class="step">3</div>
+          <div><h4>원어로만</h4><p>아는 단어는 흐리게</p></div>
+        </div>
+        <div class="tile" onclick="openFlow(4)">
+          <div class="ic bg-pur">✂️</div><div class="step">4</div>
+          <div><h4>칼집 듣기</h4><p>이음매에서 끊어 듣기</p></div>
+        </div>
+        <div class="tile lg" onclick="openFlow(4)">
+          <div class="ic bg-pnk">🧩</div>
+          <div class="txt"><h4>Embedding 재조립</h4><p>관계절·분사·전치사구·동격으로 한 호흡에 다시 잇기</p></div>
+        </div>
+      </div>
+
+      <div class="sec" style="margin-top:22px"><h3>도구함</h3><span>tools</span></div>
+      <div class="grid">
+        <div class="tile" onclick="go('vocab')">
+          <div class="ic bg-pur">📓</div>
+          <div><h4>단어장</h4><p id="vocabCount">저장한 단어</p></div>
+        </div>
+        <div class="tile" onclick="go('learn')">
+          <div class="ic bg-blu">📚</div>
+          <div><h4>언어</h4><p>영어·일본어·중국어·한국어 …</p></div>
+        </div>
+        <div class="tile lg" onclick="go('me')">
+          <div class="ic bg-org">🔥</div>
+          <div class="txt"><h4>오늘의 리듬</h4><p>같은 SET을 5~7일, 매일 5분 좁게 반복</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LIBRARY (영상) ===== -->
+  <section class="screen" data-screen="learn">
+    <div class="topbar"><div class="brand"><span class="dot"></span>내 영상</div>
+      <div class="domain-chip">🔗 YouTube</div></div>
+    <div class="scroll">
+      <div class="linkbox">
+        <input id="linkIn" type="url" inputmode="url" placeholder="유튜브 · Shorts 링크 붙여넣기" onkeydown="if(event.key==='Enter')addLink()"/>
+        <button onclick="addLink()">열기</button>
+      </div>
+      <div id="libList"></div>
+    </div>
+  </section>
+
+  <!-- ===== VOCAB ===== -->
+  <section class="screen" data-screen="vocab">
+    <div class="topbar"><div class="brand"><span class="dot"></span>단어장</div>
+      <div class="domain-chip">📓 저장한 단어</div></div>
+    <div class="scroll" id="vocabList"></div>
+  </section>
+
+  <!-- ===== ME ===== -->
+  <section class="screen" data-screen="me">
+    <div class="topbar"><div class="brand"><span class="dot"></span>나의 리듬</div>
+      <div class="icon-btn">⚙️</div></div>
+    <div class="scroll">
+      <div class="rhythm">
+        <h3>🔥 3일 연속</h3>
+        <p>같은 SET을 좁게 반복할수록 경계 신호가 또렷해져요. 암기가 아니라 익숙해지기예요.</p>
+        <div class="bars">
+          <i class="f"></i><i class="f"></i><i class="f"></i><i style="height:60%"></i>
+          <i style="height:30%"></i><i style="height:45%"></i><i style="height:20%"></i>
+        </div>
+      </div>
+      <div class="stat-grid">
+        <div class="stat"><div class="n">3</div><div class="l">연속 학습일</div></div>
+        <div class="stat"><div class="n" id="meVocab">0</div><div class="l">단어장</div></div>
+        <div class="stat"><div class="n">1</div><div class="l">진행 SET</div></div>
+        <div class="stat"><div class="n">12</div><div class="l">들은 칼집</div></div>
+      </div>
+      <div class="sec"><h3>두 축</h3><span>method</span></div>
+      <div class="list-row"><div class="ic bg-grn">🧩</div><div class="lt">
+        <div class="a">Embedding · 만들기</div><div class="b">명사 뒤로 정보를 붙여 길게 (right-branching)</div></div></div>
+      <div class="list-row"><div class="ic bg-pur">✂️</div><div class="lt">
+        <div class="a">Juncture Signal · 듣기</div><div class="b">pause · 길이 · 피치로 경계 잡기</div></div></div>
+    </div>
+  </section>
+
+  <!-- ===== TAB BAR ===== -->
+  <nav class="tabbar">
+    <button class="tab active" data-tab="home" onclick="go('home')"><span class="ti">🏠</span><span>홈</span></button>
+    <button class="tab" data-tab="learn" onclick="go('learn')"><span class="ti">🎬</span><span>영상</span></button>
+    <button class="tab" data-tab="vocab" onclick="go('vocab')"><span class="ti">📓</span><span>단어장</span></button>
+    <button class="tab" data-tab="me" onclick="go('me')"><span class="ti">🔥</span><span>나</span></button>
+  </nav>
+
+  <!-- ===== LEARNING FLOW OVERLAY ===== -->
+  <div id="flow">
+    <div class="flow-top">
+      <div class="x" onclick="closeFlow()">✕</div>
+      <div class="progress"><i id="bar" style="width:20%"></i></div>
+      <div class="flow-step-name" id="stepName">SET</div>
+    </div>
+    <div class="flow-body" id="flowBody"></div>
+    <div class="flow-foot"><button class="btn btn-primary" id="nextBtn" onclick="nextStep()">다음 →</button></div>
+  </div>
+
+  <!-- ===== VIDEO PLAYER (영상 메인) ===== -->
+  <div id="player">
+    <div class="pl-top">
+      <div class="x" onclick="closePlayer()">✕</div>
+      <div class="ti"><b id="plTitle">영상</b><small id="plSub"></small></div>
+      <div class="seam-toggle on" id="seamToggle" onclick="toggleSeamMode()">
+        <span>칼집</span><span class="sw"><i></i></span>
+      </div>
+    </div>
+    <div id="vidwrap">
+      <video id="vid" playsinline webkit-playsinline preload="auto" style="display:none"></video>
+      <div id="yt" style="display:none"></div>
+      <div id="ytShield" onclick="togglePlay()"></div>
+      <div id="vidNote">
+        <div style="font-size:30px">🎬</div>
+        <div style="font-size:13px;font-weight:700" id="vidNoteT">영상을 불러올 수 없어요</div>
+        <div style="font-size:11px;opacity:.6" id="vidNoteS">네트워크 또는 임베드 제한</div>
+        <a id="vidNoteA" href="#" target="_blank" rel="noopener" style="display:none">↗ 유튜브에서 열기</a>
+      </div>
+    </div>
+    <div class="contour-wrap">
+      <canvas id="contour"></canvas>
+      <div class="contour-leg" id="contourLeg"><b>━ 피치(F0)</b> &nbsp; <em>┃ 칼집</em></div>
+    </div>
+    <div class="pl-body">
+      <p class="pl-hint" id="plHint">긴 문장이 임베딩을 매달며 접히는 <b>hinge(칼집 ✂)</b>에서 멈춰요. 원음에서 <b>측정한</b> 멈춤·길이·피치 리셋을 확인하고 한 호흡으로 이어 들어요. 청크/hinge를 탭하면 그 지점으로 이동합니다.</p>
+      <div class="transcript" id="transcript"></div>
+    </div>
+    <div id="cueCard"></div>
+    <div class="pl-foot">
+      <button class="nav" onclick="jumpSeam(-1)">⏮</button>
+      <button class="pp" id="ppBtn" onclick="togglePlay()">▶</button>
+      <button class="nav" onclick="jumpSeam(1)">⏭</button>
+      <button class="spd" id="spdBtn" onclick="cycleSpeed()">1.0×</button>
+      <span class="time" id="plTime">0:00</span>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+</div>
+
+<script>
+/* ============ CONTENT: 기본 SET (자기계발, 자체 작성 문장 — 외부 인용 없음) ============ */
+const SET = {
+  title:"끈기", domain:"자기계발",
+  jargon:[
+    {en:"patience", ipa:"/ˈpeɪ.ʃəns/", ko:"인내"},
+    {en:"strength", ipa:"/streŋθ/", ko:"힘 · 강인함"},
+    {en:"succeed", ipa:"/səkˈsiːd/", ko:"성공하다"},
+    {en:"luck", ipa:"/lʌk/", ko:"운"},
+    {en:"practice", ipa:"/ˈpræk.tɪs/", ko:"연습"},
+  ],
+  sentences:[
+    {
+      chunks:["Patience is a quiet kind of strength", "for people with big plans"],
+      ko:"인내는 큰 계획을 가진 사람들을 위한 조용한 종류의 힘이다.",
+      seams:[{
+        cue:["살짝 멈춤(pause)","strength를 길게 끌기","피치 리셋"],
+        tool:"전치사구 (prepositional phrase)",
+        note:"명사 뒤에 'for ...'를 붙여 정보를 오른쪽으로 확장해요. 신호어가 없어 운율로만 경계가 표시돼요."
+      }]
+    },
+    {
+      chunks:["The people", "who keep going", "are the ones", "who succeed"],
+      ko:"계속 나아가는 사람들이 결국 성공하는 사람들이다.",
+      seams:[
+        {cue:["who 앞 피치 리셋","사이 멈춤"],tool:"관계절 (relative clause)",
+         note:"'who keep going'이 The people을 꾸며요. who는 약하게 발음돼 놓치기 쉬워요."},
+        {cue:["ones를 길게","who 앞 멈춤"],tool:"관계절 (relative clause)",
+         note:"'who succeed'가 the ones를 꾸며요. 같은 신호어 who가 또 경계를 엽니다."}
+      ]
+    },
+    {
+      chunks:["Luck can help you start,", "but practice keeps you going"],
+      ko:"운은 시작을 도와줄 수 있지만, 계속 나아가게 하는 건 연습이다.",
+      seams:[{cue:["start 뒤 멈춤","but에 강세"],tool:"등위접속 (coordination)",
+        note:"but으로 두 절을 나란히 이어요. 강세박자에서 but이 또렷한 경계 신호가 돼요."}]
+    }
+  ]
+};
+
+/* ============ state ============ */
+let vocab = []; try{ vocab = JSON.parse(localStorage.getItem('eh_vocab')||'[]'); }catch(e){} // {en,ipa,ko}
+function saveVocab(){ try{ localStorage.setItem('eh_vocab', JSON.stringify(vocab)); }catch(e){} }
+const known = new Set();
+
+/* ============ tts (WebView엔 speechSynthesis가 없을 수 있음 → 전부 가드) ============ */
+let voice=null;
+const TTS = (typeof speechSynthesis!=='undefined') ? speechSynthesis : null;
+function pickVoice(){ if(!TTS)return; try{const vs=TTS.getVoices();
+  voice=vs.find(v=>/en[-_]US/i.test(v.lang)&&/female|samantha|zira|google/i.test(v.name))||vs.find(v=>/^en/i.test(v.lang))||vs[0];}catch(e){} }
+if(TTS){ try{ TTS.onvoiceschanged=pickVoice; }catch(e){} pickVoice(); }
+function say(text,rate=.92){return new Promise(res=>{
+  if(!TTS){ res(); return; }
+  try{TTS.cancel();const u=new SpeechSynthesisUtterance(text);
+  u.lang='en-US';u.rate=rate;if(voice)u.voice=voice;u.onend=res;u.onerror=res;TTS.speak(u);}
+  catch(e){res();}});}
+
+/* ============ navigation ============ */
+function go(name){
+  document.querySelectorAll('.screen').forEach(s=>s.classList.toggle('active',s.dataset.screen===name));
+  document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('active',t.dataset.tab===name));
+  if(name==='vocab')renderVocab();
+  if(name==='me')document.getElementById('meVocab').textContent=vocab.length;
+}
+function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');
+  clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('show'),1900);}
+
+/* ============ learning flow ============ */
+const STEPS=["SET","단어","문장","영어","듣기"];
+let step=0;
+function openFlow(s){step=s||0;document.getElementById('flow').classList.add('active');renderStep();}
+function closeFlow(){if(TTS)try{TTS.cancel();}catch(e){}document.getElementById('flow').classList.remove('active');}
+function nextStep(){ if(step>=STEPS.length-1){closeFlow();toast('오늘의 SET 완료 🎯 내일 또 좁게 반복!');return;} step++;renderStep();}
+function renderStep(){
+  document.getElementById('bar').style.width=((step+1)/STEPS.length*100)+'%';
+  document.getElementById('stepName').textContent=STEPS[step];
+  const nb=document.getElementById('nextBtn');
+  nb.textContent = step>=STEPS.length-1 ? '완료 ✓' : '다음 →';
+  const b=document.getElementById('flowBody');
+  b.scrollTop=0;
+  if(step===0)b.innerHTML=tplIntro();
+  else if(step===1)b.innerHTML=tplJargon();
+  else if(step===2)b.innerHTML=tplSentences(false);
+  else if(step===3)b.innerHTML=tplSentences(true);
+  else if(step===4){b.innerHTML=tplListen();}
+}
+
+function tplIntro(){return `
+  <div class="kicker">Today's SET · ${SET.domain}</div>
+  <div class="flow-h">${SET.title}</div>
+  <p class="flow-sub">3문장(약 30초)을 좁게 반복해요. 외우는 게 아니라, 긴 문장의 <b>이음매(칼집)</b>를 귀가 알아채게 만드는 게 목표예요.</p>
+  <div class="word-card" style="background:linear-gradient(135deg,var(--green-2),var(--sky))">
+    <div class="wmain"><div class="en">4단계 루프</div>
+    <div class="ko" style="color:var(--ink-2)">단어 비우기 → 의미 → 영어 → 칼집 듣기 → 재조립</div></div>
+    <div style="font-size:30px">🎯</div></div>
+  <div class="word-card"><div class="speak" onclick="say('${SET.sentences.map(s=>s.chunks.join(' ')).join('. ')}')">🔊</div>
+    <div class="wmain"><div class="en" style="font-size:14px">전체 한 번 들어보기</div>
+    <div class="ko">먼저 통째로 — 어디서 끊기는지 느껴보세요</div></div></div>`;
+}
+function tplJargon(){
+  return `<div class="kicker">Step 1 · RAM 비우기</div>
+  <div class="flow-h">Jargon 선학습</div>
+  <p class="flow-sub">모르는 단어가 작업기억을 다 먹으면 경계를 들을 여유가 없어요. 도메인 단어를 먼저 비워둬요.</p>`
+  + SET.jargon.map((w,i)=>`
+    <div class="word-card">
+      <button class="speak" onclick="say('${w.en}')">🔊</button>
+      <div class="wmain">
+        <div class="en">${w.en}</div><div class="ipa">${w.ipa}</div><div class="ko">${w.ko}</div>
+        <div class="chip-row">
+          <button class="chip ${known.has(w.en)?'on-know':''}" id="k${i}" onclick="toggleKnow('${w.en}',${i})">알고 있음</button>
+          <button class="chip ${vocab.find(v=>v.en===w.en)?'on-save':''}" id="s${i}" onclick="saveWord(${i})">＋ 단어장</button>
+        </div>
+      </div>
+    </div>`).join('');
+}
+function toggleKnow(en,i){ if(known.has(en))known.delete(en); else known.add(en);
+  document.getElementById('k'+i).classList.toggle('on-know',known.has(en)); }
+function saveWord(i){const w=SET.jargon[i];
+  if(!vocab.find(v=>v.en===w.en)){vocab.push(w);saveVocab();toast('단어장에 저장됨 📓');}
+  document.getElementById('s'+i).classList.add('on-save');
+  document.getElementById('vocabCount').textContent=`저장한 단어 ${vocab.length}개`;}
+
+function tplSentences(englishOnly){
+  const head = englishOnly
+    ? `<div class="kicker">Step 3 · 영어로만</div><div class="flow-h">영어만 보기</div>
+       <p class="flow-sub">'알고 있음'으로 표시한 단어는 흐리게. 핵심 구조에만 눈이 가요.</p>`
+    : `<div class="kicker">Step 2 · 의미 먼저</div><div class="flow-h">문장 + 한국어</div>
+       <p class="flow-sub">칼집(<span class="seam-mark">∣</span>) 위치를 눈으로 먼저 익혀요. 신호어가 없어도 거기서 끊겨요.</p>`;
+  return head + SET.sentences.map(s=>{
+    const en = s.chunks.map(c=>englishOnly?dim(c):c).join(' <span class="seam-mark">∣</span> ');
+    return `<div class="sent-card"><div class="sent-en">${en}</div>
+      ${englishOnly?'':`<div class="sent-ko">${s.ko}</div>`}</div>`;
+  }).join('');
+}
+function dim(chunk){return chunk.split(/(\s+)/).map(tok=>{
+  const bare=tok.toLowerCase().replace(/[^a-z-]/g,'');
+  return known.has(bare)?`<span class="known-word">${tok}</span>`:tok;}).join('');}
+
+/* ----- step 4: listening with seams ----- */
+function tplListen(){
+  let h=`<div class="kicker">Step 4 · 칼집 듣기</div><div class="flow-h">이음매에서 끊어 듣기</div>
+    <p class="flow-sub">청크별로 들려주고 <b>칼집(✂)</b>에서 멈춰요. 운율 신호와 Embedding 도구를 확인한 뒤, 한 호흡으로 다시 들어요.</p>`;
+  SET.sentences.forEach((s,si)=>{
+    let line='';
+    s.chunks.forEach((c,ci)=>{
+      line+=`<span class="chunk" id="c${si}_${ci}">${c}</span>`;
+      if(ci<s.chunks.length-1) line+=`<span class="seam" onclick="showAnno(${si},${ci})">✂</span>`;
+    });
+    h+=`<div class="sent-card"><div class="listen-sent" id="sent${si}">${line}</div>
+        <button class="btn btn-ghost" style="margin-top:6px;padding:11px" onclick="playSentence(${si})">▶ 이 문장 칼집 듣기</button>
+        <div id="anno${si}"></div></div>`;
+  });
+  h+=`<div class="play-controls">
+        <button class="btn btn-ghost" onclick="playAll(true)">✂ 칼집 듣기</button>
+        <button class="btn btn-primary" onclick="playAll(false)">한 호흡으로 ▶</button>
+      </div>`;
+  return h;
+}
+function showAnno(si,ci){
+  const s=SET.sentences[si], seam=s.seams[ci]; if(!seam)return;
+  const box=document.getElementById('anno'+si);
+  box.innerHTML=`<div class="anno">
+    <div class="t">Juncture Signal · 칼집 신호</div>
+    <div class="row"><b>운율 단서</b><span>${seam.cue.join(' · ')}</span></div>
+    <div class="row"><b>Embedding</b><span>${seam.note}</span></div>
+    <span class="tool-tag">🧩 ${seam.tool}</span>
+  </div>`;
+}
+async function playSentence(si){
+  const s=SET.sentences[si];
+  for(let ci=0;ci<s.chunks.length;ci++){
+    const el=document.getElementById(`c${si}_${ci}`);
+    el.classList.add('playing');
+    await say(s.chunks[ci]);
+    el.classList.remove('playing');el.classList.add('done');
+    if(ci<s.chunks.length-1){showAnno(si,ci);await pause(650);} // stop at seam
+  }
+}
+async function playAll(withSeams){
+  for(let si=0;si<SET.sentences.length;si++){
+    const s=SET.sentences[si];
+    if(withSeams){await playSentence(si);await pause(400);}
+    else{ // one breath
+      const el=document.getElementById('sent'+si);el.style.background='var(--green-2)';
+      await say(s.chunks.join(' '),.96);el.style.background='';await pause(250);
+    }
+  }
+}
+function pause(ms){return new Promise(r=>setTimeout(r,ms));}
+
+/* ============ vocab screen ============ */
+function renderVocab(){
+  const el=document.getElementById('vocabList');
+  document.getElementById('vocabCount').textContent=`저장한 단어 ${vocab.length}개`;
+  if(!vocab.length){el.innerHTML='<div class="empty">아직 저장한 단어가 없어요.<br/>학습 1단계에서 단어를 담아보세요 📓</div>';return;}
+  el.innerHTML=vocab.map(w=>`<div class="list-row">
+    <div class="ic bg-pur">📓</div>
+    <div class="lt"><div class="a">${w.en}</div><div class="b">${w.ipa} · ${w.ko}</div></div>
+    <button class="speak" onclick="say('${w.en}')">🔊</button></div>`).join('');
+}
+
+/* ===================== LIBRARY (링크 → 콘텐츠) ===================== */
+/* 콘텐츠 위치: content/<id>.json + content/library.json (PC 도구 tools/prepare_link.py 가 생성).
+   나중에 서버(Cloudflare talkverse-api·R2)로 옮길 땐 CONTENT_BASE 한 줄만 바꾼다. */
+const CONTENT_BASE = "content/";
+const LANG_NAME = {en:"영어",ja:"일본어",zh:"중국어",ko:"한국어",es:"스페인어",fr:"프랑스어",de:"독일어",it:"이탈리아어",pt:"포르투갈어",ru:"러시아어",vi:"베트남어",th:"태국어",id:"인도네시아어",ar:"아랍어",hi:"힌디어"};
+const NOSPACE = new Set(["ja","zh","th"]);
+const langName = l => LANG_NAME[(l||"").split("-")[0]] || (l||"?");
+let LIB = {items:[]};           // 준비된 콘텐츠(library.json)
+let PENDING = [];               // 앱에서 넣었지만 아직 준비 안 된 링크
+try{ PENDING = JSON.parse(localStorage.getItem('eh_pending')||'[]'); }catch(e){}
+function savePending(){ try{ localStorage.setItem('eh_pending', JSON.stringify(PENDING)); }catch(e){} }
+
+async function loadLibrary(){
+  try{ const r=await fetch(CONTENT_BASE+'library.json',{cache:'no-store'}); if(r.ok) LIB=await r.json(); }catch(e){}
+  renderHero(); renderLibrary();
+}
+function parseLink(u){
+  u=(u||'').trim();
+  let m=u.match(/(?:youtube\.com|youtube-nocookie\.com)\/(?:watch\?(?:.*&)?v=|shorts\/|embed\/|live\/|v\/)([A-Za-z0-9_-]{11})/)||u.match(/youtu\.be\/([A-Za-z0-9_-]{11})/);
+  if(m) return {kind:'youtube',id:m[1],url:'https://www.youtube.com/watch?v='+m[1]};
+  if(/instagram\.com\/(reels?|p|tv)\//.test(u)) return {kind:'instagram',url:u};
+  if(/tiktok\.com|facebook\.com|fb\.watch/.test(u)) return {kind:'unsupported',url:u};
+  return null;
+}
+function addLink(){
+  const inp=el('linkIn'), src=parseLink(inp.value);
+  if(!src){ toast('유튜브 링크를 넣어 주세요'); return; }
+  if(src.kind==='instagram'){ toast('인스타 릴스는 앱 안 재생 제어가 막혀 있어요 — 유튜브 Shorts 링크로'); return; }
+  if(src.kind==='unsupported'){ toast('지원하지 않는 링크예요 (유튜브만)'); return; }
+  inp.value='';
+  const ready=LIB.items.find(x=>x.id===src.id);
+  if(ready){ openPlayer(ready); return; }
+  if(!PENDING.find(x=>x.id===src.id)){ PENDING.unshift({id:src.id,kind:'youtube',url:src.url,title:'YouTube · '+src.id,thumb:`https://i.ytimg.com/vi/${src.id}/hqdefault.jpg`,pending:true}); savePending(); }
+  renderLibrary(); renderHero();
+  openPlayer(PENDING.find(x=>x.id===src.id));
+}
+function removePending(id,ev){ ev.stopPropagation(); PENDING=PENDING.filter(x=>x.id!==id); savePending(); renderLibrary(); renderHero(); }
+function renderLibrary(){
+  const box=el('libList'); if(!box) return;
+  const items=[...PENDING.filter(p=>!LIB.items.find(x=>x.id===p.id)), ...LIB.items];
+  if(!items.length){ box.innerHTML=`<div class="empty">아직 영상이 없어요.<br/>위에 유튜브 링크를 붙여넣으면 바로 재생되고,<br/>PC에서 <code>python tools/prepare_link.py &lt;링크&gt;</code> 를 돌리면<br/>칼집(hinge)이 붙어요.</div>`; return; }
+  box.innerHTML=items.map((it,k)=>{
+    const th=it.thumb?`style="background-image:url('${it.thumb}')"`:'';
+    const badges=it.pending?`<i class="dim">준비 전 · 원본만 재생</i>`
+      :`<i class="lang">${langName(it.lang)}</i><i>✂ ${it.seams}</i><i class="dim">${it.prosody==='audio'?'운율 측정':'자막 타이밍'}</i>`;
+    const rng=it.range?` · ${fmt(it.range[0])}–${fmt(it.range[1])}`:'';
+    return `<div class="lib-item" onclick="openById('${it.id}')">
+      <div class="th" ${th}>${it.thumb?'':'🎬'}</div>
+      <div class="lt"><div class="a">${esc(it.title||it.id)}</div>
+        <div class="b">${badges}<span>${esc(it.channel||'')}${rng}</span></div></div>
+      ${it.pending?`<button class="del" onclick="removePending('${it.id}',event)">✕</button>`:''}
+    </div>`; }).join('');
+}
+function esc(s){ return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+function openById(id){ const it=LIB.items.find(x=>x.id===id)||PENDING.find(x=>x.id===id); if(it) openPlayer(it); }
+function renderHero(){
+  const it=LIB.items[0]||PENDING[0];
+  if(!it){ el('heroTag').textContent='내 영상 · 링크로 추가'; el('heroTitle').textContent='유튜브 링크를 넣어보세요';
+    el('heroMeta').textContent='Shorts·강연·인터뷰 — 그 영상 그대로 칼집 듣기'; el('heroGo').textContent='＋ 링크 추가'; return; }
+  el('heroTag').textContent=(it.pending?'준비 전':(langName(it.lang)+' · ✂ '+it.seams))+' · '+(it.channel||'YouTube');
+  el('heroTitle').textContent=it.title||it.id;
+  el('heroMeta').textContent=it.range?`${fmt(it.range[1]-it.range[0])} 구간 · 칼집 듣기`:'원본 재생';
+  el('heroGo').textContent='▶ 이어서 듣기';
+}
+function heroTap(){ const it=LIB.items[0]||PENDING[0]; if(it) openPlayer(it); else go('learn'); }
+
+/* ===================== MEDIA ABSTRACTION ===================== */
+/* 로컬 <video> 와 유튜브 IFrame Player 를 같은 인터페이스로: load/play/pause/seek/time/rate/paused/destroy */
+function LocalMedia(){
+  const v=V(); v.style.display='block'; el('yt').style.display='none';
+  const m={ kind:'local',
+    load:(src,cb)=>{ v.src=src; v.addEventListener('loadedmetadata',()=>cb&&cb(),{once:true}); },
+    play:()=>{ const p=v.play(); if(p&&p.catch)p.catch(()=>{}); }, pause:()=>{try{v.pause();}catch(e){}},
+    seek:t=>{try{v.currentTime=t;}catch(e){}}, time:()=>v.currentTime||0, rate:r=>{try{v.playbackRate=r;}catch(e){}},
+    paused:()=>v.paused||v.ended, destroy:()=>{ try{v.pause(); v.removeAttribute('src'); v.load(); }catch(e){} } };
+  v.onerror=()=>showVidNote('영상을 불러올 수 없어요','파일 경로/네트워크 확인');
+  v.onended=()=>{ stopRaf(); setPP('▶'); };
+  return m;
+}
+let ytApiP=null;
+function ytApi(){ if(ytApiP) return ytApiP;
+  ytApiP=new Promise((res,rej)=>{
+    if(window.YT&&YT.Player){res();return;}
+    window.onYouTubeIframeAPIReady=()=>res();
+    const sc=document.createElement('script'); sc.src='https://www.youtube.com/iframe_api';
+    sc.onerror=()=>{ ytApiP=null; rej(new Error('iframe_api load fail')); }; document.head.appendChild(sc);
+    setTimeout(()=>rej(new Error('iframe_api timeout')),12000);
+  }); return ytApiP; }
+function YouTubeMedia(id,start){
+  V().style.display='none'; const host=el('yt'); host.style.display='block'; host.innerHTML='<div id="ytInner"></div>';
+  let P=null, readyCb=null, ended=false, isPaused=true, wantPlay=false;
+  const m={ kind:'youtube',
+    load:(_src,cb)=>{ readyCb=cb;
+      ytApi().then(()=>{
+        P=new YT.Player('ytInner',{videoId:id,playerVars:{playsinline:1,rel:0,modestbranding:1,controls:0,disablekb:1,fs:0,iv_load_policy:3,start:Math.floor(start||0),origin:location.origin},
+          events:{ onReady:()=>{ readyCb&&readyCb(); },
+            onStateChange:e=>{ isPaused=(e.data!==YT.PlayerState.PLAYING&&e.data!==YT.PlayerState.BUFFERING);
+              if(e.data===YT.PlayerState.ENDED){ ended=true; stopRaf(); setPP('▶'); }
+              if(e.data===YT.PlayerState.PLAYING){ if(!wantPlay){ try{P.pauseVideo();}catch(x){} return; } ended=false; if(!raf) startRaf(); setPP('⏸'); }
+              if(e.data===YT.PlayerState.PAUSED){ setPP('▶'); } },
+            onError:e=>{ showVidNote('이 영상은 앱 안에서 재생할 수 없어요','임베드 제한(코드 '+e.data+') — 유튜브에서 열어 주세요','https://www.youtube.com/watch?v='+id); } }});
+      }).catch(err=>showVidNote('유튜브 플레이어를 못 불러왔어요','인터넷 연결 확인 · '+err.message,'https://www.youtube.com/watch?v='+id));
+    },
+    play:()=>{ wantPlay=true; try{P.playVideo();}catch(e){} }, pause:()=>{ wantPlay=false; try{P.pauseVideo();}catch(e){} },
+    seek:t=>{ try{P.seekTo(t,true);}catch(e){} }, time:()=>{ try{return P.getCurrentTime()||0;}catch(e){return 0;} },
+    rate:r=>{ try{P.setPlaybackRate(r);}catch(e){} }, paused:()=>isPaused||ended,
+    destroy:()=>{ try{P&&P.destroy();}catch(e){} host.innerHTML=''; } };
+  return m;
+}
+function showVidNote(t,sub,link){ el('vidNoteT').textContent=t; el('vidNoteS').textContent=sub||'';
+  const a=el('vidNoteA'); if(link){a.href=link;a.style.display='inline';}else a.style.display='none'; el('vidNote').style.display='flex'; }
+function hideVidNote(){ el('vidNote').style.display='none'; }
+
+/* ===================== VIDEO PLAYER MODULE (v3 — 소스 추상화 + 다국어) ===================== */
+const el = id => document.getElementById(id);
+const V  = () => el('vid');
+let J=null, M=null, ITEM=null, ready=false, seamMode=true, raf=0, lastT=0, atSeam=-1, speed=1, T0=0, T1=0;
+const SPEEDS=[1,0.75,0.5,1.25];   // 유튜브는 0.25 단위만 지원
+
+async function openPlayer(item){
+  item = item || LIB.items[0] || PENDING[0];
+  if(!item){ go('learn'); toast('먼저 유튜브 링크를 넣어 주세요'); return; }
+  el('player').classList.add('active');
+  if(ITEM && ITEM.id===item.id && ready){ requestAnimationFrame(()=>{ sizeCanvas(); drawContour(M.time()); }); return; }
+  /* 새 아이템: 이전 미디어 정리 */
+  if(M){ try{M.destroy();}catch(e){} } M=null; ready=false; ITEM=item; hideCue(); hideVidNote(); stopRaf(); setPP('▶');
+  el('plTitle').textContent=item.title||item.id; el('plSub').textContent=(item.channel||'')+(item.lang?' · '+langName(item.lang):'')+(item.pending?' · 준비 전':'');
+  el('transcript').innerHTML='<div style="color:var(--muted);font-size:13px;padding:6px">불러오는 중…</div>';
+  if(item.pending || !item.file){
+    /* 준비 전: 원본만 재생(칼집 없음) */
+    J={duration:item.duration||0,words:[],chunks:[],seams:[],contour:null,lang:item.lang||'',range:[0,item.duration||0]};
+    el('transcript').innerHTML=`<div class="empty" style="text-align:left;padding:8px 0">아직 칼집(hinge)이 없어요 — 원본을 그대로 재생합니다.<br/><br/>PC에서 한 번 준비하면 자막·칼집·운율 신호가 붙어요:<br/><code>python tools/prepare_link.py ${item.url||item.id}</code><br/><br/>· 자동자막이 있는 언어면 어떤 언어든 됩니다(영어·일본어·중국어·한국어 …)</div>`;
+  }else{
+    try{ const r=await fetch(CONTENT_BASE+item.id+'.json',{cache:'no-store'}); if(!r.ok) throw new Error('HTTP '+r.status); J=await r.json(); }
+    catch(e){ el('transcript').innerHTML='<div style="color:#c0392b;font-size:12px;padding:6px;line-height:1.5">콘텐츠 로드 실패<br>'+e.message+'</div>'; return; }
+    J.lang=J.lang||(J.source&&J.source.lang)||item.lang||'';
+    buildTranscript();
+  }
+  T0=(J.range&&J.range[0])||(J.chunks[0]&&J.chunks[0].start)||0;
+  T1=(J.range&&J.range[1])||(J.chunks.length?J.chunks[J.chunks.length-1].end:J.duration)||J.duration;
+  el('contourLeg').innerHTML = J.contour ? '<b>━ 피치(F0)</b> &nbsp; <em>┃ 칼집</em>' : '<b>▮ 발화 타이밍</b> &nbsp; <em>┃ 칼집</em>';
+  el('plHint').style.display = J.seams.length?'block':'none';
+  const kind=item.kind||(J.source&&J.source.kind)||'local';
+  M = kind==='youtube' ? YouTubeMedia(item.id,T0) : LocalMedia();
+  M.load(J.video||item.src||'', ()=>{ ready=true; M.rate(speed); requestAnimationFrame(()=>{ sizeCanvas(); reset(); }); });
+  requestAnimationFrame(()=>{ sizeCanvas(); drawContour(T0); paintTranscript(T0); setTime(T0); });
+  if(location.hash.indexOf('auto')>=0){ setTimeout(()=>{ try{V().muted=true;}catch(e){} play(); }, 800); }
+}
+function reset(){ M.seek(T0); lastT=T0; atSeam=-1; drawContour(T0); paintTranscript(T0); setTime(T0); }
+function closePlayer(){ if(M){ try{M.pause();}catch(e){} } stopRaf(); el('player').classList.remove('active'); hideCue(); }
+
+/* ---- transcript ---- */
+function joiner(){ return NOSPACE.has((J.lang||'').split('-')[0]) ? '' : ' '; }
+function buildTranscript(){
+  let h=''; const sp=joiner();
+  J.chunks.forEach((c,i)=>{
+    h+=`<span class="pchunk" id="pc${i}" onclick="seek(${c.start})">${esc(c.text)}</span>`;
+    if(i<J.seams.length){ const s=J.seams[i], three=(s.cue_labels||[]).length>=3?'three':'';
+      h+=`${sp}<span class="pseam ${three}" id="ps${i}" onclick="seek(${s.at},${i})">✂</span>${sp}`; }
+  });
+  el('transcript').innerHTML=h;
+}
+function paintTranscript(t){
+  let cur=0; for(let i=0;i<J.chunks.length;i++){ if(t>=J.chunks[i].start-0.05) cur=i; }
+  J.chunks.forEach((c,i)=>{ const e=el('pc'+i); if(e){ e.classList.toggle('cur',i===cur); e.classList.toggle('past',i<cur); }});
+  J.seams.forEach((s,i)=>{ const e=el('ps'+i); if(e) e.classList.toggle('hot', Math.abs(t-s.at)<0.25); });
+}
+
+/* ---- contour (피치·에너지·칼집·플레이헤드) — 구간(T0~T1) 기준 ---- */
+function sizeCanvas(){
+  const c=el('contour'), dpr=window.devicePixelRatio||1;
+  const w=c.clientWidth||c.parentElement.clientWidth||360, h=74;
+  c.width=Math.round(w*dpr); c.height=Math.round(h*dpr);
+  c.getContext('2d').setTransform(dpr,0,0,dpr,0,0); c._w=w; c._h=h;
+}
+function px(t,W){ const D=Math.max(0.001,T1-T0); return (t-T0)/D*W; }
+function drawContour(t){
+  const c=el('contour'); if(!c._w) sizeCanvas();
+  const x=c.getContext('2d'), W=c._w, H=c._h, ct=J.contour;
+  x.clearRect(0,0,W,H);
+  if(ct){
+    x.beginPath(); x.moveTo(0,H);
+    ct.t.forEach((tt,i)=>{ x.lineTo(px(tt,W), H-(ct.e[i]||0)*(H-8)-2); });
+    x.lineTo(W,H); x.closePath(); x.fillStyle='rgba(143,227,255,.10)'; x.fill();
+    const LO=80,HI=320; let pen=false; x.lineWidth=2; x.strokeStyle='#8fe3ff'; x.beginPath();
+    ct.t.forEach((tt,i)=>{ const f=ct.f0[i]; if(f==null){pen=false;return;}
+      const X=px(tt,W), py=H-((Math.min(HI,Math.max(LO,f))-LO)/(HI-LO))*(H-14)-7;
+      if(!pen){x.moveTo(X,py);pen=true;}else x.lineTo(X,py); }); x.stroke();
+  }else if(J.words&&J.words.length){
+    /* 자막 타이밍만 있을 때: 발화 블록을 막대로 → 빈 곳이 멈춤 */
+    x.fillStyle='rgba(143,227,255,.45)';
+    J.words.forEach(w=>{ const a=px(w.start,W), b=px(w.end,W); x.fillRect(a, H*0.35, Math.max(1,b-a-0.5), H*0.4); });
+  }
+  J.seams.forEach(s=>{ const X=px(s.at,W), three=(s.cue_labels||[]).length>=3;
+    x.strokeStyle=three?'#00b3ff':'rgba(169,164,255,.7)'; x.lineWidth=three?2:1;
+    x.beginPath(); x.moveTo(X,0); x.lineTo(X,H); x.stroke(); });
+  const hx=px(t,W); x.strokeStyle='#ffffff'; x.lineWidth=1.5;
+  x.beginPath(); x.moveTo(hx,0); x.lineTo(hx,H); x.stroke();
+}
+
+/* ---- playback loop ---- */
+function tick(){
+  if(!M){ raf=0; return; }
+  const t=M.time();
+  drawContour(t); paintTranscript(t); setTime(t);
+  if(seamMode){
+    for(let i=0;i<J.seams.length;i++){ const at=J.chunks[i].end;
+      if(lastT<at && t>=at && i!==atSeam){ hitSeam(i); return; } }
+  }
+  if(T1 && t>=T1-0.05 && lastT<T1){ M.pause(); stopRaf(); setPP('▶'); toast('구간 끝 — ⏮ 로 처음부터'); return; }
+  lastT=t;
+  if(!M.paused()) raf=requestAnimationFrame(tick); else raf=0;
+}
+function startRaf(){ stopRaf(); raf=requestAnimationFrame(tick); }
+function stopRaf(){ if(raf){ cancelAnimationFrame(raf); raf=0; } }
+function play(){ if(!M) return; hideCue(); let t=M.time(); if(T1&&t>=T1-0.05){ M.seek(T0); t=T0; } lastT=t; M.play(); setPP('⏸'); startRaf(); }
+function pause(){ if(M) M.pause(); stopRaf(); setPP('▶'); }
+function togglePlay(){ if(!ready||!M) return; M.paused()?play():pause(); }
+
+function hitSeam(i){ atSeam=i; M.pause(); stopRaf();
+  const t=M.time(); drawContour(t); paintTranscript(t); setTime(t);
+  showCue(i); setPP('▶'); }
+function resumeSeam(){ hideCue(); play(); }
+
+/* ---- seek / transport ---- */
+function seek(t,seamIdx){ if(!M) return; M.seek(t);
+  lastT=t-0.001; atSeam=(seamIdx!=null?seamIdx:-1); hideCue();
+  drawContour(t); paintTranscript(t); setTime(t); }
+function jumpSeam(dir){ if(!M) return; const t=M.time(); let tg=null;
+  if(dir>0){ for(const s of J.seams) if(s.at>t+0.1){tg=s.at;break;} }
+  else { for(let i=J.seams.length-1;i>=0;i--) if(J.seams[i].at<t-0.4){tg=J.seams[i].at;break;} if(tg==null) tg=T0; }
+  if(tg!=null) seek(tg); }
+function toggleSeamMode(){ seamMode=!seamMode;
+  el('seamToggle').classList.toggle('on',seamMode);
+  toast(seamMode?'칼집 모드 ON — 이음매에서 정지':'칼집 모드 OFF — 통째로 재생'); if(!seamMode)hideCue(); }
+function cycleSpeed(){ speed=SPEEDS[(SPEEDS.indexOf(speed)+1)%SPEEDS.length];
+  if(M) M.rate(speed); el('spdBtn').textContent=speed.toFixed(2).replace(/0$/,'')+'×'; }
+
+/* ---- cue card (측정 단서) ---- */
+function showCue(i){
+  const s=J.seams[i];
+  const heard=J.chunks[i]?J.chunks[i].text:'';
+  const sig=[];
+  if((s.cue_labels||[]).includes('pause')) sig.push(`멈춤 ${s.pause_ms}ms`);
+  if((s.cue_labels||[]).includes('lengthening')) sig.push(`길이 ×${s.lengthening}`);
+  if((s.cue_labels||[]).includes('pitch reset')) sig.push(`피치 ${s.pitch_reset_hz>0?'+':''}${s.pitch_reset_hz}Hz`);
+  const src = J.contour ? '원음 운율 신호' : '자막 타이밍 신호';
+  el('cueCard').innerHTML=`
+    <div class="ch"><div class="scis">✂</div><b>여기서 한 번 끊어요</b></div>
+    <div class="cc-label">방금 들은 덩어리</div>
+    <div class="cc-heard">${esc(heard)}</div>
+    <div class="cc-check">잘 들렸나요? 여기까지 한 덩어리로 담아두세요.</div>
+    <div class="cc-div"></div>
+    <div class="cc-label">다음 이음</div>
+    <div class="cc-emb">다음은 <b>${s.tool}</b> 로 이어져요 — 그 신호를 듣고 이어가세요.</div>
+    <div class="cc-sig">${src} · ${sig.join(' · ')||'—'}</div>
+    <button class="resume" onclick="resumeSeam()">▶ 이어 듣기</button>`;
+  el('cueCard').classList.add('show');
+}
+function hideCue(){ el('cueCard').classList.remove('show'); }
+
+/* ---- helpers ---- */
+function setPP(s){ el('ppBtn').textContent=s; }
+function setTime(t){ el('plTime').textContent=fmt(t)+' / '+fmt(T1||(J?J.duration:0)); }
+function fmt(s){ s=Math.max(0,s|0); return (s/60|0)+':'+String(s%60).padStart(2,'0'); }
+window.addEventListener('resize',()=>{ if(ready&&M){ sizeCanvas(); drawContour(M.time()); } });
+window.addEventListener('load',()=>{ document.getElementById('vocabCount').textContent=`저장한 단어 ${vocab.length}개`;
+  loadLibrary().then(()=>{ if(location.hash.indexOf('player')>=0) openPlayer(); }); });
+</script>
+</body>
+</html>
