@@ -41,3 +41,4 @@ app/content/
 android/app/src/main/assets/web/content/
 android/app/src/main/assets/web/media/
 media/cache/
+build/

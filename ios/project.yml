@@ -1,0 +1,31 @@
+# iOS 판 Grab — XcodeGen 정의(`cd ios && xcodegen` 으로 Runner.xcodeproj 재생성).
+# 웹 앱(../app: index.html + content/)을 번들에 넣고, 앱 안 로컬 HTTP 서버(127.0.0.1)로 WKWebView 에 띄운다(안드로이드 NanoHTTPD 와 같은 방식 — 유튜브 IFrame 이 http 출처를 요구).
+name: Runner
+options:
+  bundleIdPrefix: com.talkverse
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    DEVELOPMENT_TEAM: QP8QRMA9CC
+    CODE_SIGN_STYLE: Automatic
+    MARKETING_VERSION: "0.2"
+    CURRENT_PROJECT_VERSION: "1"
+    SWIFT_VERSION: "5.0"
+targets:
+  Runner:
+    type: application
+    platform: iOS
+    sources:
+      - path: Runner
+      - path: ../app
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.talkverse.grab
+        PRODUCT_NAME: Grab
+        INFOPLIST_FILE: Runner/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: NO
