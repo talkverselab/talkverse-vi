@@ -5,6 +5,7 @@
 - 패키지 `com.grablanguage.app`, 브랜치 `master`. 원격 `talkverselab/talkverse-app` 은 GitHub 에서 **`talkverse-vi` 로 이름이 바뀌어**(2026-10-26 확인) 베트남어앱이 `main` 브랜치로 쓰고 있다 — 이 앱 기록은 같은 저장소의 `master` 에만 있다. 이 앱 전용 저장소를 따로 둘지는 사용자 결정 대기.
 - 구조: 단일 파일 앱 `app/index.html` → `tools/sync_android.py` 로 `android/app/src/main/assets/web/` 에 복사 → 네이티브 Gradle 빌드(Flutter 아님, `pubspec.yaml` 없음). 두 `index.html` 을 따로 편집하지 말 것.
 - 콘텐츠: `tools/prepare_link.py <유튜브 링크>` → `app/content/<id>.json`(git 제외, 브라우저 미리보기 전용). **영상 자막에서 만든 content 는 외부 저작물이라 앱 번들(안드로이드·iOS)에 넣지 않는다**(2026-11-02 사용자 결정) — 앱은 라이브러리가 빈 채로 시작하고, 콘텐츠는 나중에 서버(talkverse-api)에서 받는다.
+- **세션 이름 "grab"**(원격 제어, `~/logs/rc/start_en_lab.sh` · screen `rc-en-lab`). Talkverse 영어 언어앱 일괄 작업은 별도 세션 **"영어앱"**(`~/talkverse/english`, `~/logs/rc/start_english_lab.sh`)이 받는다(사용자 지시 2026-11-02).
 - **다른 Talkverse 언어앱 공통 지시에서 제외(사용자 지시 2026-11-02 "넌 talkverse 다른앱과 다르므로 일단 다 무시해")** — Talkverse ID 로그인·스토어 결제(평생 이용권) 연동 등 언어앱 일괄 작업은 이 앱에 하지 않는다. 다시 하라는 사용자 지시가 있을 때만.
 - 저작권: 저장소에 외부 문장·자막·출처 이름을 두지 않는다. 2026-11-02 `master` 이력을 git filter-repo 로 정리하고 강제 push 했다(옛 강연 대본 json·프로토타입·인용 문장 제거).
 
