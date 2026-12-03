@@ -3,7 +3,7 @@
 모델 gemma4:31b-it-qat · temperature 0.7 · 한 요청 = 한 편 · 사용자 메시지 하나(시스템 지시 없음).
 
 ```
-Đây là một đoạn hội thoại tiếng Việt giọng miền Nam (Sài Gòn) cho người học. Tình huống: <편 제목(한국어)>title (tiếng Hàn).
+Đây là một đoạn hội thoại tiếng Việt giọng miền Nam (Sài Gòn) cho người học. Tình huống: <편 제목(한국어)> (tiếng Hàn).
 Với MỖI câu, hãy viết 2 cách nói khác: cùng nghĩa, cùng giọng thân mật miền Nam, cùng cách xưng hô, độ dài và độ khó tương đương. Chỉ dùng tiếng Việt.
 Chỉ trả về JSON, không giải thích: [{"n":1,"v":["…","…"]}, …]
 
