@@ -1,0 +1,127 @@
+{
+ "r1_rooftop_s1": [
+  {
+   "n": 1,
+   "v": [
+    "Tối nay đi ăn ốc với tui hông?",
+    "Chiều nay đi ăn ốc với tui không ông?"
+   ]
+  },
+  {
+   "n": 2,
+   "v": [
+    "Ốc là món gì vậy? Có ngon không ông?",
+    "Ăn ốc là ăn cái gì? Có ăn được không?"
+   ]
+  },
+  {
+   "n": 3,
+   "v": [
+    "Ngon lắm luôn! Ăn ốc rồi uống nước mía là hết sảy.",
+    "Ngon cực kỳ! Vừa ăn ốc vừa uống nước mía là số một."
+   ]
+  },
+  {
+   "n": 4,
+   "v": [
+    "Ừ đi, mà tui chưa ăn ốc bao giờ hết.",
+    "Ok đi, mà tui chưa thử ăn ốc lần nào luôn."
+   ]
+  },
+  {
+   "n": 5,
+   "v": [
+    "Đơn giản lắm, ông dùng tăm khều ra vầy nè.",
+    "Dễ ợt hà, ông lấy cái tăm khều ra như vầy nè."
+   ]
+  },
+  {
+   "n": 6,
+   "v": [
+    "Ủa, sao tui khều mãi mà hông ra vậy?",
+    "Ủa, sao tui cứ khều hoài mà hổng thấy ra gì hết?"
+   ]
+  },
+  {
+   "n": 7,
+   "v": [
+    "Trời, con đó ông ăn mất rồi, còn cái vỏ không thôi!",
+    "Trời đất, con đó ông ăn rồi mà, vỏ không à!"
+   ]
+  },
+  {
+   "n": 8,
+   "v": [
+    "Hèn chi! Vậy ông khều giùm tui luôn đi!",
+    "Hóa ra là vậy! Thôi ông khều hộ tui luôn đi!"
+   ]
+  }
+ ],
+ "r1_office_s6": [
+  {
+   "n": 1,
+   "v": [
+    "Tối nay mọi người đi ăn lẩu, em đi chung cho vui hông?",
+    "Tối nay công ty đi ăn lẩu nè, em đi cùng hông?"
+   ]
+  },
+  {
+   "n": 2,
+   "v": [
+    "Dạ em đi, mà em hổng ăn cay giỏi đâu chị.",
+    "Dạ đi chứ, mà em ăn cay kém lắm chị ơi."
+   ]
+  },
+  {
+   "n": 3,
+   "v": [
+    "Sếp ăn cay ác lắm đó, ráng chịu nha em.",
+    "Sếp ăn cay dữ dằn lắm, em ráng ăn nha."
+   ]
+  },
+  {
+   "n": 4,
+   "v": [
+    "Ơ, sếp ăn cay thì em cũng phải ăn theo hả chị?",
+    "Ủa, sếp ăn cay thì em bắt buộc phải ăn theo hả?"
+   ]
+  },
+  {
+   "n": 5,
+   "v": [
+    "Ừ, sếp mà gắp cho là em phải ăn cho hết đó nha.",
+    "Đúng rồi, sếp gắp cho miếng nào là ăn hết miếng đó nha em."
+   ]
+  },
+  {
+   "n": 6,
+   "v": [
+    "Trời đất ơi, em sợ cay muốn chết luôn!",
+    "Trời ơi chị, em thiệt tình sợ cay lắm luôn á!"
+   ]
+  },
+  {
+   "n": 7,
+   "v": [
+    "Ủa, sếp đổ mồ hôi nhễ nhại rồi kìa! Em vẫn ổn hả?",
+    "Kìa, sếp đổ mồ hôi quá chừng luôn! Em hổng thấy cay hả?"
+   ]
+  },
+  {
+   "n": 8,
+   "v": [
+    "Dạ... nãy giờ em nhúng đồ bên nồi hổng cay mà chị.",
+    "Dạ... tại nãy giờ em toàn ăn bên nồi hổng cay thôi chị."
+   ]
+  }
+ ],
+ "r1_wedding_s1": [
+  {
+   "n": 8,
+   "v": [
+    "Vậy ăn đi cho uổng! Gắp đi con, đừng có ngại!",
+    "Thôi ăn đi cho đỡ phí! Gắp đi con, khỏi ngại chi hết!"
+   ]
+  }
+ ]
+}

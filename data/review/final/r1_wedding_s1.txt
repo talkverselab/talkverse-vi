@@ -7,7 +7,7 @@ twist 4
 5 A flustered | Ủa, đây hông phải đám cưới bạn con hả chú? | 어, 여기 제 친구 결혼식 아니에요?
 6 B amused | Thôi kệ! Vô đây là người nhà rồi! | 됐어! 들어왔으면 가족이지!
 7 A worried | Dạ… con đi bao thư rồi chú ơi. | 네… 축의금도 냈는데요.
-8 B cheerful | Vậy uống đi cho đỡ tiếc! Một hai ba dô! | 그럼 아까우니까 마셔! 하나 둘 셋 건배!
+8 B cheerful | Thôi ăn đi cho đỡ phí! Gắp đi con, khỏi ngại chi hết! | 그럼 아까우니까 많이 먹어! 어서 집어, 사양하지 말고!
 [f]
 1 A polite | Dạ chúc mừng đám cưới! Con là {name}, bạn chú rể. | 축하드려요! 저 {name}, 신랑 친구예요.
 2 B cheerful | Vui quá! Ngồi đây ăn với chú đi con. | 잘됐네! 여기 앉아서 나랑 같이 먹자.
@@ -16,4 +16,4 @@ twist 4
 5 A flustered | Ủa, đây hông phải đám cưới bạn con hả chú? | 어, 여기 제 친구 결혼식 아니에요?
 6 B amused | Thôi kệ! Vô đây là người nhà rồi! | 됐어! 들어왔으면 가족이지!
 7 A worried | Dạ… con đi bao thư rồi chú ơi. | 네… 축의금도 냈는데요.
-8 B cheerful | Vậy uống đi cho đỡ tiếc! Một hai ba dô! | 그럼 아까우니까 마셔! 하나 둘 셋 건배!
+8 B cheerful | Thôi ăn đi cho đỡ phí! Gắp đi con, khỏi ngại chi hết! | 그럼 아까우니까 많이 먹어! 어서 집어, 사양하지 말고!

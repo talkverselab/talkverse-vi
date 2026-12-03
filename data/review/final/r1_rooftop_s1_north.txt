@@ -1,22 +1,21 @@
-read chiều=찌에우 cốc=꼭 kém=깸 nghịch=응익 zô=조 úi=우이
-twist 6
-read chuẩn=쭈언 chạm=짬 cơ=꺼 cậu=꺼우 cốc=꼭 cực=끅 nhé=녜 nốc=녹 thế=테 tớ=떠 đấy=더이 ơ=어 nhỉ=니
-expr không|nhé|thế|ơ
+twist 7
+read chiều=찌에우 cốc=꼭 kém=깸 nghịch=응익 zô=조 úi=우이 buộc=부옥 dằn=얀 hà=하 hôi=호이 khều=케우 kém=깸 mồ=모 nhúng=늉 nhại=냐이 nhễ=녜 sảy=싸이 tăm=땀 vỏ=보 chẳng=짱 sự=스 mãi=마이
+read chuẩn=쭈언 chạm=짬 cơ=꺼 cậu=꺼우 cốc=꼭 cực=끅 nhé=녜 nốc=녹 thế=테 tớ=떠 đấy=더이 ơ=어 nhỉ=니 chẳng=짱 sự=스 mãi=마이
 [m]
-1 B cheerful | Đi ăn hải sản uống bia đi, tối nay vui nào! | 해산물 먹으러 가자, 오늘 밤 신나게!
-2 A excited | Được. Mình cũng muốn thử món ở đây. | 좋아. 나도 여기 음식 먹어보고 싶었어.
-3 B amused | Cầm cốc bia lên đi. Không uống thì không được đâu. | 맥주잔 들어 봐. 안 마시면 안 돼.
-4 A polite | Ừ, mình uống chậm thôi nhé. | 응, 나 천천히 마실게.
-5 B excited | Zô một cái nào! Uống hết đi! | 짠 하자! 다 마셔!
-6 A surprised | Ơ, zô là uống hết cốc thế à? Mình không biết! | 어, 짠이 다 비우라는 뜻이야? 몰랐어!
-7 B amused | Ha ha, thế mà cậu vẫn uống được nhỉ. | 하하, 그런데도 마시네.
-8 A teasing | Lần sau phải nói trước nhé. Không thì mình chết mất! | 다음엔 미리 말해 줘. 안 그러면 나 죽어!
+1 B cheerful | Tối nay đi ăn ốc với mình không? | 오늘 밤 나랑 고둥 먹으러 갈래?
+2 A surprised | Ốc là món gì thế? Có ngon không cậu? | 고둥이 무슨 음식이야? 맛있어?
+3 B excited | Ngon lắm luôn! Ăn ốc rồi uống nước mía là nhất đấy. | 진짜 맛있어! 고둥을 먹고 사탕수수 주스를 마시면 끝내줘.
+4 A cheerful | Ừ đi, mà mình chưa ăn ốc bao giờ cả. | 응 가자, 근데 나는 고둥을 한 번도 안 먹어 봤어.
+5 B cheerful | Dễ ợt, cậu lấy cái tăm khều ra như thế này này. | 엄청 쉬워, 이쑤시개로 이렇게 빼 먹으면 돼.
+6 A surprised | Ơ, sao mình cứ khều mãi mà chẳng thấy ra gì cả? | 어, 왜 아무리 빼도 아무것도 안 나오지?
+7 B teasing | Trời ạ, con đấy cậu ăn rồi mà, vỏ không thôi! | 야, 그건 네가 아까 먹은 거잖아, 빈 껍데기야!
+8 A amused | Bảo sao! Thế cậu khều hộ mình luôn đi! | 어쩐지! 그럼 네가 대신 빼 줘!
 [f]
-1 B cheerful | Đi ăn hải sản uống bia đi, tối nay vui nào! | 해산물 먹으러 가자, 오늘 밤 신나게!
-2 A excited | Được thôi. Mình cũng muốn thử món ở đây. | 좋아. 나도 여기 음식 먹어보고 싶었어.
-3 B amused | Cầm cốc bia lên nào. Không uống thì phí lắm. | 맥주잔 들어 봐. 안 마시면 아깝잖아.
-4 A polite | Ừ, mình uống chậm thôi nhé. | 응, 나 천천히 마실게.
-5 B excited | Zô một cái đi! Uống hết một hơi nào! | 짠 하자! 한 번에 다 마셔!
-6 A surprised | Ơ, zô là uống hết cốc thế à? Mình không biết! | 어, 짠이 다 비우라는 뜻이야? 몰랐어!
-7 B amused | Ha ha, thế mà cậu vẫn uống được nhỉ. | 하하, 그런데도 마시네.
-8 A teasing | Lần sau phải nói trước nhé. Không thì mình chết mất! | 다음엔 미리 말해 줘. 안 그러면 나 죽어!
+1 B cheerful | Tối nay đi ăn ốc với mình không? | 오늘 밤 나랑 고둥 먹으러 갈래?
+2 A surprised | Ốc là món gì thế? Có ngon không cậu? | 고둥이 무슨 음식이야? 맛있어?
+3 B excited | Ngon lắm luôn! Ăn ốc rồi uống nước mía là nhất đấy. | 진짜 맛있어! 고둥을 먹고 사탕수수 주스를 마시면 끝내줘.
+4 A cheerful | Ừ đi, mà mình chưa ăn ốc bao giờ cả. | 응 가자, 근데 나는 고둥을 한 번도 안 먹어 봤어.
+5 B cheerful | Dễ ợt, cậu lấy cái tăm khều ra như thế này này. | 엄청 쉬워, 이쑤시개로 이렇게 빼 먹으면 돼.
+6 A surprised | Ơ, sao mình cứ khều mãi mà chẳng thấy ra gì cả? | 어, 왜 아무리 빼도 아무것도 안 나오지?
+7 B teasing | Trời ạ, con đấy cậu ăn rồi mà, vỏ không thôi! | 야, 그건 네가 아까 먹은 거잖아, 빈 껍데기야!
+8 A amused | Bảo sao! Thế cậu khều hộ mình luôn đi! | 어쩐지! 그럼 네가 대신 빼 줘!

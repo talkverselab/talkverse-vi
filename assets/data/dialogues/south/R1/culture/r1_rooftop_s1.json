@@ -11,32 +11,34 @@
   "culture",
   "friends"
  ],
- "title": "'요!'는 원샷",
- "emoji": "🌃",
- "scene": "밤 골목 해산물 가게. 현지 친구가 여행 온 학습자를 데려가 맥주로 건배하는데, 「dô!」의 진짜 뜻을 몰랐다",
+ "title": "고둥은 처음이야",
+ "emoji": "🐚",
+ "scene": "밤 골목 해산물 가게. 현지 친구가 여행 온 학습자를 데려가 고둥을 먹이는데, 학습자는 이미 먹은 빈 껍데기만 판다",
  "speakers": {
   "A": "{name}",
   "B": "bạn(학교 친구)"
  },
  "register": "casual",
- "twist": 6,
+ "twist": 7,
  "flags": [
   "alcohol"
  ],
  "expressions": [
   "hông",
-  "nha",
   "vậy",
   "ủa",
-  "dô",
-  "cụng ly"
+  "nước mía",
+  "hết sảy",
+  "dễ ợt",
+  "khều",
+  "hèn chi"
  ],
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Tối nay đi ăn ốc với tui hông ông?",
-   "rd": "또이 나이 디 안 옥 버이 뚜이 홍 옹?",
+   "tl": "Tối nay đi ăn ốc với tui hông?",
+   "rd": "또이 나이 디 안 옥 버이 뚜이 홍?",
    "ko": "오늘 밤 나랑 고둥 먹으러 갈래?",
    "note": "hông = ~할래?(남부 không). ốc = 조개·고둥 요리",
    "tags": [
@@ -56,15 +58,14 @@
     ]
    ],
    "emotion": "cheerful",
-   "tl_f": "Tối nay đi ăn ốc với tui hông bà?",
-   "rd_f": "또이 나이 디 안 옥 버이 뚜이 홍 바?"
+   "emoji": "😄"
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Ốc là cái gì vậy? Ăn được hông ông?",
-   "rd": "옥 라 까이 이 버이? 안 득 홍 옹?",
-   "ko": "고둥이 뭐야? 먹을 수 있는 거야?",
+   "tl": "Ốc là món gì vậy? Có ngon hông ông?",
+   "rd": "옥 라 먼 이 버이? 꼬 응온 홍 옹?",
+   "ko": "고둥이 무슨 음식이야? 맛있어?",
    "note": "là gì vậy = 뭐야",
    "tags": [
     "expr:vậy",
@@ -78,26 +79,24 @@
      "옥"
     ],
     [
+     "món",
+     "món",
+     "먼"
+    ],
+    [
      "gì",
      "gì",
      "이"
-    ],
-    [
-     "Ăn",
-     "ăn",
-     "안"
     ]
    ],
-   "emotion": "surprised",
-   "tl_f": "Ốc là cái gì vậy? Ăn được hông bà?",
-   "rd_f": "옥 라 까이 이 버이? 안 득 홍 바?"
+   "emotion": "surprised"
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Ngon thiệt luôn! Ăn ốc uống bia là nhất nha.",
-   "rd": "응온 티엣 루온! 안 옥 우옹 비어 라 녓 냐.",
-   "ko": "진짜 맛있어! 고둥에 맥주가 최고야.",
+   "tl": "Ngon lắm luôn! Ăn ốc rồi uống nước mía là hết sảy.",
+   "rd": "응온 람 루온! 안 옥 로이 우옹 느억 미어 라 헷 싸이.",
+   "ko": "진짜 맛있어! 고둥을 먹고 사탕수수 주스를 마시면 끝내줘.",
    "note": "bia = 맥주",
    "tags": [
     "expr:lắm",
@@ -105,11 +104,6 @@
    ],
    "twist": false,
    "lemmas": [
-    [
-     "thiệt",
-     "thiệt",
-     "티엣"
-    ],
     [
      "Ăn ốc",
      "ăn ốc",
@@ -121,20 +115,29 @@
      "우옹"
     ],
     [
-     "nhất",
-     "nhất",
-     "녓"
+     "nước",
+     "nước",
+     "느억"
+    ],
+    [
+     "mía",
+     "mía",
+     "미어"
+    ],
+    [
+     "sảy",
+     "sảy",
+     "싸이"
     ]
    ],
-   "emotion": "excited",
-   "emoji": "😆"
+   "emotion": "excited"
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Ừ đi, mà tui uống ít thôi nha.",
-   "rd": "으 디, 마 뚜이 우옹 잇 토이 냐.",
-   "ko": "응 가자, 근데 나는 조금만 마실게.",
+   "tl": "Ừ đi, mà tui chưa ăn ốc bao giờ hết.",
+   "rd": "으 디, 마 뚜이 쯔어 안 옥 바오 여 헷.",
+   "ko": "응 가자, 근데 나는 고둥을 한 번도 안 먹어 봤어.",
    "note": "ít thôi = 조금만",
    "tags": [
     "expr:được",
@@ -143,25 +146,29 @@
    "twist": false,
    "lemmas": [
     [
-     "uống",
-     "uống",
-     "우옹"
+     "chưa",
+     "chưa",
+     "쯔어"
     ],
     [
-     "ít",
-     "ít",
-     "잇"
+     "ăn ốc",
+     "ăn ốc",
+     "안 옥"
+    ],
+    [
+     "bao giờ",
+     "bao giờ",
+     "바오 여"
     ]
    ],
-   "emotion": "cheerful",
-   "emoji": "😄"
+   "emotion": "cheerful"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Một hai ba, dô!",
-   "rd": "못 하이 바, 요!",
-   "ko": "하나 둘 셋, 요!",
+   "tl": "Dễ ợt hà, ông lấy cái tăm khều ra như vầy nè.",
+   "rd": "예 엇 하, 옹 러이 까이 땀 케우 라 느 버이 네.",
+   "ko": "엄청 쉬워, 이쑤시개로 이렇게 빼 먹으면 돼.",
    "note": "dô = 건배 구호(남부, 마시자!)",
    "tags": [
     "expr:dô"
@@ -169,82 +176,127 @@
    "twist": false,
    "lemmas": [
     [
-     "dô",
-     "dô",
-     "요"
+     "Dễ",
+     "dễ",
+     "예"
+    ],
+    [
+     "ợt hà",
+     "ợt hà",
+     "엇 하"
+    ],
+    [
+     "lấy",
+     "lấy",
+     "러이"
+    ],
+    [
+     "tăm",
+     "tăm",
+     "땀"
+    ],
+    [
+     "khều",
+     "khều",
+     "케우"
+    ],
+    [
+     "như vầy",
+     "như vầy",
+     "느 버이"
     ]
    ],
-   "emotion": "shout"
+   "emotion": "cheerful",
+   "tl_f": "Dễ ợt hà, bà lấy cái tăm khều ra như vầy nè.",
+   "rd_f": "예 엇 하, 바 러이 까이 땀 케우 라 느 버이 네.",
+   "emoji": "😊"
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Dô! Ủa sao ông cạn ly luôn vậy?",
-   "rd": "요! 우어 싸오 옹 깐 리 루온 버이?",
-   "ko": "요! 어 왜 잔을 다 비워?",
+   "tl": "Ủa, sao tui cứ khều hoài mà hổng thấy ra gì hết?",
+   "rd": "우어, 싸오 뚜이 끄 케우 호아이 마 홍 터이 라 이 헷?",
+   "ko": "어, 왜 아무리 빼도 아무것도 안 나오지?",
    "note": "dô 는 원샷하자는 뜻",
    "tags": [
     "twist:의외 사실",
     "expr:ủa"
    ],
-   "twist": true,
+   "twist": false,
    "lemmas": [
     [
-     "Dô",
-     "dô",
-     "요"
+     "cứ",
+     "cứ",
+     "끄"
     ],
     [
-     "cạn ly",
-     "cạn ly",
-     "깐 리"
+     "khều",
+     "khều",
+     "케우"
+    ],
+    [
+     "hoài",
+     "hoài",
+     "호아이"
+    ],
+    [
+     "hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
     ]
    ],
-   "emotion": "surprised",
-   "tl_f": "Dô! Ủa sao bà cạn ly luôn vậy?",
-   "rd_f": "요! 우어 싸오 바 깐 리 루온 버이?",
-   "emoji": "😮"
+   "emotion": "surprised"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Tới lượt ông đó, trăm phần trăm nha!",
-   "rd": "떠이 르엇 옹 도, 짬 펀 짬 냐!",
-   "ko": "네 차례야, 원샷이야!",
+   "tl": "Trời đất, con đó ông ăn rồi mà, vỏ không à!",
+   "rd": "쩌이 덧, 꼰 도 옹 안 로이 마, 보 콩 아!",
+   "ko": "야, 그건 네가 아까 먹은 거잖아, 빈 껍데기야!",
    "note": "cạn ly = 잔을 비우다(원샷) · dễ thương = 귀엽다",
    "tags": [
     "expr:phải",
     "expr:nè"
    ],
-   "twist": false,
+   "twist": true,
    "lemmas": [
     [
-     "lượt",
-     "lượt",
-     "르엇"
+     "đất",
+     "đất",
+     "덧"
     ],
     [
-     "trăm",
-     "trăm",
-     "짬"
+     "ăn",
+     "ăn",
+     "안"
     ],
     [
-     "phần trăm",
-     "phần trăm",
-     "펀 짬"
+     "vỏ",
+     "vỏ",
+     "보"
     ]
    ],
    "emotion": "teasing",
-   "tl_f": "Tới lượt bà đó, trăm phần trăm nha!",
-   "rd_f": "떠이 르엇 바 도, 짬 펀 짬 냐!",
+   "tl_f": "Trời đất, con đó bà ăn rồi mà, vỏ không à!",
+   "rd_f": "쩌이 덧, 꼰 도 바 안 로이 마, 보 콩 아!",
    "emoji": "😏"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Vậy từ giờ tui chỉ \"cụng ly\" thôi nha!",
-   "rd": "버이 뜨 여 뚜이 찌 \"꿍 리\" 토이 냐!",
-   "ko": "그럼 이제부터 나는 '잔 부딪치기'만 할게!",
+   "tl": "Hèn chi! Vậy ông khều giùm tui luôn đi!",
+   "rd": "핸 찌! 버이 옹 케우 윰 뚜이 루온 디!",
+   "ko": "어쩐지! 그럼 네가 대신 빼 줘!",
    "note": "cụng ly = 잔 부딪치기(가볍게 건배)",
    "tags": [
     "expr:cụng ly"
@@ -252,28 +304,22 @@
    "twist": false,
    "lemmas": [
     [
-     "từ",
-     "từ",
-     "뜨"
+     "Hèn chi",
+     "hèn chi",
+     "핸 찌"
     ],
     [
-     "giờ",
-     "giờ",
-     "여"
+     "khều",
+     "khều",
+     "케우"
     ],
     [
-     "chỉ",
-     "chỉ",
-     "찌"
-    ],
-    [
-     "cụng ly",
-     "cụng ly",
-     "꿍 리"
+     "giùm",
+     "giùm",
+     "윰"
     ]
    ],
-   "emotion": "amused",
-   "emoji": "😆"
+   "emotion": "amused"
   }
  ],
  "twist_type": "reveal",

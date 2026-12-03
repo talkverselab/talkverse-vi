@@ -1,0 +1,20 @@
+{"r1_rooftop_s1": {"title": "고둥은 처음이야", "scene": "밤 골목 해산물 가게. 현지 친구가 여행 온 학습자를 데려가 고둥을 먹이는데, 학습자는 이쑤시개로 빼 먹는 법을 몰라 빈 껍데기만 판다", "turns": [
+["B", "Tối nay đi ăn ốc với tui hông ông?", "오늘 밤 나랑 고둥 먹으러 갈래?"],
+["A", "Ốc là cái gì vậy? Ăn được hông ông?", "고둥이 뭐야? 먹을 수 있는 거야?"],
+["B", "Ngon thiệt luôn! Ăn ốc uống nước mía là nhất nha.", "진짜 맛있어! 고둥에 사탕수수 주스가 최고야."],
+["A", "Ừ đi, mà tui chưa ăn ốc lần nào hết.", "응 가자, 근데 나 고둥은 한 번도 안 먹어 봤어."],
+["B", "Dễ lắm, ông lấy tăm khều ra vầy nè.", "쉬워, 이쑤시개로 이렇게 빼 먹으면 돼."],
+["A", "Ủa, sao tui khều hoài mà hổng ra vậy?", "어, 왜 아무리 빼도 안 나오지?"],
+["B", "Trời, con đó ông ăn rồi mà, vỏ không đó!", "야, 그건 네가 아까 먹은 거잖아, 빈 껍데기야!"],
+["A", "Hèn chi! Vậy ông khều giùm tui luôn đi!", "어쩐지! 그럼 네가 대신 빼 줘!"]]},
+"r1_office_s6": {"title": "회사 저녁", "scene": "회사 사람들과 전골집. 매운 걸 못 먹는다던 학습자가 끝까지 멀쩡한데, 알고 보니 내내 안 매운 쪽 냄비에서 먹었다", "turns": [
+["B", "Tối nay công ty đi ăn lẩu, em đi hông?", "오늘 밤 회사에서 전골 먹으러 가는데 갈 거야?"],
+["A", "Dạ đi chứ chị, mà em ăn cay dở lắm.", "당연히 가죠, 근데 저 매운 걸 잘 못 먹어요."],
+["B", "Sếp ăn cay dữ lắm đó, ráng nha em.", "사장님은 매운 걸 엄청 잘 드셔, 버텨 봐."],
+["A", "Ủa, sếp ăn cay thì em phải ăn theo hả?", "어, 사장님이 맵게 드시면 저도 따라 먹어야 해요?"],
+["B", "Ừ, sếp gắp cho là phải ăn hết nha em.", "응, 사장님이 집어 주시면 다 먹어야 해."],
+["A", "Trời ơi chị ơi, em sợ cay lắm!", "세상에, 저는 매운 게 무서워요!"],
+["B", "Ủa, sếp đổ mồ hôi quá trời rồi! Em hổng sao hả?", "어, 사장님은 땀범벅이 됐네! 넌 괜찮아?"],
+["A", "Dạ… em nhúng bên nồi hổng cay nãy giờ mà chị.", "네… 아까부터 안 매운 쪽 냄비에 담가 먹었거든요."]]},
+"r1_wedding_s1": {"scene": "결혼식. 학습자가 친구 결혼식인 줄 알고 다른 식장에 앉아 축의금까지 낸다. 하객들은 그냥 같이 먹자고 한다", "only": [8], "turns": [
+["B", "Vậy ăn đi cho đỡ tiếc! Gắp đi con, đừng ngại!", "그럼 아까우니까 많이 먹어! 어서 집어, 사양하지 말고!"]]}}

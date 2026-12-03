@@ -8,7 +8,7 @@ read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=�
 5 A flustered | Ơ, thế đây không phải đám cưới bạn cháu à? | 어, 그럼 여기 제 친구 결혼식 아니에요?
 6 B amused | Thôi kệ! Vào mâm rồi là người nhà hết! | 됐어! 상에 앉았으면 다 가족이지!
 7 A worried | Chết dở… cháu lỡ bỏ phong bì rồi chú ơi. | 큰일 났네… 저 이미 축의금 냈는데요.
-8 B cheerful | Thế uống đi cho đỡ phí! Một hai ba zô! | 그럼 아까우니까 마셔! 하나 둘 셋 건배!
+8 B cheerful | Thế ăn đi cho đỡ phí! Gắp đi cháu, đừng ngại gì cả! | 그럼 아까우니까 많이 먹어! 어서 집어, 사양하지 말고!
 [f]
 1 A polite | Cháu chào chú ạ! Cháu là {name}, bạn chú rể. | 안녕하세요! 저 {name}, 신랑 친구예요.
 2 B cheerful | Quý hóa quá! Ngồi đây ăn cỗ với chú nhé. | 반갑네! 여기 앉아서 나랑 같이 먹자.
@@ -17,4 +17,4 @@ read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=�
 5 A flustered | Ơ, thế đây không phải đám cưới bạn cháu à? | 어, 그럼 여기 제 친구 결혼식 아니에요?
 6 B amused | Thôi kệ! Vào mâm rồi là người nhà hết! | 됐어! 상에 앉았으면 다 가족이지!
 7 A worried | Chết dở… cháu lỡ bỏ phong bì rồi chú ơi. | 큰일 났네… 저 이미 축의금 냈는데요.
-8 B cheerful | Thế uống đi cho đỡ phí! Một hai ba zô! | 그럼 아까우니까 마셔! 하나 둘 셋 건배!
+8 B cheerful | Thế ăn đi cho đỡ phí! Gắp đi cháu, đừng ngại gì cả! | 그럼 아까우니까 많이 먹어! 어서 집어, 사양하지 말고!
