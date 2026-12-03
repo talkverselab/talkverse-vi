@@ -18,7 +18,15 @@ TIME_RE = re.compile(r'(\d{1,2}):(\d{2})')
 
 
 def answers(c):
-    els = c.ev("[...document.querySelectorAll('.response-content-markdown')].map(e=>e.innerText)")
+    # Grok 화면이 바뀌어도 읽히게: 옛 이름(.response-content-markdown) → 새 이름([data-response-markdown]).
+    # 굵은 글씨는 **…** 로, 번호 목록은 번호를 붙여 글자로 옮긴다(innerText 는 둘 다 잃는다).
+    els = c.ev("""(()=>{const q=[...document.querySelectorAll('.response-content-markdown')];
+      const n=q.length?q:[...document.querySelectorAll('[data-response-markdown]')];
+      return n.map(e=>{const d=e.cloneNode(true);
+        d.querySelectorAll('strong,b').forEach(x=>{x.textContent='**'+x.textContent+'**'});
+        d.querySelectorAll('ol').forEach(o=>{let i=parseInt(o.getAttribute('start')||'1');[...o.children].forEach(li=>{if(li.tagName==='LI'){li.insertAdjacentText('afterbegin',(i++)+' ')}})});
+        d.querySelectorAll('li,p,h1,h2,h3,h4,div[data-markdown-row]').forEach(x=>x.insertAdjacentText('beforeend','\\n'));
+        return d.textContent.replace(/\\n{3,}/g,'\\n\\n')})})()""")
     return els
 
 
