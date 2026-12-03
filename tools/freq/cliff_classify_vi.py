@@ -8,7 +8,7 @@ PASS(기본 90)% 를 넘고 그 구간 밖 낱말 종류가 MAXOUT(기본 4)개 
 """
 import csv, glob, json, os, re, sys
 
-ENDS = [('L0A', 93), ('L0B', 120), ('L1', 525), ('L2', 879), ('L3', 1688), ('L4', 2888)]   # 2026-12-02 확정(낱말 단위)
+ENDS = [('L0', 120), ('L1', 525), ('L2', 879), ('L3', 1688), ('L4', 2888)]   # 2026-12-02 확정(낱말 단위)
 ALIAS = {'hông': 'không', 'hổng': 'không', 'tui': 'tôi', 'thiệt': 'thật'}
 os.chdir(os.path.join(os.path.dirname(__file__), '..', '..'))
 a = sys.argv[1:]
@@ -45,7 +45,7 @@ for fn in files:
     lv = next((n for (n, _), c, o in zip(ENDS, cov, outs) if c >= PASS and o <= MAXOUT), 'L4 밖')
     out = sorted({w for w, r in T if r > 2888})
     rows.append([d['id'], d.get('title', ''), '·'.join(d.get('domain', [])), len(d['turns']), len(T), lv, *cov, len(out), ' '.join(out)])
-rows.sort(key=lambda r: ([n for n, _ in ENDS] + ['L4 밖']).index(r[5]) * 1000 - r[8])
+rows.sort(key=lambda r: ([n for n, _ in ENDS] + ['L4 밖']).index(r[5]) * 1000 - r[7])
 dst = f'data/review/cliff_classify_{VAR}.csv'
 csv.writer(open(dst, 'w', encoding='utf-8-sig', newline='')).writerows(
     [['id', 'title', 'domain', 'turns', 'words', 'level', *[n + '%' for n, _ in ENDS], 'beyond_L4', 'beyond_words']] + rows)

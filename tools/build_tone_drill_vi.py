@@ -83,7 +83,7 @@ def words():
     for x in csv.DictReader(open(f'{ROOT}/data/review/cliff_words_2888.csv', encoding='utf-8-sig')):
         if x['status'] == '학습':
             ko = x['ko'].split('·')[0].split('(')[0].strip() or x['ko']
-            add(x['word'], x.get('reading', ''), ko, 0 if x['level'] in ('L0A', 'L0B', 'L1') else 1)
+            add(x['word'], x.get('reading', ''), ko, 0 if x['level'] in ('L0', 'L1') else 1)
             if out and out[-1]['vi'].lower() == x['word'].lower():
                 out[-1]['n'] = -int(x['rank'])
     for e in json.load(open(f'{ROOT}/assets/data/words/vi_conv_words.json', encoding='utf-8'))['entries']:

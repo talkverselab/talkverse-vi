@@ -5,7 +5,7 @@
   python3 tools/freq/cliff_levels.py <빈도표.csv> [--json]
 
 끊는 법(끝 순위 = 문턱을 넘기 직전 순위):
-  L0  = L0A + L0B : 전체 빈도 합의 55% · 60%
+  L0  : 전체 빈도 합의 60%
   L1  : L0 를 뺀 나머지를 100% 로 놓고 55%
   L2·L3 : L0·L1 을 뺀 나머지를 100% 로 놓고 60% 까지를 덮는 몫이 같게 둘로(30% · 60%)
   L4  : 그 뒤 낱말 1,200개. L4 끝이 학습 범위의 끝이고 그 뒤는 「학습범위 밖」.
@@ -26,10 +26,10 @@ def ends(f, start, targets):
 
 
 def levels(f):
-    a, b = ends(f, 0, [55, 60])
+    (b,) = ends(f, 0, [60])
     (l1,) = ends(f, b, [55])
     l2, l3 = ends(f, l1, [30, 60])
-    return list(zip(['L0A', 'L0B', 'L1', 'L2', 'L3', 'L4'], [a, b, l1, l2, l3, min(l3 + L4_WORDS, len(f))]))
+    return list(zip(['L0', 'L1', 'L2', 'L3', 'L4'], [b, l1, l2, l3, min(l3 + L4_WORDS, len(f))]))
 
 
 def table(f):

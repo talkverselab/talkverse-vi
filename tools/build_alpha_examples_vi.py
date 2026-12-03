@@ -8,7 +8,7 @@ MAX = 12
 PER = 4  # 성조 하나에 보여 줄 낱말 수
 rows = [x for x in csv.DictReader(open(f'{R}/data/review/cliff_words_2888.csv', encoding='utf-8-sig')) if x['status'] == '학습']
 one = [x for x in rows if ' ' not in x['word'] and x['word'].isalpha() and x['word'] == x['word'].lower()]
-low = lambda x: x['level'] in ('L0A', 'L0B', 'L1')
+low = lambda x: x['level'] in ('L0', 'L1')
 TONES = [('ngang', None), ('huyen', '̀'), ('sac', '́'), ('hoi', '̉'), ('nga', '̃'), ('nang', '̣')]
 MARK = {m: k for k, m in TONES if m}
 

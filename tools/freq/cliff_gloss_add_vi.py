@@ -30,4 +30,4 @@ for p in ('data/review/cliff_words_all.csv', 'data/review/cliff_words_2888.csv')
     with open(p, 'w', encoding='utf-8-sig', newline='') as fh:
         o = csv.DictWriter(fh, fieldnames=R[0].keys()); o.writeheader(); o.writerows(R)
 R = list(csv.DictReader(open('data/review/cliff_words_2888.csv', encoding='utf-8-sig')))
-print({l: (sum(r['level'] == l and r['status'] == '학습' for r in R), sum(r['level'] == l and r['status'] == '학습' and not r['ko'] for r in R)) for l in ('L0A', 'L0B', 'L1', 'L2', 'L3', 'L4')}, '제외', sum(r['status'] == '제외' for r in R))
+print({l: (sum(r['level'] == l and r['status'] == '학습' for r in R), sum(r['level'] == l and r['status'] == '학습' and not r['ko'] for r in R)) for l in ('L0', 'L1', 'L2', 'L3', 'L4')}, '제외', sum(r['status'] == '제외' for r in R))

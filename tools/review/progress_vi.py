@@ -7,7 +7,7 @@ from underthesea import word_tokenize
 os.chdir(os.path.join(os.path.dirname(__file__), '..', '..'))
 e = html.escape
 W = list(csv.DictReader(open('data/review/cliff_words_2888.csv', encoding='utf-8-sig')))
-LV = ['L0', 'L1', 'L2', 'L3', 'L4']; lvw = lambda r: 'L0' if r['level'] in ('L0A', 'L0B') else r['level']
+LV = ['L0', 'L1', 'L2', 'L3', 'L4']; lvw = lambda r: r['level']
 col = {'L0': 'c0', 'L1': 'c2', 'L2': 'c3', 'L3': 'c5', 'L4': 'c6', '밖': 'c4'}
 MERGE = {'culture': 'friends', 'chat': 'friends', 'study': 'work'}   # 주제 다섯 개로 묶기
 al = {'hông': 'không', 'hổng': 'không', 'tui': 'tôi', 'thiệt': 'thật'}
@@ -78,7 +78,7 @@ DK = {'travel': '여행', 'life': '생활', 'love': '연애', 'friends': '친구
 
 
 def eprow(r):
-    a = [float(r[k]) for k in ('L0B%', 'L1%', 'L2%', 'L3%', 'L4%')]; sh = [a[0], a[1] - a[0], a[2] - a[1], a[3] - a[2], a[4] - a[3], 100 - a[4]]
+    a = [float(r[k]) for k in ('L0%', 'L1%', 'L2%', 'L3%', 'L4%')]; sh = [a[0], a[1] - a[0], a[2] - a[1], a[3] - a[2], a[4] - a[3], 100 - a[4]]
     bar = ''.join(f'<span class="{col[k]}" style="width:{v:.1f}%" title="{k} {v:.0f}%"></span>' for k, v in zip(LV + ['밖'], sh) if v > 0)
     return f'<tr><th>{e(r["title"])}<span class="sub">낱말 {r["words"]}개</span></th><td class="bw"><div class="sb">{bar}</div></td>' + ''.join(f'<td>{v:.0f}</td>' for v in sh) + '</tr>'
 
@@ -143,8 +143,7 @@ def chart(x0, cuts, cols, lab):
 
 
 FEAT = [   # 구간별 특징(2026-12-02) — 숫자는 빈도표에서, 설명은 낱말을 보고 적은 것
-    ('L0A', 'c0', '말의 뼈대', '부정·의문·대답과 호칭, 문장을 잇는 말. 거의 다 한 음절입니다. 낱말 하나가 5,551~513번 나옵니다.', 'không · rồi · gì · cho · đây · sao · nói · dạ'),
-    ('L0B', 'c1', '뼈대 마무리', '금지·때·이유를 말하는 틀과 인사. 여기까지가 「자주 쓰는 문장」으로 배우는 범위입니다.', 'đừng · khi · nhưng · các · bạn · cảm ơn · tìm'),
+    ('L0', 'c0', '말의 뼈대', '부정·의문·대답과 호칭, 문장을 잇는 말, 금지·때·이유를 말하는 틀과 인사. 거의 다 한 음절입니다. 여기까지가 「자주 쓰는 문장」으로 배우는 범위입니다.', 'không · rồi · gì · cho · đừng · khi · nhưng · cảm ơn'),
     ('L1', 'c2', '기본 동사·형용사', '몸으로 하는 동작, 가족·시간·수, 기분을 말하는 낱말. 여러 음절 낱말이 나오기 시작합니다(17%). 356~49번.', 'nhưng mà · có thể · tại sao · đứng · trả · thương · ly · điện thoại'),
     ('L2', 'c3', '생활 낱말', '가게·음식·여행·사람 사이를 말하는 낱말. 여러 음절 낱말이 셋 중 하나(30%). 49~26번.', 'chợ · quán · nhà hàng · du lịch · an toàn · thế giới · người thân'),
     ('L3', 'c5', '장면 낱말', '직업·성격·생각을 말하는 낱말과 장면마다 다른 물건 이름. 여러 음절 낱말이 41%. 26~10번이라 한 편에 한두 번만 나옵니다.', 'phát hiện · thành viên · tính cách · tương lai · nhân viên · cà phê · taxi'),
@@ -154,7 +153,7 @@ frow = ''.join(f'<tr><th><span class="dot {c}"></span>{n}</th><td class="tx"><b>
 feat = f'<h2 style="margin-top:22px">구간별 특징</h2><div class="tw"><table><thead><tr><th>구간</th><th style="text-align:left">성격</th><th style="text-align:left">어떤 낱말인가</th><th style="text-align:left">보기</th></tr></thead><tbody>{frow}</tbody></table></div>'
 k = body.find('</table></div>')
 body = body[:k + 14] + feat + body[k + 14:]
-svgs = iter([chart(0, [93, 120], ['c0', 'c1', 'c4'], 'L0 포함'), chart(120, [525], ['c2', 'c4'], 'L0 제외'), chart(525, [879, 1688, 2888], ['c3', 'c5', 'c6', 'c4'], 'L0·L1 제외')])
+svgs = iter([chart(0, [120], ['c0', 'c4'], 'L0 포함'), chart(120, [525], ['c2', 'c4'], 'L0 제외'), chart(525, [879, 1688, 2888], ['c3', 'c5', 'c6', 'c4'], 'L0·L1 제외')])
 body = re.sub(r'<svg.*?</svg>', lambda m: next(svgs), body, count=3, flags=re.S)
 cliff = '<h1 style="margin-top:14px">절벽구간</h1>' + body
 css = '''<style>.mt{display:inline-block;width:70px;height:8px;border-radius:4px;background:var(--line);overflow:hidden;vertical-align:middle;margin-right:6px}.mt span{display:block;height:100%}.mv{font-size:12px;color:var(--mut)}td.m{white-space:nowrap;text-align:left}
