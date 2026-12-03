@@ -1,0 +1,89 @@
+{
+ "id": "friend_03",
+ "level": "L2",
+ "part": "친구",
+ "title": "생일 깜짝 준비",
+ "b": "같이 준비하는 친구",
+ "writer": "claude",
+ "expressions": [
+  "bí mật",
+  "lỡ miệng",
+  "giả bộ",
+  "lộ hết trơn",
+  "coi như"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Nè, mai sinh nhật Lan đó. Mình làm bí mật nha.",
+   "ko": "있잖아, 내일이 란 생일이야. 우리 몰래 준비하자."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Được. Tui mua bánh kem, bạn mua bong bóng.",
+   "ko": "좋아. 내가 케이크를 살게, 너는 풍선을 사."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Rồi. Mà đừng có lỡ miệng nói với Lan nha.",
+   "ko": "알았어. 근데 란한테 말실수하지 마."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Yên tâm, tui kín miệng lắm.",
+   "ko": "걱정 마, 나 입 무거워."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Bữa trước bạn cũng nói vậy đó.",
+   "ko": "저번에도 그렇게 말했잖아."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Lần đó là tại Lan hỏi nhiều quá.",
+   "ko": "그때는 란이 자꾸 물어봐서 그런 거야."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Lần này Lan hỏi gì cũng giả bộ hổng biết nha.",
+   "ko": "이번에는 란이 뭘 물어도 모르는 척해."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Ủa, Lan nhắn tin nè: \"Mai mấy giờ tới?\"",
+   "ko": "어, 란이 문자를 보냈네. \"내일 몇 시에 와?\""
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Hả? Sao Lan biết?",
+   "ko": "뭐? 란이 어떻게 알아?"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Chết… hồi nãy tui gởi lộn hình bánh kem cho Lan.",
+   "ko": "아이고… 아까 케이크 사진을 란한테 잘못 보냈어."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Trời đất ơi, lộ hết trơn rồi!",
+   "ko": "세상에, 다 들켰잖아!"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Thôi, coi như tiệc bí mật mà ai cũng biết đi.",
+   "ko": "됐어, 모두가 아는 비밀 파티인 걸로 하자."
+  }
+ ]
+}

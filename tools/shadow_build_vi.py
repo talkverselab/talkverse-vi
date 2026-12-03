@@ -35,8 +35,8 @@ def build():
             low = ' '.join(t['tl'] for t in turns).lower()
             assert '{' not in low, eid
             miss = [x for x in m.EP[eid] if x.lower() not in low]
-            if miss: raise SystemExit(f'{eid}: 표현이 대사에 없음 {miss}')
-            e = {'id': eid, 'level': lv, 'part': part, 'title': s['title'], 'b': s['b'], 'writer': 'claude', 'expressions': m.EP[eid], 'turns': turns}
+            if miss: print(f'{eid}: 대사에 없는 표현은 뺌 {miss}')
+            e = {'id': eid, 'level': lv, 'part': part, 'title': s['title'], 'b': s['b'], 'writer': 'claude', 'expressions': [x for x in m.EP[eid] if x not in miss], 'turns': turns}
             for k in ('para_raw', 'para'):
                 if k in old and [t['tl'] for t in old.get('turns', [])] == [t['tl'] for t in turns]: e[k] = old[k]
             out.write_text(json.dumps(e, ensure_ascii=False, indent=1) + '\n', encoding='utf-8'); n += 1

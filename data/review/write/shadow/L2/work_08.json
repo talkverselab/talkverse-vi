@@ -1,0 +1,89 @@
+{
+ "id": "work_08",
+ "level": "L2",
+ "part": "학교·직장",
+ "title": "시험이 끝난 날",
+ "b": "같은 반 친구",
+ "writer": "claude",
+ "expressions": [
+  "thi xong",
+  "khó khăn",
+  "chắc chắn",
+  "tại sao",
+  "kệ đi"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Thi xong rồi! Bạn làm bài được hông?",
+   "ko": "시험 끝났다! 잘 봤어?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Phần nghe khó khăn quá. Tui nghe như nghe nhạc.",
+   "ko": "듣기 부분이 너무 힘들었어. 노래를 듣는 줄 알았어."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Tui cũng vậy. Câu năm bạn chọn gì?",
+   "ko": "나도 그래. 5번은 뭘 골랐어?"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Tui chọn B.",
+   "ko": "B를 골랐어."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Tui chọn C. Chắc chắn là C.",
+   "ko": "나는 C를 골랐어. 틀림없이 C야."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Tại sao?",
+   "ko": "왜?"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Tại ba câu trước tui chọn B hết rồi.",
+   "ko": "앞의 세 문제를 전부 B로 골랐거든."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Trời, bạn làm bài kiểu đó hả?",
+   "ko": "아이고, 시험을 그렇게 봐?"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Thì hổng biết thì phải chọn cho đều.",
+   "ko": "모르면 골고루 골라야지."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Thôi kệ đi, thi xong rồi. Đi ăn kem hông?",
+   "ko": "됐어, 이미 끝났잖아. 아이스크림 먹으러 갈래?"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Đi. Ăn kem tui hổng cần chọn B hay C.",
+   "ko": "가자. 아이스크림은 B냐 C냐 고를 필요가 없으니까."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Có đó. Kem dừa hay kem sầu riêng?",
+   "ko": "있어. 코코넛 아이스크림이야, 두리안 아이스크림이야?"
+  }
+ ]
+}

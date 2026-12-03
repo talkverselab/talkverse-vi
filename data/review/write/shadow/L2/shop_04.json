@@ -1,0 +1,89 @@
+{
+ "id": "shop_04",
+ "level": "L2",
+ "part": "쇼핑·맛집",
+ "title": "길거리 음식 주문",
+ "b": "길거리 음식 파는 아주머니",
+ "writer": "claude",
+ "expressions": [
+  "cho con",
+  "ít cay",
+  "ăn liền",
+  "ngon bá cháy",
+  "thêm một phần"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Cô ơi, cho con một phần bánh tráng trộn.",
+   "ko": "아주머니, 반짱쫀 하나 주세요."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Ăn cay được hông con?",
+   "ko": "매운 건 먹을 수 있어?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ, ít cay thôi cô.",
+   "ko": "네, 조금만 맵게 해 주세요."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Rồi. Ăn liền hay đem về?",
+   "ko": "그래. 바로 먹어, 가져가?"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Dạ ăn liền. Con đói lắm rồi.",
+   "ko": "바로 먹을게요. 배가 많이 고파요."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Nè con. Ăn đi cho nóng… à, cho ngon.",
+   "ko": "자. 따뜻할 때… 아니, 맛있을 때 먹어."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Dạ. Trời ơi, ngon bá cháy luôn cô!",
+   "ko": "네. 와, 정말 끝내주게 맛있어요!"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ai dạy con nói \"bá cháy\" vậy?",
+   "ko": "\"끝내준다\"는 말은 누가 가르쳐 줬어?"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Dạ, mấy bạn ở nhà trọ. Con nói đúng hông cô?",
+   "ko": "숙소 친구들이요. 제가 맞게 말했어요?"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Đúng, mà nghe mắc cười quá.",
+   "ko": "맞아, 근데 듣기에 너무 웃겨."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Vậy cho con thêm một phần nữa, cay hơn chút.",
+   "ko": "그럼 하나 더 주세요, 조금 더 맵게요."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Rồi. Phần này cô làm \"bá cháy\" hơn cho con.",
+   "ko": "그래. 이번에는 더 \"끝내주게\" 만들어 줄게."
+  }
+ ]
+}

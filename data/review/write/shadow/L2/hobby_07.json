@@ -1,0 +1,89 @@
+{
+ "id": "hobby_07",
+ "level": "L2",
+ "part": "흥미·취미",
+ "title": "기타를 배우는 친구",
+ "b": "기타를 배우기 시작한 친구",
+ "writer": "claude",
+ "expressions": [
+  "đàn",
+  "bao giờ",
+  "khó khăn",
+  "không thể",
+  "ráng"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Bạn mua cây đàn ghi-ta hả?",
+   "ko": "기타를 샀어?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Ừ, tui mới học được một tuần.",
+   "ko": "응, 배운 지 일주일 됐어."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Đàn thử một bài cho tui nghe đi.",
+   "ko": "한 곡 쳐서 들려줘."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Thôi, tui đàn dở lắm.",
+   "ko": "아니야, 나 정말 못 쳐."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Hổng sao, đàn đi.",
+   "ko": "괜찮아, 쳐 봐."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Rồi nha… Sao, nghe được hông?",
+   "ko": "그럼 친다… 어때, 들을 만해?"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Ờ… bài gì vậy?",
+   "ko": "어… 무슨 곡이야?"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Bài \"Chúc mừng sinh nhật\" đó.",
+   "ko": "\"생일 축하합니다\"야."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Thiệt hả? Tui nghe không thể nào đoán ra.",
+   "ko": "진짜? 들어도 도저히 못 맞히겠던데."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Thấy chưa. Mấy ngón tay tui đau lắm, khó khăn ghê.",
+   "ko": "거봐. 손가락이 너무 아파, 진짜 힘들어."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Ráng lên. Bao giờ đàn được thì đàn trong sinh nhật tui nha.",
+   "ko": "힘내. 칠 수 있게 되면 내 생일에 쳐 줘."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Sinh nhật bạn tháng mấy? Chắc tui cần thêm ba năm.",
+   "ko": "네 생일이 몇 월이지? 아마 3년은 더 필요할 것 같은데."
+  }
+ ]
+}

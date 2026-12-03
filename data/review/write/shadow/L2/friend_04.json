@@ -1,0 +1,89 @@
+{
+ "id": "friend_04",
+ "level": "L2",
+ "part": "친구",
+ "title": "빌린 물건 돌려주기",
+ "b": "물건을 빌려준 친구",
+ "writer": "claude",
+ "expressions": [
+  "trả lại",
+  "để quên",
+  "hổng sao đâu",
+  "xài đỡ",
+  "huề"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Nè, tui trả lại cây dù cho bạn.",
+   "ko": "자, 우산 돌려줄게."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Ủa, tui cho bạn mượn hồi nào vậy?",
+   "ko": "어, 내가 언제 빌려줬지?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Tháng trước, bữa mưa bự đó.",
+   "ko": "지난달, 비가 엄청 온 날."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "À nhớ rồi. Tui tưởng tui để quên ở quán cà phê.",
+   "ko": "아, 기억났다. 카페에 두고 온 줄 알았어."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Xin lỗi nha, tui giữ lâu quá.",
+   "ko": "미안해, 너무 오래 갖고 있었네."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Hổng sao đâu. Mà sao cây dù ngắn hơn vậy?",
+   "ko": "괜찮아. 근데 우산이 왜 더 짧아졌어?"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Ờ… tại gió bự quá, nó gãy một khúc.",
+   "ko": "어… 바람이 너무 세서 한 토막이 부러졌어."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Gãy rồi mà còn đem trả hả?",
+   "ko": "부러졌는데 그걸 돌려주는 거야?"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Thì tui dán băng keo lại rồi. Xài đỡ được mà.",
+   "ko": "테이프로 붙였어. 그럭저럭 쓸 수 있어."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Thôi, bạn giữ luôn đi.",
+   "ko": "됐어, 그냥 네가 가져."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Vậy để tui mua cây mới cho bạn.",
+   "ko": "그럼 내가 새것을 사 줄게."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Khỏi. Bao tui ly trà sữa là huề.",
+   "ko": "됐어. 밀크티 한 잔 사면 퉁치는 거야."
+  }
+ ]
+}

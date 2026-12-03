@@ -1,0 +1,89 @@
+{
+ "id": "hobby_08",
+ "level": "L2",
+ "part": "흥미·취미",
+ "title": "축구 중계 보는 날",
+ "b": "축구를 좋아하는 친구",
+ "writer": "claude",
+ "expressions": [
+  "mê",
+  "chắc chắn",
+  "tại sao",
+  "ghét",
+  "thức khuya"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Tối nay có đá banh, qua nhà tui coi hông?",
+   "ko": "오늘 밤에 축구 하는데, 우리 집에 와서 볼래?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Mấy giờ đá?",
+   "ko": "몇 시에 해?"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Hai giờ sáng.",
+   "ko": "새벽 2시."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Hai giờ sáng? Tại sao trễ dữ vậy?",
+   "ko": "새벽 2시? 왜 그렇게 늦어?"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Tại đá ở bên kia thế giới mà.",
+   "ko": "지구 반대편에서 하니까."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Bạn mê đá banh dữ ha.",
+   "ko": "너 축구를 엄청 좋아하는구나."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Mê chứ. Đội tui chắc chắn thắng.",
+   "ko": "좋아하지. 우리 팀이 틀림없이 이겨."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Lần trước bạn cũng nói vậy, rồi thua ba trái.",
+   "ko": "저번에도 그렇게 말했는데 세 골 차로 졌잖아."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Lần đó là tại trọng tài.",
+   "ko": "그때는 심판 때문이었어."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Tui ghét thức khuya lắm, mà thôi, qua coi với bạn.",
+   "ko": "나는 밤새우는 걸 정말 싫어하는데, 됐다, 가서 같이 볼게."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Được đó. Tui mua sẵn đồ ăn rồi.",
+   "ko": "좋아. 먹을 건 미리 사 놨어."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Vậy tui tới để ăn, bạn lo coi đá banh đi.",
+   "ko": "그럼 나는 먹으러 가는 거야, 축구는 네가 봐."
+  }
+ ]
+}

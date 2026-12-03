@@ -1,0 +1,89 @@
+{
+ "id": "friend_06",
+ "level": "L2",
+ "part": "친구",
+ "title": "같이 장 보기",
+ "b": "함께 장을 보는 친구",
+ "writer": "claude",
+ "expressions": [
+  "ghi ra giấy",
+  "đang giảm giá",
+  "mua dư",
+  "lố tiền",
+  "để dành"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Bạn ghi ra giấy chưa? Mua gì?",
+   "ko": "종이에 적었어? 뭘 사?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Rồi. Trứng, sữa, mì gói, vậy thôi.",
+   "ko": "응. 계란, 우유, 라면, 그게 다야."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Ủa, bánh này đang giảm giá nè.",
+   "ko": "어, 이 과자 지금 할인 중이네."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Đâu có trong giấy.",
+   "ko": "종이에 없잖아."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Mua một tặng một đó. Hổng mua là lỗ.",
+   "ko": "하나 사면 하나 더 줘. 안 사면 손해야."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Thôi được, lấy một bịch.",
+   "ko": "알았어, 한 봉지만 집어."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Nước ngọt cũng giảm giá luôn nè.",
+   "ko": "음료수도 할인하네."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Bạn ơi, mình mua dư nhiều lắm rồi đó.",
+   "ko": "야, 우리 벌써 너무 많이 샀어."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Thêm chút kem nữa thôi.",
+   "ko": "아이스크림만 조금 더."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Rồi xong. Tính tiền chưa… Ủa, trứng với sữa đâu?",
+   "ko": "자, 끝. 계산은… 어, 계란이랑 우유는?"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Chết, quên rồi. Mà lố tiền rồi, hết mua nổi.",
+   "ko": "아이고, 깜빡했다. 근데 돈이 넘쳐서 더는 못 사."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Vậy tối nay ăn bánh uống nước ngọt, trứng để dành mai mua.",
+   "ko": "그럼 오늘 저녁은 과자에 음료수고, 계란은 내일 사는 걸로 남겨 두자."
+  }
+ ]
+}

@@ -85,5 +85,55 @@
    "tl": "Ừ, mai nó kêu em dậy ăn xôi tiếp.",
    "ko": "그래, 내일도 걔가 찹쌀밥 먹으라고 깨워 줄 거야."
   }
- ]
+ ],
+ "para_raw": {
+  "1": [
+   "Chào chị, chúc chị buổi sáng tốt lành nha!",
+   "Chào chị, sáng sớm vui vẻ nhen chị!"
+  ],
+  "2": [
+   "Sao vậy, em thức dậy sớm quá ta?",
+   "Ủa, mới sáng sớm mà em dậy rồi hả?"
+  ],
+  "3": [
+   "Dạ, tại con gà nhà ai gáy inh ỏi quá.",
+   "Dạ, tại con gà nhà ai gáy dữ dội quá trời."
+  ],
+  "4": [
+   "Trời ơi, gà nhà chị đó em ơi.",
+   "Trời đất, con gà đó là của chị đó."
+  ],
+  "5": [
+   "Vậy hả chị? Dạ... mà nó gáy nghe hay lắm.",
+   "Ủa thiệt hả? Dạ... nhìn nó gáy cũng hay chị ha."
+  ],
+  "6": [
+   "Thôi thôi, đừng có nịnh. Ăn sáng chưa em?",
+   "Thôi đi, bớt nịnh lại. Em ăn sáng gì chưa?"
+  ],
+  "7": [
+   "Dạ chưa, em định ra đầu hẻm mua ổ bánh mì.",
+   "Dạ chưa, em tính chạy ra đầu hẻm mua bánh mì."
+  ],
+  "8": [
+   "Khỏi đi, qua đây ăn xôi chung với chị nè.",
+   "Đừng đi, qua đây ăn xôi với chị cho vui."
+  ],
+  "9": [
+   "Thiệt không chị? Em ngại quá đi.",
+   "Vậy thiệt hả chị? Để em ăn thì ngại quá."
+  ],
+  "10": [
+   "Ngại gì chứ, hàng xóm láng giềng với nhau mà.",
+   "Có gì mà ngại, mình là hàng xóm với nhau mà."
+  ],
+  "11": [
+   "Dạ, em cảm ơn chị nhiều. Mai em không giận con gà nữa.",
+   "Dạ, em cảm ơn chị nha. Mai em hết ghét con gà luôn."
+  ],
+  "12": [
+   "Ừ, để mai nó gọi em dậy ăn xôi tiếp nha.",
+   "Ừ, mai cứ để nó kêu cho em dậy ăn xôi."
+  ]
+ }
 }

@@ -1,0 +1,89 @@
+{
+ "id": "shop_09",
+ "level": "L2",
+ "part": "쇼핑·맛집",
+ "title": "과일 가게에서 맛보기",
+ "b": "과일 가게 주인",
+ "writer": "claude",
+ "expressions": [
+  "ăn thử",
+  "ngọt lịm",
+  "một ký",
+  "lựa giùm",
+  "chín"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Xoài nè con, ngọt lắm, ăn thử đi.",
+   "ko": "망고야, 아주 달아, 먹어 봐."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Dạ. Ngọt lịm luôn cô. Bao nhiêu một ký vậy cô?",
+   "ko": "네. 정말 꿀맛이네요. 1킬로에 얼마예요?"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Sáu chục ngàn một ký.",
+   "ko": "1킬로에 6만 동."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Dạ, cho con một ký. Cô lựa giùm con trái chín nha.",
+   "ko": "네, 1킬로 주세요. 익은 걸로 골라 주세요."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Rồi. Ăn thử chôm chôm luôn nè.",
+   "ko": "그래. 람부탄도 먹어 봐."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Dạ, cũng ngon. Mà con mua xoài thôi cô.",
+   "ko": "네, 이것도 맛있네요. 그런데 망고만 살게요."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Thử măng cụt nữa. Mùa này ngon nhứt.",
+   "ko": "망고스틴도 먹어 봐. 지금이 제일 맛있는 철이야."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Dạ ngon. Mà cô ơi, con ăn thử nhiều quá, con ngại.",
+   "ko": "맛있어요. 그런데 너무 많이 먹어 봐서 죄송해요."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Ngại gì, ăn đi. Sầu riêng nè, dám thử hông?",
+   "ko": "죄송하긴, 먹어. 두리안인데, 먹어 볼 용기 있어?"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Dạ… để con thử. Ủa, thơm mà!",
+   "ko": "네… 먹어 볼게요. 어, 향이 좋은데요!"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Thấy chưa. Vậy lấy mỗi thứ một ký nha?",
+   "ko": "거봐. 그럼 한 가지씩 1킬로 줄까?"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Dạ thôi, con no rồi. Con ăn thử mà no thiệt đó cô.",
+   "ko": "아니에요, 배불러요. 맛만 봤는데 진짜로 배가 불러요."
+  }
+ ]
+}

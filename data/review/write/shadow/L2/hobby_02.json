@@ -1,0 +1,89 @@
+{
+ "id": "hobby_02",
+ "level": "L2",
+ "part": "흥미·취미",
+ "title": "드라마 추천",
+ "b": "드라마를 많이 보는 친구",
+ "writer": "claude",
+ "expressions": [
+  "thức tới sáng",
+  "thú vị",
+  "cuối cùng",
+  "đừng kể",
+  "chắc chắn"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Sao mắt bạn đỏ vậy? Khóc hả?",
+   "ko": "눈이 왜 그렇게 빨개? 울었어?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Đâu có. Tối qua tui coi phim, thức tới sáng.",
+   "ko": "아니야. 어젯밤에 드라마를 보느라 아침까지 안 잤어."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Phim gì mà thú vị dữ vậy?",
+   "ko": "무슨 드라마인데 그렇게 재미있어?"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Phim bác sĩ. Coi một tập là hổng ngừng được.",
+   "ko": "의사 드라마. 한 편을 보면 멈출 수가 없어."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Vậy cuối cùng hai người chính có thương nhau hông?",
+   "ko": "그래서 결국 주인공 둘은 서로 좋아하게 돼?"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ủa, bạn cũng coi phim đó hả?",
+   "ko": "어, 너도 그 드라마를 봐?"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Tui coi tới tập năm rồi.",
+   "ko": "나는 5화까지 봤어."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Vậy đừng kể nha, tui mới coi tới tập mười.",
+   "ko": "그럼 말하지 마, 나는 이제 10화까지 봤어."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Ủa, bạn coi nhiều hơn tui mà. Bạn mới là người đừng kể.",
+   "ko": "어, 네가 나보다 많이 봤잖아. 말하면 안 되는 사람은 너지."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Ờ ha. Mà tập tám chắc chắn bạn sẽ khóc.",
+   "ko": "아 참. 근데 8화에서는 너 틀림없이 울 거야."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Trời ơi, đã nói đừng kể mà!",
+   "ko": "아이고, 말하지 말라니까!"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Tui đâu có kể. Tui chỉ nói bạn nhớ chuẩn bị khăn giấy thôi.",
+   "ko": "말한 게 아니야. 휴지를 준비하라고만 한 거지."
+  }
+ ]
+}

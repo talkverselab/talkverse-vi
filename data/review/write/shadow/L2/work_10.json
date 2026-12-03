@@ -1,0 +1,89 @@
+{
+ "id": "work_10",
+ "level": "L2",
+ "part": "학교·직장",
+ "title": "퇴근길",
+ "b": "같이 퇴근하는 동료",
+ "writer": "claude",
+ "expressions": [
+  "tan làm",
+  "mệt muốn xỉu",
+  "cuộc sống",
+  "ba mẹ",
+  "tạm biệt"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Tan làm rồi. Bạn về chưa?",
+   "ko": "퇴근 시간이야. 이제 가?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Về. Bữa nay mệt muốn xỉu.",
+   "ko": "가. 오늘은 피곤해서 쓰러질 것 같아."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Tui cũng vậy. Họp ba lần một ngày.",
+   "ko": "나도 그래. 하루에 회의를 세 번이나 했어."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Cuộc sống đi làm là vậy đó.",
+   "ko": "직장 생활이 그런 거지."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Bạn về nhà hay đi đâu?",
+   "ko": "집으로 가, 아니면 어디 들러?"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Về gọi điện cho ba mẹ. Lâu rồi tui chưa gọi.",
+   "ko": "가서 부모님께 전화하려고. 전화한 지 오래됐어."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ba mẹ bạn có hay hỏi \"chừng nào về\" hông?",
+   "ko": "부모님이 \"언제 오니\" 하고 자주 물으셔?"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Hỏi hoài. Còn hỏi \"ăn cơm chưa\" nữa.",
+   "ko": "맨날 물으셔. \"밥은 먹었니\"도 물으시고."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Ba mẹ ở đâu cũng giống nhau ha.",
+   "ko": "부모님은 어디나 똑같네."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Ừ. Thôi, tui đi nha. Tạm biệt.",
+   "ko": "응. 그럼 나 간다. 안녕."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Tạm biệt. Mai gặp, nhớ ngủ sớm.",
+   "ko": "잘 가. 내일 봐, 일찍 자."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Bạn cũng vậy. Mai đừng họp ba lần nữa nha.",
+   "ko": "너도. 내일은 회의를 세 번 하지 말자."
+  }
+ ]
+}

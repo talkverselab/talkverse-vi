@@ -1,0 +1,89 @@
+{
+ "id": "friend_10",
+ "level": "L2",
+ "part": "친구",
+ "title": "약속을 깜빡한 친구",
+ "b": "약속을 잊은 친구",
+ "writer": "claude",
+ "expressions": [
+  "quên mất tiêu",
+  "chờ nãy giờ",
+  "tại tui hết",
+  "lần này thôi",
+  "nhớ đời"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Alô, bạn đang ở đâu vậy?",
+   "ko": "여보세요, 지금 어디야?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Tui ở nhà. Có chuyện gì hông?",
+   "ko": "집이야. 무슨 일 있어?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Bữa nay mình hẹn đi ăn bún chả mà.",
+   "ko": "오늘 우리 분짜 먹으러 가기로 했잖아."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Chết rồi… tui quên mất tiêu!",
+   "ko": "아이고… 완전히 까먹었다!"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Tui chờ nãy giờ bốn chục phút rồi đó.",
+   "ko": "나 여태 40분이나 기다렸어."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Xin lỗi, xin lỗi. Tại tui hết.",
+   "ko": "미안, 미안. 다 내 잘못이야."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Tui ăn hết một tô rồi nè.",
+   "ko": "나 벌써 한 그릇을 다 먹었어."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Vậy chờ tui mười phút, tui chạy ra liền.",
+   "ko": "그럼 10분만 기다려, 바로 나갈게."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Thôi khỏi, tui no rồi.",
+   "ko": "됐어, 배불러."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Đừng giận mà. Lần này thôi, tui hứa.",
+   "ko": "화내지 마. 이번 한 번뿐이야, 약속할게."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Vậy bữa sau bạn bao, hai tô luôn.",
+   "ko": "그럼 다음에는 네가 사, 두 그릇으로."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Ba tô cũng được. Tui ghi vô điện thoại rồi, lần này nhớ đời.",
+   "ko": "세 그릇도 좋아. 휴대폰에 적어 놨어, 이번에는 평생 안 잊을게."
+  }
+ ]
+}

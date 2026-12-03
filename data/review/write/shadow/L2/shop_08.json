@@ -1,0 +1,108 @@
+{
+ "id": "shop_08",
+ "level": "L2",
+ "part": "쇼핑·맛집",
+ "title": "편의점 계산대",
+ "b": "편의점 점원",
+ "writer": "claude",
+ "expressions": [
+  "tính tiền",
+  "tiền thối",
+  "quẹt thẻ",
+  "khỏi"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Em ơi, tính tiền giùm anh.",
+   "ko": "저기요, 계산해 주세요.",
+   "tl_f": "Em ơi, tính tiền giùm chị.",
+   "ko_f": "저기요, 계산해 주세요."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Dạ, của anh hết bốn mươi lăm ngàn.",
+   "ko": "네, 전부 4만 5천 동입니다.",
+   "tl_f": "Dạ, của chị hết bốn mươi lăm ngàn.",
+   "ko_f": "네, 전부 4만 5천 동입니다."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Anh quẹt thẻ được hông?",
+   "ko": "카드로 돼요?",
+   "tl_f": "Chị quẹt thẻ được hông?",
+   "ko_f": "카드로 돼요?"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Dạ được. Anh có lấy bịch hông?",
+   "ko": "네, 됩니다. 봉투 드릴까요?",
+   "tl_f": "Dạ được. Chị có lấy bịch hông?",
+   "ko_f": "네, 됩니다. 봉투 드릴까요?"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Khỏi em, anh có túi rồi.",
+   "ko": "괜찮아요, 가방이 있어요.",
+   "tl_f": "Khỏi em, chị có túi rồi.",
+   "ko_f": "괜찮아요, 가방이 있어요."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Dạ. Ủa, thẻ này hổng quẹt được anh ơi.",
+   "ko": "네. 어, 이 카드는 결제가 안 되는데요.",
+   "tl_f": "Dạ. Ủa, thẻ này hổng quẹt được chị ơi.",
+   "ko_f": "네. 어, 이 카드는 결제가 안 되는데요."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Vậy hả? Vậy anh trả tiền mặt.",
+   "ko": "그래요? 그럼 현금으로 낼게요.",
+   "tl_f": "Vậy hả? Vậy chị trả tiền mặt.",
+   "ko_f": "그래요? 그럼 현금으로 낼게요."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Dạ. Anh đưa năm trăm ngàn hả? Em hổng đủ tiền thối.",
+   "ko": "네. 50만 동짜리를 주시는 거예요? 거스름돈이 모자라요.",
+   "tl_f": "Dạ. Chị đưa năm trăm ngàn hả? Em hổng đủ tiền thối.",
+   "ko_f": "네. 50만 동짜리를 주시는 거예요? 거스름돈이 모자라요."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Anh hổng có tiền nhỏ hơn.",
+   "ko": "더 작은 돈이 없어요.",
+   "tl_f": "Chị hổng có tiền nhỏ hơn.",
+   "ko_f": "더 작은 돈이 없어요."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Dạ, vậy anh mua thêm gì đi cho đủ.",
+   "ko": "네, 그럼 뭘 더 사서 맞춰 주세요.",
+   "tl_f": "Dạ, vậy chị mua thêm gì đi cho đủ.",
+   "ko_f": "네, 그럼 뭘 더 사서 맞춰 주세요."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Thêm bao nhiêu thì đủ?",
+   "ko": "얼마나 더 사면 돼요?"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Dạ, chừng bốn trăm ngàn nữa.",
+   "ko": "네, 한 40만 동어치요."
+  }
+ ]
+}

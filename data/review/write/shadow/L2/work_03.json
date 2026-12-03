@@ -1,0 +1,89 @@
+{
+ "id": "work_03",
+ "level": "L2",
+ "part": "학교·직장",
+ "title": "발표 전 긴장",
+ "b": "같은 조 친구",
+ "writer": "claude",
+ "expressions": [
+  "run quá",
+  "hít thở",
+  "nội dung",
+  "tập trung",
+  "có vẻ"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Tới lượt nhóm mình rồi. Tui run quá.",
+   "ko": "이제 우리 조 차례야. 너무 떨려."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Bình tĩnh. Hít thở sâu vô.",
+   "ko": "진정해. 숨을 깊이 들이쉬어."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Tui quên hết nội dung rồi.",
+   "ko": "내용을 다 까먹었어."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Có giấy mà, nhìn giấy đọc.",
+   "ko": "종이가 있잖아, 보고 읽어."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Tay tui run, đọc hổng được chữ nào.",
+   "ko": "손이 떨려서 한 글자도 못 읽겠어."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Vậy tập trung nhìn tui thôi, đừng nhìn ai hết.",
+   "ko": "그럼 나만 집중해서 봐, 다른 사람은 보지 마."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Nhìn bạn tui còn mắc cười hơn.",
+   "ko": "너를 보면 더 웃음이 나."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Mắc cười thì hết run. Tốt mà.",
+   "ko": "웃음이 나면 안 떨리잖아. 잘됐네."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Có vẻ cô đang nhìn mình kìa.",
+   "ko": "선생님이 우리를 보고 계신 것 같아."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Rồi, đi lên. Bạn nói phần đầu, tui nói phần sau.",
+   "ko": "자, 올라가자. 네가 앞부분을 말하고 내가 뒷부분을 말할게."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Phần đầu là gì?",
+   "ko": "앞부분이 뭐지?"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "\"Xin chào cô và các bạn.\" Nói xong câu đó là hết run liền.",
+   "ko": "\"선생님, 여러분, 안녕하세요.\" 그 말만 하면 바로 안 떨릴 거야."
+  }
+ ]
+}

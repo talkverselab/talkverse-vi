@@ -1,0 +1,89 @@
+{
+ "id": "shop_07",
+ "level": "L2",
+ "part": "쇼핑·맛집",
+ "title": "배달 음식 시키기",
+ "b": "같이 사는 친구",
+ "writer": "claude",
+ "expressions": [
+  "đặt đồ ăn",
+  "phí giao",
+  "tới chưa",
+  "lạc đường",
+  "nguội"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Đói quá. Mình đặt đồ ăn đi.",
+   "ko": "배고파. 우리 배달시키자."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Đặt gì?",
+   "ko": "뭘 시켜?"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Cơm gà. Quán này phí giao có mười ngàn.",
+   "ko": "치킨 라이스. 이 가게는 배달비가 만 동밖에 안 해."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Được. Đặt hai phần nha.",
+   "ko": "좋아. 두 개 시켜."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Rồi. Ba chục phút nữa tới.",
+   "ko": "됐어. 30분 뒤에 온대."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Một tiếng rồi đó. Tới chưa?",
+   "ko": "벌써 한 시간이야. 아직이야?"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Để tui coi… Ủa, anh giao hàng đang chạy ra hướng sân bay.",
+   "ko": "어디 보자… 어, 배달 기사님이 공항 쪽으로 가고 있어."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Sân bay? Nhà mình đâu có gần sân bay.",
+   "ko": "공항? 우리 집은 공항 근처가 아니잖아."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Chắc ảnh lạc đường rồi. Để tui gọi.",
+   "ko": "길을 잃으셨나 봐. 전화해 볼게."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Ảnh nói sao?",
+   "ko": "뭐라고 하셔?"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Ảnh nói xin lỗi, ảnh mới làm bữa đầu. Mười phút nữa tới.",
+   "ko": "죄송하대, 오늘이 일 시작한 첫날이래. 10분 뒤에 온대."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Thôi kệ. Cơm nguội cũng được, miễn là cơm tới.",
+   "ko": "됐어. 식은 밥도 괜찮아, 오기만 하면 돼."
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "friend_09",
+ "level": "L2",
+ "part": "친구",
+ "title": "서로 말 가르쳐 주기",
+ "b": "말을 가르쳐 주는 친구",
+ "writer": "claude",
+ "expressions": [
+  "cỡ nào",
+  "lặp lại",
+  "gần đúng",
+  "líu lưỡi",
+  "từ từ"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Bữa nay tui dạy bạn một câu khó nha.",
+   "ko": "오늘은 내가 어려운 문장을 하나 가르쳐 줄게."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Khó cỡ nào? Tui mới học được ba tháng mà.",
+   "ko": "얼마나 어려운데? 나는 배운 지 석 달밖에 안 됐잖아."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Dễ thôi. Nói theo tui nha: \"rắn\".",
+   "ko": "쉬워. 따라 해 봐. \"란(뱀)\"."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "\"Rắn.\"",
+   "ko": "\"란.\""
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Gần đúng rồi. Giờ nói: \"lúa nếp là lúa nếp làng\".",
+   "ko": "거의 맞아. 이제 이걸 말해 봐. \"루어 넵 라 루어 넵 랑\"."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Lúa… nếp… Thôi, lặp lại chậm chậm giùm tui.",
+   "ko": "루어… 넵… 잠깐, 천천히 다시 말해 줘."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "\"Lúa nếp là lúa nếp làng.\"",
+   "ko": "\"루어 넵 라 루어 넵 랑.\""
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "\"Núa lếp nà núa lếp nàng.\"",
+   "ko": "\"누어 렙 나 누어 렙 낭.\""
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Ha ha, bạn líu lưỡi rồi!",
+   "ko": "하하, 혀가 꼬였네!"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Câu này người Việt nói còn trật mà.",
+   "ko": "이건 베트남 사람도 틀리는 문장이잖아."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Ừ, tui cũng nói trật hoài. Thôi, từ từ tập.",
+   "ko": "응, 나도 맨날 틀려. 됐어, 천천히 연습하자."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Vậy mai tới lượt tui dạy bạn một câu khó của tui.",
+   "ko": "그럼 내일은 내가 어려운 문장을 하나 가르쳐 줄 차례야."
+  }
+ ]
+}

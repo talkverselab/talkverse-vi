@@ -1,0 +1,89 @@
+{
+ "id": "friend_02",
+ "level": "L2",
+ "part": "친구",
+ "title": "친구 집에 초대받은 날",
+ "b": "집으로 초대한 친구",
+ "writer": "claude",
+ "expressions": [
+  "tới chơi",
+  "đừng khách sáo",
+  "tự nhiên",
+  "no muốn xỉu",
+  "bữa khác"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Vô đi, vô đi. Nhà tui hơi chật nha.",
+   "ko": "들어와, 들어와. 우리 집이 좀 좁아."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Đâu có, nhà đẹp mà. Tui có mua ít trái cây nè.",
+   "ko": "아니야, 집 예쁜데. 과일을 조금 사 왔어."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Trời, tới chơi thôi, mua chi cho tốn tiền.",
+   "ko": "아이고, 그냥 놀러 오면 되지, 뭘 돈 들여 사 와."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Có gì đâu. Má bạn có nhà hông?",
+   "ko": "별것 아니야. 어머니는 집에 계셔?"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Có, má đang nấu cơm. Má ơi, bạn con tới rồi nè!",
+   "ko": "응, 밥하고 계셔. 엄마, 내 친구 왔어요!"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Dạ con chào cô. Thơm quá trời luôn.",
+   "ko": "안녕하세요. 냄새가 정말 좋아요."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Má nói bạn đừng khách sáo, cứ tự nhiên như ở nhà.",
+   "ko": "엄마가 어려워하지 말고 집처럼 편하게 있으래."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Vậy tui ăn thiệt đó nha.",
+   "ko": "그럼 나 진짜로 먹는다."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Ăn đi. Má tui mà thấy khách ăn ít là buồn lắm.",
+   "ko": "먹어. 우리 엄마는 손님이 적게 먹으면 서운해하셔."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Chén thứ ba rồi đó. Tui no muốn xỉu.",
+   "ko": "벌써 세 그릇째야. 배불러서 쓰러질 것 같아."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Chưa đâu, còn chè nữa.",
+   "ko": "아직 아니야, 째도 남았어."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Trời ơi… bữa khác tui tới, chắc phải nhịn đói trước một ngày.",
+   "ko": "아이고… 다음에 올 때는 하루 전부터 굶고 와야겠다."
+  }
+ ]
+}

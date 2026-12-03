@@ -1,0 +1,89 @@
+{
+ "id": "hobby_04",
+ "level": "L2",
+ "part": "흥미·취미",
+ "title": "베트남 요리 배우기",
+ "b": "요리를 잘하는 친구",
+ "writer": "claude",
+ "expressions": [
+  "vô bếp",
+  "đơn giản",
+  "cẩn thận",
+  "nêm",
+  "thành công"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Bữa nay bạn dạy tui nấu canh chua nha.",
+   "ko": "오늘 나한테 까인쭈어 끓이는 걸 가르쳐 줘."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Được. Vô bếp đi. Món này đơn giản lắm.",
+   "ko": "좋아. 부엌으로 와. 이 요리는 아주 간단해."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Trước tiên làm gì?",
+   "ko": "먼저 뭘 해?"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Cắt cà chua với thơm. Cẩn thận con dao nha.",
+   "ko": "토마토랑 파인애플을 썰어. 칼 조심해."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Rồi. Giờ bỏ cá vô hả?",
+   "ko": "됐어. 이제 생선을 넣어?"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Khoan, nước chưa sôi mà.",
+   "ko": "잠깐, 물이 아직 안 끓었잖아."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Sôi rồi nè. Nêm gì nữa?",
+   "ko": "이제 끓는다. 간은 뭘로 해?"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Chút đường, chút nước mắm, chút me.",
+   "ko": "설탕 조금, 느억맘 조금, 타마린드 조금."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "\"Chút\" là bao nhiêu?",
+   "ko": "\"조금\"이 얼마큼이야?"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Thì… nêm tới khi nào thấy ngon.",
+   "ko": "그게… 맛있어질 때까지 넣는 거야."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Trời, vậy mà nói đơn giản. Để tui thử… Ủa, ngon thiệt!",
+   "ko": "아이고, 그런데 간단하다고 했어? 한번 먹어 볼게… 어, 진짜 맛있네!"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Thấy chưa, thành công rồi đó. Lần sau bạn nấu, tui ngồi ăn.",
+   "ko": "거봐, 성공했잖아. 다음에는 네가 끓여, 나는 앉아서 먹을게."
+  }
+ ]
+}

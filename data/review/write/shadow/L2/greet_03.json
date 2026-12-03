@@ -101,5 +101,55 @@
    "tl": "Vậy là hợp nhau quá rồi còn gì.",
    "ko": "그럼 우리 딱 맞네."
   }
- ]
+ ],
+ "para_raw": {
+  "1": [
+   "Chào anh, anh mới tham gia nhóm mình lần đầu hả?",
+   "Chào anh, anh mới ghé nhóm mình lần đầu đúng không?"
+  ],
+  "2": [
+   "Ừ, lần đầu. Anh thấy hơi hồi hộp.",
+   "Ừ, lần đầu. Anh hơi lo quá."
+  ],
+  "3": [
+   "Lo chi, ở đây ai cũng nói sai bét nhè hết.",
+   "Run gì chứ, ở đây ai nói cũng sai hết á."
+  ],
+  "4": [
+   "Vậy hả? Vậy thì anh nhẹ lòng rồi.",
+   "Vậy sao? Vậy thì anh đỡ lo rồi."
+  ],
+  "5": [
+   "Em là Vy. Còn anh tên là chi?",
+   "Em tên Vy. Còn anh tên gì vậy?"
+  ],
+  "6": [
+   "Anh là Alex. Vy đang học năm mấy rồi?",
+   "Anh tên Alex. Vy học tới năm mấy rồi?"
+  ],
+  "7": [
+   "Em năm ba. Em học tiếng Anh mà khó muốn chết.",
+   "Em năm ba. Đang học tiếng Anh mà khó xỉu luôn."
+  ],
+  "8": [
+   "Tiếng Việt cũng vậy thôi. Mấy cái dấu làm anh nhức óc.",
+   "Tiếng Việt cũng thế. Mấy cái dấu làm anh đau đầu quá."
+  ],
+  "9": [
+   "Vậy mình đổi cho nhau đi. Em chỉ dấu, anh chỉ em tiếng Anh.",
+   "Vậy mình trao đổi đi. Em dạy dấu, anh dạy em tiếng Anh."
+  ],
+  "10": [
+   "Đồng ý luôn. Mà anh dạy hơi tệ nha.",
+   "Chốt luôn. Nhưng mà anh dạy dở lắm đó."
+  ],
+  "11": [
+   "Không sao đâu, em học cũng dở vậy đó.",
+   "Hổng sao, em học cũng tệ lắm."
+  ],
+  "12": [
+   "Vậy là đúng bài rồi còn gì.",
+   "Vậy là quá hợp nhau luôn rồi."
+  ]
+ }
 }

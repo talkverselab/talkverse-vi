@@ -1,0 +1,89 @@
+{
+ "id": "hobby_09",
+ "level": "L2",
+ "part": "흥미·취미",
+ "title": "식물 키우기",
+ "b": "식물 가게 주인",
+ "writer": "claude",
+ "expressions": [
+  "chăm sóc",
+  "tắm nắng",
+  "vấn đề",
+  "cách",
+  "nếu như"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Cô ơi, cây này con mua tuần trước, giờ lá vàng hết rồi.",
+   "ko": "아주머니, 이 화분을 지난주에 샀는데 잎이 다 노래졌어요."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Đưa cô coi. Con chăm sóc nó sao?",
+   "ko": "어디 보자. 어떻게 돌봤어?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ, ngày nào con cũng tưới nước ba lần.",
+   "ko": "네, 매일 물을 세 번씩 줬어요."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Trời đất, ba lần lận hả? Vấn đề là ở đó.",
+   "ko": "세상에, 세 번이나? 문제가 바로 그거야."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ủa, tưới nhiều hổng tốt hả cô?",
+   "ko": "어, 많이 주면 안 좋아요?"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Cây này một tuần tưới một lần thôi con.",
+   "ko": "이 화분은 일주일에 한 번만 주는 거야."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Chết, con tưởng nó khát nước.",
+   "ko": "아이고, 목마른 줄 알았어요."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Con có cho nó tắm nắng hông?",
+   "ko": "햇볕은 쬐어 줬어?"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Dạ hông, con để trong phòng tắm cho mát.",
+   "ko": "아니요, 시원하라고 욕실에 뒀어요."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Thôi rồi. Để cô chỉ cách cứu nó.",
+   "ko": "큰일이네. 살리는 방법을 알려 줄게."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Dạ. Nếu như nó sống lại, con hứa hổng thương nó nhiều quá nữa.",
+   "ko": "네. 다시 살아나면 너무 많이 아끼지 않겠다고 약속할게요."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Ừ, thương vừa vừa thôi, cây mới sống được.",
+   "ko": "그래, 적당히 아껴야 화분이 살지."
+  }
+ ]
+}

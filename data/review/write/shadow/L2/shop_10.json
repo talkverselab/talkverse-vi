@@ -1,0 +1,89 @@
+{
+ "id": "shop_10",
+ "level": "L2",
+ "part": "쇼핑·맛집",
+ "title": "밥값 나눠 내기",
+ "b": "같이 밥 먹은 친구",
+ "writer": "claude",
+ "expressions": [
+  "chia tiền",
+  "ai kêu gì",
+  "mời",
+  "lần sau",
+  "huề"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Ăn xong rồi. Giờ chia tiền sao đây?",
+   "ko": "다 먹었다. 이제 돈은 어떻게 나눠?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Chia đôi cho lẹ.",
+   "ko": "빨리 반으로 나누자."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Khoan. Bạn kêu ba món, tui kêu có một.",
+   "ko": "잠깐. 너는 세 가지를 시켰고 나는 하나만 시켰어."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Mà bạn ăn món của tui nữa mà.",
+   "ko": "근데 너는 내 것도 먹었잖아."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Tui ăn thử có một miếng.",
+   "ko": "한 입 맛만 봤지."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Một miếng mà hết nửa dĩa.",
+   "ko": "한 입에 접시 절반이 없어졌는데."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Thôi được, vậy ai kêu gì thì trả cái đó.",
+   "ko": "알았어, 그럼 각자 시킨 것만 내자."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Vậy ly nước bạn uống của tui tính sao?",
+   "ko": "그럼 네가 마신 내 음료수는 어떻게 계산해?"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Trời, tính kỹ dữ vậy.",
+   "ko": "아이고, 계산을 참 꼼꼼하게도 한다."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Giỡn thôi. Bữa nay tui mời.",
+   "ko": "농담이야. 오늘은 내가 살게."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Thiệt hả? Vậy lần sau tui mời lại, coi như huề.",
+   "ko": "진짜? 그럼 다음에는 내가 살게, 그걸로 퉁치자."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Được. Mà lần sau mình đi ăn chỗ mắc hơn nha.",
+   "ko": "좋아. 근데 다음에는 더 비싼 데로 가자."
+  }
+ ]
+}

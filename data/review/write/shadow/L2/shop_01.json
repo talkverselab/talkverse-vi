@@ -1,0 +1,89 @@
+{
+ "id": "shop_01",
+ "level": "L2",
+ "part": "쇼핑·맛집",
+ "title": "시장에서 값 깎기",
+ "b": "시장 옷 가게 주인",
+ "writer": "claude",
+ "expressions": [
+  "bao nhiêu",
+  "mắc quá",
+  "bớt chút đi",
+  "mua mở hàng",
+  "lỗ vốn"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Cô ơi, cái áo này bao nhiêu vậy cô?",
+   "ko": "아주머니, 이 옷은 얼마예요?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Ba trăm ngàn con.",
+   "ko": "30만 동이야."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Mắc quá cô ơi. Bớt chút đi cô.",
+   "ko": "너무 비싸요. 좀 깎아 주세요."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Hàng đẹp mà con. Thôi, hai trăm tám.",
+   "ko": "물건이 좋잖아. 그래, 28만."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Một trăm rưỡi nha cô.",
+   "ko": "15만으로 해 주세요."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Trời, trả vậy cô lỗ vốn sao.",
+   "ko": "아이고, 그렇게 부르면 내가 밑지잖아."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Con là sinh viên mà cô.",
+   "ko": "저는 학생이잖아요."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Sinh viên gì mà trả giá giỏi dữ vậy. Hai trăm.",
+   "ko": "무슨 학생이 값을 그렇게 잘 깎아. 20만."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Dạ thôi, con đi coi chỗ khác.",
+   "ko": "아니에요, 다른 데를 볼게요."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Khoan, khoan! Mua mở hàng cho cô, một trăm bảy.",
+   "ko": "잠깐, 잠깐! 오늘 첫 손님이니까 17만."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Dạ, vậy con lấy. Cô cười lên đi cô.",
+   "ko": "네, 그럼 살게요. 웃으세요."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Cười gì nổi. Ai dạy con trả giá vậy? Mai dắt người đó tới đây cho cô coi mặt.",
+   "ko": "웃음이 나오겠어? 누가 값 깎는 걸 가르쳤어? 내일 그 사람을 데려와 봐, 얼굴 좀 보게."
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "hobby_10",
+ "level": "L2",
+ "part": "흥미·취미",
+ "title": "다녀온 여행 이야기",
+ "b": "여행을 좋아하는 친구",
+ "writer": "claude",
+ "expressions": [
+  "trải nghiệm",
+  "cuộc sống",
+  "thế giới",
+  "lý do",
+  "với lại"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Bạn đi được bao nhiêu nước rồi?",
+   "ko": "지금까지 몇 나라를 가 봤어?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Mười hai nước. Việt Nam là nước thứ mười ba.",
+   "ko": "열두 나라. 베트남이 열세 번째야."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Ghê vậy. Lý do gì mà bạn thích đi dữ vậy?",
+   "ko": "대단하다. 무슨 이유로 그렇게 다니는 걸 좋아해?"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Tui muốn coi cuộc sống ở mỗi nơi khác nhau sao.",
+   "ko": "곳곳의 삶이 어떻게 다른지 보고 싶어서."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Vậy trải nghiệm nào nhớ nhứt?",
+   "ko": "그럼 제일 기억에 남는 경험은 뭐야?"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Bị lạc đường ở đây, rồi một bà cụ dắt tui về tới khách sạn.",
+   "ko": "여기서 길을 잃었는데, 할머니 한 분이 호텔까지 데려다주신 일."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Dễ thương ghê. Bà có nói gì hông?",
+   "ko": "정말 다정하시다. 할머니가 뭐라고 하셨어?"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Bà nói nhiều lắm, mà tui hiểu có một chữ \"ăn\".",
+   "ko": "말씀을 많이 하셨는데, 나는 \"먹어\" 한마디만 알아들었어."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Ha ha, chắc bà hỏi bạn ăn cơm chưa.",
+   "ko": "하하, 아마 밥은 먹었냐고 물으셨을 거야."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Ừ, với lại bà còn cho tui hai trái chuối.",
+   "ko": "응, 그리고 바나나도 두 개 주셨어."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Thế giới rộng vậy mà bạn nhớ nhứt là trái chuối hả?",
+   "ko": "세상이 그렇게 넓은데 제일 기억에 남는 게 바나나야?"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Chuối ngon mà. Với lại hổng có nơi nào người ta tốt như vậy.",
+   "ko": "바나나가 맛있었거든. 그리고 사람들이 그렇게 친절한 곳은 어디에도 없었어."
+  }
+ ]
+}

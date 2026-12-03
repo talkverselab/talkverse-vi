@@ -1,0 +1,103 @@
+{
+ "id": "shop_06",
+ "level": "L2",
+ "part": "쇼핑·맛집",
+ "title": "카페 주문이 바뀜",
+ "b": "카페 점원",
+ "writer": "claude",
+ "expressions": [
+  "kêu lộn",
+  "hổng phải",
+  "đổi lại",
+  "uống luôn",
+  "có lẽ"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Em ơi, ly này hổng phải của anh.",
+   "ko": "저기요, 이건 제 것이 아닌데요.",
+   "tl_f": "Em ơi, ly này hổng phải của chị.",
+   "ko_f": "저기요, 이건 제 것이 아닌데요."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Dạ? Anh kêu trà đào mà?",
+   "ko": "네? 복숭아차를 시키셨잖아요?",
+   "tl_f": "Dạ? Chị kêu trà đào mà?",
+   "ko_f": "네? 복숭아차를 시키셨잖아요?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Hông, anh kêu cà phê sữa.",
+   "ko": "아니요, 연유 커피를 시켰어요.",
+   "tl_f": "Hông, chị kêu cà phê sữa.",
+   "ko_f": "아니요, 연유 커피를 시켰어요."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Dạ chết, em kêu lộn rồi. Em xin lỗi.",
+   "ko": "아이고, 제가 주문을 잘못 넣었네요. 죄송합니다."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Hổng sao. Em đổi lại giùm anh nha.",
+   "ko": "괜찮아요. 바꿔 주세요.",
+   "tl_f": "Hổng sao. Em đổi lại giùm chị nha.",
+   "ko_f": "괜찮아요. 바꿔 주세요."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Dạ. Mà ly trà đào này anh uống luôn đi, em mời.",
+   "ko": "네. 그런데 이 복숭아차는 그냥 드세요, 제가 드리는 거예요.",
+   "tl_f": "Dạ. Mà ly trà đào này chị uống luôn đi, em mời.",
+   "ko_f": "네. 그런데 이 복숭아차는 그냥 드세요, 제가 드리는 거예요."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Thiệt hả? Vậy cảm ơn em.",
+   "ko": "정말요? 그럼 고마워요."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Dạ, cà phê của anh đây.",
+   "ko": "네, 커피 나왔습니다.",
+   "tl_f": "Dạ, cà phê của chị đây.",
+   "ko_f": "네, 커피 나왔습니다."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Ủa, ly này là cà phê đen mà em.",
+   "ko": "어, 이건 블랙커피인데요."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Trời ơi, em lại lộn nữa rồi.",
+   "ko": "아이고, 제가 또 틀렸네요."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Thôi, có lẽ bữa nay anh uống ba ly luôn.",
+   "ko": "됐어요, 오늘은 세 잔을 다 마셔야 할 것 같네요.",
+   "tl_f": "Thôi, có lẽ bữa nay chị uống ba ly luôn.",
+   "ko_f": "됐어요, 오늘은 세 잔을 다 마셔야 할 것 같네요."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Dạ, ly thứ ba em hứa là đúng. Còn hổng đúng nữa thì em mời luôn bánh.",
+   "ko": "네, 세 번째 잔은 꼭 맞게 드릴게요. 또 틀리면 케이크도 드릴게요."
+  }
+ ]
+}

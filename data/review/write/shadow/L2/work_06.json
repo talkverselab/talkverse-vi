@@ -1,0 +1,99 @@
+{
+ "id": "work_06",
+ "level": "L2",
+ "part": "학교·직장",
+ "title": "새 동료와 인사",
+ "b": "오늘 처음 온 동료",
+ "writer": "claude",
+ "expressions": [
+  "làm việc",
+  "vị trí",
+  "có gì cứ hỏi",
+  "nghề",
+  "anh chị"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Chào anh, em là Minh, mới vô làm việc bữa nay.",
+   "ko": "안녕하세요, 저는 민이고 오늘 처음 출근했어요.",
+   "tl_f": "Chào chị, em là Minh, mới vô làm việc bữa nay.",
+   "ko_f": "안녕하세요, 저는 민이고 오늘 처음 출근했어요."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Chào em. Em làm ở vị trí nào?",
+   "ko": "반가워. 무슨 일을 맡았어?"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Dạ, em làm bên thiết kế.",
+   "ko": "네, 디자인 쪽에서 일해요."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Vậy ngồi kế anh rồi. Có gì cứ hỏi nha.",
+   "ko": "그럼 내 옆자리네. 뭐든 편하게 물어봐.",
+   "tl_f": "Vậy ngồi kế chị rồi. Có gì cứ hỏi nha.",
+   "ko_f": "그럼 내 옆자리네. 뭐든 편하게 물어봐."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Dạ. Anh ơi, máy pha cà phê ở đâu?",
+   "ko": "네. 저기, 커피 기계는 어디에 있어요?",
+   "tl_f": "Dạ. Chị ơi, máy pha cà phê ở đâu?",
+   "ko_f": "네. 저기, 커피 기계는 어디에 있어요?"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Cuối phòng. Mà nó hư ba tháng rồi.",
+   "ko": "사무실 끝에. 근데 석 달째 고장이야."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Dạ. Vậy còn máy in?",
+   "ko": "네. 그럼 프린터는요?"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Cũng hư luôn.",
+   "ko": "그것도 고장이야."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Ủa, vậy ở đây cái gì còn chạy vậy anh?",
+   "ko": "어, 그럼 여기서 되는 게 뭐예요?",
+   "tl_f": "Ủa, vậy ở đây cái gì còn chạy vậy chị?",
+   "ko_f": "어, 그럼 여기서 되는 게 뭐예요?"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Máy lạnh. Chạy mạnh lắm, mai em nhớ đem áo khoác.",
+   "ko": "에어컨. 아주 세게 돼, 내일은 겉옷을 꼭 챙겨 와."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Dạ. Nghề này có vẻ cần sức khỏe ha anh.",
+   "ko": "네. 이 일은 체력이 필요한 것 같네요.",
+   "tl_f": "Dạ. Nghề này có vẻ cần sức khỏe ha chị.",
+   "ko_f": "네. 이 일은 체력이 필요한 것 같네요."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Ừ. Chào mừng em tới công ty. Mấy anh chị ở đây vui lắm.",
+   "ko": "응. 입사를 환영해. 여기 선배들은 다 재미있어."
+  }
+ ]
+}

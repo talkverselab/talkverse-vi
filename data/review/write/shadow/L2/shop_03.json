@@ -1,0 +1,89 @@
+{
+ "id": "shop_03",
+ "level": "L2",
+ "part": "쇼핑·맛집",
+ "title": "기념품 고르기",
+ "b": "기념품 가게 주인",
+ "writer": "claude",
+ "expressions": [
+  "người thân",
+  "tất cả",
+  "làm quà",
+  "ăn thử",
+  "gói lại"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Con kiếm gì đó con?",
+   "ko": "뭘 찾아?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Dạ, con muốn mua quà cho người thân ở nhà.",
+   "ko": "네, 집에 있는 가족한테 줄 선물을 사려고요."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Mua cho mấy người?",
+   "ko": "몇 명한테 줄 건데?"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Dạ, tất cả là tám người.",
+   "ko": "네, 전부 여덟 명이요."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Nhiều dữ. Vậy lấy cà phê hay bánh dừa?",
+   "ko": "많네. 그럼 커피로 할래, 코코넛 과자로 할래?"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Cái nào làm quà thì tốt hơn cô?",
+   "ko": "선물로는 어느 쪽이 더 좋아요?"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Cà phê thì thơm, bánh dừa thì ai cũng ăn được.",
+   "ko": "커피는 향이 좋고, 코코넛 과자는 누구나 먹을 수 있지."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Vậy con lấy tám bịch bánh dừa.",
+   "ko": "그럼 코코넛 과자 여덟 봉지를 주세요."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Con ăn thử chưa? Thử một miếng đi.",
+   "ko": "먹어 봤어? 한 조각 먹어 봐."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Dạ… ngon quá. Cô cho con mười bịch đi.",
+   "ko": "네… 정말 맛있네요. 열 봉지 주세요."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Ủa, tám người mà?",
+   "ko": "어, 여덟 명이라며?"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Dạ, hai bịch con ăn trên máy bay. Cô gói lại giùm con nha.",
+   "ko": "네, 두 봉지는 제가 비행기에서 먹으려고요. 싸 주세요."
+  }
+ ]
+}

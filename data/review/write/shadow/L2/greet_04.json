@@ -85,5 +85,55 @@
    "tl": "Yên tâm, tới nơi mình mới giỡn tiếp.",
    "ko": "걱정 마요, 장난은 도착해서 또 칠게요."
   }
- ]
+ ],
+ "para_raw": {
+  "1": [
+   "Cho mình hỏi, chỗ này có ai ngồi chưa bạn?",
+   "Xin lỗi, chỗ này có người ngồi chưa bạn?"
+  ],
+  "2": [
+   "Không có, bạn ngồi đi.",
+   "Trống mà, bạn ngồi đi."
+  ],
+  "3": [
+   "Cảm ơn nha. Xe này chạy đi Mũi Né đúng hông bạn?",
+   "Cảm ơn nhen. Xe này đi Mũi Né phải không bạn?"
+  ],
+  "4": [
+   "Ủa, xe này đi Đà Lạt mà bạn ơi.",
+   "Ủa, sao xe này đi Đà Lạt mà bạn?"
+  ],
+  "5": [
+   "Hả? Thiệt hả? Chết rồi!",
+   "Sao? Thiệt không? Thôi chết rồi!"
+  ],
+  "6": [
+   "Đùa thôi, đi Mũi Né mà.",
+   "Giỡn xíu thôi, đi Mũi Né đó."
+  ],
+  "7": [
+   "Trời đất, hết hồn. Tim mình muốn nhảy ra ngoài luôn.",
+   "Trời ơi, hú hồn. Tim mình muốn rớt ra ngoài luôn nè."
+  ],
+  "8": [
+   "Xin lỗi nha. Tại thấy mặt bạn nghiêm trọng quá.",
+   "Thông cảm nha. Tại mặt bạn nhìn nghiêm túc quá."
+  ],
+  "9": [
+   "Tại lần đầu mình đi xe khách ở Việt Nam mà.",
+   "Đây là lần đầu mình đi xe khách ở Việt Nam đó."
+  ],
+  "10": [
+   "Vậy để mình dẫn đường cho. Không tốn phí luôn.",
+   "Vậy để mình làm hướng dẫn viên cho. Free luôn nha."
+  ],
+  "11": [
+   "Hướng dẫn viên mà hay giỡn vậy, mình hơi lo đó.",
+   "Hướng dẫn viên mà giỡn kiểu này, mình thấy lo ghê."
+  ],
+  "12": [
+   "Yên tâm đi, tới nơi mình mới giỡn tiếp.",
+   "Đừng lo, tới nơi rồi mình mới giỡn tiếp cho."
+  ]
+ }
 }

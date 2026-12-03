@@ -1,0 +1,89 @@
+{
+ "id": "friend_08",
+ "level": "L2",
+ "part": "친구",
+ "title": "비가 와서 바뀐 계획",
+ "b": "약속한 친구",
+ "writer": "claude",
+ "expressions": [
+  "mưa bự",
+  "hủy",
+  "tiếc ghê",
+  "hay là",
+  "vậy cũng vui"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Alô, bạn ra khỏi nhà chưa?",
+   "ko": "여보세요, 집에서 나왔어?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Chưa, ngoài này mưa bự quá.",
+   "ko": "아직, 여기 비가 엄청 와."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Bên tui cũng vậy. Chắc phải hủy đi công viên rồi.",
+   "ko": "여기도 그래. 공원 가는 건 취소해야겠다."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Tiếc ghê. Tui chuẩn bị đồ ăn hết rồi.",
+   "ko": "진짜 아쉽다. 먹을 것도 다 준비했는데."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Bạn làm gì vậy?",
+   "ko": "뭘 만들었어?"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Bánh mì kẹp với trứng luộc.",
+   "ko": "샌드위치랑 삶은 계란."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Trời, nghe là thấy đói.",
+   "ko": "아, 듣기만 해도 배고프다."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Hay là bạn qua nhà tui ăn?",
+   "ko": "아니면 네가 우리 집에 와서 먹을래?"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Mưa vầy sao qua được.",
+   "ko": "비가 이렇게 오는데 어떻게 가."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Vậy mở điện thoại lên, mình vừa ăn vừa nói chuyện.",
+   "ko": "그럼 영상 통화를 켜고, 먹으면서 얘기하자."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Mà tui đâu có gì ăn.",
+   "ko": "근데 나는 먹을 게 없는데."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Thì bạn coi tui ăn. Vậy cũng vui mà.",
+   "ko": "그럼 너는 내가 먹는 걸 봐. 그것도 재미있잖아."
+  }
+ ]
+}

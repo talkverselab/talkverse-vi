@@ -1,0 +1,89 @@
+{
+ "id": "friend_07",
+ "level": "L2",
+ "part": "친구",
+ "title": "사진 보며 수다",
+ "b": "여행을 같이 다녀온 친구",
+ "writer": "claude",
+ "expressions": [
+  "coi nè",
+  "nhắm mắt",
+  "mắc cười",
+  "xóa giùm",
+  "kỷ niệm"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Coi nè, hình đi Đà Lạt bữa trước.",
+   "ko": "이것 봐, 저번에 달랏 갔을 때 사진이야."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Đâu, đưa tui coi. Trời, đẹp ghê.",
+   "ko": "어디, 나도 보여 줘. 와, 진짜 예쁘다."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Tấm này chụp ở đồi thông nè.",
+   "ko": "이건 소나무 언덕에서 찍은 거야."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Ủa, sao tấm nào tui cũng nhắm mắt vậy?",
+   "ko": "어, 왜 사진마다 내가 눈을 감고 있어?"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Tại bạn cứ chớp mắt lúc tui bấm máy.",
+   "ko": "내가 셔터를 누를 때마다 네가 눈을 깜빡여서 그래."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Tấm này còn há miệng nữa. Mắc cười quá.",
+   "ko": "이건 입까지 벌리고 있네. 너무 웃겨."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Tấm đó tui thích nhứt đó.",
+   "ko": "나는 그 사진이 제일 좋아."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Thôi, xóa giùm đi.",
+   "ko": "됐어, 지워 줘."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Xóa chi, để làm kỷ niệm.",
+   "ko": "왜 지워, 추억으로 남겨야지."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Kỷ niệm gì mà xấu dữ vậy.",
+   "ko": "무슨 추억이 이렇게 못생겼어."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Vậy lần sau đi nữa, chụp lại tấm đẹp hơn.",
+   "ko": "그럼 다음에 또 가서 더 잘 나온 걸 찍자."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Được. Mà lần sau tui đeo kính mát cho chắc.",
+   "ko": "좋아. 근데 다음에는 확실하게 선글라스를 쓸래."
+  }
+ ]
+}

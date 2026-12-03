@@ -1,0 +1,89 @@
+{
+ "id": "friend_01",
+ "level": "L2",
+ "part": "친구",
+ "title": "주말 계획 짜기",
+ "b": "친한 친구",
+ "writer": "claude",
+ "expressions": [
+  "có gì vui hông",
+  "ngán",
+  "nghe được đó",
+  "bao",
+  "chốt"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Cuối tuần này có gì vui hông?",
+   "ko": "이번 주말에 뭐 재미있는 일 없어?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Chưa biết nữa. Ở nhà hoài cũng ngán.",
+   "ko": "아직 모르겠어. 집에만 있는 것도 지겨워."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Hay là mình đi Vũng Tàu?",
+   "ko": "우리 붕따우에 갈까?"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Nghe được đó. Đi bằng gì?",
+   "ko": "그거 괜찮네. 뭘 타고 가?"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Đi xe máy. Bạn chở tui.",
+   "ko": "오토바이로. 네가 나를 태워."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ủa, sao hổng phải bạn chở?",
+   "ko": "어, 왜 네가 안 태우고?"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Tại tui đâu có biết chạy xe.",
+   "ko": "나는 오토바이를 못 타잖아."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Vậy tui chở, bạn bao ăn hải sản nha.",
+   "ko": "그럼 내가 태울 테니까 네가 해산물을 사."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Bao luôn. Mà ăn ít ít thôi nha.",
+   "ko": "살게. 대신 조금만 먹어."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Hổng dám hứa. Tui ăn khỏe lắm.",
+   "ko": "약속은 못 해. 나 많이 먹거든."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Thôi kệ, chốt nha. Sáu giờ sáng đi.",
+   "ko": "에라 모르겠다, 정한 거다. 아침 6시에 가자."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Sáu giờ hả? Vậy bạn phải gọi tui dậy đó.",
+   "ko": "6시? 그럼 네가 나를 깨워 줘야 해."
+  }
+ ]
+}

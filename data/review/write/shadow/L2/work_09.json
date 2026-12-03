@@ -1,0 +1,89 @@
+{
+ "id": "work_09",
+ "level": "L2",
+ "part": "학교·직장",
+ "title": "사무실 에어컨 온도",
+ "b": "옆자리 동료",
+ "writer": "claude",
+ "expressions": [
+  "lạnh run",
+  "tăng lên",
+  "thay đổi",
+  "chịu hổng nổi",
+  "quyết định"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Bạn ơi, bạn có thấy lạnh hông?",
+   "ko": "저기, 안 추워?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Hông, tui thấy mát mà.",
+   "ko": "아니, 나는 시원한데."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Tui lạnh run luôn nè. Máy lạnh mấy độ vậy?",
+   "ko": "나는 덜덜 떨려. 에어컨이 몇 도야?"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Mười tám độ.",
+   "ko": "18도."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Mười tám? Tăng lên chút được hông?",
+   "ko": "18도? 좀 올리면 안 돼?"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Tăng lên thì tui nóng, làm hổng nổi.",
+   "ko": "올리면 내가 더워서 일을 못 해."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Còn tui lạnh, chịu hổng nổi.",
+   "ko": "나는 추워서 못 견디겠어."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Vậy hai mươi lăm độ nha?",
+   "ko": "그럼 25도로 할까?"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Được, cảm ơn bạn.",
+   "ko": "좋아, 고마워."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Giỡn thôi. Hai mươi độ, hổng thay đổi nữa.",
+   "ko": "농담이야. 20도, 더는 안 바꿔."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Thôi được. Vậy tui quyết định mặc áo khoác, đội nón, quấn khăn.",
+   "ko": "알았어. 그럼 나는 겉옷을 입고 모자를 쓰고 목도리를 두르기로 정했어."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Nhìn bạn giống đi Đà Lạt ghê. Thôi, hai mươi hai độ đó.",
+   "ko": "너 꼭 달랏에 가는 사람 같다. 됐어, 22도로 해 줄게."
+  }
+ ]
+}

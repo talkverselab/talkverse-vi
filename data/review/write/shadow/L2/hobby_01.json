@@ -1,0 +1,89 @@
+{
+ "id": "hobby_01",
+ "level": "L2",
+ "part": "흥미·취미",
+ "title": "요즘 듣는 음악",
+ "b": "음악을 좋아하는 친구",
+ "writer": "claude",
+ "expressions": [
+  "nghe hoài",
+  "thật ra",
+  "có vẻ",
+  "ghiền",
+  "tất cả"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Bạn đeo tai nghe suốt ngày, nghe gì vậy?",
+   "ko": "하루 종일 이어폰을 끼고 있네, 뭘 들어?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Nhạc Việt. Tui nghe hoài một bài thôi.",
+   "ko": "베트남 노래. 한 곡만 계속 들어."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Một bài thôi hả? Hổng ngán sao?",
+   "ko": "한 곡만? 안 질려?"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Hông. Thật ra tui nghe để học tiếng Việt.",
+   "ko": "아니. 사실 베트남어를 배우려고 듣는 거야."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Vậy bạn hiểu tất cả lời bài hát chưa?",
+   "ko": "그럼 가사는 전부 알아들어?"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Hiểu được ba chữ: \"anh\", \"em\", \"nhớ\".",
+   "ko": "세 낱말은 알아들어. \"오빠\", \"너\", \"보고 싶다\"."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ha ha, bài nào cũng có ba chữ đó hết.",
+   "ko": "하하, 그 세 낱말은 노래마다 다 있어."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Vậy là tui hiểu được tất cả nhạc Việt rồi.",
+   "ko": "그럼 나는 베트남 노래를 전부 알아듣는 거네."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Có vẻ bạn ghiền nhạc buồn ha.",
+   "ko": "너는 슬픈 노래에 빠진 것 같네."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Ừ, nhạc buồn hát chậm, dễ nghe hơn.",
+   "ko": "응, 슬픈 노래는 천천히 불러서 듣기가 더 쉬워."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Vậy để tui gởi cho bạn mấy bài nữa.",
+   "ko": "그럼 내가 몇 곡 더 보내 줄게."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Gởi đi. Mà nhớ lựa bài nào có \"anh\", \"em\", \"nhớ\" nha.",
+   "ko": "보내 줘. 근데 \"오빠\", \"너\", \"보고 싶다\"가 있는 걸로 골라 줘."
+  }
+ ]
+}

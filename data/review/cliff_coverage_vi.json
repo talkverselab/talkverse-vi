@@ -1,0 +1,48 @@
+{
+ "episodes": {
+  "app": 189,
+  "new": 57
+ },
+ "levels": [
+  {
+   "level": "L0",
+   "words": 120,
+   "app": 111,
+   "app_new": 113,
+   "pct_app": 92.5,
+   "pct_all": 94.2
+  },
+  {
+   "level": "L1",
+   "words": 398,
+   "app": 347,
+   "app_new": 363,
+   "pct_app": 87.2,
+   "pct_all": 91.2
+  },
+  {
+   "level": "L2",
+   "words": 336,
+   "app": 167,
+   "app_new": 230,
+   "pct_app": 49.7,
+   "pct_all": 68.5
+  },
+  {
+   "level": "L3",
+   "words": 752,
+   "app": 233,
+   "app_new": 275,
+   "pct_app": 31.0,
+   "pct_all": 36.6
+  },
+  {
+   "level": "L4",
+   "words": 1004,
+   "app": 134,
+   "app_new": 184,
+   "pct_app": 13.3,
+   "pct_all": 18.3
+  }
+ ]
+}

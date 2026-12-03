@@ -1,0 +1,89 @@
+{
+ "id": "work_02",
+ "level": "L2",
+ "part": "학교·직장",
+ "title": "숙제 도와주기",
+ "b": "같이 공부하는 친구",
+ "writer": "claude",
+ "expressions": [
+  "kiểm tra",
+  "hoàn thành",
+  "làm sao",
+  "chép",
+  "tự làm"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Bạn làm bài tập xong chưa? Mai cô kiểm tra đó.",
+   "ko": "숙제 다 했어? 내일 선생님이 검사하셔."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Chưa. Tui mới hoàn thành được một nửa.",
+   "ko": "아직. 이제 절반을 끝냈어."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Câu ba bạn làm sao?",
+   "ko": "3번은 어떻게 했어?"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Câu ba tui hổng hiểu gì hết.",
+   "ko": "3번은 하나도 모르겠어."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Tui cũng vậy. Còn câu bốn?",
+   "ko": "나도 그래. 4번은?"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Câu bốn tui tính hỏi bạn đó.",
+   "ko": "4번은 너한테 물어보려고 했는데."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ủa, vậy bạn làm được câu nào?",
+   "ko": "어, 그럼 너는 몇 번을 풀었어?"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Câu một, viết tên với ngày tháng.",
+   "ko": "1번, 이름이랑 날짜 쓰기."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Trời đất. Thôi, cho tui chép câu một đi.",
+   "ko": "세상에. 됐어, 1번을 베끼게 해 줘."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Câu đó bạn phải tự làm chứ, tên bạn mà.",
+   "ko": "그건 네가 직접 써야지, 네 이름이잖아."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Ờ ha. Vậy mình ngồi làm chung, hai cái đầu chắc hơn một.",
+   "ko": "아 참. 그럼 같이 앉아서 하자, 머리 둘이 하나보다 낫겠지."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Hai cái đầu của mình cộng lại chắc mới bằng một.",
+   "ko": "우리 머리 둘을 합쳐야 겨우 하나일걸."
+  }
+ ]
+}

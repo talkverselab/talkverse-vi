@@ -85,5 +85,54 @@
    "tl": "Được luôn. Nhưng mai bạn ngồi xa ly nước ra nha.",
    "ko": "좋아요. 대신 내일은 물컵에서 멀리 앉아요."
   }
- ]
+ ],
+ "para_raw": {
+  "1": [
+   "Ơ, hôm qua bạn cũng ngồi chỗ này đúng hông?",
+   "Ủa, hôm qua thấy bạn ngồi bàn này nè, phải hông?"
+  ],
+  "2": [
+   "Đúng rồi. Bạn ngồi sát cửa sổ, uống ly cà phê sữa đá."
+  ],
+  "3": [
+   "Trời, nhớ chi mà kỹ dữ vậy?",
+   "Khiếp, sao mà nhớ rõ vậy luôn?"
+  ],
+  "4": [
+   "Thì tại bạn làm đổ nước lên máy tính mà.",
+   "Tại hồi đó bạn làm đổ ly nước vô máy tính đó."
+  ],
+  "5": [
+   "Thôi, đừng nói nữa, ngượng muốn chết.",
+   "Thôi, đừng nhắc lại, tui mắc cỡ chết luôn."
+  ],
+  "6": [
+   "Máy tính còn xài được hông?",
+   "Chiếc máy đó còn chạy bình thường hông?"
+  ],
+  "7": [
+   "Còn, may ghê. Mà bạn đi du lịch hả?",
+   "Vẫn chạy, hên quá chừng. Mà bạn là khách du lịch đúng hông?"
+  ],
+  "8": [
+   "Ừ, mình mới tới Sài Gòn được ba ngày thôi.",
+   "Ừ, mình mới ghé Sài Gòn được ba ngày nè."
+  ],
+  "9": [
+   "Mới ba ngày mà nói tiếng Việt siêu vậy?",
+   "Có ba ngày thôi mà nói tiếng Việt rành vậy?"
+  ],
+  "10": [
+   "Đâu có, mình chỉ biết gọi món thôi.",
+   "Đâu có đâu, mình chỉ biết gọi cà phê thôi hà."
+  ],
+  "11": [
+   "Vậy mai ra đây, mình chỉ cho vài câu.",
+   "Vậy mai lại ra đây, mình chỉ thêm cho nè."
+  ],
+  "12": [
+   "Ok luôn. Mà mai nhớ để ly nước xa xa nha.",
+   "Được đó. Mà mai bạn nhớ để ly nước cho xa máy tính nha."
+  ]
+ }
 }

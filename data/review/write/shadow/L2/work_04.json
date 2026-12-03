@@ -1,0 +1,97 @@
+{
+ "id": "work_04",
+ "level": "L2",
+ "part": "학교·직장",
+ "title": "화상 회의 연결",
+ "b": "같은 팀 동료",
+ "writer": "claude",
+ "expressions": [
+  "nghe rõ hông",
+  "tắt tiếng",
+  "thông tin",
+  "vấn đề",
+  "mở máy"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Alô, anh nghe rõ hông?",
+   "ko": "여보세요, 잘 들리세요?",
+   "tl_f": "Alô, chị nghe rõ hông?",
+   "ko_f": "여보세요, 잘 들리세요?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Nghe rõ. Mà sao hổng thấy mặt em?",
+   "ko": "잘 들려. 근데 왜 얼굴이 안 보이지?"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Dạ, máy em có vấn đề. Chờ em chút.",
+   "ko": "네, 컴퓨터에 문제가 있어요. 잠깐만요."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Ừ. Em gởi thông tin cho khách chưa?",
+   "ko": "응. 손님한테 정보는 보냈어?"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Dạ… dạ… rồi.",
+   "ko": "네… 네… 보냈어요."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Sao tiếng em nhỏ vậy?",
+   "ko": "왜 목소리가 그렇게 작아?"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Dạ, tại em đang ở quán cà phê.",
+   "ko": "네, 지금 카페에 있어서요."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Ủa, anh nghe có tiếng sóng biển mà.",
+   "ko": "어, 파도 소리가 들리는데.",
+   "tl_f": "Ủa, chị nghe có tiếng sóng biển mà.",
+   "ko_f": "어, 파도 소리가 들리는데."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Dạ… quán cà phê gần biển đó anh.",
+   "ko": "네… 바다 근처 카페예요.",
+   "tl_f": "Dạ… quán cà phê gần biển đó chị.",
+   "ko_f": "네… 바다 근처 카페예요."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Em mở máy lên cho anh coi thử.",
+   "ko": "카메라를 켜서 좀 보여 줘 봐.",
+   "tl_f": "Em mở máy lên cho chị coi thử.",
+   "ko_f": "카메라를 켜서 좀 보여 줘 봐."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Dạ thôi, em tắt tiếng chút nha, sóng… à, quán ồn quá.",
+   "ko": "아니에요, 잠깐 소리를 끌게요, 파도… 아니, 카페가 너무 시끄러워서요."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Thôi được rồi. Nhớ đem hải sản về cho cả nhóm là được.",
+   "ko": "됐어. 팀 사람들 몫으로 해산물만 사 오면 돼."
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "id": "hobby_06",
+ "level": "L2",
+ "part": "흥미·취미",
+ "title": "커피 취향 이야기",
+ "b": "단골 카페 바리스타",
+ "writer": "claude",
+ "expressions": [
+  "như cũ",
+  "thay đổi",
+  "suy nghĩ",
+  "quyết định",
+  "hy vọng"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Bữa nay anh uống như cũ hả?",
+   "ko": "오늘도 늘 드시던 걸로 드려요?",
+   "tl_f": "Bữa nay chị uống như cũ hả?",
+   "ko_f": "오늘도 늘 드시던 걸로 드려요?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Khoan, bữa nay anh muốn thay đổi chút.",
+   "ko": "잠깐만요, 오늘은 좀 바꿔 보고 싶어요.",
+   "tl_f": "Khoan, bữa nay chị muốn thay đổi chút.",
+   "ko_f": "잠깐만요, 오늘은 좀 바꿔 보고 싶어요."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Dạ, vậy anh thử cà phê muối hông?",
+   "ko": "네, 그럼 소금 커피는 어떠세요?",
+   "tl_f": "Dạ, vậy chị thử cà phê muối hông?",
+   "ko_f": "네, 그럼 소금 커피는 어떠세요?"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Cà phê mà bỏ muối hả? Để anh suy nghĩ đã.",
+   "ko": "커피에 소금을 넣어요? 좀 생각해 볼게요.",
+   "tl_f": "Cà phê mà bỏ muối hả? Để chị suy nghĩ đã.",
+   "ko_f": "커피에 소금을 넣어요? 좀 생각해 볼게요."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Ngon lắm. Mặn mặn, béo béo.",
+   "ko": "맛있어요. 짭짤하고 고소해요."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Hay là cà phê trứng?",
+   "ko": "아니면 달걀 커피는요?"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Cũng có. Hoặc cà phê dừa, mát lắm.",
+   "ko": "그것도 있어요. 아니면 코코넛 커피요, 시원해요."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Nhiều quá, anh hổng biết quyết định sao.",
+   "ko": "너무 많아서 어떻게 정해야 할지 모르겠어요.",
+   "tl_f": "Nhiều quá, chị hổng biết quyết định sao.",
+   "ko_f": "너무 많아서 어떻게 정해야 할지 모르겠어요."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Vậy em chọn giùm nha?",
+   "ko": "그럼 제가 골라 드릴까요?"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Thôi… cho anh cà phê sữa đá như cũ đi.",
+   "ko": "아니에요… 그냥 늘 먹던 연유 커피로 주세요.",
+   "tl_f": "Thôi… cho chị cà phê sữa đá như cũ đi.",
+   "ko_f": "아니에요… 그냥 늘 먹던 연유 커피로 주세요."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Dạ, em biết ngay mà. Tuần nào anh cũng nói muốn thay đổi.",
+   "ko": "네, 그럴 줄 알았어요. 매주 바꿔 보고 싶다고 하시잖아요.",
+   "tl_f": "Dạ, em biết ngay mà. Tuần nào chị cũng nói muốn thay đổi.",
+   "ko_f": "네, 그럴 줄 알았어요. 매주 바꿔 보고 싶다고 하시잖아요."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Thì anh hy vọng tuần sau anh dám thử.",
+   "ko": "다음 주에는 용기가 나기를 바라는 거죠.",
+   "tl_f": "Thì chị hy vọng tuần sau chị dám thử.",
+   "ko_f": "다음 주에는 용기가 나기를 바라는 거죠."
+  }
+ ]
+}

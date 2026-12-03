@@ -1,0 +1,89 @@
+{
+ "id": "shop_05",
+ "level": "L2",
+ "part": "쇼핑·맛집",
+ "title": "맛집 앞에서 줄 서기",
+ "b": "줄을 같이 선 사람",
+ "writer": "claude",
+ "expressions": [
+  "xếp hàng",
+  "chờ lâu",
+  "đáng",
+  "hết bánh mì",
+  "tới lượt"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Bạn ơi, mọi người xếp hàng mua gì vậy?",
+   "ko": "저기요, 다들 뭘 사려고 줄을 서 있어요?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Bánh mì đó. Quán này nổi tiếng lắm.",
+   "ko": "반미요. 이 가게가 아주 유명해요."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Chờ lâu hông bạn?",
+   "ko": "오래 기다려요?"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Chừng nửa tiếng.",
+   "ko": "한 30분요."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Nửa tiếng cho một ổ bánh mì hả? Có đáng hông?",
+   "ko": "반미 하나에 30분요? 그럴 만해요?"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Đáng chứ. Tui tuần nào cũng tới.",
+   "ko": "그럼요. 나는 매주 와요."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Vậy tui đứng sau bạn nha.",
+   "ko": "그럼 뒤에 설게요."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ừ. Mà bạn nhớ kêu loại đặc biệt, thêm pa-tê.",
+   "ko": "네. 그리고 꼭 특 반미로, 파테 추가로 시켜요."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Rồi. Ủa, sao người ta đi về hết vậy?",
+   "ko": "알았어요. 어, 왜 사람들이 다 돌아가요?"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Chết rồi, hết bánh mì rồi!",
+   "ko": "아이고, 반미가 다 떨어졌대요!"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Hả? Mình mới chờ hai chục phút mà.",
+   "ko": "네? 우리 이제 20분 기다렸는데요."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Thôi, mai tới sớm hơn. Tui giữ chỗ cho bạn, tới lượt mình là đầu tiên.",
+   "ko": "됐어요, 내일 더 일찍 와요. 내가 자리를 맡아 줄게요, 우리가 첫 번째로요."
+  }
+ ]
+}

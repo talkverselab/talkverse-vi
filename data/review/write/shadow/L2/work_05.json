@@ -1,0 +1,89 @@
+{
+ "id": "work_05",
+ "level": "L2",
+ "part": "학교·직장",
+ "title": "점심 메뉴 정하기",
+ "b": "회사 동료",
+ "writer": "claude",
+ "expressions": [
+  "ăn gì",
+  "hoặc",
+  "nhà hàng",
+  "lương",
+  "cuối tháng"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Trưa nay mình ăn gì đây?",
+   "ko": "오늘 점심에 우리 뭘 먹지?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Cơm tấm hoặc bún bò, bạn chọn đi.",
+   "ko": "껌땀이나 분보, 네가 골라."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Hôm qua ăn cơm tấm rồi.",
+   "ko": "어제 껌땀을 먹었잖아."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Vậy bún bò.",
+   "ko": "그럼 분보."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Bún bò thì hôm kia ăn rồi.",
+   "ko": "분보는 그저께 먹었고."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Hay là ra nhà hàng mới mở kế bên?",
+   "ko": "아니면 옆에 새로 생긴 식당에 갈까?"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Chỗ đó mắc lắm. Cuối tháng rồi, tui hết tiền.",
+   "ko": "거기는 너무 비싸. 월말이라 돈이 없어."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Tui cũng vậy. Chưa có lương mà.",
+   "ko": "나도 그래. 아직 월급이 안 나왔잖아."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Vậy còn bao nhiêu tiền thì ăn bấy nhiêu.",
+   "ko": "그럼 남은 돈만큼만 먹자."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Tui còn hai chục ngàn.",
+   "ko": "나는 2만 동이 남았어."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Tui còn mười lăm. Cộng lại được một ổ bánh mì với một ly trà đá.",
+   "ko": "나는 만 오천. 합치면 반미 하나에 냉차 한 잔이네."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Rồi, mỗi người nửa ổ. Có lương rồi mình ra nhà hàng trả thù.",
+   "ko": "좋아, 반씩 먹자. 월급이 나오면 식당에 가서 복수하는 거야."
+  }
+ ]
+}
