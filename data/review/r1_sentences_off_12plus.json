@@ -1,0 +1,46 @@
+[
+ {
+  "vi": "Nụ hôn của em chắc ngọt lắm.",
+  "ko": "네 입술은 달콤할 것 같아.",
+  "freq": 0,
+  "len": 7,
+  "stage": 6,
+  "addr": {
+   "self": "anh",
+   "other": "em"
+  }
+ },
+ {
+  "vi": "Em sexy quá.",
+  "ko": "섹시하다.",
+  "freq": 0,
+  "len": 3,
+  "stage": 6,
+  "addr": {
+   "self": "anh",
+   "other": "em"
+  }
+ },
+ {
+  "vi": "Em có hay đi club không?",
+  "ko": "클럽 자주 가?",
+  "freq": 0,
+  "len": 6,
+  "stage": 7,
+  "addr": {
+   "self": "anh",
+   "other": "em"
+  }
+ },
+ {
+  "vi": "Em sexy quá đêm nay.",
+  "ko": "오늘 밤 정말 섹시해.",
+  "freq": 0,
+  "len": 5,
+  "stage": 8,
+  "addr": {
+   "self": "anh",
+   "other": "em"
+  }
+ }
+]
