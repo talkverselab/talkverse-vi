@@ -46,6 +46,8 @@ done = set(open(f'{work}/done.txt').read().split()) if os.path.exists(f'{work}/d
 QA_ONLY = os.environ.get('TTS_QA_ONLY') == '1'  # 이미 만든 음성을 받아쓰기 검사만 다시(검사 없이 올라간 편 구제) — 처음 생성은 건너뛴다
 ids = [e for e in (A or L.planned()) if QA_ONLY or e not in done]
 log('남은 편', len(ids))
+if QA_ONLY:
+    N = max(1, len(ids))  # 검사를 끝까지 돌려 미달 줄을 모은 뒤 재생성은 한 번에(PC 생성은 한 번에 한 세션 — 12-03 uk)
 for i in range(0, len(ids), N):
     eps = ids[i:i + N]
     if os.path.exists(f'{work}/job/moss_jobs.json'):
@@ -74,7 +76,14 @@ for i in range(0, len(ids), N):
         if tot == 0:
             break
         json.dump(jobs, open(f'{work}/job/moss_jobs.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+        if QA_ONLY:  # 차례를 받을 때까지 기다린다 — <작업폴더>/go 파일이 생기면 시작
+            log('재생성 준비됨', tot, '줄 — go 기다림')
+            while not os.path.exists(f'{work}/go'):
+                time.sleep(20)
+            os.remove(f'{work}/go'); log('재생성 시작')
         pc_run()
+        if QA_ONLY:
+            log('3090 비움')
         for ep in eps:
             fetch(f'retake/{ep}')
     for ep in eps:   # 마지막(3회째) 재생성본 채점·반영 — 빠지면 받아만 두고 예전 판을 묶는다(11-24)
