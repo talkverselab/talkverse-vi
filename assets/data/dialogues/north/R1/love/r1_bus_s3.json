@@ -29,8 +29,8 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Ơ đến đâu rồi thế em? Anh ngủ quên mất tiêu.",
-   "rd": "어 덴 더우 조이 테 엠? 안 응우 꾸엔 멋 띠에우.",
+   "tl": "Ơ đến đâu rồi thế em? Anh ngủ quên mất.",
+   "rd": "어 덴 더우 조이 테 엠? 안 응우 꾸엔 멋.",
    "ko": "어, 어디까지 왔어요? 깜빡 잠들어 버렸네요.",
    "tags": [],
    "twist": false,
@@ -57,8 +57,8 @@
     ]
    ],
    "emotion": "surprised",
-   "tl_f": "Ơ anh ơi, đến đâu rồi thế? Em ngủ quên mất tiêu.",
-   "rd_f": "어 안 어이, 덴 더우 조이 테? 엠 응우 꾸엔 멋 띠에우.",
+   "tl_f": "Ơ anh ơi, đến đâu rồi thế? Em ngủ quên mất.",
+   "rd_f": "어 안 어이, 덴 더우 조이 테? 엠 응우 꾸엔 멋.",
    "ko_f": "어, 어디까지 왔어요? 깜빡 잠들었네요."
   },
   {

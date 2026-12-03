@@ -259,8 +259,8 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "À? Em nói thật hay giỡn thế?",
-   "rd": "아? 엠 노이 텃 하이 전 테?",
+   "tl": "À? Em nói thật hay đùa thế?",
+   "rd": "아? 엠 노이 텃 하이 두어 테?",
    "ko": "네? 진심이에요, 농담이에요?",
    "tags": [
     "expr:giỡn"
@@ -284,8 +284,8 @@
     ]
    ],
    "emotion": "surprised",
-   "tl_f": "À? Anh nói thật hay giỡn thế?",
-   "rd_f": "아? 안 노이 텃 하이 전 테?",
+   "tl_f": "À? Anh nói thật hay đùa thế?",
+   "rd_f": "아? 안 노이 텃 하이 두어 테?",
    "emoji": "😮"
   },
   {

@@ -7,7 +7,7 @@ expr rảnh | khao | tin nhắn | chút xíu | khoan
 3 A shy | Dạ, em muốn khao chị một bữa tối. | 저녁 한 끼 사 드리고 싶어요.
 4 A worried | Chị ơi, chị đọc tin nhắn em rồi à? | 선배, 제 메시지 읽으셨죠?
 5 B polite | Chị xin lỗi nhé. Lúc nãy chị bận một tí. | 미안해. 아까 잠깐 바빴어.
-6 A gentle | Dạ không sao đâu chị. Để bữa khác nhé. | 괜찮아요, 선배. 다음에 해요.
+6 A gentle | Dạ không sao đâu chị. Để hôm khác nhé. | 괜찮아요, 선배. 다음에 해요.
 7 B flustered | Khoan! Chị gõ mười lần rồi xóa hết đấy! | 잠깐! 나 열 번 썼다가 다 지웠어!
 8 B cheerful | Đi nhé. Chị đang lựa đồ cho mai rồi này. | 가자. 벌써 내일 입을 옷 고르는 중이야.
 [f]
@@ -16,6 +16,6 @@ expr rảnh | khao | tin nhắn | chút xíu | khoan
 3 A shy | Dạ, em muốn khao chị một bữa tối. | 저녁 한 끼 사 드리고 싶어요.
 4 A worried | Chị ơi, chị đọc tin nhắn em rồi à? | 선배, 제 메시지 읽으셨죠?
 5 B polite | Chị xin lỗi nhé. Lúc nãy chị bận một tí. | 미안해. 아까 잠깐 바빴어.
-6 A gentle | Dạ không sao đâu chị. Để bữa khác nhé. | 괜찮아요, 선배. 다음에 해요.
+6 A gentle | Dạ không sao đâu chị. Để hôm khác nhé. | 괜찮아요, 선배. 다음에 해요.
 7 B flustered | Khoan! Chị gõ mười lần rồi xóa hết đấy! | 잠깐! 나 열 번 썼다가 다 지웠어!
 8 B cheerful | Đi nhé. Chị đang lựa đồ cho mai rồi này. | 가자. 벌써 내일 입을 옷 고르는 중이야.
