@@ -232,3 +232,99 @@ topic('cooking', '여가·취미', '요리', 'Anh/chị có hay nấu ăn không
    ('Tôi thấy vui nhất khi nấu {whom}.', '{whom:을} 위해 요리할 때가 가장 즐겁습니다.'),
    ('Nấu ăn ở nhà vừa tiết kiệm vừa tốt cho sức khỏe.', '집에서 요리하면 돈도 아끼고 건강에도 좋습니다.'),
    ('Lần tới, tôi muốn thử nấu {vdish} theo công thức của người Việt.', '다음에는 베트남 사람들의 조리법대로 {vdish}[을/를] 만들어 보고 싶습니다.')])
+
+# ── 2026-12-03 주제 다섯 더: 학교·전공 · 독서 · 출장 · 집에서 보내는 휴가 · 한국 소개 ──
+MAJOR = O(('경영학', 'quản trị kinh doanh'), ('컴퓨터공학', 'công nghệ thông tin'), ('영어영문학', 'ngôn ngữ Anh'), ('경제학', 'kinh tế'), ('디자인', 'thiết kế'), ('공학', 'kỹ thuật'))
+SWHEN = [('지금 다니고 있음', 'đang học đại học', {'다': '지금 다니고 있습니다'}), ('몇 년 전에 졸업함', 'đã tốt nghiệp cách đây mấy năm', {'다': '몇 년 전에 졸업했습니다'}), ('오래전에 졸업함', 'đã tốt nghiệp từ lâu', {'다': '오래전에 졸업했습니다'})]
+MWHY = [('재미있어서', 'vì tôi thấy ngành này thú vị', {'해서': '이 전공이 재미있어서'}), ('취업이 잘돼서', 'vì ngành này dễ xin việc', {'해서': '취업이 잘되는 전공이라서'}), ('부모님이 권해서', 'vì bố mẹ tôi khuyên', {'해서': '부모님이 권하셔서'})]
+SMEM = [('친구들과 여행 간 일', 'đi du lịch với bạn bè', {'것': '친구들과 여행을 간 것'}), ('동아리 활동', 'tham gia câu lạc bộ', {'것': '동아리 활동을 한 것'}), ('밤새워 시험공부한 일', 'thức trắng đêm ôn thi', {'것': '밤을 새워 시험공부를 한 것'})]
+topic('school', '나와 주변', '학교·전공', 'Anh/chị hãy nói về trường học và chuyên ngành của mình.', '학교와 전공에 대해 말해 주세요.',
+  [('major', '전공이 무엇인가요?', MAJOR), ('when', '지금 다니나요, 졸업했나요?', SWHEN), ('why', '왜 그 전공을 골랐나요?', MWHY), ('memory', '가장 기억에 남는 일은 무엇인가요?', SMEM)],
+  [('Chuyên ngành của tôi là {major}.', '제 전공은 {major}입니다.'),
+   ('Tôi {when}.', '대학교는 {when:다}.'),
+   ('Tôi chọn ngành này {why}.', '{why:해서} 이 전공을 골랐습니다.'),
+   ('Kỷ niệm tôi nhớ nhất là {memory}.', '가장 기억에 남는 일은 {memory:것}입니다.'),
+   ('Cuộc sống sinh viên rất vui.', '대학 생활은 아주 즐겁습니다.')],
+  [('Chuyên ngành của tôi ở đại học là {major}.', '대학교에서 제 전공은 {major}입니다.'),
+   ('Về việc học, tôi {when}.', '학교는 {when:다}.'),
+   ('Tôi chọn ngành này {why}, và đến bây giờ tôi vẫn không hối hận.', '{why:해서} 이 전공을 골랐고, 지금도 후회하지 않습니다.'),
+   ('Ngoài giờ học, tôi còn có nhiều kỷ niệm đẹp với bạn bè.', '수업 말고도 친구들과 좋은 추억이 많습니다.'),
+   ('Trong đó, kỷ niệm tôi nhớ nhất là {memory}.', '그중에서 가장 기억에 남는 일은 {memory:것}입니다.'),
+   ('Tôi nghĩ thời sinh viên là khoảng thời gian đẹp nhất của đời người.', '대학 시절은 인생에서 가장 아름다운 때라고 생각합니다.')])
+
+BKIND = O(('소설', 'tiểu thuyết'), ('자기 계발서', 'sách phát triển bản thân'), ('역사책', 'sách lịch sử'), ('수필', 'tản văn'), ('만화', 'truyện tranh'))
+BWHEN = O(('자기 전에', 'trước khi đi ngủ'), ('출퇴근길에', 'trên đường đi làm'), ('주말에', 'vào cuối tuần'))
+BAMT = O(('한 달에 한 권', 'mỗi tháng một cuốn'), ('한 달에 두세 권', 'mỗi tháng hai ba cuốn'), ('일 년에 서너 권', 'mỗi năm ba bốn cuốn'))
+BFORM = O(('종이책', 'sách giấy'), ('전자책', 'sách điện tử'))
+BGOOD = [('생각이 넓어짐', 'mở rộng suy nghĩ', {'다': '생각이 넓어집니다', '해서': '생각이 넓어져서'}), ('마음이 차분해짐', 'thấy bình tĩnh hơn', {'다': '마음이 차분해집니다', '해서': '마음이 차분해져서'}),
+         ('새로운 것을 배움', 'học được nhiều điều mới', {'다': '새로운 것을 많이 배웁니다', '해서': '새로운 것을 많이 배워서'})]
+topic('reading', '여가·취미', '독서', 'Anh/chị có thích đọc sách không? Hãy nói về thói quen đọc sách của mình.', '책 읽기를 좋아하나요? 독서 습관을 말해 주세요.',
+  [('kind', '어떤 책을 주로 읽나요?', BKIND), ('when', '언제 읽나요?', BWHEN), ('amount', '얼마나 읽나요?', BAMT), ('form', '종이책과 전자책 중 어느 쪽인가요?', BFORM), ('good', '책을 읽으면 무엇이 좋은가요?', BGOOD)],
+  [('Tôi thích đọc sách.', '저는 책 읽는 것을 좋아합니다.'),
+   ('Tôi thường đọc {kind}.', '주로 {kind}[을/를] 읽습니다.'),
+   ('Tôi đọc sách {when}.', '책은 {when} 읽습니다.'),
+   ('Tôi đọc khoảng {amount}.', '{amount}쯤 읽습니다.'),
+   ('Đọc sách giúp tôi {good}.', '책을 읽으면 {good:다}.')],
+  [('Đọc sách là thói quen tôi giữ từ nhỏ.', '책 읽기는 제가 어릴 때부터 지켜 온 습관입니다.'),
+   ('Trong các loại sách, tôi thích {kind} nhất.', '여러 가지 책 가운데 {kind}[을/를] 가장 좋아합니다.'),
+   ('Dù bận, tôi vẫn cố gắng đọc khoảng {amount}, thường là {when}.', '바빠도 {amount}쯤은 읽으려고 하고, 주로 {when} 읽습니다.'),
+   ('Tôi thích đọc {form} hơn.', '저는 {form}[으로/로] 읽는 편을 더 좋아합니다.'),
+   ('Tôi nghĩ đọc sách giúp tôi {good}.', '책을 읽으면 {good:해서} 좋다고 생각합니다.'),
+   ('Sau này tôi muốn đọc thử một cuốn sách bằng tiếng Việt.', '나중에는 베트남어로 된 책도 한 권 읽어 보고 싶습니다.')])
+
+TPLACE = O(('베트남', 'Việt Nam'), ('일본', 'Nhật Bản'), ('미국', 'Mỹ'), ('중국', 'Trung Quốc'), ('부산', 'Busan'), ('제주도', 'đảo Jeju'))
+TFREQ = O(('한 달에 한 번', 'mỗi tháng một lần'), ('일 년에 두세 번', 'mỗi năm hai ba lần'), ('가끔', 'thỉnh thoảng'))
+TPURP = [('거래처 회의', 'họp với đối tác', {'려고': '거래처와 회의를 하려고', '것': '거래처와 회의를 하는 것'}), ('공장 방문', 'thăm nhà máy', {'려고': '공장을 방문하려고', '것': '공장을 방문하는 것'}),
+         ('전시회 참가', 'tham gia triển lãm', {'려고': '전시회에 참가하려고', '것': '전시회에 참가하는 것'}), ('교육 받기', 'tham gia khóa đào tạo', {'려고': '교육을 받으려고', '것': '교육을 받는 것'})]
+TDAYS = O(('이틀', 'hai ngày'), ('사흘', 'ba ngày'), ('일주일', 'một tuần'))
+TFEEL = [('힘들지만 보람 있음', 'mệt nhưng có ý nghĩa', {'다': '힘들지만 보람이 있었습니다'}), ('새로운 경험이 됨', 'là một trải nghiệm mới', {'다': '새로운 경험이 되었습니다'}), ('많이 배움', 'giúp tôi học được nhiều điều', {'다': '많은 것을 배우게 해 주었습니다'})]
+topic('biztrip', '여행·출장', '출장', 'Anh/chị có hay đi công tác không? Hãy kể về một chuyến công tác.', '출장을 자주 가나요? 출장 간 이야기를 해 주세요.',
+  [('freq', '얼마나 자주 가나요?', TFREQ), ('place', '최근에 어디로 갔나요?', TPLACE), ('purpose', '무엇을 하러 갔나요?', TPURP), ('days', '며칠 있었나요?', TDAYS), ('feel', '그 출장은 어땠나요?', TFEEL)],
+  [('Tôi đi công tác {freq}.', '저는 {freq} 출장을 갑니다.'),
+   ('Gần đây tôi đã đi công tác ở {place}.', '최근에는 {place}[으로/로] 출장을 다녀왔습니다.'),
+   ('Tôi đi để {purpose}.', '{purpose:려고} 갔습니다.'),
+   ('Tôi ở đó {days}.', '거기에 {days} 있었습니다.'),
+   ('Chuyến công tác đó {feel}.', '그 출장은 {feel:다}.')],
+  [('Vì công việc, tôi phải đi công tác {freq}.', '일 때문에 저는 {freq} 출장을 가야 합니다.'),
+   ('Chuyến công tác gần đây nhất của tôi là ở {place}, kéo dài {days}.', '가장 최근에는 {place}에서 {days} 동안 출장 일정을 보냈습니다.'),
+   ('Mục đích chính của chuyến đi là {purpose}.', '출장의 주된 목적은 {purpose:것}이었습니다.'),
+   ('Lịch làm việc khá dày nên tôi không có nhiều thời gian tham quan.', '일정이 꽤 빡빡해서 구경할 시간은 많지 않았습니다.'),
+   ('Tuy vậy, chuyến công tác đó {feel}.', '그래도 그 출장은 {feel:다}.'),
+   ('Lần sau, tôi muốn sắp xếp thêm một ngày để đi dạo quanh thành phố.', '다음에는 하루를 더 내서 도시를 둘러보고 싶습니다.')])
+
+HACT = [('밀린 잠 자기', 'ngủ bù', {'다': '밀린 잠을 잡니다', '고': '밀린 잠을 자고'}), ('영화 몰아 보기', 'xem phim liên tục', {'다': '영화를 몰아서 봅니다', '고': '영화를 몰아서 보고'}),
+        ('집 정리', 'dọn dẹp nhà cửa', {'다': '집을 정리합니다', '고': '집을 정리하고'}), ('요리해 먹기', 'nấu những món mình thích', {'다': '좋아하는 음식을 해 먹습니다', '고': '좋아하는 음식을 해 먹고'})]
+HDAYS = O(('사흘', 'ba ngày'), ('일주일', 'một tuần'), ('열흘', 'mười ngày'))
+HWHY = [('쉬고 싶어서', 'vì tôi muốn nghỉ ngơi thật sự', {'해서': '제대로 쉬고 싶어서'}), ('사람 많은 곳이 싫어서', 'vì tôi không thích nơi đông người', {'해서': '사람이 많은 곳을 좋아하지 않아서'}),
+        ('돈을 아끼려고', 'vì tôi muốn tiết kiệm tiền', {'해서': '돈을 아끼고 싶어서'})]
+topic('staycation', '여행·출장', '집에서 보내는 휴가', 'Kỳ nghỉ vừa rồi anh/chị đã làm gì? Nếu ở nhà thì hãy kể về kỳ nghỉ đó.', '지난 휴가에 무엇을 했나요? 집에 있었다면 그 휴가 이야기를 해 주세요.',
+  [('days', '며칠 쉬었나요?', HDAYS), ('why', '왜 집에 있었나요?', HWHY), ('act', '집에서 주로 무엇을 했나요?', HACT), ('who', '누구와 쉬었나요?', WHO)],
+  [('Kỳ nghỉ vừa rồi, tôi ở nhà.', '지난 휴가에 저는 집에 있었습니다.'),
+   ('Tôi nghỉ {days}.', '{days} 동안 쉬었습니다.'),
+   ('Tôi ở nhà {why}.', '{why:해서} 집에 있었습니다.'),
+   ('Ở nhà, tôi thường {act}.', '집에서는 주로 {act:다}.'),
+   ('Tôi thấy nghỉ ở nhà cũng rất thích.', '집에서 쉬는 것도 아주 좋다고 느꼈습니다.')],
+  [('Nhiều người thích đi du lịch vào kỳ nghỉ, nhưng tôi lại thích ở nhà hơn.', '휴가 때 여행을 좋아하는 사람이 많지만, 저는 오히려 집에 있는 편을 더 좋아합니다.'),
+   ('Kỳ nghỉ vừa rồi tôi được nghỉ {days} và tôi đã ở nhà suốt.', '지난 휴가에는 {days} 동안 쉬었고, 내내 집에 있었습니다.'),
+   ('Tôi chọn ở nhà {why}.', '{why:해서} 집에 있기로 했습니다.'),
+   ('Ở nhà, tôi {act}, và không phải lo về công việc.', '집에서 {act:고}, 일 걱정은 하지 않았습니다.'),
+   ('Tôi thường nghỉ ở nhà {who}.', '보통 {who} 집에서 쉽니다.'),
+   ('Nhờ vậy, khi đi làm lại, tôi thấy mình có thêm nhiều năng lượng.', '덕분에 다시 출근했을 때 기운이 훨씬 많이 났습니다.')])
+
+KSEASON = O(('봄', 'mùa xuân'), ('여름', 'mùa hè'), ('가을', 'mùa thu'), ('겨울', 'mùa đông'))
+KPLACE = O(('경복궁', 'cung Gyeongbok'), ('남산', 'núi Namsan'), ('한강', 'sông Hàn'), ('제주도', 'đảo Jeju'), ('부산 해운대', 'bãi biển Haeundae ở Busan'))
+KFOOD = O(('김치', 'kim chi'), ('비빔밥', 'cơm trộn bibimbap'), ('불고기', 'bulgogi'), ('삼계탕', 'gà hầm sâm'), ('떡볶이', 'bánh gạo cay tteokbokki'))
+KTRAIT = O(('친절한 사람들', 'người dân thân thiện'), ('편리한 교통', 'giao thông tiện lợi'), ('빠른 인터넷', 'internet nhanh'), ('안전한 밤거리', 'đường phố an toàn vào ban đêm'))
+topic('korea', '나라 소개', '한국 소개', 'Anh/chị hãy giới thiệu về Hàn Quốc cho người chưa từng đến.', '한국에 와 본 적이 없는 사람에게 한국을 소개해 주세요.',
+  [('season', '어느 계절을 가장 좋아하나요?', KSEASON), ('place', '어디를 추천하고 싶나요?', KPLACE), ('food', '어떤 음식을 권하고 싶나요?', KFOOD), ('trait', '한국의 좋은 점은 무엇인가요?', KTRAIT)],
+  [('Hàn Quốc có bốn mùa.', '한국에는 사계절이 있습니다.'),
+   ('Tôi thích {season} nhất.', '저는 {season}[을/를] 가장 좋아합니다.'),
+   ('Nếu đến Hàn Quốc, bạn nên đi {place}.', '한국에 오면 {place}에 가 보세요.'),
+   ('Bạn cũng nên ăn thử {food}.', '{food}도 꼭 먹어 보세요.'),
+   ('Hàn Quốc nổi tiếng về {trait}.', '한국은 {trait}[으로/로] 유명합니다.')],
+  [('Hàn Quốc là một đất nước có bốn mùa rõ rệt, và mỗi mùa đều có vẻ đẹp riêng.', '한국은 사계절이 뚜렷한 나라이고, 계절마다 아름다움이 다릅니다.'),
+   ('Trong bốn mùa, tôi thích {season} nhất vì phong cảnh rất đẹp.', '사계절 가운데 저는 {season}[을/를] 가장 좋아하는데, 풍경이 아주 아름답기 때문입니다.'),
+   ('Nếu bạn đến Hàn Quốc lần đầu, tôi muốn giới thiệu {place}.', '한국에 처음 오신다면 {place}[을/를] 소개하고 싶습니다.'),
+   ('Về ẩm thực, bạn nhất định phải thử {food}.', '음식으로는 {food}[을/를] 꼭 드셔 보셔야 합니다.'),
+   ('Điều người nước ngoài thường khen về Hàn Quốc là {trait}.', '외국인들이 한국에 대해 자주 칭찬하는 것은 {trait}입니다.'),
+   ('Tôi hy vọng một ngày nào đó được đón bạn ở Hàn Quốc.', '언젠가 한국에서 맞이할 수 있기를 바랍니다.')])
