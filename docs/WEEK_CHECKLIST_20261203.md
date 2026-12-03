@@ -17,7 +17,7 @@
 | 1-3 | **문법 한 장·종결사·기능어·절벽 단어(분야 묶음 포함)·자주 쓰는 문장(L0 상황 표 포함)·지도 장소** | `script_publish.py` 의 대상 폴더 `grammar, particles, functionwords, cliff, sentences` + `map_places.json` | [공통] |
 | 1-4 | **OPI·OPIc 실전연습 자료**(주제·보기·답안 틀) — 12-03 에 대상 폴더에 `opi` 추가 | `lib/screens/opi_practice_screen.dart` 가 `ScriptSync.instance.load('opi/practice_<언어>.json')` | [공통] |
 | 1-5 | **회화 주제 묶음 표**(여행·생활·연애·친구·문화·일·공부) — 서버 원고로 바꿀 수 있음 | 12-02 커밋 「회화 주제를 다섯 개로」 | [공통] |
-| 1-6 | **커리큘럼**(정규과정 차례·무료 범위·언어감각 무료 세션 수) | `lib/services/curriculum_config.dart` ← `talkverse.uk/api/curriculum/<언어>`, 앱 안 기본값을 서버 rev 와 같게 맞춰 둘 것 | [공통] |
+| 1-6 | **커리큘럼**(정규과정 차례·무료 범위·언어감각 무료 세션 수) | `lib/services/curriculum_config.dart` ← `talkverse.uk/api/curriculum/<언어>`, 앱 안 기본값은 **내용을 서버와 같게, rev 는 서버 이상**(VI_STANDARD §3) — 번호만 다른 것은 정상이니 uk 에 서버 rev 를 올려 달라고 하지 말 것 | [공통] |
 | 1-7 | **회화 음성** — 음성 목록(manifest)을 서버에서 읽어 편 음성을 받음. 대사를 고치면 음성을 다시 올리고 목록만 갱신 | `lib/services/dialogue_audio.dart`, `…/art/<언어>/audio/manifest` | [공통] |
 | 1-8 | **언어감각 영상** — 서버의 정해진 자리(`video/<언어>/sense_L<n>.mp4`)에서 찾음. **주소에 파일 지문을 붙여** 영상을 바꿔 올리면 옛 영상이 남지 않음 | 12-03 커밋 「언어감각 영상: 주소에 파일 지문을 붙여」 | [공통] |
 | 1-9 | **낱말 그림·장면 컷** — 그림 목록(manifest)을 서버에서 읽음. 임시로 빌려 쓴 장면 컷은 편 자료에 `scene_temp` 로 표시 | `lib/services/art_service.dart` | [공통] |
