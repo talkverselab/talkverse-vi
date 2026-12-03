@@ -157,3 +157,78 @@ topic('trip', '여행·출장', '여행', 'Anh/chị hãy kể về một chuy�
    ('Điều làm tôi ấn tượng nhất là người dân ở đó rất thân thiện.', '가장 인상 깊었던 것은 그곳 사람들이 아주 친절했다는 점입니다.'),
    ('Nhìn chung, chuyến đi đó {feel}.', '전체적으로 그 여행은 {feel:다}.'),
    ('Nếu có cơ hội, tôi nhất định sẽ quay lại.', '기회가 있으면 저는 꼭 다시 갈 것입니다.')])
+
+# ── 2026-12-03 주제 넷 더: 고향 · 음악 · 쇼핑 · 요리 ──
+KIND = O(('큰 도시', 'một thành phố lớn'), ('작은 도시', 'một thành phố nhỏ'), ('바닷가 도시', 'một thành phố ven biển'), ('시골 마을', 'một vùng quê yên bình'))
+FAMOUS = O(('맛있는 음식', 'đồ ăn ngon'), ('아름다운 바다', 'biển đẹp'), ('오래된 절', 'những ngôi chùa cổ'), ('아름다운 산', 'núi đẹp'))
+WEATHER = [('사계절이 뚜렷함', 'có bốn mùa rõ rệt', {'다': '사계절이 뚜렷합니다'}), ('여름에 덥고 겨울에 추움', 'mùa hè nóng, mùa đông lạnh', {'다': '여름에는 덥고 겨울에는 춥습니다'}),
+           ('일 년 내내 따뜻한 편', 'khá ấm áp quanh năm', {'다': '일 년 내내 따뜻한 편입니다'})]
+VISIT = O(('명절마다', 'vào mỗi dịp lễ Tết'), ('한 달에 한 번', 'mỗi tháng một lần'), ('일 년에 한두 번', 'một hai lần một năm'))
+topic('hometown', '나와 주변', '고향', 'Anh/chị hãy giới thiệu về quê hương của mình.', '고향을 소개해 주세요.',
+  [('town', '고향이 어디인가요?', CITY), ('kind', '어떤 곳인가요?', KIND), ('famous', '무엇으로 유명한가요?', FAMOUS), ('weather', '날씨는 어떤가요?', WEATHER), ('visit', '얼마나 자주 가나요?', VISIT)],
+  [('Quê tôi ở {town}.', '제 고향은 {town}입니다.'),
+   ('Quê tôi là {kind}.', '제 고향은 {kind}입니다.'),
+   ('Quê tôi nổi tiếng về {famous}.', '제 고향은 {famous}[으로/로] 유명합니다.'),
+   ('Thời tiết ở quê tôi {weather}.', '고향의 날씨는 {weather:다}.'),
+   ('Tôi về quê {visit}.', '저는 {visit} 고향에 갑니다.')],
+  [('Tôi sinh ra và lớn lên ở {town}, {kind} của Hàn Quốc.', '저는 한국의 {kind}인 {town}에서 태어나고 자랐습니다.'),
+   ('Nói đến quê tôi, người ta thường nghĩ ngay đến {famous}.', '제 고향이라고 하면 사람들은 보통 {famous}[을/를] 먼저 떠올립니다.'),
+   ('Về thời tiết, quê tôi {weather}.', '날씨를 말하자면, 제 고향은 {weather:다}.'),
+   ('Bây giờ tôi sống xa quê, nhưng tôi vẫn về thăm {visit}.', '지금은 고향을 떠나 살지만, {visit} 찾아갑니다.'),
+   ('Mỗi lần về quê, tôi cảm thấy rất thoải mái và bình yên.', '고향에 갈 때마다 마음이 아주 편안해집니다.'),
+   ('Nếu có dịp, tôi muốn giới thiệu quê tôi với các bạn Việt Nam.', '기회가 되면 베트남 친구들에게 제 고향을 소개하고 싶습니다.')])
+
+GENRE = O(('발라드', 'nhạc ballad'), ('케이팝', 'nhạc K-pop'), ('클래식', 'nhạc cổ điển'), ('재즈', 'nhạc jazz'), ('힙합', 'nhạc hip-hop'))
+MWHEN = O(('출퇴근할 때', 'khi đi làm và về nhà'), ('운동할 때', 'khi tập thể dục'), ('자기 전에', 'trước khi đi ngủ'), ('일하거나 공부할 때', 'khi làm việc hoặc học bài'))
+MHOW = O(('휴대폰으로', 'bằng điện thoại'), ('이어폰으로', 'bằng tai nghe'), ('스피커로', 'bằng loa'))
+MFEEL = [('마음이 편안해짐', 'thấy thoải mái', {'다': '마음이 편안해집니다', '해서': '마음이 편안해져서'}), ('기운이 남', 'thấy có thêm năng lượng', {'다': '기운이 납니다', '해서': '기운이 나서'}),
+         ('스트레스가 풀림', 'thấy hết căng thẳng', {'다': '스트레스가 풀립니다', '해서': '스트레스가 풀려서'})]
+topic('music', '여가·취미', '음악', 'Anh/chị thích nghe nhạc gì? Hãy nói về sở thích âm nhạc của mình.', '어떤 음악을 좋아하나요? 음악 취향을 말해 주세요.',
+  [('genre', '어떤 음악을 주로 듣나요?', GENRE), ('when', '언제 듣나요?', MWHEN), ('how', '무엇으로 듣나요?', MHOW), ('feel', '음악을 들으면 어떤가요?', MFEEL)],
+  [('Tôi rất thích nghe nhạc.', '저는 음악 듣는 것을 아주 좋아합니다.'),
+   ('Tôi thường nghe {genre}.', '주로 듣는 음악은 {genre}입니다.'),
+   ('Tôi nghe nhạc {when}.', '저는 {when} 음악을 듣습니다.'),
+   ('Tôi thường nghe {how}.', '보통 {how} 듣습니다.'),
+   ('Khi nghe nhạc, tôi {feel}.', '음악을 들으면 {feel:다}.')],
+  [('Âm nhạc là một phần không thể thiếu trong cuộc sống của tôi.', '음악은 제 삶에서 빼놓을 수 없는 부분입니다.'),
+   ('Trong các thể loại, tôi thích {genre} nhất.', '여러 장르 가운데 제가 가장 좋아하는 것은 {genre}입니다.'),
+   ('Tôi thường nghe nhạc {how}, nhất là {when}.', '저는 보통 {how} 음악을 듣는데, 특히 {when} 많이 듣습니다.'),
+   ('Mỗi khi nghe nhạc, tôi {feel}, nên làm việc cũng hiệu quả hơn.', '음악을 들을 때마다 {feel:해서} 일도 더 잘됩니다.'),
+   ('Gần đây tôi cũng bắt đầu nghe nhạc Việt để luyện nghe tiếng Việt.', '요즘은 베트남어 듣기를 연습하려고 베트남 노래도 듣기 시작했습니다.'),
+   ('Tôi mong một ngày nào đó có thể hát được một bài hát tiếng Việt.', '언젠가 베트남어 노래를 한 곡 부를 수 있으면 좋겠습니다.')])
+
+SPLACE = [('온라인 쇼핑몰', 'trên mạng', {'에서': '온라인으로'}), ('백화점', 'ở trung tâm thương mại', {'에서': '백화점에서'}), ('대형 마트', 'ở siêu thị lớn', {'에서': '대형 마트에서'}), ('전통 시장', 'ở chợ truyền thống', {'에서': '전통 시장에서'})]
+SITEM = O(('옷', 'quần áo'), ('신발', 'giày dép'), ('화장품', 'mỹ phẩm'), ('전자 제품', 'đồ điện tử'), ('식료품', 'thực phẩm'))
+SWHY = [('값이 쌈', 'giá rẻ', {'해서': '값이 싸서'}), ('종류가 많음', 'có nhiều loại', {'해서': '종류가 많아서'}), ('시간이 절약됨', 'tiết kiệm thời gian', {'해서': '시간이 절약되어서'}),
+        ('직접 보고 살 수 있음', 'có thể xem tận mắt trước khi mua', {'해서': '직접 보고 살 수 있어서'})]
+topic('shopping', '여가·취미', '쇼핑', 'Anh/chị thường mua sắm ở đâu? Hãy nói về thói quen mua sắm của mình.', '주로 어디에서 쇼핑하나요? 쇼핑 습관을 말해 주세요.',
+  [('place', '주로 어디에서 사나요?', SPLACE), ('item', '무엇을 자주 사나요?', SITEM), ('freq', '얼마나 자주 쇼핑하나요?', FREQ), ('who', '누구와 쇼핑하나요?', WHO), ('why', '거기서 사는 이유는 무엇인가요?', SWHY)],
+  [('Tôi thường mua sắm {place}.', '저는 주로 {place:에서} 쇼핑합니다.'),
+   ('Tôi hay mua {item}.', '{item}[을/를] 자주 삽니다.'),
+   ('Tôi mua sắm {freq}.', '쇼핑은 {freq} 합니다.'),
+   ('Tôi thường mua sắm {who}.', '보통 {who} 쇼핑합니다.'),
+   ('Tôi thích mua {place} vì {why}.', '{place:에서} 사는 것을 좋아하는데, {why:해서} 그렇습니다.')],
+  [('Tôi không phải là người nghiện mua sắm, nhưng tôi vẫn mua sắm {freq}.', '저는 쇼핑에 빠진 사람은 아니지만, 그래도 {freq} 쇼핑을 합니다.'),
+   ('Tôi chủ yếu mua sắm {place} vì {why}.', '주로 {place:에서} 쇼핑하는데, {why:해서} 그렇습니다.'),
+   ('Thứ tôi mua nhiều nhất là {item}.', '제가 가장 많이 사는 것은 {item}입니다.'),
+   ('Trước khi mua, tôi thường so sánh giá và đọc đánh giá của những người đã mua.', '사기 전에는 보통 값을 비교하고 먼저 산 사람들의 후기를 읽습니다.'),
+   ('Tôi thường mua sắm {who}, vì như vậy tôi thấy thoải mái hơn.', '보통 {who} 쇼핑하는데, 그렇게 하는 편이 더 편합니다.'),
+   ('Khi sang Việt Nam, tôi muốn thử trả giá ở chợ bằng tiếng Việt.', '베트남에 가면 시장에서 베트남어로 값을 깎아 보고 싶습니다.')])
+
+CCAN = [('잘하는 편', 'nấu ăn khá giỏi', {'다': '꽤 잘하는 편입니다'}), ('조금 할 줄 앎', 'biết nấu ăn một chút', {'다': '조금 할 줄 압니다'}), ('잘 못함', 'nấu ăn không giỏi lắm', {'다': '잘하지는 못합니다'})]
+CDISH = O(('김치찌개', 'canh kim chi'), ('된장찌개', 'canh tương đậu'), ('불고기', 'món bulgogi'), ('볶음밥', 'cơm chiên'), ('라면', 'mì gói'), ('파스타', 'mì Ý'))
+CWHOM = [('나 자신', 'cho bản thân', {'을': '저 자신을'}), ('가족', 'cho gia đình', {'을': '가족을'}), ('친구들', 'cho bạn bè', {'을': '친구들을'})]
+VDISH = O(('쌀국수', 'phở'), ('반미', 'bánh mì'), ('분짜', 'bún chả'), ('월남쌈', 'gỏi cuốn'))
+topic('cooking', '여가·취미', '요리', 'Anh/chị có hay nấu ăn không? Hãy nói về việc nấu ăn của mình.', '요리를 자주 하나요? 요리에 대해 말해 주세요.',
+  [('can', '요리를 얼마나 하나요?', CCAN), ('freq', '얼마나 자주 하나요?', FREQ), ('dish', '가장 잘 만드는 음식은 무엇인가요?', CDISH), ('whom', '주로 누구를 위해 요리하나요?', CWHOM), ('vdish', '배워 보고 싶은 베트남 음식은 무엇인가요?', VDISH)],
+  [('Tôi {can}.', '저는 요리를 {can:다}.'),
+   ('Tôi nấu ăn {freq}.', '요리는 {freq} 합니다.'),
+   ('Món tôi nấu ngon nhất là {dish}.', '제가 가장 잘 만드는 음식은 {dish}입니다.'),
+   ('Tôi thường nấu {whom}.', '보통 {whom:을} 위해 요리합니다.'),
+   ('Tôi muốn học nấu {vdish}.', '{vdish} 만드는 법을 배우고 싶습니다.')],
+  [('Tôi {can}, và tôi rất thích vào bếp.', '저는 요리를 {can:다}. 그리고 부엌에 들어가는 것을 아주 좋아합니다.'),
+   ('Tôi thường nấu ăn {freq}.', '저는 보통 {freq} 요리합니다.'),
+   ('Món tủ của tôi là {dish}, ai ăn cũng khen ngon.', '제가 가장 자신 있는 음식은 {dish}인데, 먹어 본 사람마다 맛있다고 합니다.'),
+   ('Tôi thấy vui nhất khi nấu {whom}.', '{whom:을} 위해 요리할 때가 가장 즐겁습니다.'),
+   ('Nấu ăn ở nhà vừa tiết kiệm vừa tốt cho sức khỏe.', '집에서 요리하면 돈도 아끼고 건강에도 좋습니다.'),
+   ('Lần tới, tôi muốn thử nấu {vdish} theo công thức của người Việt.', '다음에는 베트남 사람들의 조리법대로 {vdish}[을/를] 만들어 보고 싶습니다.')])
