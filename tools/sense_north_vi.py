@@ -10,7 +10,7 @@ from finalize_vi import build_dict, reading, north_read
 R = Path(__file__).resolve().parent.parent
 MARK = re.compile(r'\{([^|}]+)\|\d+\}')
 # 손으로 정한 것(북부 영상 문장과 맞춤): 부모에게 답 = vâng, 반미 세는 말 = cái, 지명은 북쪽 것, 무게 = cân
-FIX = [('Dạ {con|2} ra đây rồi.', 'Vâng, {con|2} ra đây rồi ạ.'), ('{ổ|1}', '{cái|1}'), ('ổ bánh mì', 'cái bánh mì'), ('Vũng Tàu', 'Hạ Long'), ('mấy ký', 'mấy cân'), ('hai ký', 'hai cân')]
+FIX = [('Dạ {con|2} ra đây rồi.', 'Vâng, {con|2} ra đây rồi ạ.'), ('{ổ|1}', '{cái|1}'), ('ổ bánh mì', 'cái bánh mì'), ('mấy ký', 'mấy cân'), ('hai ký', 'hai cân')]
 READ = {'cốc': '꼭', 'vâng': '벙', 'hạ': '하', 'long': '롱', 'bát': '밧', 'quả': '꾸아', 'lợn': '런', 'đấy': '더이', 'nhỉ': '니', 'muộn': '무온', 'bố': '보', 'ấy': '어이', 'ơ': '어', 'ngõ': '응오', 'tao': '따오', 'tắc': '딱', 'cân': '껀',
         'tầng': '떵', 'nghìn': '응인', 'mũ': '무', 'thìa': '티어', 'béo': '배오', 'ngã': '응아', 'thuyền': '투옌', 'tìm': '띰', 'mãi': '마이', 'đỗ': '도', 'rẽ': '래', 'dùng': '융', 'ngô': '응오', 'lễ': '레', 'tớ': '떠'}
 plain = lambda t: MARK.sub(r'\1', t)
