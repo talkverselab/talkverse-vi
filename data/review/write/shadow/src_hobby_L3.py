@@ -122,3 +122,60 @@ A|Vậy lần sau mình đi chung. Tui còn muốn ra mấy cái đảo gần đ
 B|Được. Mà bạn là khách du lịch, sao rành hơn tui vậy?|좋아. 그런데 너는 여행자인데 왜 나보다 더 잘 알아?
 A|Tại tui hỏi đường nhiều quá. Giờ cả xóm ở đó ai cũng biết tên tui!|길을 너무 많이 물어봤거든. 이제 그 동네 사람들은 모두 내 이름을 알아!""",
 }
+
+# ── 12-03 밤 2차: 남은 상황 3편(hobby_06·07·09). Claude 가 씀. hobby_06 바리스타는 em, 손님은 {anh}. ──
+EP.update({
+'hobby_06': ['thường xuyên', 'luôn luôn', 'quá trình', 'ban đầu', 'cực kỳ', 'xuất sắc', 'tạm thời', 'phục vụ'],
+'hobby_07': ['nhịp', 'trình diễn', 'sân khấu', 'nghệ sĩ', 'tự hào', 'kiểm soát', 'sự kiện', 'sức mạnh'],
+'hobby_09': ['vườn', 'gốc', 'thường xuyên', 'phong thủy', 'độc', 'tán', 'sương', 'bụi'],
+})
+T.update({
+'hobby_06': """B|Chào {anh}. Bữa nay vẫn cà phê sữa đá, ít ngọt như mọi khi hả?|어서 오세요. 오늘도 늘 드시던 대로 덜 달게 한 아이스 연유 커피죠?
+A|Em nhớ hay ghê. Mà bữa nay {anh} muốn thử cái gì mới, em tư vấn đi.|기억력이 정말 좋네요. 그런데 오늘은 새로운 걸 마셔 보고 싶어요. 추천해 주세요.
+B|Dạ. {Anh} thích vị đậm hay nhẹ nhàng?|네. 진한 맛이 좋으세요, 부드러운 맛이 좋으세요?
+A|Ban đầu {anh} chỉ uống được loại nhẹ. Mà ghé đây thường xuyên quá nên giờ thích đậm rồi.|처음에는 연한 것만 마실 수 있었어요. 그런데 여기에 너무 자주 들르다 보니까 이제는 진한 게 좋아졌어요.
+B|Vậy {anh} thử cà phê pha phin đi. Cực kỳ thơm, uống xong tỉnh tới chiều.|그럼 핀으로 내린 커피를 드셔 보세요. 향이 아주 진하고 마시고 나면 오후까지 정신이 말짱해요.
+A|Nghe hấp dẫn. Mà pha phin thì chờ lâu hông em?|끌리네요. 그런데 핀으로 내리면 오래 기다려야 해요?
+B|Dạ tầm năm phút. Quá trình nhỏ giọt chậm vậy mới ngon, {anh} ngồi coi cho vui.|5분쯤이요. 그렇게 천천히 방울방울 떨어져야 맛있어요. 앉아서 재미 삼아 구경하세요.
+A|Được. Em làm ở đây lâu chưa mà rành quá vậy?|좋아요. 여기서 얼마나 오래 일했길래 그렇게 잘 알아요?
+B|Dạ ba năm rồi. Hồi đầu em chỉ phục vụ bàn, sau đó chị quản lý dạy em pha.|3년 됐어요. 처음에는 서빙만 했는데 나중에 매니저 언니가 내리는 법을 가르쳐 주셨어요.
+A|Hèn chi ly nào em pha cũng xuất sắc. {Anh} uống chỗ khác luôn luôn thấy thiếu thiếu.|어쩐지 내려 주는 잔마다 훌륭하더라고요. 다른 데서 마시면 언제나 뭔가 모자란 느낌이에요.
+B|{Anh} khen vậy em vui lắm. Cà phê của {anh} nè, uống thử đi.|그렇게 칭찬해 주시니까 정말 기뻐요. 커피 나왔어요, 한번 드셔 보세요.
+A|Ừm... đắng mà thơm, hậu ngọt nữa. Ngon thiệt đó em.|음... 쓴데 향이 좋고 끝맛은 달아요. 정말 맛있네요.
+B|Dạ. Mà tiếc là tháng sau quán tạm thời đóng cửa hai tuần để sửa lại.|네. 그런데 아쉽게도 다음 달에 가게가 수리 때문에 두 주 동안 잠시 문을 닫아요.
+A|Trời, hai tuần hả? Vậy {anh} biết uống ở đâu?|세상에, 두 주나요? 그럼 저는 어디서 마셔요?
+B|Em chỉ {anh} cách pha phin ở nhà. Dễ lắm, mua cái phin với ít cà phê là được.|집에서 핀으로 내리는 법을 알려 드릴게요. 아주 쉬워요. 핀 하나랑 커피를 조금 사시면 돼요.
+A|Thôi, {anh} mà pha thì đôi khi nước sôi còn bị khét. Hai tuần đó {anh} uống trà đá chờ em vậy!|아니에요, 제가 하면 가끔 끓는 물도 태워요. 그 두 주 동안은 아이스티를 마시면서 기다릴게요!""",
+'hobby_07': """B|Bạn ơi, coi nè! Tui mới mua cây đàn ghi-ta, học được hai tuần rồi.|이것 봐! 기타를 새로 샀어. 배운 지 두 주 됐어.
+A|Ghê vậy. Đàn thử một bài cho tui nghe đi.|대단한데. 한 곡 쳐서 들려줘 봐.
+B|Khoan, để tui cắt móng tay đã. Thầy nói móng dài bấm dây hổng được.|잠깐, 손톱부터 깎을게. 선생님이 손톱이 길면 줄을 못 누른다고 하셨어.
+A|Chuyên nghiệp dữ. Rồi, nghệ sĩ bắt đầu đi.|엄청 전문가 같네. 자, 예술가님, 시작해.
+B|Bài này tui tập hoài mà tay trái vẫn chưa kiểm soát được. Bạn đừng cười nha.|이 곡은 계속 연습했는데 왼손이 아직 마음대로 안 돼. 웃지 마.
+A|Hổng cười. Ủa, bài gì mà nghe quen quen?|안 웃어. 어, 무슨 곡인데 귀에 익어?
+B|«Chúc mừng sinh nhật» đó. Tại tui đàn sai nhịp nên bạn nghe hổng ra.|«생일 축하합니다»야. 내가 박자를 틀려서 네가 못 알아들은 거야.
+A|À, giờ mới nhận ra. Mà sao bạn muốn học đàn vậy?|아, 이제야 알겠다. 그런데 왜 기타를 배우고 싶어졌어?
+B|Tháng sau công ty tui có sự kiện, ai cũng phải trình diễn một tiết mục trên sân khấu.|다음 달에 우리 회사에 행사가 있는데 누구나 무대에서 한 가지씩 공연해야 해.
+A|Rồi bạn đăng ký đàn hả? Gan ghê.|그래서 기타를 치겠다고 신청했어? 배짱이 대단하네.
+B|Tại năm ngoái tui hát, cả phòng im lặng luôn. Năm nay tui đổi qua đàn, biết đâu chiến thắng.|작년에 내가 노래를 불렀는데 방 안이 온통 조용해졌거든. 올해는 기타로 바꿨어. 혹시 이길지도 모르잖아.
+A|Còn một tháng, tập kịp mà. Tui tin vô sức mạnh của sự chăm chỉ.|한 달 남았으니까 연습하면 돼. 나는 꾸준함의 힘을 믿어.
+B|Cảm ơn bạn. Mà chết, tui vừa làm đứt một sợi dây rồi.|고마워. 그런데 큰일이다, 방금 줄을 하나 끊어 먹었어.
+A|Hổng sao, còn năm sợi. Bạn cứ đàn tiếp, tui vỗ tay giữ nhịp cho.|괜찮아, 다섯 줄이 남았어. 계속 쳐, 내가 손뼉으로 박자를 맞춰 줄게.
+B|Bữa đó bạn tới coi nha. Lỡ tui đàn dở thì bạn nhớ vỗ tay thiệt lớn.|그날 보러 와. 혹시 내가 못 치면 꼭 아주 크게 손뼉을 쳐 줘.
+A|Chắc chắn rồi. Bạn mà đàn được hết bài là tui tự hào tới mức la lên luôn!|당연하지. 네가 한 곡을 끝까지 치기만 하면 나는 자랑스러워서 소리까지 지를 거야!""",
+'hobby_09': """A|Cô ơi, con muốn mua một chậu cây để trong phòng. Mà con chưa trồng cây bao giờ.|아주머니, 방에 둘 화분을 하나 사고 싶어요. 그런데 식물을 키워 본 적이 없어요.
+B|Vậy con lấy cây dễ sống thôi. Phòng con có nắng hông?|그럼 잘 자라는 걸로 가져가. 방에 볕이 들어?
+A|Dạ ít lắm. Phòng con ở tầng hai, cửa sổ nhỏ xíu.|아주 조금요. 제 방은 2층이고 창문이 아주 작아요.
+B|Vậy cây ráy này hợp nè. Nó ở trong rừng mọc dưới tán cây lớn, đâu cần nắng nhiều.|그럼 이 알로카시아가 맞겠네. 숲에서는 큰 나무 그늘 아래에서 자라서 볕이 많이 필요 없어.
+A|Lá to đẹp ghê. Con có cần tưới thường xuyên hông cô?|잎이 크고 정말 예뻐요. 물을 자주 줘야 해요?
+B|Một tuần hai lần thôi. Con tưới ngay gốc, đừng tưới lên lá. Thấy đất khô mới tưới.|일주일에 두 번이면 돼. 밑동에 바로 주고 잎에는 주지 마. 흙이 마른 걸 보고 나서 줘.
+A|Dạ. Còn phân thì sao cô?|네. 거름은요?
+B|Một tháng bón một lần, một muỗng nhỏ. Lá mà bám bụi thì con lấy khăn ướt lau.|한 달에 한 번, 작은 숟갈로 하나만 줘. 잎에 먼지가 앉으면 젖은 수건으로 닦아 주고.
+A|Cây này có độc hông cô? Con hay để đồ ăn trên bàn.|이 식물에는 독이 있어요? 제가 책상에 먹을 걸 자주 올려놔서요.
+B|Lá nó có độc nhẹ, đừng ăn là được. Mà ai lại đi ăn lá cây kiểng hả con?|잎에 독이 조금 있는데 먹지만 않으면 돼. 그런데 누가 화초 잎을 먹겠어?
+A|Dạ con hỏi cho chắc thôi. Còn cái cây nhỏ nhỏ kế bên là cây gì vậy cô?|확실히 해 두려고 여쭤봤어요. 그 옆에 있는 조그만 식물은 뭐예요?
+B|Cây kim tiền. Theo phong thủy thì để bàn làm việc là hút tiền vô.|금전수야. 풍수로는 책상에 두면 돈이 들어온대.
+A|Thiệt hả cô? Vậy con lấy luôn cây đó, con đang cần tiền lắm.|정말요? 그럼 그것도 살게요. 저는 지금 돈이 아주 필요해요.
+B|Ha ha. Vườn nhà cô trồng cả chục cây mà cô vẫn phải dậy từ lúc còn sương để bán hàng nè.|하하. 우리 집 마당에 열 그루도 넘게 심었는데 나는 아직도 이슬이 있을 때부터 일어나서 장사를 해.
+A|Vậy chắc tại cô chưa để lên bàn. Con mua về để thử, giàu rồi con quay lại báo cô.|그럼 아마 책상 위에 안 올려놓으셔서 그럴 거예요. 제가 사 가서 시험해 보고 부자가 되면 다시 와서 알려 드릴게요.
+B|Được. Mà trước mắt con trả tiền hai chậu cây đã, vậy là cây hút tiền con trước rồi đó!|그래. 그런데 우선 화분 두 개 값부터 내. 그러니까 이 나무가 네 돈부터 먼저 빨아들인 거야!""",
+})

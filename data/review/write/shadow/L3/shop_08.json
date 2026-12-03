@@ -1,0 +1,140 @@
+{
+ "id": "shop_08",
+ "level": "L3",
+ "part": "쇼핑·맛집",
+ "title": "편의점 계산대",
+ "b": "편의점 점원",
+ "writer": "claude",
+ "expressions": [
+  "tủ",
+  "thùng",
+  "hai trăm",
+  "chứa",
+  "rác",
+  "sạch sẽ",
+  "bất cứ",
+  "mau"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Em ơi, tính tiền giùm anh. Một chai nước, một ổ bánh mì với hộp sữa chua.",
+   "ko": "저기요, 계산해 주세요. 물 한 병, 빵 하나, 그리고 요구르트 한 통이에요.",
+   "tl_f": "Em ơi, tính tiền giùm chị. Một chai nước, một ổ bánh mì với hộp sữa chua.",
+   "ko_f": "저기요, 계산해 주세요. 물 한 병, 빵 하나, 그리고 요구르트 한 통이에요."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Dạ. Anh có muốn hâm nóng bánh mì hông?",
+   "ko": "네. 빵을 데워 드릴까요?",
+   "tl_f": "Dạ. Chị có muốn hâm nóng bánh mì hông?",
+   "ko_f": "네. 빵을 데워 드릴까요?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Có, hâm giùm anh. Mà sữa chua này lấy ở tủ lạnh ngoài cùng, còn hạn hông em?",
+   "ko": "네, 데워 주세요. 그런데 이 요구르트는 맨 바깥쪽 냉장고에서 꺼냈는데 유통 기한이 남았어요?",
+   "tl_f": "Có, hâm giùm chị. Mà sữa chua này lấy ở tủ lạnh ngoài cùng, còn hạn hông em?",
+   "ko_f": "네, 데워 주세요. 그런데 이 요구르트는 맨 바깥쪽 냉장고에서 꺼냈는데 유통 기한이 남았어요?"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Dạ còn tới tuần sau. Tổng cộng bốn mươi hai ngàn. Anh có thẻ thành viên chưa?",
+   "ko": "다음 주까지 남았어요. 모두 4만 2천 동이에요. 회원 카드는 있으세요?",
+   "tl_f": "Dạ còn tới tuần sau. Tổng cộng bốn mươi hai ngàn. Chị có thẻ thành viên chưa?",
+   "ko_f": "다음 주까지 남았어요. 모두 4만 2천 동이에요. 회원 카드는 있으세요?"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Chưa. Làm thẻ có lợi gì hông em?",
+   "ko": "아직 없어요. 카드를 만들면 무슨 좋은 점이 있어요?"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Dạ mua đủ hai trăm ngàn thì được tặng một ly cà phê. Bất cứ cửa hàng nào trong thành phố cũng dùng được.",
+   "ko": "20만 동어치를 사시면 커피 한 잔을 드려요. 시내에 있는 어느 가게에서든 쓰실 수 있어요."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Vậy làm đi. Ngày nào anh cũng ghé đây mà.",
+   "ko": "그럼 만들어 주세요. 저는 날마다 여기 들르니까요.",
+   "tl_f": "Vậy làm đi. Ngày nào chị cũng ghé đây mà.",
+   "ko_f": "그럼 만들어 주세요. 저는 날마다 여기 들르니까요."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Dạ anh đọc số điện thoại giùm em. Xong rồi. Anh cần bịch hông?",
+   "ko": "전화번호를 불러 주세요. 다 됐어요. 봉지가 필요하세요?",
+   "tl_f": "Dạ chị đọc số điện thoại giùm em. Xong rồi. Chị cần bịch hông?",
+   "ko_f": "전화번호를 불러 주세요. 다 됐어요. 봉지가 필요하세요?"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Khỏi, anh có túi vải. Bỏ bịch ni lông chỉ thêm rác thôi.",
+   "ko": "괜찮아요, 천 가방이 있어요. 비닐봉지에 담으면 쓰레기만 늘어요.",
+   "tl_f": "Khỏi, chị có túi vải. Bỏ bịch ni lông chỉ thêm rác thôi.",
+   "ko_f": "괜찮아요, 천 가방이 있어요. 비닐봉지에 담으면 쓰레기만 늘어요."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Anh hay ghê. Mà anh ơi, tờ năm trăm này em hổng đủ tiền thối. Anh có tiền nhỏ hơn hông?",
+   "ko": "멋지세요. 그런데 이 50만 동짜리는 거스름돈이 모자라요. 더 작은 돈이 있으세요?",
+   "tl_f": "Chị hay ghê. Mà chị ơi, tờ năm trăm này em hổng đủ tiền thối. Chị có tiền nhỏ hơn hông?",
+   "ko_f": "멋지세요. 그런데 이 50만 동짜리는 거스름돈이 모자라요. 더 작은 돈이 있으세요?"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Để coi... anh chỉ có tờ đó thôi. Hay anh mua thêm gì cho chẵn?",
+   "ko": "어디 보자... 그것밖에 없어요. 아니면 뭘 더 사서 거스름돈을 맞출까요?",
+   "tl_f": "Để coi... chị chỉ có tờ đó thôi. Hay chị mua thêm gì cho chẵn?",
+   "ko_f": "어디 보자... 그것밖에 없어요. 아니면 뭘 더 사서 거스름돈을 맞출까요?"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Dạ anh quét mã này trả bằng điện thoại cũng được, mau lắm.",
+   "ko": "이 코드를 찍어서 휴대폰으로 내셔도 돼요. 아주 빨라요.",
+   "tl_f": "Dạ chị quét mã này trả bằng điện thoại cũng được, mau lắm.",
+   "ko_f": "이 코드를 찍어서 휴대폰으로 내셔도 돼요. 아주 빨라요."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "À ha, quên mất. Rồi, trả xong. Mà em ơi, ở đây có chỗ ngồi ăn hông?",
+   "ko": "아, 맞다, 깜빡했어요. 자, 냈어요. 그런데 여기 앉아서 먹을 자리가 있어요?"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Dạ có, phía sau mấy thùng nước. Ăn xong anh bỏ vỏ vô thùng rác giùm em, bàn mới lau sạch sẽ đó.",
+   "ko": "네, 음료 상자들 뒤쪽에 있어요. 다 드시면 껍질은 쓰레기통에 넣어 주세요. 탁자를 방금 깨끗이 닦았어요.",
+   "tl_f": "Dạ có, phía sau mấy thùng nước. Ăn xong chị bỏ vỏ vô thùng rác giùm em, bàn mới lau sạch sẽ đó.",
+   "ko_f": "네, 음료 상자들 뒤쪽에 있어요. 다 드시면 껍질은 쓰레기통에 넣어 주세요. 탁자를 방금 깨끗이 닦았어요."
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "Biết rồi. Ủa, cái hộp sữa chua này sao nhẹ quá vậy? Bên trong đâu có chứa gì.",
+   "ko": "알겠어요. 어, 이 요구르트 통은 왜 이렇게 가벼워요? 안에 아무것도 안 들었는데요."
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "tl": "Chết, đó là hộp mẫu để trưng bày. Em đổi hộp thiệt cho anh liền, may mà anh chưa cắm muỗng vô!",
+   "ko": "큰일이네요, 그건 진열해 두는 견본 통이에요. 바로 진짜로 바꿔 드릴게요. 숟가락을 꽂기 전이라 다행이에요!",
+   "tl_f": "Chết, đó là hộp mẫu để trưng bày. Em đổi hộp thiệt cho chị liền, may mà chị chưa cắm muỗng vô!",
+   "ko_f": "큰일이네요, 그건 진열해 두는 견본 통이에요. 바로 진짜로 바꿔 드릴게요. 숟가락을 꽂기 전이라 다행이에요!"
+  }
+ ]
+}

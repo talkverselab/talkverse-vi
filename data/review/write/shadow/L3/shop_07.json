@@ -1,0 +1,116 @@
+{
+ "id": "shop_07",
+ "level": "L3",
+ "part": "쇼핑·맛집",
+ "title": "배달 음식 시키기",
+ "b": "같이 사는 친구",
+ "writer": "claude",
+ "expressions": [
+  "bún quậy",
+  "siêu tốc",
+  "mã",
+  "năm mươi",
+  "tầm",
+  "liên lạc",
+  "kèo",
+  "ăn uống"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Đói quá. Tối nay tui làm biếng nấu, mình đặt đồ ăn đi.",
+   "ko": "너무 배고파. 오늘 저녁은 요리하기 귀찮으니까 우리 배달시키자."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Được. Bạn muốn ăn gì? Tui mở ứng dụng rồi nè.",
+   "ko": "좋아. 뭐 먹고 싶어? 나 앱을 켰어."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Có quán bún quậy mới mở gần đây. Món này gốc ở Phú Quốc, tui thèm lâu rồi.",
+   "ko": "이 근처에 분꿔이 가게가 새로 생겼어. 이 음식은 푸꾸옥에서 온 건데 오래전부터 먹고 싶었어."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Bún quậy là sao? Tên nghe ngộ vậy.",
+   "ko": "분꿔이가 뭐야? 이름이 재미있게 들리네."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Tại ăn là phải tự quậy nước chấm. Mà đặt về nhà thì chắc quán quậy sẵn cho mình.",
+   "ko": "먹을 때 찍어 먹는 소스를 직접 저어야 해서 그래. 그런데 집으로 시키면 아마 가게에서 미리 저어 줄 거야."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Rồi, hai tô. Ủa, có mã giảm năm mươi phần trăm cho đơn đầu tiên nè.",
+   "ko": "알았어, 두 그릇. 어, 첫 주문은 50퍼센트 깎아 주는 할인 코드가 있네."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Kèo thơm vậy! Nhập lẹ đi. Giao tầm bao lâu?",
+   "ko": "이렇게 좋은 조건이! 빨리 입력해. 배달은 얼마쯤 걸려?"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Giao thường thì bốn mươi phút. Giao siêu tốc thì mười lăm phút, mà thêm mười ngàn.",
+   "ko": "일반 배달은 40분이야. 초고속 배달은 15분인데 만 동을 더 내야 해."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Siêu tốc đi. Bụng tui kêu nãy giờ rồi.",
+   "ko": "초고속으로 해. 아까부터 배에서 소리가 나."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Đặt rồi. Mà hẻm nhà mình khó tìm, lần nào anh giao hàng cũng lạc.",
+   "ko": "주문했어. 그런데 우리 집 골목은 찾기 어려워서 배달 기사님이 번번이 길을 잃어."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Thì bạn ghi chú vô: «Nhà cổng xanh, kế tiệm tạp hóa». Có gì người ta liên lạc.",
+   "ko": "그럼 메모에 «파란 대문 집, 구멍가게 옆»이라고 적어. 무슨 일이 있으면 연락이 올 거야."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Ghi rồi. Ủa, người ta gọi nè. Alo? Dạ, anh đang ở đâu?",
+   "ko": "적었어. 어, 전화가 왔네. 여보세요? 네, 지금 어디 계세요?"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Sao rồi? Tới chưa?",
+   "ko": "어떻게 됐어? 도착했어?"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Ảnh nói ảnh đứng trước cổng xanh mà hổng thấy ai. Mà mình có nghe tiếng xe đâu.",
+   "ko": "파란 대문 앞에 서 있는데 아무도 안 보인대. 그런데 우리는 오토바이 소리를 못 들었잖아."
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Chết, hẻm kế bên cũng có một nhà cổng xanh. Chạy qua lẹ đi, bún nguội bây giờ!",
+   "ko": "큰일이다, 옆 골목에도 파란 대문 집이 하나 있어. 빨리 뛰어가, 국수 식겠어!"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Rồi rồi. Chuyện ăn uống ở nhà này lần nào cũng phải chạy bộ mới có ăn!",
+   "ko": "알았어, 알았어. 이 집에서는 뭘 먹으려면 번번이 달리기를 해야 한다니까!"
+  }
+ ]
+}

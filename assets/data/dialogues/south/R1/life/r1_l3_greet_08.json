@@ -1,0 +1,827 @@
+{
+ "id": "r1_l3_greet_08",
+ "region": "R1",
+ "variant": "south",
+ "place": "인사·만남",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "요리 수업 짝꿍",
+ "emoji": "👋",
+ "scene": "요리 수업 짝꿍. 함께 나오는 사람은 요리 수업에서 짝이 된 사람.",
+ "speakers": {
+  "A": "{name}",
+  "B": "요리 수업에서 짝이 된 사람"
+ },
+ "register": "casual",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "ẩm thực",
+  "dụng cụ",
+  "sạch sẽ",
+  "mỏng",
+  "nhẹ nhàng",
+  "ví dụ",
+  "quậy",
+  "trở"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Chào bạn, mình chung một bếp nha. Bạn học lớp ẩm thực này lần đầu hả?",
+   "rd": "짜오 반, 민 쭝 못 벱 냐. 반 혹 럽 엄 특 나이 런 더우 하?",
+   "ko": "안녕, 우리 같은 조리대를 쓰네. 이 요리 수업은 처음이야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chào",
+     "chào",
+     "짜오"
+    ],
+    [
+     "bếp",
+     "bếp",
+     "벱"
+    ],
+    [
+     "học",
+     "học",
+     "혹"
+    ],
+    [
+     "lớp",
+     "lớp",
+     "럽"
+    ],
+    [
+     "ẩm thực",
+     "ẩm thực",
+     "엄 특"
+    ],
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "đầu",
+     "đầu",
+     "더우"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Ừ, lần đầu. Tui nói trước nha, ở nhà tui chỉ biết nấu mì gói thôi.",
+   "rd": "으, 런 더우. 뚜이 노이 쯔억 냐, 어 냐 뚜이 찌 비엣 너우 미 고이 토이.",
+   "ko": "응, 처음이야. 미리 말해 두는데 나는 집에서 라면밖에 끓일 줄 몰라.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "đầu",
+     "đầu",
+     "더우"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "nấu",
+     "nấu",
+     "너우"
+    ],
+    [
+     "mì",
+     "mì",
+     "미"
+    ],
+    [
+     "gói",
+     "gói",
+     "고이"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Hổng sao, tui cũng vậy. Bữa nay học món gì ta?",
+   "rd": "홍 싸오, 뚜이 꿍 버이. 브어 나이 혹 먼 이 따?",
+   "ko": "괜찮아, 나도 그래. 오늘은 무슨 요리를 배우지?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "Bữa nay",
+     "bữa nay",
+     "브어 나이"
+    ],
+    [
+     "học",
+     "học",
+     "혹"
+    ],
+    [
+     "món",
+     "món",
+     "먼"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Thịt heo kho với canh củ cải. Cô nói mình rửa dụng cụ cho sạch sẽ trước.",
+   "rd": "팃 해오 코 버이 깐 꾸 까이. 꼬 노이 민 르어 융 꾸 쪼 싹 쌔 쯔억.",
+   "ko": "돼지고기 조림이랑 무국이야. 선생님이 먼저 조리 도구를 깨끗이 씻으라고 하셨어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thịt",
+     "thịt",
+     "팃"
+    ],
+    [
+     "củ cải",
+     "củ cải",
+     "꾸 까이"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "rửa",
+     "rửa",
+     "르어"
+    ],
+    [
+     "dụng cụ",
+     "dụng cụ",
+     "융 꾸"
+    ],
+    [
+     "sạch",
+     "sạch",
+     "싹"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Để tui rửa. Bạn cắt củ cải đi, cắt mỏng thôi nha.",
+   "rd": "데 뚜이 르어. 반 깟 꾸 까이 디, 깟 몽 토이 냐.",
+   "ko": "내가 씻을게. 너는 무를 썰어. 얇게 썰어야 해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Để",
+     "để",
+     "데"
+    ],
+    [
+     "rửa",
+     "rửa",
+     "르어"
+    ],
+    [
+     "cắt",
+     "cắt",
+     "깟"
+    ],
+    [
+     "củ",
+     "củ",
+     "꾸"
+    ],
+    [
+     "cải",
+     "cải",
+     "까이"
+    ],
+    [
+     "cắt",
+     "cắt",
+     "깟"
+    ],
+    [
+     "mỏng",
+     "mỏng",
+     "몽"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Mỏng cỡ nào? Ví dụ như vầy được chưa?",
+   "rd": "몽 꺼 나오? 비 유 느 버이 득 쯔어?",
+   "ko": "얼마나 얇게? 예를 들면 이 정도면 돼?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Mỏng",
+     "mỏng",
+     "몽"
+    ],
+    [
+     "cỡ",
+     "cỡ",
+     "꺼"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "Ví dụ",
+     "ví dụ",
+     "비 유"
+    ],
+    [
+     "như vầy",
+     "như vầy",
+     "느 버이"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Trời, cái đó là cục gạch chứ mỏng gì. Bạn cắt nhẹ nhàng thôi, đừng chặt.",
+   "rd": "쩌이, 까이 도 라 꿉 각 쯔 몽 이. 반 깟 녜 낭 토이, 등 짯.",
+   "ko": "세상에, 그건 벽돌이지 뭐가 얇아. 살살 썰어, 내리치지 말고.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "cục",
+     "cục",
+     "꿉"
+    ],
+    [
+     "gạch",
+     "gạch",
+     "각"
+    ],
+    [
+     "mỏng",
+     "mỏng",
+     "몽"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ],
+    [
+     "cắt",
+     "cắt",
+     "깟"
+    ],
+    [
+     "nhẹ nhàng",
+     "nhẹ nhàng",
+     "녜 낭"
+    ],
+    [
+     "đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "chặt",
+     "chặt",
+     "짯"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Rồi rồi. Còn bạn, sao đổ dầu nhiều dữ vậy?",
+   "rd": "로이 로이. 꼰 반, 싸오 도 여우 니에우 여 버이?",
+   "ko": "알았어, 알았어. 그런데 너는 왜 그렇게 기름을 많이 부어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "đổ",
+     "đổ",
+     "도"
+    ],
+    [
+     "dầu",
+     "dầu",
+     "여우"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ],
+    [
+     "dữ",
+     "dữ",
+     "여"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Ủa, cô nói hai muỗng mà. Chết, tui lấy lộn cái muỗng múc canh.",
+   "rd": "우어, 꼬 노이 하이 무옹 마. 쩻, 뚜이 러이 롱 까이 무옹 묵 깐.",
+   "ko": "어, 선생님이 두 숟갈이라고 하셨는데. 큰일 났다, 국자를 잘못 집었어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "muỗng",
+     "muỗng",
+     "무옹"
+    ],
+    [
+     "Chết",
+     "chết",
+     "쩻"
+    ],
+    [
+     "lấy",
+     "lấy",
+     "러이"
+    ],
+    [
+     "lộn",
+     "lộn",
+     "롱"
+    ],
+    [
+     "muỗng",
+     "muỗng",
+     "무옹"
+    ],
+    [
+     "múc canh",
+     "múc canh",
+     "묵 깐"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Thôi kệ, bỏ thịt vô đi. Bạn quậy đều tay nha, tui lo nồi canh.",
+   "rd": "토이 께, 보 팃 보 디. 반 꾸어이 데우 따이 냐, 뚜이 로 노이 깐.",
+   "ko": "그냥 둬, 고기를 넣어. 네가 골고루 저어, 나는 국 냄비를 맡을게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "kệ",
+     "kệ",
+     "께"
+    ],
+    [
+     "bỏ",
+     "bỏ",
+     "보"
+    ],
+    [
+     "thịt",
+     "thịt",
+     "팃"
+    ],
+    [
+     "quậy",
+     "quậy",
+     "꾸어이"
+    ],
+    [
+     "đều",
+     "đều",
+     "데우"
+    ],
+    [
+     "nồi canh",
+     "nồi canh",
+     "노이 깐"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Bạn ơi, thịt bắt đầu bốc khói rồi. Giờ trở mặt hay để vậy?",
+   "rd": "반 어이, 팃 밧 더우 복 코이 로이. 여 쩌 맛 하이 데 버이?",
+   "ko": "저기, 고기에서 연기가 나기 시작했어. 지금 뒤집어, 아니면 그대로 둬?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thịt",
+     "thịt",
+     "팃"
+    ],
+    [
+     "bắt đầu",
+     "bắt đầu",
+     "밧 더우"
+    ],
+    [
+     "bốc khói",
+     "bốc khói",
+     "복 코이"
+    ],
+    [
+     "Giờ",
+     "giờ",
+     "여"
+    ],
+    [
+     "trở mặt",
+     "trở mặt",
+     "쩌 맛"
+    ],
+    [
+     "để",
+     "để",
+     "데"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Trở lẹ đi! Mà khoan, cô dặn là phải hầm lửa nhỏ mà.",
+   "rd": "쩌 레 디! 마 코안, 꼬 얀 라 파이 험 르어 뇨 마.",
+   "ko": "빨리 뒤집어! 아, 잠깐만. 선생님이 약한 불로 푹 끓이라고 당부하셨잖아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Trở",
+     "trở",
+     "쩌"
+    ],
+    [
+     "lẹ",
+     "lẹ",
+     "레"
+    ],
+    [
+     "dặn",
+     "dặn",
+     "얀"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "hầm",
+     "hầm",
+     "험"
+    ],
+    [
+     "lửa",
+     "lửa",
+     "르어"
+    ],
+    [
+     "nhỏ",
+     "nhỏ",
+     "뇨"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Lửa này là nhỏ nhất rồi đó. Hay tại tui chưa bỏ nước?",
+   "rd": "르어 나이 라 뇨 녓 로이 도. 하이 따이 뚜이 쯔어 보 느억?",
+   "ko": "이게 제일 약한 불이야. 혹시 내가 물을 안 넣어서 그런가?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Lửa",
+     "lửa",
+     "르어"
+    ],
+    [
+     "nhỏ",
+     "nhỏ",
+     "뇨"
+    ],
+    [
+     "nhất",
+     "nhất",
+     "녓"
+    ],
+    [
+     "tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "bỏ",
+     "bỏ",
+     "보"
+    ],
+    [
+     "nước",
+     "nước",
+     "느억"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Trời đất, kho mà hổng có nước thì thành thịt nướng rồi còn gì.",
+   "rd": "쩌이 덧, 코 마 홍 꼬 느억 티 탄 팃 느엉 로이 꼰 이.",
+   "ko": "세상에, 조림에 물이 없으면 구이가 된 거잖아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đất",
+     "đất",
+     "덧"
+    ],
+    [
+     "hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "nước",
+     "nước",
+     "느억"
+    ],
+    [
+     "thành",
+     "thành",
+     "탄"
+    ],
+    [
+     "thịt",
+     "thịt",
+     "팃"
+    ],
+    [
+     "nướng",
+     "nướng",
+     "느엉"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Thì mình nói với cô là hai đứa nghĩ ra món mới. Thêm ít rau húng lên cho đẹp.",
+   "rd": "티 민 노이 버이 꼬 라 하이 드어 응이 라 먼 머이. 템 잇 라우 훙 렌 쪼 뎁.",
+   "ko": "그럼 선생님께 우리 둘이 새 요리를 생각해 냈다고 하자. 보기 좋게 박하 잎을 조금 올리고.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "đứa",
+     "đứa",
+     "드어"
+    ],
+    [
+     "nghĩ",
+     "nghĩ",
+     "응이"
+    ],
+    [
+     "món",
+     "món",
+     "먼"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "Thêm",
+     "thêm",
+     "템"
+    ],
+    [
+     "ít",
+     "ít",
+     "잇"
+    ],
+    [
+     "húng",
+     "húng",
+     "훙"
+    ],
+    [
+     "đẹp",
+     "đẹp",
+     "뎁"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Được. Món này tên là “heo kho khô”, đảm bảo cả lớp chưa ai ăn bao giờ!",
+   "rd": "득. 먼 나이 뗀 라 “해오 코 코”, 담 바오 까 럽 쯔어 아이 안 바오 여!",
+   "ko": "좋아. 이 요리 이름은 “물기 없는 돼지 조림”이야. 반에서 아무도 먹어 본 적이 없는 건 내가 보장해!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Món",
+     "món",
+     "먼"
+    ],
+    [
+     "tên",
+     "tên",
+     "뗀"
+    ],
+    [
+     "khô",
+     "khô",
+     "코"
+    ],
+    [
+     "đảm bảo",
+     "đảm bảo",
+     "담 바오"
+    ],
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "lớp",
+     "lớp",
+     "럽"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "bao giờ",
+     "bao giờ",
+     "바오 여"
+    ]
+   ],
+   "emotion": "cheerful"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c"
+}

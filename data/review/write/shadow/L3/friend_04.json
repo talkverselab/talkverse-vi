@@ -1,0 +1,116 @@
+{
+ "id": "friend_04",
+ "level": "L3",
+ "part": "친구",
+ "title": "빌린 물건 돌려주기",
+ "b": "물건을 빌려준 친구",
+ "writer": "claude",
+ "expressions": [
+  "đáng lẽ",
+  "tha thứ",
+  "vừa mới",
+  "bánh xe",
+  "tháo",
+  "xử lý",
+  "hậu quả",
+  "thì ra"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Bạn ơi, tui đem trả chiếc xe đạp nè. Đáng lẽ tui phải trả từ hôm qua, xin lỗi nha.",
+   "ko": "저기, 자전거 돌려주러 왔어. 원래 어제 돌려줬어야 했는데 미안해."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Hổng sao. Mà sao mặt bạn giống người có tội lỗi gì vậy?",
+   "ko": "괜찮아. 그런데 네 얼굴이 왜 무슨 죄지은 사람 같아?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Thì... có một chuyện nhỏ. Bạn hứa tha thứ cho tui trước đi.",
+   "ko": "그게... 작은 일이 하나 있어. 먼저 나를 용서하겠다고 약속해 줘."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Chưa nghe mà đòi tha. Nói đi, xe bị sao?",
+   "ko": "듣지도 않았는데 봐 달라고 하네. 말해 봐, 자전거가 어떻게 됐어?"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Hôm qua tui chạy ngang chợ thì cái bánh xe sau cán trúng đinh.",
+   "ko": "어제 시장 앞을 지나가다가 뒷바퀴가 못을 밟았어."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Trời. Rồi bạn xử lý sao?",
+   "ko": "저런. 그래서 어떻게 처리했어?"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Tui dắt bộ hai cây số tới tiệm. Chú thợ tháo bánh xe ra vá, vặn lại mấy con ốc luôn.",
+   "ko": "수리점까지 2킬로미터를 끌고 걸어갔어. 수리하는 아저씨가 바퀴를 빼서 때우고 나사도 몇 개 다시 조여 주셨어."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Vậy là xong rồi mà. Có gì đâu mà phải tha thứ?",
+   "ko": "그럼 다 끝난 거잖아. 용서하고 말고 할 게 뭐가 있어?"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Chưa hết. Lúc dắt bộ, sợi dây thắng bị đứt, tui cũng nhờ chú thay luôn.",
+   "ko": "아직 안 끝났어. 끌고 가다가 브레이크 줄이 끊어져서 그것도 아저씨한테 갈아 달라고 했어."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Dây thắng đó cũ lắm rồi, tui tính thay lâu rồi mà làm biếng.",
+   "ko": "그 브레이크 줄은 아주 낡았어. 오래전부터 갈려고 했는데 귀찮아서 안 했어."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Rồi chú thấy cái yên có vết rách nên dán lại. Tui thấy dơ nên rửa xe luôn.",
+   "ko": "그리고 아저씨가 안장에 찢어진 자국이 있는 걸 보고 붙여 주셨어. 나는 더러워 보여서 세차도 했어."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Khoan. Thì ra chiếc xe bóng loáng ngoài kia là xe tui hả? Tui tưởng xe ai.",
+   "ko": "잠깐. 알고 보니 저기 밖에 있는 번쩍번쩍한 자전거가 내 거야? 남의 자전거인 줄 알았어."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Xe bạn đó. Tui sợ bạn giận nên nhờ chú siết lại hết, gỡ luôn mấy miếng dán cũ.",
+   "ko": "네 자전거야. 네가 화낼까 봐 아저씨한테 전부 다시 조여 달라고 하고 낡은 스티커도 다 떼어 냈어."
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Trời đất, mượn xe cũ mà trả xe mới. Hậu quả vậy thì bạn mượn nốt cái xe máy của tui luôn đi.",
+   "ko": "세상에, 헌 자전거를 빌려 가서 새 자전거를 돌려주네. 결과가 이러면 내 오토바이까지 마저 빌려 가."
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "Thôi, xe máy thì tui hổng dám. Tui vừa mới hết tiền vì chiếc xe đạp nè.",
+   "ko": "아니야, 오토바이는 엄두가 안 나. 이 자전거 때문에 방금 돈이 다 떨어졌어."
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "tl": "Vậy để tui trả tiền sửa. Mà lần sau có mượn thì làm ơn cán đinh tiếp giùm tui nha!",
+   "ko": "그럼 수리비는 내가 낼게. 그런데 다음에 또 빌리면 제발 못을 또 밟아 줘!"
+  }
+ ]
+}

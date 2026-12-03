@@ -1,0 +1,116 @@
+{
+ "id": "greet_05",
+ "level": "L3",
+ "part": "인사·만남",
+ "title": "길을 묻다가 친해짐",
+ "b": "길을 알려 주는 동네 사람",
+ "writer": "claude",
+ "expressions": [
+  "chùa",
+  "khu vực",
+  "lối",
+  "tầm",
+  "thân thiện",
+  "nhất là",
+  "mở cửa",
+  "lễ"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Chú ơi, cho con hỏi, chùa Bà đi lối nào vậy chú?",
+   "ko": "아저씨, 뭐 좀 여쭤볼게요. 바 사원은 어느 길로 가요?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Chùa Bà hả? Con đi thẳng tới con sông, quẹo trái, tầm năm phút là tới.",
+   "ko": "바 사원? 강이 나올 때까지 곧장 가서 왼쪽으로 돌면 5분쯤 뒤에 도착해."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ con cảm ơn chú. Mà giờ này chùa mở cửa chưa chú?",
+   "ko": "감사합니다. 그런데 지금 사원이 문을 열었어요?"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Mở rồi. Bữa nay có lễ nên dân trong phường đi đông lắm.",
+   "ko": "열었어. 오늘은 행사가 있어서 동네 사람들이 아주 많이 가."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Lễ gì vậy chú? Con là khách du lịch, vô coi có được hông?",
+   "ko": "무슨 행사예요? 저는 여행객인데 들어가서 구경해도 돼요?"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Được chứ. Ai vô cũng được, miễn là con ăn mặc gọn gàng, đừng nói lớn tiếng.",
+   "ko": "되고말고. 누구든지 들어가도 돼. 옷을 단정하게 입고 큰 소리로 말하지만 않으면 돼."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Dạ. Con thấy người ta cầm nhang đi vô. Con có cần mua hông chú?",
+   "ko": "네. 사람들이 향을 들고 들어가던데 저도 사야 해요?"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Khỏi mua, trong chùa có sẵn. Con thắp một cây nhang, lạy Phật ba cái là được.",
+   "ko": "살 필요 없어, 사원 안에 준비돼 있어. 향을 하나 피우고 부처님께 세 번 절하면 돼."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Dạ. Khu vực này yên tĩnh ghê chú, khác hẳn trung tâm.",
+   "ko": "네. 이 동네는 정말 조용하네요. 시내하고는 아주 달라요."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Ừ, ở đây toàn nhà vườn. Người vùng này thân thiện lắm, nhất là mấy cô chú lớn tuổi.",
+   "ko": "응, 여기는 온통 마당 있는 집이야. 이 고장 사람들은 아주 친절해. 특히 나이 드신 어른들이 그래."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Dạ con thấy rồi. Con mới hỏi đường có một câu mà chú chỉ kỹ quá trời.",
+   "ko": "네, 알겠어요. 길을 한마디 여쭤봤을 뿐인데 정말 꼼꼼하게 알려 주시네요."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Thôi để chú dẫn con đi luôn. Chú cũng đang tính qua chùa.",
+   "ko": "그냥 내가 데려다줄게. 나도 사원에 가려던 참이야."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Thiệt hả chú? Con có làm phiền chú hông?",
+   "ko": "정말요? 제가 폐를 끼치는 거 아니에요?"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Phiền gì. Nhà chú thờ Phật, tuần nào chú cũng qua đó quét sân.",
+   "ko": "폐는 무슨. 우리 집은 부처님을 모셔서 나는 매주 거기 가서 마당을 쓸어."
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "Vậy bữa nay con quét phụ chú nha. Coi như con trả ơn chỉ đường.",
+   "ko": "그럼 오늘은 제가 쓰는 걸 도울게요. 길을 알려 주신 은혜를 갚는 셈 치고요."
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "tl": "Được đó. Mà sân chùa rộng lắm nghe con, quét xong chắc con hết muốn hỏi đường ai luôn!",
+   "ko": "좋지. 그런데 사원 마당이 아주 넓어. 다 쓸고 나면 아마 다시는 누구한테도 길을 묻고 싶지 않을 거야!"
+  }
+ ]
+}

@@ -1,0 +1,763 @@
+{
+ "id": "r1_l3_love_02",
+ "region": "R1",
+ "variant": "south",
+ "place": "연애",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "첫 데이트 장소 정하기",
+ "emoji": "💕",
+ "scene": "첫 데이트 장소 정하기. 함께 나오는 사람은 처음 데이트하기로 한 사람.",
+ "speakers": {
+  "A": "{name}",
+  "B": "처음 데이트하기로 한 사람"
+ },
+ "register": "casual",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "hẹn hò",
+  "địa điểm",
+  "không khí",
+  "hoàn hảo",
+  "phương án",
+  "lo lắng",
+  "động vật",
+  "tận hưởng"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Em ơi, chủ nhật này mình đi đâu? Lần đầu hẹn hò nên anh hơi lo lắng.",
+   "rd": "엠 어이, 쭈 녓 나이 민 디 더우? 런 더우 핸 호 넨 안 허이 로 랑.",
+   "ko": "저기, 이번 일요일에 우리 어디 갈까요? 첫 데이트라서 좀 걱정돼요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chủ nhật",
+     "chủ nhật",
+     "쭈 녓"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "Lần",
+     "lần",
+     "런"
+    ],
+    [
+     "đầu",
+     "đầu",
+     "더우"
+    ],
+    [
+     "hẹn hò",
+     "hẹn hò",
+     "핸 호"
+    ],
+    [
+     "nên",
+     "nên",
+     "넨"
+    ],
+    [
+     "hơi",
+     "hơi",
+     "허이"
+    ],
+    [
+     "lo lắng",
+     "lo lắng",
+     "로 랑"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Anh ơi, chủ nhật này mình đi đâu? Lần đầu hẹn hò nên em hơi lo lắng.",
+   "rd_f": "안 어이, 쭈 녓 나이 민 디 더우? 런 더우 핸 호 넨 엠 허이 로 랑."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Em cũng vậy. Anh có địa điểm nào trong đầu chưa?",
+   "rd": "엠 꿍 버이. 안 꼬 디어 디엠 나오 쫑 더우 쯔어?",
+   "ko": "저도 그래요. 생각해 둔 장소가 있어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "địa điểm",
+     "địa điểm",
+     "디어 디엠"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "đầu",
+     "đầu",
+     "더우"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Anh cũng vậy. Em có địa điểm nào trong đầu chưa?",
+   "rd_f": "안 꿍 버이. 엠 꼬 디어 디엠 나오 쫑 더우 쯔어?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Anh có ba phương án. Một là quán cà phê trên tầng thượng, không khí lãng mạn lắm.",
+   "rd": "안 꼬 바 프엉 안. 못 라 꽌 까 페 쩬 떵 트엉, 콩 키 랑 만 람.",
+   "ko": "세 가지 안이 있어요. 첫째는 옥상에 있는 카페예요. 분위기가 아주 낭만적이에요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "phương án",
+     "phương án",
+     "프엉 안"
+    ],
+    [
+     "quán",
+     "quán",
+     "꽌"
+    ],
+    [
+     "cà phê",
+     "cà phê",
+     "까 페"
+    ],
+    [
+     "trên",
+     "trên",
+     "쩬"
+    ],
+    [
+     "tầng thượng",
+     "tầng thượng",
+     "떵 트엉"
+    ],
+    [
+     "không khí",
+     "không khí",
+     "콩 키"
+    ],
+    [
+     "lãng mạn",
+     "lãng mạn",
+     "랑 만"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Em có ba phương án. Một là quán cà phê trên tầng thượng, không khí lãng mạn lắm.",
+   "rd_f": "엠 꼬 바 프엉 안. 못 라 꽌 까 페 쩬 떵 트엉, 콩 키 랑 만 람."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Nghe được đó. Nhưng em sợ độ cao, lên đó là em chỉ nhìn xuống đất thôi.",
+   "rd": "응에 득 도. 니응 엠 써 도 까오, 렌 도 라 엠 찌 년 쑤옹 덧 토이.",
+   "ko": "괜찮게 들리네요. 그런데 저는 높은 곳이 무서워서 거기 올라가면 바닥만 볼 거예요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Nhưng",
+     "nhưng",
+     "니응"
+    ],
+    [
+     "sợ",
+     "sợ",
+     "써"
+    ],
+    [
+     "độ",
+     "độ",
+     "도"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "nhìn",
+     "nhìn",
+     "년"
+    ],
+    [
+     "đất",
+     "đất",
+     "덧"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Nghe được đó. Nhưng anh sợ độ cao, lên đó là anh chỉ nhìn xuống đất thôi.",
+   "rd_f": "응에 득 도. 니응 안 써 도 까오, 렌 도 라 안 찌 년 쑤옹 덧 토이."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Vậy phương án hai, đi coi phim. Đang có phim tình cảm mới ra.",
+   "rd": "버이 프엉 안 하이, 디 꼬이 핌. 당 꼬 핌 띤 깜 머이 라.",
+   "ko": "그럼 둘째 안으로 영화를 보러 가요. 새로 나온 멜로 영화가 있어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "phương án",
+     "phương án",
+     "프엉 안"
+    ],
+    [
+     "tình cảm",
+     "tình cảm",
+     "띤 깜"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Coi phim thì hai tiếng ngồi im, đâu có nói chuyện được.",
+   "rd": "꼬이 핌 티 하이 띠엥 응오이 임, 더우 꼬 노이 쭈옌 득.",
+   "ko": "영화를 보면 두 시간 동안 가만히 앉아 있어야 해서 이야기를 못 하잖아요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "nói chuyện",
+     "nói chuyện",
+     "노이 쭈옌"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Cũng đúng. Còn phương án ba, anh nói ra sợ em cười.",
+   "rd": "꿍 둥. 꼰 프엉 안 바, 안 노이 라 써 엠 끄어이.",
+   "ko": "그것도 맞네요. 셋째 안은 말하면 웃으실까 봐 걱정이에요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đúng",
+     "đúng",
+     "둥"
+    ],
+    [
+     "Còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "phương án",
+     "phương án",
+     "프엉 안"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "sợ",
+     "sợ",
+     "써"
+    ],
+    [
+     "cười",
+     "cười",
+     "끄어이"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Cũng đúng. Còn phương án ba, em nói ra sợ anh cười.",
+   "rd_f": "꿍 둥. 꼰 프엉 안 바, 엠 노이 라 써 안 끄어이."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Anh nói đi, em hứa hổng cười.",
+   "rd": "안 노이 디, 엠 흐어 홍 끄어이.",
+   "ko": "말해 보세요. 안 웃겠다고 약속할게요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "hứa",
+     "hứa",
+     "흐어"
+    ],
+    [
+     "hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "cười",
+     "cười",
+     "끄어이"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Em nói đi, anh hứa hổng cười.",
+   "rd_f": "엠 노이 디, 안 흐어 홍 끄어이."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Sở thú. Anh thích coi động vật lắm, nhất là voi với mấy con khỉ.",
+   "rd": "써 투. 안 틱 꼬이 동 벗 람, 녓 라 보이 버이 머이 꼰 키.",
+   "ko": "동물원이요. 저는 동물 구경을 정말 좋아해요. 특히 코끼리랑 원숭이를요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Sở",
+     "sở",
+     "써"
+    ],
+    [
+     "thú",
+     "thú",
+     "투"
+    ],
+    [
+     "thích",
+     "thích",
+     "틱"
+    ],
+    [
+     "động vật",
+     "động vật",
+     "동 벗"
+    ],
+    [
+     "nhất",
+     "nhất",
+     "녓"
+    ],
+    [
+     "khỉ",
+     "khỉ",
+     "키"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Sở thú. Em thích coi động vật lắm, nhất là voi với mấy con khỉ.",
+   "rd_f": "써 투. 엠 틱 꼬이 동 벗 람, 녓 라 보이 버이 머이 꼰 키."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Thiệt hả? Em cũng mê sở thú! Hồi nhỏ tuần nào ba cũng dẫn em đi coi chim.",
+   "rd": "티엣 하? 엠 꿍 메 써 투! 호이 뇨 뚜언 나오 바 꿍 연 엠 디 꼬이 찜.",
+   "ko": "정말요? 저도 동물원을 아주 좋아해요! 어릴 때는 아빠가 매주 새를 보여 주러 데려가셨어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thiệt",
+     "thiệt",
+     "티엣"
+    ],
+    [
+     "mê",
+     "mê",
+     "메"
+    ],
+    [
+     "sở thú",
+     "sở thú",
+     "써 투"
+    ],
+    [
+     "Hồi",
+     "hồi",
+     "호이"
+    ],
+    [
+     "nhỏ",
+     "nhỏ",
+     "뇨"
+    ],
+    [
+     "tuần",
+     "tuần",
+     "뚜언"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "dẫn",
+     "dẫn",
+     "연"
+    ]
+   ],
+   "emotion": "surprised",
+   "tl_f": "Thiệt hả? Anh cũng mê sở thú! Hồi nhỏ tuần nào ba cũng dẫn anh đi coi chim.",
+   "rd_f": "티엣 하? 안 꿍 메 써 투! 호이 뇨 뚜언 나오 바 꿍 연 안 디 꼬이 찜."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Vậy là hoàn hảo rồi. Mình đi buổi sáng cho mát, rồi ăn trưa gần đó.",
+   "rd": "버이 라 환 하오 로이. 민 디 부오이 쌍 쪼 맛, 로이 안 쯔어 건 도.",
+   "ko": "그럼 완벽하네요. 시원하게 아침에 가고 점심은 그 근처에서 먹어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hoàn hảo",
+     "hoàn hảo",
+     "환 하오"
+    ],
+    [
+     "buổi",
+     "buổi",
+     "부오이"
+    ],
+    [
+     "sáng",
+     "sáng",
+     "쌍"
+    ],
+    [
+     "mát",
+     "mát",
+     "맛"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "trưa",
+     "trưa",
+     "쯔어"
+    ],
+    [
+     "gần",
+     "gần",
+     "건"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Được. Mà anh đừng mặc đồ đẹp quá nha, đi bộ nhiều lắm đó.",
+   "rd": "득. 마 안 등 막 도 뎁 꽈 냐, 디 보 니에우 람 도.",
+   "ko": "좋아요. 그런데 옷을 너무 차려입지는 마세요. 아주 많이 걸어야 해요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "mặc",
+     "mặc",
+     "막"
+    ],
+    [
+     "đồ",
+     "đồ",
+     "도"
+    ],
+    [
+     "đẹp",
+     "đẹp",
+     "뎁"
+    ],
+    [
+     "bộ",
+     "bộ",
+     "보"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Được. Mà em đừng mặc đồ đẹp quá nha, đi bộ nhiều lắm đó.",
+   "rd_f": "득. 마 엠 등 막 도 뎁 꽈 냐, 디 보 니에우 람 도.",
+   "emoji": "😊"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Rồi, anh mang giày thể thao. Bữa đó mình cứ tận hưởng thôi, khỏi lo gì hết.",
+   "rd": "로이, 안 망 야이 테 타오. 브어 도 민 끄 떤 흐엉 토이, 코이 로 이 헷.",
+   "ko": "알겠어요, 운동화를 신을게요. 그날은 아무 걱정 말고 그냥 즐겨요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "giày",
+     "giày",
+     "야이"
+    ],
+    [
+     "thể thao",
+     "thể thao",
+     "테 타오"
+    ],
+    [
+     "Bữa",
+     "bữa",
+     "브어"
+    ],
+    [
+     "cứ",
+     "cứ",
+     "끄"
+    ],
+    [
+     "tận hưởng",
+     "tận hưởng",
+     "떤 흐엉"
+    ],
+    [
+     "khỏi",
+     "khỏi",
+     "코이"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Rồi, em mang giày thể thao. Bữa đó mình cứ tận hưởng thôi, khỏi lo gì hết.",
+   "rd_f": "로이, 엠 망 야이 테 타오. 브어 도 민 끄 떤 흐엉 토이, 코이 로 이 헷."
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Mà anh đảm bảo là hổng sợ con gì hết hả?",
+   "rd": "마 안 담 바오 라 홍 써 꼰 이 헷 하?",
+   "ko": "그런데 정말 무서워하는 동물이 하나도 없어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đảm bảo",
+     "đảm bảo",
+     "담 바오"
+    ],
+    [
+     "hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "sợ",
+     "sợ",
+     "써"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Mà em đảm bảo là hổng sợ con gì hết hả?",
+   "rd_f": "마 엠 담 바오 라 홍 써 꼰 이 헷 하?",
+   "emoji": "🥰"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "Đôi khi anh hơi sợ con tê giác. Nó nhìn anh giống như anh thiếu tiền nó vậy.",
+   "rd": "도이 키 안 허이 써 꼰 떼 약. 노 년 안 용 느 안 티에우 띠엔 노 버이.",
+   "ko": "가끔 코뿔소가 좀 무서워요. 꼭 제가 돈을 떼먹은 것처럼 저를 쳐다봐요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đôi khi",
+     "đôi khi",
+     "도이 키"
+    ],
+    [
+     "hơi",
+     "hơi",
+     "허이"
+    ],
+    [
+     "sợ",
+     "sợ",
+     "써"
+    ],
+    [
+     "tê giác",
+     "tê giác",
+     "떼 약"
+    ],
+    [
+     "nhìn",
+     "nhìn",
+     "년"
+    ],
+    [
+     "giống",
+     "giống",
+     "용"
+    ],
+    [
+     "như",
+     "như",
+     "느"
+    ],
+    [
+     "thiếu",
+     "thiếu",
+     "티에우"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "띠엔"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Đôi khi em hơi sợ con tê giác. Nó nhìn em giống như em thiếu tiền nó vậy.",
+   "rd_f": "도이 키 엠 허이 써 꼰 떼 약. 노 년 엠 용 느 엠 티에우 띠엔 노 버이.",
+   "emoji": "😌"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "tl": "Vậy tới chuồng tê giác em nắm tay anh cho đỡ sợ. Coi như có lý do rồi nha!",
+   "rd": "버이 떠이 쭈옹 떼 약 엠 남 따이 안 쪼 더 써. 꼬이 느 꼬 리 요 로이 냐!",
+   "ko": "그럼 코뿔소 우리에 가면 덜 무섭게 제가 손을 잡아 줄게요. 이제 핑계가 생겼네요!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "chuồng",
+     "chuồng",
+     "쭈옹"
+    ],
+    [
+     "tê giác",
+     "tê giác",
+     "떼 약"
+    ],
+    [
+     "nắm",
+     "nắm",
+     "남"
+    ],
+    [
+     "đỡ",
+     "đỡ",
+     "더"
+    ],
+    [
+     "sợ",
+     "sợ",
+     "써"
+    ],
+    [
+     "như",
+     "như",
+     "느"
+    ],
+    [
+     "lý do",
+     "lý do",
+     "리 요"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Vậy tới chuồng tê giác anh nắm tay em cho đỡ sợ. Coi như có lý do rồi nha!",
+   "rd_f": "버이 떠이 쭈옹 떼 약 안 남 따이 엠 쪼 더 써. 꼬이 느 꼬 리 요 로이 냐!",
+   "emoji": "😊"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "처음 데이트하기로 한 사람(남자)"
+ },
+ "b_gender_f": "male"
+}

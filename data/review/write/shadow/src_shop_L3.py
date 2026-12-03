@@ -106,3 +106,77 @@ A|Tui ghi vô điện thoại. Bạn mà quên là tui gửi hình hóa đơn li
 B|Chốt. Vậy lần sau mình ăn quán nào rẻ rẻ thôi nha.|좋아, 정했어. 그럼 다음에는 좀 싼 가게에서 먹자.
 A|Hổng được, lần sau tui chọn quán. Tui cũng sẽ ăn hai tô cho sòng phẳng!|안 돼, 다음에는 내가 가게를 고를 거야. 깔끔하게 나도 두 그릇을 먹을 거야!""",
 }
+
+# ── 12-03 밤 2차: 남은 상황 4편(shop_02·06·07·08). Claude 가 씀. shop_08 점원은 em, 손님은 {anh}. ──
+EP.update({
+'shop_02': ['vừa rồi', 'thủ tục', 'đảm bảo', 'mã', 'tạm thời', 'cửa hàng', 'gọn', 'thực hiện'],
+'shop_06': ['đáng lẽ', 'thì ra', 'vừa rồi', 'phục vụ', 'tội nghiệp', 'làm ơn', 'trở lại', 'hân hạnh'],
+'shop_07': ['bún quậy', 'siêu tốc', 'mã', 'năm mươi', 'tầm', 'liên lạc', 'kèo', 'ăn uống'],
+'shop_08': ['tủ', 'thùng', 'hai trăm', 'chứa', 'rác', 'sạch sẽ', 'bất cứ', 'mau'],
+})
+T.update({
+'shop_02': """A|Chị ơi, em muốn đổi cái áo này. Hôm qua em mua ở đây mà về mặc thì chật quá.|저기요, 이 옷을 바꾸고 싶어요. 어제 여기서 샀는데 집에 가서 입어 보니까 너무 꽉 껴요.
+B|Dạ được em. Em còn giữ hóa đơn hông?|네, 돼요. 영수증은 갖고 계세요?
+A|Dạ còn. Em chưa cắt mác luôn, mới mặc thử đúng một lần.|네, 있어요. 상표도 안 뗐어요. 딱 한 번 입어 봤을 뿐이에요.
+B|Vậy là đổi được. Thủ tục gọn lắm, em chờ chị kiểm tra mã hàng chút nha.|그럼 바꿀 수 있어요. 절차는 아주 간단해요. 상품 번호를 확인할 테니까 잠깐만 기다리세요.
+A|Dạ. Em mặc cỡ vừa mà chật, chắc phải lấy cỡ lớn.|네. 중간 치수를 입었는데 끼니까 큰 치수로 가져가야 할 것 같아요.
+B|Tiếc quá, mẫu này cỡ lớn tạm thời hết hàng rồi em. Vừa rồi có khách lấy cái cuối cùng.|아쉽지만 이 디자인은 큰 치수가 지금 다 떨어졌어요. 방금 손님 한 분이 마지막 한 장을 가져가셨어요.
+A|Trời. Vậy em phải làm sao chị?|저런. 그럼 저는 어떻게 해야 해요?
+B|Có hai cách. Một là em chờ thứ sáu hàng về. Hai là em đổi qua mẫu khác cùng giá.|두 가지 방법이 있어요. 하나는 금요일에 물건이 들어올 때까지 기다리시는 거예요. 다른 하나는 값이 같은 다른 디자인으로 바꾸시는 거예요.
+A|Thứ sáu em đi Đà Nẵng rồi. Có mẫu nào giống giống hông chị?|금요일에는 제가 다낭에 가요. 비슷한 디자인이 있어요?
+B|Có cái áo sọc này, vải mỏng hơn, mặc mát. Em vô thử đi.|이 줄무늬 옷이 있어요. 천이 더 얇아서 입으면 시원해요. 들어가서 입어 보세요.
+A|Dạ... Chị ơi, cái này vừa nè. Mà em mặc sọc ngang nhìn có mập hông?|네... 저기요, 이건 맞아요. 그런데 제가 가로줄 무늬를 입으면 뚱뚱해 보여요?
+B|Hổng có đâu, nhìn gọn lắm. Chị đảm bảo, hổng đẹp em đem lại chị đổi tiếp.|전혀요, 아주 날씬해 보여요. 제가 보장해요. 안 예쁘면 다시 가져오세요, 또 바꿔 드릴게요.
+A|Thôi, đổi một lần là em ngại lắm rồi. Em lấy cái này.|아니에요, 한 번 바꾸는 것도 아주 죄송해요. 이걸로 할게요.
+B|Dạ. Cửa hàng chị thực hiện đổi hàng trong bảy ngày, em cứ thoải mái.|네. 우리 가게는 7일 안에는 교환해 드리니까 마음 편히 오세요.
+A|Dạ em cảm ơn chị. Mà sao hôm qua em mặc cỡ vừa ở đây thì đâu có chật ta?|감사합니다. 그런데 어제 여기서 중간 치수를 입었을 때는 왜 안 꼈을까요?
+B|Chắc tại hôm qua em thử áo lúc chưa ăn tối đó em. Lần sau ăn no rồi hãy đi mua đồ nha!|아마 어제는 저녁을 먹기 전에 입어 보셔서 그럴 거예요. 다음에는 배부르게 먹고 나서 옷을 사러 오세요!""",
+'shop_06': """A|Chị ơi, hình như ly này hổng phải của em. Em kêu trà đào mà.|저기요, 이 잔은 제 것이 아닌 것 같아요. 저는 복숭아 차를 시켰는데요.
+B|Ủa vậy hả em? Để chị coi lại. Ly này là nước sâm thảo mộc.|어, 그래요? 다시 확인해 볼게요. 이 잔은 약초 허브차예요.
+A|Dạ, em uống một ngụm mới biết. Vị lạ lắm, đăng đắng.|네, 한 모금 마시고 나서야 알았어요. 맛이 아주 낯설고 쌉쌀해요.
+B|Chị xin lỗi em nha. Vừa rồi có hai đơn ra cùng lúc, chắc bạn phục vụ đem lộn bàn.|죄송해요. 방금 주문 두 개가 한꺼번에 나와서 서빙하는 친구가 테이블을 헷갈렸나 봐요.
+A|Dạ hổng sao. Vậy ly trà đào của em đang ở đâu chị?|괜찮아요. 그럼 제 복숭아 차는 지금 어디에 있어요?
+B|Đáng lẽ nó ở bàn số năm. Chờ chị chút... Thì ra bàn số năm uống gần hết rồi em.|원래는 5번 테이블에 있어야 해요. 잠깐만요... 알고 보니 5번 테이블에서 거의 다 마셨네요.
+A|Trời. Người ta hổng thấy lạ hả chị?|세상에. 그분은 이상하다고 안 느끼셨대요?
+B|Chú đó nói «nước sâm bữa nay ngọt ghê, ngon hơn mọi bữa».|그 아저씨가 «오늘 약초차는 엄청 달아서 여느 때보다 맛있네»라고 하셨어요.
+A|Tội nghiệp chú. Thôi vậy cũng vui. Chị làm ơn làm lại cho em ly trà đào nha.|아저씨가 안됐네요. 그래도 재미있어요. 복숭아 차를 다시 한 잔 만들어 주세요.
+B|Dạ, chị làm liền. Ly này quán mời, em khỏi trả tiền.|네, 바로 만들게요. 이 잔은 가게에서 대접할 테니까 돈은 안 내셔도 돼요.
+A|Thôi chị, lỗi nhỏ mà. Em trả tiền bình thường.|아니에요, 작은 실수잖아요. 평소대로 낼게요.
+B|Đâu được. Khách tới quán là để thoải mái, chị để em chờ là chị áy náy lắm.|그럴 수 없어요. 손님은 편하게 쉬려고 오시는데 기다리시게 했으니까 제가 마음이 아주 불편해요.
+A|Vậy em cảm ơn chị. Mà ly nước sâm này em uống tiếp được hông? Uống riết thấy cũng ngon.|그럼 감사합니다. 그런데 이 약초차는 제가 계속 마셔도 돼요? 자꾸 마시다 보니까 맛있어요.
+B|Được chứ. Uống mát lắm đó em. Mai mốt em trở lại, chị pha cho ly ít đắng hơn.|그럼요. 마시면 몸이 아주 시원해져요. 다음에 다시 오시면 덜 쓰게 타 드릴게요.
+A|Dạ. Quán mình dễ thương ghê, lộn nước mà em được uống hai ly.|네. 이 가게는 정말 정겹네요. 음료가 바뀌었는데 저는 두 잔을 마시게 됐어요.
+B|Hân hạnh được phục vụ em. Mà em nói nhỏ thôi, chú bàn số năm nghe được lại đòi ly thứ hai bây giờ!|모시게 되어서 기뻐요. 그런데 작게 말씀하세요. 5번 테이블 아저씨가 들으면 지금 두 번째 잔을 달라고 하실 거예요!""",
+'shop_07': """B|Đói quá. Tối nay tui làm biếng nấu, mình đặt đồ ăn đi.|너무 배고파. 오늘 저녁은 요리하기 귀찮으니까 우리 배달시키자.
+A|Được. Bạn muốn ăn gì? Tui mở ứng dụng rồi nè.|좋아. 뭐 먹고 싶어? 나 앱을 켰어.
+B|Có quán bún quậy mới mở gần đây. Món này gốc ở Phú Quốc, tui thèm lâu rồi.|이 근처에 분꿔이 가게가 새로 생겼어. 이 음식은 푸꾸옥에서 온 건데 오래전부터 먹고 싶었어.
+A|Bún quậy là sao? Tên nghe ngộ vậy.|분꿔이가 뭐야? 이름이 재미있게 들리네.
+B|Tại ăn là phải tự quậy nước chấm. Mà đặt về nhà thì chắc quán quậy sẵn cho mình.|먹을 때 찍어 먹는 소스를 직접 저어야 해서 그래. 그런데 집으로 시키면 아마 가게에서 미리 저어 줄 거야.
+A|Rồi, hai tô. Ủa, có mã giảm năm mươi phần trăm cho đơn đầu tiên nè.|알았어, 두 그릇. 어, 첫 주문은 50퍼센트 깎아 주는 할인 코드가 있네.
+B|Kèo thơm vậy! Nhập lẹ đi. Giao tầm bao lâu?|이렇게 좋은 조건이! 빨리 입력해. 배달은 얼마쯤 걸려?
+A|Giao thường thì bốn mươi phút. Giao siêu tốc thì mười lăm phút, mà thêm mười ngàn.|일반 배달은 40분이야. 초고속 배달은 15분인데 만 동을 더 내야 해.
+B|Siêu tốc đi. Bụng tui kêu nãy giờ rồi.|초고속으로 해. 아까부터 배에서 소리가 나.
+A|Đặt rồi. Mà hẻm nhà mình khó tìm, lần nào anh giao hàng cũng lạc.|주문했어. 그런데 우리 집 골목은 찾기 어려워서 배달 기사님이 번번이 길을 잃어.
+B|Thì bạn ghi chú vô: «Nhà cổng xanh, kế tiệm tạp hóa». Có gì người ta liên lạc.|그럼 메모에 «파란 대문 집, 구멍가게 옆»이라고 적어. 무슨 일이 있으면 연락이 올 거야.
+A|Ghi rồi. Ủa, người ta gọi nè. Alo? Dạ, anh đang ở đâu?|적었어. 어, 전화가 왔네. 여보세요? 네, 지금 어디 계세요?
+B|Sao rồi? Tới chưa?|어떻게 됐어? 도착했어?
+A|Ảnh nói ảnh đứng trước cổng xanh mà hổng thấy ai. Mà mình có nghe tiếng xe đâu.|파란 대문 앞에 서 있는데 아무도 안 보인대. 그런데 우리는 오토바이 소리를 못 들었잖아.
+B|Chết, hẻm kế bên cũng có một nhà cổng xanh. Chạy qua lẹ đi, bún nguội bây giờ!|큰일이다, 옆 골목에도 파란 대문 집이 하나 있어. 빨리 뛰어가, 국수 식겠어!
+A|Rồi rồi. Chuyện ăn uống ở nhà này lần nào cũng phải chạy bộ mới có ăn!|알았어, 알았어. 이 집에서는 뭘 먹으려면 번번이 달리기를 해야 한다니까!""",
+'shop_08': """A|Em ơi, tính tiền giùm {anh}. Một chai nước, một ổ bánh mì với hộp sữa chua.|저기요, 계산해 주세요. 물 한 병, 빵 하나, 그리고 요구르트 한 통이에요.
+B|Dạ. {Anh} có muốn hâm nóng bánh mì hông?|네. 빵을 데워 드릴까요?
+A|Có, hâm giùm {anh}. Mà sữa chua này lấy ở tủ lạnh ngoài cùng, còn hạn hông em?|네, 데워 주세요. 그런데 이 요구르트는 맨 바깥쪽 냉장고에서 꺼냈는데 유통 기한이 남았어요?
+B|Dạ còn tới tuần sau. Tổng cộng bốn mươi hai ngàn. {Anh} có thẻ thành viên chưa?|다음 주까지 남았어요. 모두 4만 2천 동이에요. 회원 카드는 있으세요?
+A|Chưa. Làm thẻ có lợi gì hông em?|아직 없어요. 카드를 만들면 무슨 좋은 점이 있어요?
+B|Dạ mua đủ hai trăm ngàn thì được tặng một ly cà phê. Bất cứ cửa hàng nào trong thành phố cũng dùng được.|20만 동어치를 사시면 커피 한 잔을 드려요. 시내에 있는 어느 가게에서든 쓰실 수 있어요.
+A|Vậy làm đi. Ngày nào {anh} cũng ghé đây mà.|그럼 만들어 주세요. 저는 날마다 여기 들르니까요.
+B|Dạ {anh} đọc số điện thoại giùm em. Xong rồi. {Anh} cần bịch hông?|전화번호를 불러 주세요. 다 됐어요. 봉지가 필요하세요?
+A|Khỏi, {anh} có túi vải. Bỏ bịch ni lông chỉ thêm rác thôi.|괜찮아요, 천 가방이 있어요. 비닐봉지에 담으면 쓰레기만 늘어요.
+B|{Anh} hay ghê. Mà {anh} ơi, tờ năm trăm này em hổng đủ tiền thối. {Anh} có tiền nhỏ hơn hông?|멋지세요. 그런데 이 50만 동짜리는 거스름돈이 모자라요. 더 작은 돈이 있으세요?
+A|Để coi... {anh} chỉ có tờ đó thôi. Hay {anh} mua thêm gì cho chẵn?|어디 보자... 그것밖에 없어요. 아니면 뭘 더 사서 거스름돈을 맞출까요?
+B|Dạ {anh} quét mã này trả bằng điện thoại cũng được, mau lắm.|이 코드를 찍어서 휴대폰으로 내셔도 돼요. 아주 빨라요.
+A|À ha, quên mất. Rồi, trả xong. Mà em ơi, ở đây có chỗ ngồi ăn hông?|아, 맞다, 깜빡했어요. 자, 냈어요. 그런데 여기 앉아서 먹을 자리가 있어요?
+B|Dạ có, phía sau mấy thùng nước. Ăn xong {anh} bỏ vỏ vô thùng rác giùm em, bàn mới lau sạch sẽ đó.|네, 음료 상자들 뒤쪽에 있어요. 다 드시면 껍질은 쓰레기통에 넣어 주세요. 탁자를 방금 깨끗이 닦았어요.
+A|Biết rồi. Ủa, cái hộp sữa chua này sao nhẹ quá vậy? Bên trong đâu có chứa gì.|알겠어요. 어, 이 요구르트 통은 왜 이렇게 가벼워요? 안에 아무것도 안 들었는데요.
+B|Chết, đó là hộp mẫu để trưng bày. Em đổi hộp thiệt cho {anh} liền, may mà {anh} chưa cắm muỗng vô!|큰일이네요, 그건 진열해 두는 견본 통이에요. 바로 진짜로 바꿔 드릴게요. 숟가락을 꽂기 전이라 다행이에요!""",
+})

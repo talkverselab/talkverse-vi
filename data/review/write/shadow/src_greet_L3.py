@@ -106,3 +106,77 @@ A|Dễ hiểu ghê. Cháo đặc rồi nè, bạn ăn chung với tui hông?|알
 B|Được hả? Tui cũng đang đói. Mà bạn tên gì vậy?|그래도 돼? 나도 배가 고프던 참이야. 그런데 이름이 뭐야?
 A|Tui tên {name}. Nấu chung nồi cháo xong mới hỏi tên, ở đây vui thiệt!|나는 {name}야. 죽 한 냄비를 같이 끓이고 나서야 이름을 묻다니, 여기 정말 재미있다!""",
 }
+
+# ── 12-03 밤 2차: 남은 상황 4편(greet_02·05·08·10). Claude 가 씀. ──
+EP.update({
+'greet_02': ['thì ra', 'vừa mới', 'thường xuyên', 'nghệ sĩ', 'ấn tượng', 'màu sắc', 'không lẽ', 'hân hạnh'],
+'greet_05': ['chùa', 'khu vực', 'lối', 'tầm', 'thân thiện', 'nhất là', 'mở cửa', 'lễ'],
+'greet_08': ['ẩm thực', 'dụng cụ', 'sạch sẽ', 'mỏng', 'nhẹ nhàng', 'ví dụ', 'quậy', 'trở'],
+'greet_10': ['kiến thức', 'tương lai', 'trở thành', 'luật sư', 'thực tế', 'tự tin', 'văn hóa', 'thậm chí'],
+})
+T.update({
+'greet_02': """B|Ủa, hôm qua bạn cũng ngồi bàn này phải hông? Tui nhớ cái nón của bạn.|어, 어제도 이 자리에 앉아 계셨죠? 그 모자가 기억나요.
+A|Đúng rồi. Thì ra bạn là người ngồi vẽ ở tầng trên hả?|맞아요. 알고 보니 위층에서 그림을 그리던 분이시군요?
+B|Ừ, tui đó. Tui ghé đây thường xuyên lắm, gần như ngày nào cũng tới.|네, 저예요. 여기에 아주 자주 들러요. 거의 날마다 와요.
+A|Bạn là nghệ sĩ hả? Hôm qua tui thấy bức tranh của bạn đẹp ghê.|화가세요? 어제 그리시던 그림이 정말 예쁘던데요.
+B|Đâu có, tui vẽ cho vui thôi. Tui làm kế toán, chẳng liên quan gì tới nghệ thuật hết.|아니에요, 그냥 재미로 그려요. 저는 회계 일을 해서 예술하고는 아무 상관이 없어요.
+A|Vậy mà vẽ đẹp vậy. Tui ấn tượng nhất là màu sắc, nhìn rất là vui mắt.|그런데도 그렇게 잘 그리시네요. 저는 색깔이 제일 인상 깊었어요. 보기에 아주 즐거워요.
+B|Cảm ơn bạn. Bữa nay tui vừa mới vẽ xong một bức nữa nè, bạn coi thử.|고마워요. 오늘 방금 한 장을 더 그렸어요. 한번 보세요.
+A|Ủa, người trong tranh đội cái nón giống tui quá. Không lẽ là tui?|어, 그림 속 사람이 쓴 모자가 제 것이랑 똑같네요. 설마 저예요?
+B|Bị phát hiện rồi. Hôm qua bạn ngồi đọc sách, ánh sáng đẹp quá nên tui lén vẽ.|들켰네요. 어제 책을 읽고 계셨는데 빛이 너무 예뻐서 몰래 그렸어요.
+A|Trời, lần đầu có người vẽ tui đó. Mà sao mũi tui to dữ vậy?|세상에, 누가 저를 그려 준 건 처음이에요. 그런데 제 코가 왜 이렇게 커요?
+B|Tại tui vẽ chưa có tự tin, tay run nên nó to ra. Xin lỗi bạn nha.|아직 자신 있게 못 그려서요. 손이 떨려서 커졌어요. 미안해요.
+A|Hổng sao, tui thích lắm. Bạn bán bức này cho tui được hông?|괜찮아요, 정말 마음에 들어요. 이 그림을 저한테 파실 수 있어요?
+B|Bán gì, tui tặng bạn luôn. Coi như quà làm quen.|팔긴요, 그냥 드릴게요. 알게 된 기념 선물로 생각하세요.
+A|Vậy để tui mời bạn ly cà phê. Tui tên {name}, rất hân hạnh được làm quen.|그럼 제가 커피 한 잔 살게요. 저는 {name}예요. 알게 되어서 정말 반가워요.
+B|Tui tên Khánh. Mà mai bạn có tới nữa hông? Tui muốn vẽ lại cái mũi cho đàng hoàng.|저는 카인이에요. 그런데 내일도 오세요? 코를 제대로 다시 그리고 싶어요.
+A|Tới chứ. Mà lần này bạn nhớ vẽ mũi tui nhỏ lại một nửa nha!|당연히 오죠. 그런데 이번에는 제 코를 꼭 절반으로 줄여서 그려 주세요!""",
+'greet_05': """A|Chú ơi, cho con hỏi, chùa Bà đi lối nào vậy chú?|아저씨, 뭐 좀 여쭤볼게요. 바 사원은 어느 길로 가요?
+B|Chùa Bà hả? Con đi thẳng tới con sông, quẹo trái, tầm năm phút là tới.|바 사원? 강이 나올 때까지 곧장 가서 왼쪽으로 돌면 5분쯤 뒤에 도착해.
+A|Dạ con cảm ơn chú. Mà giờ này chùa mở cửa chưa chú?|감사합니다. 그런데 지금 사원이 문을 열었어요?
+B|Mở rồi. Bữa nay có lễ nên dân trong phường đi đông lắm.|열었어. 오늘은 행사가 있어서 동네 사람들이 아주 많이 가.
+A|Lễ gì vậy chú? Con là khách du lịch, vô coi có được hông?|무슨 행사예요? 저는 여행객인데 들어가서 구경해도 돼요?
+B|Được chứ. Ai vô cũng được, miễn là con ăn mặc gọn gàng, đừng nói lớn tiếng.|되고말고. 누구든지 들어가도 돼. 옷을 단정하게 입고 큰 소리로 말하지만 않으면 돼.
+A|Dạ. Con thấy người ta cầm nhang đi vô. Con có cần mua hông chú?|네. 사람들이 향을 들고 들어가던데 저도 사야 해요?
+B|Khỏi mua, trong chùa có sẵn. Con thắp một cây nhang, lạy Phật ba cái là được.|살 필요 없어, 사원 안에 준비돼 있어. 향을 하나 피우고 부처님께 세 번 절하면 돼.
+A|Dạ. Khu vực này yên tĩnh ghê chú, khác hẳn trung tâm.|네. 이 동네는 정말 조용하네요. 시내하고는 아주 달라요.
+B|Ừ, ở đây toàn nhà vườn. Người vùng này thân thiện lắm, nhất là mấy cô chú lớn tuổi.|응, 여기는 온통 마당 있는 집이야. 이 고장 사람들은 아주 친절해. 특히 나이 드신 어른들이 그래.
+A|Dạ con thấy rồi. Con mới hỏi đường có một câu mà chú chỉ kỹ quá trời.|네, 알겠어요. 길을 한마디 여쭤봤을 뿐인데 정말 꼼꼼하게 알려 주시네요.
+B|Thôi để chú dẫn con đi luôn. Chú cũng đang tính qua chùa.|그냥 내가 데려다줄게. 나도 사원에 가려던 참이야.
+A|Thiệt hả chú? Con có làm phiền chú hông?|정말요? 제가 폐를 끼치는 거 아니에요?
+B|Phiền gì. Nhà chú thờ Phật, tuần nào chú cũng qua đó quét sân.|폐는 무슨. 우리 집은 부처님을 모셔서 나는 매주 거기 가서 마당을 쓸어.
+A|Vậy bữa nay con quét phụ chú nha. Coi như con trả ơn chỉ đường.|그럼 오늘은 제가 쓰는 걸 도울게요. 길을 알려 주신 은혜를 갚는 셈 치고요.
+B|Được đó. Mà sân chùa rộng lắm nghe con, quét xong chắc con hết muốn hỏi đường ai luôn!|좋지. 그런데 사원 마당이 아주 넓어. 다 쓸고 나면 아마 다시는 누구한테도 길을 묻고 싶지 않을 거야!""",
+'greet_08': """B|Chào bạn, mình chung một bếp nha. Bạn học lớp ẩm thực này lần đầu hả?|안녕, 우리 같은 조리대를 쓰네. 이 요리 수업은 처음이야?
+A|Ừ, lần đầu. Tui nói trước nha, ở nhà tui chỉ biết nấu mì gói thôi.|응, 처음이야. 미리 말해 두는데 나는 집에서 라면밖에 끓일 줄 몰라.
+B|Hổng sao, tui cũng vậy. Bữa nay học món gì ta?|괜찮아, 나도 그래. 오늘은 무슨 요리를 배우지?
+A|Thịt heo kho với canh củ cải. Cô nói mình rửa dụng cụ cho sạch sẽ trước.|돼지고기 조림이랑 무국이야. 선생님이 먼저 조리 도구를 깨끗이 씻으라고 하셨어.
+B|Để tui rửa. Bạn cắt củ cải đi, cắt mỏng thôi nha.|내가 씻을게. 너는 무를 썰어. 얇게 썰어야 해.
+A|Mỏng cỡ nào? Ví dụ như vầy được chưa?|얼마나 얇게? 예를 들면 이 정도면 돼?
+B|Trời, cái đó là cục gạch chứ mỏng gì. Bạn cắt nhẹ nhàng thôi, đừng chặt.|세상에, 그건 벽돌이지 뭐가 얇아. 살살 썰어, 내리치지 말고.
+A|Rồi rồi. Còn bạn, sao đổ dầu nhiều dữ vậy?|알았어, 알았어. 그런데 너는 왜 그렇게 기름을 많이 부어?
+B|Ủa, cô nói hai muỗng mà. Chết, tui lấy lộn cái muỗng múc canh.|어, 선생님이 두 숟갈이라고 하셨는데. 큰일 났다, 국자를 잘못 집었어.
+A|Thôi kệ, bỏ thịt vô đi. Bạn quậy đều tay nha, tui lo nồi canh.|그냥 둬, 고기를 넣어. 네가 골고루 저어, 나는 국 냄비를 맡을게.
+B|Bạn ơi, thịt bắt đầu bốc khói rồi. Giờ trở mặt hay để vậy?|저기, 고기에서 연기가 나기 시작했어. 지금 뒤집어, 아니면 그대로 둬?
+A|Trở lẹ đi! Mà khoan, cô dặn là phải hầm lửa nhỏ mà.|빨리 뒤집어! 아, 잠깐만. 선생님이 약한 불로 푹 끓이라고 당부하셨잖아.
+B|Lửa này là nhỏ nhất rồi đó. Hay tại tui chưa bỏ nước?|이게 제일 약한 불이야. 혹시 내가 물을 안 넣어서 그런가?
+A|Trời đất, kho mà hổng có nước thì thành thịt nướng rồi còn gì.|세상에, 조림에 물이 없으면 구이가 된 거잖아.
+B|Thì mình nói với cô là hai đứa nghĩ ra món mới. Thêm ít rau húng lên cho đẹp.|그럼 선생님께 우리 둘이 새 요리를 생각해 냈다고 하자. 보기 좋게 박하 잎을 조금 올리고.
+A|Được. Món này tên là «heo kho khô», đảm bảo cả lớp chưa ai ăn bao giờ!|좋아. 이 요리 이름은 «물기 없는 돼지 조림»이야. 반에서 아무도 먹어 본 적이 없는 건 내가 보장해!""",
+'greet_10': """B|Chào bạn! Xin lỗi, bạn nói tiếng Việt được hông?|안녕하세요! 죄송한데 베트남어 하실 수 있어요?
+A|Được chút chút. Bạn cần gì hả?|조금 해요. 뭐 필요하신 게 있어요?
+B|Tui là sinh viên, đang học tiếng Anh. Thầy dặn phải ra công viên tìm người nước ngoài để luyện nói.|저는 대학생이고 영어를 배우고 있어요. 선생님이 공원에 나가서 외국 사람을 찾아 말하기 연습을 하라고 당부하셨어요.
+A|Vậy hả? Bạn học ngành gì?|그래요? 무슨 전공이에요?
+B|Tui học luật. Tui muốn trở thành luật sư, trong tương lai làm cho công ty nước ngoài.|법을 공부해요. 변호사가 되어서 앞으로 외국 회사에서 일하고 싶어요.
+A|Giỏi ghê. Vậy thì phải giỏi tiếng Anh rồi.|대단하네요. 그럼 영어를 잘해야겠네요.
+B|Đúng rồi. Kiến thức trong sách thì tui có, mà thực tế gặp người nước ngoài là tui quên hết.|맞아요. 책에 있는 지식은 아는데 실제로 외국 사람을 만나면 다 잊어버려요.
+A|Tui hiểu mà. Tui học tiếng Việt cũng vậy, thậm chí có bữa kêu ly cà phê cũng nói sai.|이해해요. 저도 베트남어를 배울 때 그래요. 심지어 커피 한 잔을 주문하다가 틀리게 말한 날도 있어요.
+B|Mà bạn nói tự tin lắm. Bí quyết là gì vậy?|그런데 아주 자신 있게 말씀하시는데요. 비결이 뭐예요?
+A|Thực ra tui sai hoài à. Nhưng tui nghĩ sai thì người ta sửa, có mất gì đâu.|사실은 저도 늘 틀려요. 그래도 틀리면 사람들이 고쳐 주니까 잃을 게 없다고 생각해요.
+B|Nghe hay đó. Vậy mình nói tiếng Anh một vài phút được hông? Tui hỏi trước nha.|좋은 말이네요. 그럼 우리 몇 분만 영어로 말해도 돼요? 제가 먼저 물어볼게요.
+A|Được. Mà hay là bạn nói tiếng Anh, tui trả lời tiếng Việt, hai đứa cùng luyện.|좋아요. 아니면 이렇게 해요. 영어로 말씀하시면 저는 베트남어로 대답할게요. 둘이 같이 연습하는 거예요.
+B|Ý hay! Mà bạn tới từ đâu? Mỹ hả? Tui mê văn hóa Mỹ lắm.|좋은 생각이에요! 그런데 어디에서 오셨어요? 미국이에요? 저는 미국 문화를 정말 좋아해요.
+A|Bí mật. Bạn đoán bằng tiếng Anh đi, đoán trúng tui mời nước mía.|비밀이에요. 영어로 맞혀 보세요. 맞히면 사탕수수 주스를 살게요.
+B|Trời, vậy là tui phải nói tên hết các nước trên thế giới bằng tiếng Anh hả?|세상에, 그럼 제가 세상 모든 나라 이름을 영어로 말해야 해요?
+A|Đúng rồi. Luật sư tương lai thì phải biết kiên nhẫn chứ!|맞아요. 미래의 변호사라면 참을성이 있어야죠!""",
+})

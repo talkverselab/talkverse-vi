@@ -1,0 +1,811 @@
+{
+ "id": "r1_l3_friend_04",
+ "region": "R1",
+ "variant": "south",
+ "place": "친구",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "빌린 물건 돌려주기",
+ "emoji": "🧑‍🤝‍🧑",
+ "scene": "빌린 물건 돌려주기. 함께 나오는 사람은 물건을 빌려준 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "물건을 빌려준 친구"
+ },
+ "register": "casual",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "đáng lẽ",
+  "tha thứ",
+  "vừa mới",
+  "bánh xe",
+  "tháo",
+  "xử lý",
+  "hậu quả",
+  "thì ra"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Bạn ơi, tui đem trả chiếc xe đạp nè. Đáng lẽ tui phải trả từ hôm qua, xin lỗi nha.",
+   "rd": "반 어이, 뚜이 뎀 짜 찌엑 쎄 답 네. 당 레 뚜이 파이 짜 뜨 홈 꽈, 씬 로이 냐.",
+   "ko": "저기, 자전거 돌려주러 왔어. 원래 어제 돌려줬어야 했는데 미안해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đem",
+     "đem",
+     "뎀"
+    ],
+    [
+     "trả",
+     "trả",
+     "짜"
+    ],
+    [
+     "chiếc",
+     "chiếc",
+     "찌엑"
+    ],
+    [
+     "xe đạp",
+     "xe đạp",
+     "쎄 답"
+    ],
+    [
+     "Đáng lẽ",
+     "đáng lẽ",
+     "당 레"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "trả",
+     "trả",
+     "짜"
+    ],
+    [
+     "từ",
+     "từ",
+     "뜨"
+    ],
+    [
+     "hôm qua",
+     "hôm qua",
+     "홈 꽈"
+    ],
+    [
+     "xin lỗi",
+     "xin lỗi",
+     "씬 로이"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Hổng sao. Mà sao mặt bạn giống người có tội lỗi gì vậy?",
+   "rd": "홍 싸오. 마 싸오 맛 반 용 응어이 꼬 또이 로이 이 버이?",
+   "ko": "괜찮아. 그런데 네 얼굴이 왜 무슨 죄지은 사람 같아?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "mặt",
+     "mặt",
+     "맛"
+    ],
+    [
+     "giống",
+     "giống",
+     "용"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "tội lỗi",
+     "tội lỗi",
+     "또이 로이"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Thì... có một chuyện nhỏ. Bạn hứa tha thứ cho tui trước đi.",
+   "rd": "티... 꼬 못 쭈옌 뇨. 반 흐어 타 트 쪼 뚜이 쯔억 디.",
+   "ko": "그게... 작은 일이 하나 있어. 먼저 나를 용서하겠다고 약속해 줘.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chuyện",
+     "chuyện",
+     "쭈옌"
+    ],
+    [
+     "nhỏ",
+     "nhỏ",
+     "뇨"
+    ],
+    [
+     "hứa",
+     "hứa",
+     "흐어"
+    ],
+    [
+     "tha thứ",
+     "tha thứ",
+     "타 트"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Chưa nghe mà đòi tha. Nói đi, xe bị sao?",
+   "rd": "쯔어 응에 마 더이 타. 노이 디, 쎄 비 싸오?",
+   "ko": "듣지도 않았는데 봐 달라고 하네. 말해 봐, 자전거가 어떻게 됐어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "đòi",
+     "đòi",
+     "더이"
+    ],
+    [
+     "Nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "bị",
+     "bị",
+     "비"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Hôm qua tui chạy ngang chợ thì cái bánh xe sau cán trúng đinh.",
+   "rd": "홈 꽈 뚜이 짜이 응앙 쩌 티 까이 반 쎄 싸우 깐 쭝 딘.",
+   "ko": "어제 시장 앞을 지나가다가 뒷바퀴가 못을 밟았어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hôm qua",
+     "hôm qua",
+     "홈 꽈"
+    ],
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ],
+    [
+     "chợ",
+     "chợ",
+     "쩌"
+    ],
+    [
+     "bánh xe",
+     "bánh xe",
+     "반 쎄"
+    ],
+    [
+     "cán",
+     "cán",
+     "깐"
+    ],
+    [
+     "trúng",
+     "trúng",
+     "쭝"
+    ],
+    [
+     "đinh",
+     "đinh",
+     "딘"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Trời. Rồi bạn xử lý sao?",
+   "rd": "쩌이. 로이 반 쓰 리 싸오?",
+   "ko": "저런. 그래서 어떻게 처리했어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "xử lý",
+     "xử lý",
+     "쓰 리"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Tui dắt bộ hai cây số tới tiệm. Chú thợ tháo bánh xe ra vá, vặn lại mấy con ốc luôn.",
+   "rd": "뚜이 얏 보 하이 꺼이 쏘 떠이 띠엠. 쭈 터 타오 반 쎄 라 바, 반 라이 머이 꼰 옥 루온.",
+   "ko": "수리점까지 2킬로미터를 끌고 걸어갔어. 수리하는 아저씨가 바퀴를 빼서 때우고 나사도 몇 개 다시 조여 주셨어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "dắt",
+     "dắt",
+     "얏"
+    ],
+    [
+     "bộ",
+     "bộ",
+     "보"
+    ],
+    [
+     "cây số",
+     "cây số",
+     "꺼이 쏘"
+    ],
+    [
+     "tiệm",
+     "tiệm",
+     "띠엠"
+    ],
+    [
+     "thợ",
+     "thợ",
+     "터"
+    ],
+    [
+     "tháo",
+     "tháo",
+     "타오"
+    ],
+    [
+     "bánh xe",
+     "bánh xe",
+     "반 쎄"
+    ],
+    [
+     "vá",
+     "vá",
+     "바"
+    ],
+    [
+     "vặn",
+     "vặn",
+     "반"
+    ],
+    [
+     "ốc",
+     "ốc",
+     "옥"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Vậy là xong rồi mà. Có gì đâu mà phải tha thứ?",
+   "rd": "버이 라 쏭 로이 마. 꼬 이 더우 마 파이 타 트?",
+   "ko": "그럼 다 끝난 거잖아. 용서하고 말고 할 게 뭐가 있어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "gì",
+     "gì",
+     "이"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "tha thứ",
+     "tha thứ",
+     "타 트"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Chưa hết. Lúc dắt bộ, sợi dây thắng bị đứt, tui cũng nhờ chú thay luôn.",
+   "rd": "쯔어 헷. 룩 얏 보, 써이 여이 탕 비 듯, 뚜이 꿍 녀 쭈 타이 루온.",
+   "ko": "아직 안 끝났어. 끌고 가다가 브레이크 줄이 끊어져서 그것도 아저씨한테 갈아 달라고 했어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "Lúc",
+     "lúc",
+     "룩"
+    ],
+    [
+     "dắt bộ",
+     "dắt bộ",
+     "얏 보"
+    ],
+    [
+     "sợi",
+     "sợi",
+     "써이"
+    ],
+    [
+     "dây",
+     "dây",
+     "여이"
+    ],
+    [
+     "thắng",
+     "thắng",
+     "탕"
+    ],
+    [
+     "bị",
+     "bị",
+     "비"
+    ],
+    [
+     "đứt",
+     "đứt",
+     "듯"
+    ],
+    [
+     "nhờ",
+     "nhờ",
+     "녀"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Dây thắng đó cũ lắm rồi, tui tính thay lâu rồi mà làm biếng.",
+   "rd": "여이 탕 도 꾸 람 로이, 뚜이 띤 타이 러우 로이 마 람 비엥.",
+   "ko": "그 브레이크 줄은 아주 낡았어. 오래전부터 갈려고 했는데 귀찮아서 안 했어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Dây",
+     "dây",
+     "여이"
+    ],
+    [
+     "thắng",
+     "thắng",
+     "탕"
+    ],
+    [
+     "cũ",
+     "cũ",
+     "꾸"
+    ],
+    [
+     "tính",
+     "tính",
+     "띤"
+    ],
+    [
+     "lâu",
+     "lâu",
+     "러우"
+    ],
+    [
+     "làm biếng",
+     "làm biếng",
+     "람 비엥"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Rồi chú thấy cái yên có vết rách nên dán lại. Tui thấy dơ nên rửa xe luôn.",
+   "rd": "로이 쭈 터이 까이 옌 꼬 벳 락 넨 얀 라이. 뚜이 터이 여 넨 르어 쎄 루온.",
+   "ko": "그리고 아저씨가 안장에 찢어진 자국이 있는 걸 보고 붙여 주셨어. 나는 더러워 보여서 세차도 했어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "yên",
+     "yên",
+     "옌"
+    ],
+    [
+     "vết",
+     "vết",
+     "벳"
+    ],
+    [
+     "rách",
+     "rách",
+     "락"
+    ],
+    [
+     "nên",
+     "nên",
+     "넨"
+    ],
+    [
+     "dán",
+     "dán",
+     "얀"
+    ],
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "dơ",
+     "dơ",
+     "여"
+    ],
+    [
+     "nên",
+     "nên",
+     "넨"
+    ],
+    [
+     "rửa",
+     "rửa",
+     "르어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Khoan. Thì ra chiếc xe bóng loáng ngoài kia là xe tui hả? Tui tưởng xe ai.",
+   "rd": "코안. 티 라 찌엑 쎄 봉 롸앙 응오아이 끼어 라 쎄 뚜이 하? 뚜이 뜨엉 쎄 아이.",
+   "ko": "잠깐. 알고 보니 저기 밖에 있는 번쩍번쩍한 자전거가 내 거야? 남의 자전거인 줄 알았어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chiếc",
+     "chiếc",
+     "찌엑"
+    ],
+    [
+     "bóng loáng",
+     "bóng loáng",
+     "봉 롸앙"
+    ],
+    [
+     "ngoài",
+     "ngoài",
+     "응오아이"
+    ],
+    [
+     "tưởng",
+     "tưởng",
+     "뜨엉"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Xe bạn đó. Tui sợ bạn giận nên nhờ chú siết lại hết, gỡ luôn mấy miếng dán cũ.",
+   "rd": "쎄 반 도. 뚜이 써 반 연 넨 녀 쭈 씨엣 라이 헷, 거 루온 머이 미엥 얀 꾸.",
+   "ko": "네 자전거야. 네가 화낼까 봐 아저씨한테 전부 다시 조여 달라고 하고 낡은 스티커도 다 떼어 냈어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "sợ",
+     "sợ",
+     "써"
+    ],
+    [
+     "giận",
+     "giận",
+     "연"
+    ],
+    [
+     "nên",
+     "nên",
+     "넨"
+    ],
+    [
+     "nhờ",
+     "nhờ",
+     "녀"
+    ],
+    [
+     "siết",
+     "siết",
+     "씨엣"
+    ],
+    [
+     "gỡ",
+     "gỡ",
+     "거"
+    ],
+    [
+     "miếng",
+     "miếng",
+     "미엥"
+    ],
+    [
+     "dán",
+     "dán",
+     "얀"
+    ],
+    [
+     "cũ",
+     "cũ",
+     "꾸"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Trời đất, mượn xe cũ mà trả xe mới. Hậu quả vậy thì bạn mượn nốt cái xe máy của tui luôn đi.",
+   "rd": "쩌이 덧, 므언 쎄 꾸 마 짜 쎄 머이. 허우 꽈 버이 티 반 므언 놋 까이 쎄 마이 꾸어 뚜이 루온 디.",
+   "ko": "세상에, 헌 자전거를 빌려 가서 새 자전거를 돌려주네. 결과가 이러면 내 오토바이까지 마저 빌려 가.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đất",
+     "đất",
+     "덧"
+    ],
+    [
+     "mượn",
+     "mượn",
+     "므언"
+    ],
+    [
+     "cũ",
+     "cũ",
+     "꾸"
+    ],
+    [
+     "trả",
+     "trả",
+     "짜"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "Hậu quả",
+     "hậu quả",
+     "허우 꽈"
+    ],
+    [
+     "mượn",
+     "mượn",
+     "므언"
+    ],
+    [
+     "nốt",
+     "nốt",
+     "놋"
+    ],
+    [
+     "xe máy",
+     "xe máy",
+     "쎄 마이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "Thôi, xe máy thì tui hổng dám. Tui vừa mới hết tiền vì chiếc xe đạp nè.",
+   "rd": "토이, 쎄 마이 티 뚜이 홍 얌. 뚜이 브어 머이 헷 띠엔 비 찌엑 쎄 답 네.",
+   "ko": "아니야, 오토바이는 엄두가 안 나. 이 자전거 때문에 방금 돈이 다 떨어졌어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "xe máy",
+     "xe máy",
+     "쎄 마이"
+    ],
+    [
+     "hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "dám",
+     "dám",
+     "얌"
+    ],
+    [
+     "vừa mới",
+     "vừa mới",
+     "브어 머이"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "띠엔"
+    ],
+    [
+     "vì",
+     "vì",
+     "비"
+    ],
+    [
+     "chiếc",
+     "chiếc",
+     "찌엑"
+    ],
+    [
+     "xe đạp",
+     "xe đạp",
+     "쎄 답"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "tl": "Vậy để tui trả tiền sửa. Mà lần sau có mượn thì làm ơn cán đinh tiếp giùm tui nha!",
+   "rd": "버이 데 뚜이 짜 띠엔 스어. 마 런 싸우 꼬 므언 티 람 언 깐 딘 띠엡 윰 뚜이 냐!",
+   "ko": "그럼 수리비는 내가 낼게. 그런데 다음에 또 빌리면 제발 못을 또 밟아 줘!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "trả",
+     "trả",
+     "짜"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "띠엔"
+    ],
+    [
+     "sửa",
+     "sửa",
+     "스어"
+    ],
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "mượn",
+     "mượn",
+     "므언"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "ơn",
+     "ơn",
+     "언"
+    ],
+    [
+     "cán đinh",
+     "cán đinh",
+     "깐 딘"
+    ],
+    [
+     "tiếp giùm",
+     "tiếp giùm",
+     "띠엡 윰"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c"
+}

@@ -122,3 +122,60 @@ B|Trời ơi, tui đang chạy nè! Năm phút nữa tới!|아이고, 지금 �
 A|Vậy là thêm năm món. Tui ghi vô điện thoại rồi đó.|그럼 다섯 가지 추가네. 벌써 휴대폰에 적어 놨어.
 B|Lần sau tui sẽ để ba cái báo thức, một cái ghi «bạn tui đang đói»!|다음에는 알람을 세 개 맞춰 놓을게. 하나에는 «내 친구가 배고파하고 있다»라고 적어서!""",
 }
+
+# ── 12-03 밤 2차: 남은 상황 3편(friend_04·06·09). Claude 가 씀. ──
+EP.update({
+'friend_04': ['đáng lẽ', 'tha thứ', 'vừa mới', 'bánh xe', 'tháo', 'xử lý', 'hậu quả', 'thì ra'],
+'friend_06': ['thảo mộc', 'gom', 'hai trăm', 'năm mươi', 'tham lam', 'ăn uống', 'đầy đủ', 'giới hạn'],
+'friend_09': ['gọi là', 'ví dụ', 'ý nghĩa', 'hiệu quả', 'vâng', 'thế nào', 'một tí', 'không chỉ'],
+})
+T.update({
+'friend_04': """A|Bạn ơi, tui đem trả chiếc xe đạp nè. Đáng lẽ tui phải trả từ hôm qua, xin lỗi nha.|저기, 자전거 돌려주러 왔어. 원래 어제 돌려줬어야 했는데 미안해.
+B|Hổng sao. Mà sao mặt bạn giống người có tội lỗi gì vậy?|괜찮아. 그런데 네 얼굴이 왜 무슨 죄지은 사람 같아?
+A|Thì... có một chuyện nhỏ. Bạn hứa tha thứ cho tui trước đi.|그게... 작은 일이 하나 있어. 먼저 나를 용서하겠다고 약속해 줘.
+B|Chưa nghe mà đòi tha. Nói đi, xe bị sao?|듣지도 않았는데 봐 달라고 하네. 말해 봐, 자전거가 어떻게 됐어?
+A|Hôm qua tui chạy ngang chợ thì cái bánh xe sau cán trúng đinh.|어제 시장 앞을 지나가다가 뒷바퀴가 못을 밟았어.
+B|Trời. Rồi bạn xử lý sao?|저런. 그래서 어떻게 처리했어?
+A|Tui dắt bộ hai cây số tới tiệm. Chú thợ tháo bánh xe ra vá, vặn lại mấy con ốc luôn.|수리점까지 2킬로미터를 끌고 걸어갔어. 수리하는 아저씨가 바퀴를 빼서 때우고 나사도 몇 개 다시 조여 주셨어.
+B|Vậy là xong rồi mà. Có gì đâu mà phải tha thứ?|그럼 다 끝난 거잖아. 용서하고 말고 할 게 뭐가 있어?
+A|Chưa hết. Lúc dắt bộ, sợi dây thắng bị đứt, tui cũng nhờ chú thay luôn.|아직 안 끝났어. 끌고 가다가 브레이크 줄이 끊어져서 그것도 아저씨한테 갈아 달라고 했어.
+B|Dây thắng đó cũ lắm rồi, tui tính thay lâu rồi mà làm biếng.|그 브레이크 줄은 아주 낡았어. 오래전부터 갈려고 했는데 귀찮아서 안 했어.
+A|Rồi chú thấy cái yên có vết rách nên dán lại. Tui thấy dơ nên rửa xe luôn.|그리고 아저씨가 안장에 찢어진 자국이 있는 걸 보고 붙여 주셨어. 나는 더러워 보여서 세차도 했어.
+B|Khoan. Thì ra chiếc xe bóng loáng ngoài kia là xe tui hả? Tui tưởng xe ai.|잠깐. 알고 보니 저기 밖에 있는 번쩍번쩍한 자전거가 내 거야? 남의 자전거인 줄 알았어.
+A|Xe bạn đó. Tui sợ bạn giận nên nhờ chú siết lại hết, gỡ luôn mấy miếng dán cũ.|네 자전거야. 네가 화낼까 봐 아저씨한테 전부 다시 조여 달라고 하고 낡은 스티커도 다 떼어 냈어.
+B|Trời đất, mượn xe cũ mà trả xe mới. Hậu quả vậy thì bạn mượn nốt cái xe máy của tui luôn đi.|세상에, 헌 자전거를 빌려 가서 새 자전거를 돌려주네. 결과가 이러면 내 오토바이까지 마저 빌려 가.
+A|Thôi, xe máy thì tui hổng dám. Tui vừa mới hết tiền vì chiếc xe đạp nè.|아니야, 오토바이는 엄두가 안 나. 이 자전거 때문에 방금 돈이 다 떨어졌어.
+B|Vậy để tui trả tiền sửa. Mà lần sau có mượn thì làm ơn cán đinh tiếp giùm tui nha!|그럼 수리비는 내가 낼게. 그런데 다음에 또 빌리면 제발 못을 또 밟아 줘!""",
+'friend_06': """B|Bạn cầm cái giỏ nha. Bữa nay mình mua đồ nấu lẩu, tui ghi danh sách đầy đủ rồi.|네가 바구니를 들어. 오늘은 전골 재료를 살 거야. 목록은 빠짐없이 적어 놨어.
+A|Rồi. Đầu tiên là gì?|알았어. 맨 처음은 뭐야?
+B|Thịt heo, nửa ký. Rồi tới rau: rau muống, rau húng, thêm mấy củ cà rốt.|돼지고기 반 킬로그램. 그다음은 채소야. 공심채, 박하, 그리고 당근 몇 개.
+A|Cô ơi, cà rốt bao nhiêu một ký vậy cô?|아주머니, 당근은 1킬로그램에 얼마예요?
+B|Bạn hỏi giá giỏi ghê. Mà nhớ trả giá nha, đừng có gật đầu liền.|값을 묻는 건 아주 잘하네. 그런데 꼭 깎아야 해. 바로 고개를 끄덕이지 말고.
+A|Cô nói hai chục. Tui trả mười lăm, cô cười rồi bán luôn.|아주머니가 2만 동이라고 하셨어. 내가 만 오천 동을 불렀더니 웃으면서 그냥 파셨어.
+B|Giỏi! Giờ qua hàng nước, mua trà thảo mộc với nước sâm uống cho mát.|잘했어! 이제 음료 가게로 가서 시원하게 마실 허브차랑 약초차를 사자.
+A|Khoan, tui thấy có bán xoài. Mua một thùng đi, rẻ lắm, năm mươi ngàn thôi.|잠깐, 망고를 파는 게 보여. 한 상자 사자. 아주 싸, 5만 동밖에 안 해.
+B|Một thùng? Nhà có hai đứa, ăn tới tháng sau hả?|한 상자? 집에 둘뿐인데 다음 달까지 먹으려고?
+A|Thì bỏ tủ lạnh, ăn từ từ. Thêm trái sầu riêng kia nữa.|냉장고에 넣고 천천히 먹으면 되지. 저기 두리안도 하나 더 사자.
+B|Bạn tham lam vừa thôi. Tiền chợ bữa nay giới hạn là hai trăm ngàn đó.|욕심 좀 그만 부려. 오늘 장 볼 돈은 20만 동까지야.
+A|Hai trăm thôi hả? Vậy mà tui gom gần đầy giỏ rồi.|20만 동밖에 안 돼? 그런데 나는 벌써 바구니를 거의 가득 채웠어.
+B|Đưa tui coi. Trời, bánh tráng, kẹo dừa, khô mực... mấy thứ này đâu có nấu lẩu được.|보여 줘 봐. 세상에, 라이스페이퍼, 코코넛 사탕, 마른오징어... 이런 건 전골에 못 넣잖아.
+A|Thì ăn trong lúc chờ lẩu sôi. Chuyện ăn uống là phải tính xa.|전골이 끓는 동안 먹으면 되지. 먹는 일은 멀리 내다봐야 해.
+B|Thôi được, giữ lại kẹo dừa, mấy thứ kia trả lại. Mà dầu ăn nhà mình hết rồi, bạn đi lấy đi.|알았어, 코코넛 사탕은 남기고 나머지는 돌려놔. 그런데 우리 집 식용유가 떨어졌으니까 네가 가서 가져와.
+A|Rồi. Mà tui đi một mình thì lúc quay lại cái giỏ đầy nữa đó, bạn chịu hông?|알았어. 그런데 나 혼자 가면 돌아올 때 바구니가 또 가득 찰 텐데 괜찮겠어?""",
+'friend_09': """A|Bạn ơi, tui coi phim Hà Nội mà nghe hổng hiểu. Người ta nói «vâng» hoài, là gì vậy?|저기, 하노이 영화를 봤는데 못 알아듣겠어. 사람들이 자꾸 «vâng»이라고 하던데 그게 뭐야?
+B|«Vâng» là «dạ» đó. Người miền Bắc nói «vâng», trong này mình nói «dạ».|«vâng»은 «dạ»야. 북부 사람들은 «vâng»이라고 하고 여기서는 «dạ»라고 해.
+A|Chà, vậy mà tui tưởng là tên người. Còn «thế nào» là sao?|이야, 나는 사람 이름인 줄 알았어. 그럼 «thế nào»는 뭐야?
+B|Là «sao» đó. Ví dụ ngoài đó hỏi «Thế nào rồi?», trong này hỏi «Sao rồi?».|«sao»야. 예를 들면 거기서는 «Thế nào rồi?»라고 묻고 여기서는 «Sao rồi?»라고 물어.
+A|Ý nghĩa giống nhau mà chữ khác hết trơn. Còn «bố mẹ»?|뜻은 같은데 말이 완전히 다르네. 그럼 «bố mẹ»는?
+B|Là «ba mẹ». Còn nhiều lắm: «một tí» là «một chút», «mồm» là «miệng», «nhá» là «nha».|«ba mẹ»야. 아직 많아. «một tí»는 «một chút»이고 «mồm»은 «miệng»이고 «nhá»는 «nha»야.
+A|Trời, vậy là tui phải học hai thứ tiếng Việt hả?|세상에, 그럼 나는 베트남어를 두 가지나 배워야 해?
+B|Đâu cần. Bạn nói giọng Nam, người Bắc vẫn hiểu. Mỗi vùng có cách nói riêng thôi.|그럴 필요 없어. 네가 남부 말투로 말해도 북부 사람들은 알아들어. 고장마다 말하는 방식이 따로 있을 뿐이야.
+A|Vậy cái này gọi là gì? Tui chỉ biết chỉ tay thôi.|그럼 이건 뭐라고 불러? 나는 손가락으로 가리킬 줄밖에 몰라.
+B|Trong này gọi là «muỗng», ngoài Bắc gọi là «thìa». Mà tới lượt bạn dạy tui tiếng Anh rồi đó.|여기서는 «muỗng»이라고 하고 북부에서는 «thìa»라고 해. 그런데 이제 네가 나한테 영어를 가르쳐 줄 차례야.
+A|Được. Bạn muốn học câu gì?|좋아. 무슨 말을 배우고 싶어?
+B|Câu nào để nói với khách nước ngoài ở quán tui. Tui không chỉ muốn chào mà còn muốn mời họ ăn thử.|우리 가게에 오는 외국 손님한테 할 말이면 좋겠어. 인사만 하는 게 아니라 맛보라고 권하고도 싶어.
+A|Vậy mỗi ngày tui dạy bạn một câu, bạn dạy tui một chữ miền Bắc. Học vậy mới hiệu quả.|그럼 날마다 내가 너한테 한 문장을 가르치고 너는 나한테 북부 말을 하나씩 가르쳐 줘. 그렇게 배워야 효과가 있어.
+B|Chịu. Mà hửm, sao bạn muốn học tiếng Bắc dữ vậy?|좋아. 그런데 음, 왜 그렇게 북부 말을 배우고 싶어 해?
+A|Tại tháng sau tui đi Hà Nội chơi. Tui sợ ra đó kêu «muỗng» người ta đưa tui cái khác.|다음 달에 하노이에 놀러 가거든. 거기서 «muỗng»을 달라고 했다가 다른 걸 받을까 봐 걱정돼.
+B|Yên tâm. Cùng lắm thì bạn chỉ tay như cũ, cách đó ở vùng nào cũng hiểu hết á!|걱정 마. 정 안 되면 예전처럼 손가락으로 가리켜. 그 방법은 어느 고장에서든 다 통해!""",
+})

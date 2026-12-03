@@ -1,0 +1,116 @@
+{
+ "id": "friend_06",
+ "level": "L3",
+ "part": "친구",
+ "title": "같이 장 보기",
+ "b": "함께 장을 보는 친구",
+ "writer": "claude",
+ "expressions": [
+  "thảo mộc",
+  "gom",
+  "hai trăm",
+  "năm mươi",
+  "tham lam",
+  "ăn uống",
+  "đầy đủ",
+  "giới hạn"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Bạn cầm cái giỏ nha. Bữa nay mình mua đồ nấu lẩu, tui ghi danh sách đầy đủ rồi.",
+   "ko": "네가 바구니를 들어. 오늘은 전골 재료를 살 거야. 목록은 빠짐없이 적어 놨어."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Rồi. Đầu tiên là gì?",
+   "ko": "알았어. 맨 처음은 뭐야?"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Thịt heo, nửa ký. Rồi tới rau: rau muống, rau húng, thêm mấy củ cà rốt.",
+   "ko": "돼지고기 반 킬로그램. 그다음은 채소야. 공심채, 박하, 그리고 당근 몇 개."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Cô ơi, cà rốt bao nhiêu một ký vậy cô?",
+   "ko": "아주머니, 당근은 1킬로그램에 얼마예요?"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Bạn hỏi giá giỏi ghê. Mà nhớ trả giá nha, đừng có gật đầu liền.",
+   "ko": "값을 묻는 건 아주 잘하네. 그런데 꼭 깎아야 해. 바로 고개를 끄덕이지 말고."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Cô nói hai chục. Tui trả mười lăm, cô cười rồi bán luôn.",
+   "ko": "아주머니가 2만 동이라고 하셨어. 내가 만 오천 동을 불렀더니 웃으면서 그냥 파셨어."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Giỏi! Giờ qua hàng nước, mua trà thảo mộc với nước sâm uống cho mát.",
+   "ko": "잘했어! 이제 음료 가게로 가서 시원하게 마실 허브차랑 약초차를 사자."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Khoan, tui thấy có bán xoài. Mua một thùng đi, rẻ lắm, năm mươi ngàn thôi.",
+   "ko": "잠깐, 망고를 파는 게 보여. 한 상자 사자. 아주 싸, 5만 동밖에 안 해."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Một thùng? Nhà có hai đứa, ăn tới tháng sau hả?",
+   "ko": "한 상자? 집에 둘뿐인데 다음 달까지 먹으려고?"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Thì bỏ tủ lạnh, ăn từ từ. Thêm trái sầu riêng kia nữa.",
+   "ko": "냉장고에 넣고 천천히 먹으면 되지. 저기 두리안도 하나 더 사자."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Bạn tham lam vừa thôi. Tiền chợ bữa nay giới hạn là hai trăm ngàn đó.",
+   "ko": "욕심 좀 그만 부려. 오늘 장 볼 돈은 20만 동까지야."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Hai trăm thôi hả? Vậy mà tui gom gần đầy giỏ rồi.",
+   "ko": "20만 동밖에 안 돼? 그런데 나는 벌써 바구니를 거의 가득 채웠어."
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Đưa tui coi. Trời, bánh tráng, kẹo dừa, khô mực... mấy thứ này đâu có nấu lẩu được.",
+   "ko": "보여 줘 봐. 세상에, 라이스페이퍼, 코코넛 사탕, 마른오징어... 이런 건 전골에 못 넣잖아."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Thì ăn trong lúc chờ lẩu sôi. Chuyện ăn uống là phải tính xa.",
+   "ko": "전골이 끓는 동안 먹으면 되지. 먹는 일은 멀리 내다봐야 해."
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Thôi được, giữ lại kẹo dừa, mấy thứ kia trả lại. Mà dầu ăn nhà mình hết rồi, bạn đi lấy đi.",
+   "ko": "알았어, 코코넛 사탕은 남기고 나머지는 돌려놔. 그런데 우리 집 식용유가 떨어졌으니까 네가 가서 가져와."
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Rồi. Mà tui đi một mình thì lúc quay lại cái giỏ đầy nữa đó, bạn chịu hông?",
+   "ko": "알았어. 그런데 나 혼자 가면 돌아올 때 바구니가 또 가득 찰 텐데 괜찮겠어?"
+  }
+ ]
+}

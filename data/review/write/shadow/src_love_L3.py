@@ -123,3 +123,60 @@ A|Tại {a} muốn coi {b} có buồn hông. Giờ thì {a} biết rồi.|제가
 B|{A} kỳ quá! Làm {b} buồn cả tuần nay.|너무해요! 저는 이번 주 내내 슬펐단 말이에요.
 A|Xin lỗi {b}. Tình yêu mà, ai cũng có lúc hơi khờ. Tết {a} đền cho {b} gấp đôi nha!|미안해요. 사랑이잖아요, 누구나 조금 바보 같을 때가 있죠. 설에 두 배로 갚을게요!""",
 }
+
+# ── 12-03 밤 2차: 남은 상황 3편(love_02·04·08). Claude 가 씀. love_08 은 친구끼리 tui·bạn. ──
+EP.update({
+'love_02': ['hẹn hò', 'địa điểm', 'không khí', 'hoàn hảo', 'phương án', 'lo lắng', 'động vật', 'tận hưởng'],
+'love_04': ['phụ nữ', 'ý nghĩa', 'yêu thích', 'trái tim', 'cửa hàng', 'duy nhất', 'thuyết phục', 'bất kỳ'],
+'love_08': ['thực sự', 'cảm xúc', 'hiền lành', 'tỉnh táo', 'đáng lẽ', 'năn nỉ', 'ế', 'hết sức'],
+})
+T.update({
+'love_02': """A|{B} ơi, chủ nhật này mình đi đâu? Lần đầu hẹn hò nên {a} hơi lo lắng.|저기, 이번 일요일에 우리 어디 갈까요? 첫 데이트라서 좀 걱정돼요.
+B|{B} cũng vậy. {A} có địa điểm nào trong đầu chưa?|저도 그래요. 생각해 둔 장소가 있어요?
+A|{A} có ba phương án. Một là quán cà phê trên tầng thượng, không khí lãng mạn lắm.|세 가지 안이 있어요. 첫째는 옥상에 있는 카페예요. 분위기가 아주 낭만적이에요.
+B|Nghe được đó. Nhưng {b} sợ độ cao, lên đó là {b} chỉ nhìn xuống đất thôi.|괜찮게 들리네요. 그런데 저는 높은 곳이 무서워서 거기 올라가면 바닥만 볼 거예요.
+A|Vậy phương án hai, đi coi phim. Đang có phim tình cảm mới ra.|그럼 둘째 안으로 영화를 보러 가요. 새로 나온 멜로 영화가 있어요.
+B|Coi phim thì hai tiếng ngồi im, đâu có nói chuyện được.|영화를 보면 두 시간 동안 가만히 앉아 있어야 해서 이야기를 못 하잖아요.
+A|Cũng đúng. Còn phương án ba, {a} nói ra sợ {b} cười.|그것도 맞네요. 셋째 안은 말하면 웃으실까 봐 걱정이에요.
+B|{A} nói đi, {b} hứa hổng cười.|말해 보세요. 안 웃겠다고 약속할게요.
+A|Sở thú. {A} thích coi động vật lắm, nhất là voi với mấy con khỉ.|동물원이요. 저는 동물 구경을 정말 좋아해요. 특히 코끼리랑 원숭이를요.
+B|Thiệt hả? {B} cũng mê sở thú! Hồi nhỏ tuần nào ba cũng dẫn {b} đi coi chim.|정말요? 저도 동물원을 아주 좋아해요! 어릴 때는 아빠가 매주 새를 보여 주러 데려가셨어요.
+A|Vậy là hoàn hảo rồi. Mình đi buổi sáng cho mát, rồi ăn trưa gần đó.|그럼 완벽하네요. 시원하게 아침에 가고 점심은 그 근처에서 먹어요.
+B|Được. Mà {a} đừng mặc đồ đẹp quá nha, đi bộ nhiều lắm đó.|좋아요. 그런데 옷을 너무 차려입지는 마세요. 아주 많이 걸어야 해요.
+A|Rồi, {a} mang giày thể thao. Bữa đó mình cứ tận hưởng thôi, khỏi lo gì hết.|알겠어요, 운동화를 신을게요. 그날은 아무 걱정 말고 그냥 즐겨요.
+B|Mà {a} đảm bảo là hổng sợ con gì hết hả?|그런데 정말 무서워하는 동물이 하나도 없어요?
+A|Đôi khi {a} hơi sợ con tê giác. Nó nhìn {a} giống như {a} thiếu tiền nó vậy.|가끔 코뿔소가 좀 무서워요. 꼭 제가 돈을 떼먹은 것처럼 저를 쳐다봐요.
+B|Vậy tới chuồng tê giác {b} nắm tay {a} cho đỡ sợ. Coi như có lý do rồi nha!|그럼 코뿔소 우리에 가면 덜 무섭게 제가 손을 잡아 줄게요. 이제 핑계가 생겼네요!""",
+'love_04': """B|Chào {a}. {A} tìm quà cho ai vậy? Cửa hàng {b} có đủ thứ hết.|어서 오세요. 누구한테 줄 선물을 찾으세요? 우리 가게에는 없는 게 없어요.
+A|{A} tìm quà sinh nhật cho mẹ. Mà {a} hổng biết phụ nữ lớn tuổi thích gì.|엄마 생신 선물을 찾고 있어요. 그런데 나이 드신 여자분들이 뭘 좋아하시는지 모르겠어요.
+B|Mẹ {a} có màu nào yêu thích hông?|어머니께서 좋아하시는 색이 있어요?
+A|Hình như màu tím. Mẹ có cái váy tím mặc hoài luôn.|보라색인 것 같아요. 엄마한테 보라색 치마가 있는데 늘 입으세요.
+B|Vậy {a} coi cái khăn lụa này. Màu sắc nhẹ nhàng, hợp với váy tím lắm.|그럼 이 비단 스카프를 보세요. 색이 은은해서 보라색 치마하고 아주 잘 어울려요.
+A|Đẹp đó. Mà khăn thì mẹ {a} có nhiều rồi.|예쁘네요. 그런데 스카프는 엄마가 이미 많이 갖고 계세요.
+B|Vậy cái hộp gỗ hình trái tim này thì sao? Bên trong để được nhẫn với bông tai.|그럼 이 하트 모양 나무 상자는 어때요? 안에 반지랑 귀걸이를 넣을 수 있어요.
+A|Dễ thương ghê. Cái này có ý nghĩa gì đặc biệt hông?|정말 귀엽네요. 이건 무슨 특별한 뜻이 있어요?
+B|Có chứ. Mỗi cái làm bằng một mảnh gỗ riêng, nên cái nào cũng là duy nhất.|있죠. 하나하나를 서로 다른 나무 조각으로 만들어서 어느 것이든 세상에 하나뿐이에요.
+A|Nghe hay ha. Mà bốn trăm ngàn thì hơi mắc.|그럴듯하네요. 그런데 40만 동은 좀 비싸요.
+B|{A} nghĩ coi, quà cho mẹ mà. Bất kỳ người mẹ nào nhận cũng cảm động hết.|생각해 보세요, 어머니께 드릴 선물이잖아요. 어느 어머니든 받으면 다 감동하세요.
+A|{B} thuyết phục giỏi ghê. Vậy {b} có khắc tên lên được hông?|설득을 정말 잘하시네요. 그럼 이름을 새겨 줄 수 있어요?
+B|Được, khắc miễn phí. {A} muốn khắc chữ gì?|그럼요, 공짜로 새겨 드려요. 무슨 글자를 새길까요?
+A|Khắc là «Con thương mẹ». Mà khắc tiếng Việt thì mẹ {a} đọc hổng hiểu.|«Con thương mẹ»라고 새겨 주세요. 그런데 베트남어로 새기면 엄마가 읽어도 모르실 거예요.
+B|Vậy mới quý. Mẹ hỏi thì {a} gọi điện giải thích, vậy là có cớ nói chuyện với mẹ lâu hơn.|그래서 더 귀한 거예요. 어머니께서 물어보시면 전화로 설명해 드리세요. 그러면 어머니와 더 오래 이야기할 핑계가 생기잖아요.
+A|Trời, {b} không chỉ bán quà mà còn bán luôn cảm xúc. {A} lấy hai cái!|세상에, 선물만 파는 게 아니라 감동까지 파시네요. 두 개 주세요!""",
+'love_08': """A|Nè, tui kể bạn nghe chuyện này, mà bạn đừng nói ai nha.|있잖아, 이 얘기를 해 줄 테니까 아무한테도 말하지 마.
+B|Sao, nghe hồi hộp vậy? Bạn thích ai rồi phải hông?|왜, 왜 이렇게 두근거리게 말해? 누구를 좋아하게 됐지?
+A|Sao bạn biết? Tui chưa nói gì mà.|어떻게 알았어? 나 아직 아무 말도 안 했는데.
+B|Nhìn mặt là biết. Dạo này bạn hay cười một mình như người đang mộng.|얼굴만 봐도 알아. 요즘 너는 꿈꾸는 사람처럼 혼자서 자주 웃잖아.
+A|Thì... người ở lớp tiếng Việt. Hiền lành, nói chuyện nhẹ nhàng, cười lên như thiên thần vậy.|그게... 베트남어 반에 있는 사람이야. 착하고 말도 부드럽게 하고 웃으면 꼭 천사 같아.
+B|Trời, tới mức thiên thần luôn. Vậy bạn nói với người ta chưa?|세상에, 천사라고까지 하네. 그래서 그 사람한테 말했어?
+A|Chưa. Tui sợ nói ra rồi hai đứa hết làm bạn được luôn.|아직. 말했다가 둘이 친구로도 못 지내게 될까 봐 무서워.
+B|Nỗi sợ đó ai cũng có. Nhưng bạn hổng nói thì người ta đâu có biết.|그런 두려움은 누구한테나 있어. 그래도 네가 말을 안 하면 그 사람은 모르잖아.
+A|Tui biết. Mà thực sự mỗi lần đứng gần là trái tim tui đập loạn lên, nói hổng ra chữ.|알아. 그런데 정말로 가까이 설 때마다 심장이 마구 뛰어서 말이 한마디도 안 나와.
+B|Vậy nhắn tin đi. Viết ra thì tỉnh táo hơn, cảm xúc cũng rõ hơn.|그럼 문자를 보내. 글로 쓰면 정신이 더 또렷해지고 마음도 더 분명해져.
+A|Tui viết rồi xóa cả chục lần rồi. Đáng lẽ tui phải gửi từ tuần trước.|썼다가 지운 게 열 번도 넘어. 원래는 지난주에 보냈어야 했어.
+B|Đưa điện thoại đây, tui bấm gửi giùm cho.|휴대폰 이리 줘, 내가 대신 보내기를 눌러 줄게.
+A|Thôi thôi, tui năn nỉ bạn đó! Để tui tự làm.|안 돼, 안 돼, 제발 부탁이야! 내가 직접 할게.
+B|Vậy tui cho bạn tới chủ nhật. Bạn mà hổng nói là ế tới già đó nha.|그럼 일요일까지 시간을 줄게. 네가 말을 안 하면 늙을 때까지 혼자야.
+A|Rồi, tui sẽ cố hết sức. Mà lỡ người ta từ chối thì sao?|알았어, 있는 힘을 다해 볼게. 그런데 혹시 거절하면 어떡해?
+B|Thì tui dẫn bạn đi ăn chè. Còn người ta gật đầu thì bạn dẫn tui đi, đằng nào tui cũng có chè ăn!|그럼 내가 너를 데리고 쩨를 먹으러 갈게. 그 사람이 좋다고 하면 네가 나를 데려가고. 어느 쪽이든 나는 쩨를 먹는 거지!""",
+})

@@ -1,0 +1,116 @@
+{
+ "id": "work_01",
+ "level": "L3",
+ "part": "학교·직장",
+ "title": "어학원 첫 수업",
+ "b": "같은 반 학생",
+ "writer": "claude",
+ "expressions": [
+  "ban đầu",
+  "quá trình",
+  "một vài",
+  "lo lắng",
+  "thân thiện",
+  "giúp đỡ",
+  "tranh luận",
+  "trưởng"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Chào bạn, chỗ này trống hông? Tui là học viên mới của lớp này.",
+   "ko": "안녕, 이 자리 비었어? 나는 이 반에 새로 온 수강생이야."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Trống đó, ngồi đi. Tui cũng mới, bữa nay là buổi đầu tiên.",
+   "ko": "비었어, 앉아. 나도 새로 왔어. 오늘이 첫 수업이야."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "May quá. Tui lo lắng từ tối qua tới giờ, sợ vô lớp ai cũng giỏi hơn mình.",
+   "ko": "다행이다. 어젯밤부터 지금까지 걱정했어. 반에 들어오면 다들 나보다 잘할까 봐."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Tui cũng vậy. Mà nhìn quanh thấy ai cũng run giống mình, nên đỡ rồi.",
+   "ko": "나도 그래. 그런데 둘러보니까 다들 우리처럼 떨고 있어서 좀 나아졌어."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Lớp mình đông ghê. Có bạn từ Mỹ, từ Nga, hình như có cả Hàn Quốc với Hồng Kông nữa.",
+   "ko": "우리 반은 사람이 정말 많네. 미국에서 온 친구, 러시아에서 온 친구가 있고 한국이랑 홍콩에서 온 친구도 있는 것 같아."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Vui ha. Cô giáo nói mình chỉ được nói tiếng Việt trong lớp thôi.",
+   "ko": "재미있겠다. 선생님이 반에서는 베트남어로만 말해야 한다고 하셨어."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Chết, tui mới biết một vài câu chào hỏi. Ban đầu chắc tui ngồi im quá.",
+   "ko": "큰일이네, 나는 인사말을 몇 마디밖에 몰라. 처음에는 아마 가만히 앉아만 있을 것 같아."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Thì mình giúp đỡ nhau. Câu nào bạn hổng hiểu, tui giải thích. Câu nào tui hổng hiểu, mình cùng đoán.",
+   "ko": "그럼 서로 도우면 되지. 네가 모르는 말은 내가 설명해 줄게. 내가 모르는 말은 같이 짐작해 보고."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Nghe ổn đó. Mà cô nói lớp cần bầu một lớp trưởng. Bạn làm đi.",
+   "ko": "괜찮은데. 그런데 선생님이 반에서 반장을 한 명 뽑아야 한다고 하셨어. 네가 해."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Tui hả? Tui còn chưa nhớ hết tên các bạn nữa.",
+   "ko": "내가? 나는 아직 친구들 이름도 다 못 외웠어."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Thì quá trình làm lớp trưởng sẽ giúp bạn nhớ. Bạn thân thiện mà, hợp lắm.",
+   "ko": "반장을 하다 보면 외워지겠지. 너는 친절하니까 아주 잘 어울려."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Thôi, bạn mới hợp. Bạn vô lớp năm phút mà đã thuyết phục được tui rồi.",
+   "ko": "아니야, 네가 더 어울려. 반에 들어온 지 5분 만에 벌써 나를 설득했잖아."
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Đừng tranh luận nữa, cô đang nhìn hai đứa mình kìa.",
+   "ko": "그만 다투자, 선생님이 우리 둘을 보고 계셔."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Cô hỏi ai muốn làm lớp trưởng. Sao bạn lại chỉ tay qua tui?",
+   "ko": "선생님이 누가 반장을 하고 싶은지 물으시네. 왜 나를 손가락으로 가리켜?"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Thì bạn cũng đang chỉ qua tui mà. Giờ cả lớp vỗ tay cho hai đứa rồi đó.",
+   "ko": "너도 나를 가리키고 있잖아. 이제 반 친구들이 모두 우리 둘한테 손뼉을 치고 있어."
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Thôi xong. Buổi đầu tiên mà lớp mình có luôn hai lớp trưởng, hỗ trợ nhau mà làm vậy!",
+   "ko": "끝났네. 첫 수업부터 우리 반에 반장이 둘이나 생겼어. 서로 도우면서 해야겠다!"
+  }
+ ]
+}

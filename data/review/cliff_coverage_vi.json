@@ -1,48 +1,48 @@
 {
  "episodes": {
-  "app": 189,
-  "new": 100
+  "app": 309,
+  "new": 120
  },
  "levels": [
   {
    "level": "L0",
    "words": 120,
-   "app": 111,
+   "app": 114,
    "app_new": 114,
-   "pct_app": 92.5,
+   "pct_app": 95.0,
    "pct_all": 95.0
   },
   {
    "level": "L1",
    "words": 398,
-   "app": 348,
-   "app_new": 369,
-   "pct_app": 87.4,
-   "pct_all": 92.7
+   "app": 372,
+   "app_new": 372,
+   "pct_app": 93.5,
+   "pct_all": 93.5
   },
   {
    "level": "L2",
    "words": 336,
-   "app": 166,
-   "app_new": 240,
-   "pct_app": 49.4,
-   "pct_all": 71.4
+   "app": 286,
+   "app_new": 286,
+   "pct_app": 85.1,
+   "pct_all": 85.1
   },
   {
    "level": "L3",
    "words": 752,
-   "app": 233,
-   "app_new": 470,
-   "pct_app": 31.0,
-   "pct_all": 62.5
+   "app": 626,
+   "app_new": 626,
+   "pct_app": 83.2,
+   "pct_all": 83.2
   },
   {
    "level": "L4",
    "words": 1004,
-   "app": 138,
-   "app_new": 244,
-   "pct_app": 13.7,
-   "pct_all": 24.3
+   "app": 281,
+   "app_new": 281,
+   "pct_app": 28.0,
+   "pct_all": 28.0
   }
  ]
 }

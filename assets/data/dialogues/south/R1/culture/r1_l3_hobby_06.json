@@ -1,0 +1,837 @@
+{
+ "id": "r1_l3_hobby_06",
+ "region": "R1",
+ "variant": "south",
+ "place": "취미",
+ "purpose": [
+  "culture"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "title": "커피 취향 이야기",
+ "emoji": "🎧",
+ "scene": "커피 취향 이야기. 함께 나오는 사람은 단골 카페 바리스타.",
+ "speakers": {
+  "A": "{name}",
+  "B": "단골 카페 바리스타"
+ },
+ "register": "polite",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "thường xuyên",
+  "luôn luôn",
+  "quá trình",
+  "ban đầu",
+  "cực kỳ",
+  "xuất sắc",
+  "tạm thời",
+  "phục vụ"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Chào anh. Bữa nay vẫn cà phê sữa đá, ít ngọt như mọi khi hả?",
+   "rd": "짜오 안. 브어 나이 번 까 페 스어 다, 잇 응옷 느 모이 키 하?",
+   "ko": "어서 오세요. 오늘도 늘 드시던 대로 덜 달게 한 아이스 연유 커피죠?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chào",
+     "chào",
+     "짜오"
+    ],
+    [
+     "Bữa nay",
+     "bữa nay",
+     "브어 나이"
+    ],
+    [
+     "vẫn",
+     "vẫn",
+     "번"
+    ],
+    [
+     "cà phê",
+     "cà phê",
+     "까 페"
+    ],
+    [
+     "sữa",
+     "sữa",
+     "스어"
+    ],
+    [
+     "đá",
+     "đá",
+     "다"
+    ],
+    [
+     "ít",
+     "ít",
+     "잇"
+    ],
+    [
+     "ngọt",
+     "ngọt",
+     "응옷"
+    ],
+    [
+     "như",
+     "như",
+     "느"
+    ],
+    [
+     "mọi khi",
+     "mọi khi",
+     "모이 키"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Chào chị. Bữa nay vẫn cà phê sữa đá, ít ngọt như mọi khi hả?",
+   "rd_f": "짜오 찌. 브어 나이 번 까 페 스어 다, 잇 응옷 느 모이 키 하?",
+   "emoji": "🥰"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Em nhớ hay ghê. Mà bữa nay anh muốn thử cái gì mới, em tư vấn đi.",
+   "rd": "엠 녀 하이 게. 마 브어 나이 안 무온 트 까이 이 머이, 엠 뜨 번 디.",
+   "ko": "기억력이 정말 좋네요. 그런데 오늘은 새로운 걸 마셔 보고 싶어요. 추천해 주세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nhớ",
+     "nhớ",
+     "녀"
+    ],
+    [
+     "bữa nay",
+     "bữa nay",
+     "브어 나이"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "thử",
+     "thử",
+     "트"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "tư vấn",
+     "tư vấn",
+     "뜨 번"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Em nhớ hay ghê. Mà bữa nay chị muốn thử cái gì mới, em tư vấn đi.",
+   "rd_f": "엠 녀 하이 게. 마 브어 나이 찌 무온 트 까이 이 머이, 엠 뜨 번 디."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Dạ. Anh thích vị đậm hay nhẹ nhàng?",
+   "rd": "야. 안 틱 비 덤 하이 녜 낭?",
+   "ko": "네. 진한 맛이 좋으세요, 부드러운 맛이 좋으세요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thích",
+     "thích",
+     "틱"
+    ],
+    [
+     "vị",
+     "vị",
+     "비"
+    ],
+    [
+     "đậm",
+     "đậm",
+     "덤"
+    ],
+    [
+     "nhẹ nhàng",
+     "nhẹ nhàng",
+     "녜 낭"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Dạ. Chị thích vị đậm hay nhẹ nhàng?",
+   "rd_f": "야. 찌 틱 비 덤 하이 녜 낭?"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Ban đầu anh chỉ uống được loại nhẹ. Mà ghé đây thường xuyên quá nên giờ thích đậm rồi.",
+   "rd": "반 더우 안 찌 우옹 득 로아이 녜. 마 개 더이 트엉 쑤옌 꽈 넨 여 틱 덤 로이.",
+   "ko": "처음에는 연한 것만 마실 수 있었어요. 그런데 여기에 너무 자주 들르다 보니까 이제는 진한 게 좋아졌어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ban đầu",
+     "ban đầu",
+     "반 더우"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "loại",
+     "loại",
+     "로아이"
+    ],
+    [
+     "nhẹ",
+     "nhẹ",
+     "녜"
+    ],
+    [
+     "ghé",
+     "ghé",
+     "개"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "thường xuyên",
+     "thường xuyên",
+     "트엉 쑤옌"
+    ],
+    [
+     "nên",
+     "nên",
+     "넨"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "여"
+    ],
+    [
+     "thích",
+     "thích",
+     "틱"
+    ],
+    [
+     "đậm",
+     "đậm",
+     "덤"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Ban đầu chị chỉ uống được loại nhẹ. Mà ghé đây thường xuyên quá nên giờ thích đậm rồi.",
+   "rd_f": "반 더우 찌 찌 우옹 득 로아이 녜. 마 개 더이 트엉 쑤옌 꽈 넨 여 틱 덤 로이."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Vậy anh thử cà phê pha phin đi. Cực kỳ thơm, uống xong tỉnh tới chiều.",
+   "rd": "버이 안 트 까 페 파 핀 디. 끅 끼 텀, 우옹 쏭 띤 떠이 찌에우.",
+   "ko": "그럼 핀으로 내린 커피를 드셔 보세요. 향이 아주 진하고 마시고 나면 오후까지 정신이 말짱해요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thử",
+     "thử",
+     "트"
+    ],
+    [
+     "cà phê",
+     "cà phê",
+     "까 페"
+    ],
+    [
+     "Cực kỳ",
+     "cực kỳ",
+     "끅 끼"
+    ],
+    [
+     "thơm",
+     "thơm",
+     "텀"
+    ],
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "tỉnh",
+     "tỉnh",
+     "띤"
+    ],
+    [
+     "chiều",
+     "chiều",
+     "찌에우"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Vậy chị thử cà phê pha phin đi. Cực kỳ thơm, uống xong tỉnh tới chiều.",
+   "rd_f": "버이 찌 트 까 페 파 핀 디. 끅 끼 텀, 우옹 쏭 띤 떠이 찌에우."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Nghe hấp dẫn. Mà pha phin thì chờ lâu hông em?",
+   "rd": "응에 헙 연. 마 파 핀 티 쩌 러우 홍 엠?",
+   "ko": "끌리네요. 그런데 핀으로 내리면 오래 기다려야 해요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hấp dẫn",
+     "hấp dẫn",
+     "헙 연"
+    ],
+    [
+     "pha phin",
+     "pha phin",
+     "파 핀"
+    ],
+    [
+     "chờ",
+     "chờ",
+     "쩌"
+    ],
+    [
+     "lâu",
+     "lâu",
+     "러우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Dạ tầm năm phút. Quá trình nhỏ giọt chậm vậy mới ngon, anh ngồi coi cho vui.",
+   "rd": "야 떰 남 풋. 꽈 찐 뇨 욧 쩜 버이 머이 응온, 안 응오이 꼬이 쪼 부이.",
+   "ko": "5분쯤이요. 그렇게 천천히 방울방울 떨어져야 맛있어요. 앉아서 재미 삼아 구경하세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tầm",
+     "tầm",
+     "떰"
+    ],
+    [
+     "phút",
+     "phút",
+     "풋"
+    ],
+    [
+     "Quá trình",
+     "quá trình",
+     "꽈 찐"
+    ],
+    [
+     "nhỏ giọt",
+     "nhỏ giọt",
+     "뇨 욧"
+    ],
+    [
+     "chậm",
+     "chậm",
+     "쩜"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Dạ tầm năm phút. Quá trình nhỏ giọt chậm vậy mới ngon, chị ngồi coi cho vui.",
+   "rd_f": "야 떰 남 풋. 꽈 찐 뇨 욧 쩜 버이 머이 응온, 찌 응오이 꼬이 쪼 부이."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Được. Em làm ở đây lâu chưa mà rành quá vậy?",
+   "rd": "득. 엠 람 어 더이 러우 쯔어 마 란 꽈 버이?",
+   "ko": "좋아요. 여기서 얼마나 오래 일했길래 그렇게 잘 알아요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "lâu",
+     "lâu",
+     "러우"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "rành",
+     "rành",
+     "란"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Dạ ba năm rồi. Hồi đầu em chỉ phục vụ bàn, sau đó chị quản lý dạy em pha.",
+   "rd": "야 바 남 로이. 호이 더우 엠 찌 푹 부 반, 싸우 도 찌 꽌 리 야이 엠 파.",
+   "ko": "3년 됐어요. 처음에는 서빙만 했는데 나중에 매니저 언니가 내리는 법을 가르쳐 주셨어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hồi",
+     "hồi",
+     "호이"
+    ],
+    [
+     "đầu",
+     "đầu",
+     "더우"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "phục vụ bàn",
+     "phục vụ bàn",
+     "푹 부 반"
+    ],
+    [
+     "quản lý",
+     "quản lý",
+     "꽌 리"
+    ],
+    [
+     "dạy",
+     "dạy",
+     "야이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Hèn chi ly nào em pha cũng xuất sắc. Anh uống chỗ khác luôn luôn thấy thiếu thiếu.",
+   "rd": "핸 찌 리 나오 엠 파 꿍 쑤엇 싹. 안 우옹 쪼 칵 루온 루온 터이 티에우 티에우.",
+   "ko": "어쩐지 내려 주는 잔마다 훌륭하더라고요. 다른 데서 마시면 언제나 뭔가 모자란 느낌이에요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hèn",
+     "hèn",
+     "핸"
+    ],
+    [
+     "chi ly",
+     "chi ly",
+     "찌 리"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "xuất sắc",
+     "xuất sắc",
+     "쑤엇 싹"
+    ],
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "chỗ",
+     "chỗ",
+     "쪼"
+    ],
+    [
+     "khác",
+     "khác",
+     "칵"
+    ],
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "thiếu",
+     "thiếu",
+     "티에우"
+    ],
+    [
+     "thiếu",
+     "thiếu",
+     "티에우"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Hèn chi ly nào em pha cũng xuất sắc. Chị uống chỗ khác luôn luôn thấy thiếu thiếu.",
+   "rd_f": "핸 찌 리 나오 엠 파 꿍 쑤엇 싹. 찌 우옹 쪼 칵 루온 루온 터이 티에우 티에우."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Anh khen vậy em vui lắm. Cà phê của anh nè, uống thử đi.",
+   "rd": "안 캔 버이 엠 부이 람. 까 페 꾸어 안 네, 우옹 트 디.",
+   "ko": "그렇게 칭찬해 주시니까 정말 기뻐요. 커피 나왔어요, 한번 드셔 보세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Cà phê",
+     "cà phê",
+     "까 페"
+    ],
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "thử",
+     "thử",
+     "트"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Chị khen vậy em vui lắm. Cà phê của chị nè, uống thử đi.",
+   "rd_f": "찌 캔 버이 엠 부이 람. 까 페 꾸어 찌 네, 우옹 트 디."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Ừm... đắng mà thơm, hậu ngọt nữa. Ngon thiệt đó em.",
+   "rd": "음... 당 마 텀, 허우 응옷 느어. 응온 티엣 도 엠.",
+   "ko": "음... 쓴데 향이 좋고 끝맛은 달아요. 정말 맛있네요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ừm",
+     "ừm",
+     "음"
+    ],
+    [
+     "đắng",
+     "đắng",
+     "당"
+    ],
+    [
+     "thơm",
+     "thơm",
+     "텀"
+    ],
+    [
+     "hậu ngọt",
+     "hậu ngọt",
+     "허우 응옷"
+    ],
+    [
+     "Ngon thiệt",
+     "ngon thiệt",
+     "응온 티엣"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Dạ. Mà tiếc là tháng sau quán tạm thời đóng cửa hai tuần để sửa lại.",
+   "rd": "야. 마 띠엑 라 탕 싸우 꽌 땀 터이 동 끄어 하이 뚜언 데 스어 라이.",
+   "ko": "네. 그런데 아쉽게도 다음 달에 가게가 수리 때문에 두 주 동안 잠시 문을 닫아요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tiếc",
+     "tiếc",
+     "띠엑"
+    ],
+    [
+     "tháng",
+     "tháng",
+     "탕"
+    ],
+    [
+     "quán",
+     "quán",
+     "꽌"
+    ],
+    [
+     "tạm thời",
+     "tạm thời",
+     "땀 터이"
+    ],
+    [
+     "đóng cửa",
+     "đóng cửa",
+     "동 끄어"
+    ],
+    [
+     "tuần",
+     "tuần",
+     "뚜언"
+    ],
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "sửa",
+     "sửa",
+     "스어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Trời, hai tuần hả? Vậy anh biết uống ở đâu?",
+   "rd": "쩌이, 하이 뚜언 하? 버이 안 비엣 우옹 어 더우?",
+   "ko": "세상에, 두 주나요? 그럼 저는 어디서 마셔요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tuần",
+     "tuần",
+     "뚜언"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Trời, hai tuần hả? Vậy chị biết uống ở đâu?",
+   "rd_f": "쩌이, 하이 뚜언 하? 버이 찌 비엣 우옹 어 더우?"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Em chỉ anh cách pha phin ở nhà. Dễ lắm, mua cái phin với ít cà phê là được.",
+   "rd": "엠 찌 안 깍 파 핀 어 냐. 예 람, 무어 까이 핀 버이 잇 까 페 라 득.",
+   "ko": "집에서 핀으로 내리는 법을 알려 드릴게요. 아주 쉬워요. 핀 하나랑 커피를 조금 사시면 돼요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "cách",
+     "cách",
+     "깍"
+    ],
+    [
+     "pha phin",
+     "pha phin",
+     "파 핀"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ],
+    [
+     "Dễ",
+     "dễ",
+     "예"
+    ],
+    [
+     "ít",
+     "ít",
+     "잇"
+    ],
+    [
+     "cà phê",
+     "cà phê",
+     "까 페"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Em chỉ chị cách pha phin ở nhà. Dễ lắm, mua cái phin với ít cà phê là được.",
+   "rd_f": "엠 찌 찌 깍 파 핀 어 냐. 예 람, 무어 까이 핀 버이 잇 까 페 라 득."
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Thôi, anh mà pha thì đôi khi nước sôi còn bị khét. Hai tuần đó anh uống trà đá chờ em vậy!",
+   "rd": "토이, 안 마 파 티 도이 키 느억 쏘이 꼰 비 캣. 하이 뚜언 도 안 우옹 짜 다 쩌 엠 버이!",
+   "ko": "아니에요, 제가 하면 가끔 끓는 물도 태워요. 그 두 주 동안은 아이스티를 마시면서 기다릴게요!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "đôi khi",
+     "đôi khi",
+     "도이 키"
+    ],
+    [
+     "nước",
+     "nước",
+     "느억"
+    ],
+    [
+     "sôi",
+     "sôi",
+     "쏘이"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "bị",
+     "bị",
+     "비"
+    ],
+    [
+     "khét",
+     "khét",
+     "캣"
+    ],
+    [
+     "tuần",
+     "tuần",
+     "뚜언"
+    ],
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "trà",
+     "trà",
+     "짜"
+    ],
+    [
+     "đá",
+     "đá",
+     "다"
+    ],
+    [
+     "chờ",
+     "chờ",
+     "쩌"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Thôi, chị mà pha thì đôi khi nước sôi còn bị khét. Hai tuần đó chị uống trà đá chờ em vậy!",
+   "rd_f": "토이, 찌 마 파 티 도이 키 느억 쏘이 꼰 비 캣. 하이 뚜언 도 찌 우옹 짜 다 쩌 엠 버이!",
+   "emoji": "😄"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c"
+}

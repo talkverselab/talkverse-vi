@@ -1,0 +1,118 @@
+{
+ "id": "greet_02",
+ "level": "L3",
+ "part": "인사·만남",
+ "title": "카페에서 또 마주친 사람",
+ "b": "어제 같은 카페에 있던 손님",
+ "writer": "claude",
+ "expressions": [
+  "thì ra",
+  "vừa mới",
+  "thường xuyên",
+  "nghệ sĩ",
+  "ấn tượng",
+  "màu sắc",
+  "không lẽ",
+  "hân hạnh"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Ủa, hôm qua bạn cũng ngồi bàn này phải hông? Tui nhớ cái nón của bạn.",
+   "ko": "어, 어제도 이 자리에 앉아 계셨죠? 그 모자가 기억나요."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Đúng rồi. Thì ra bạn là người ngồi vẽ ở tầng trên hả?",
+   "ko": "맞아요. 알고 보니 위층에서 그림을 그리던 분이시군요?"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Ừ, tui đó. Tui ghé đây thường xuyên lắm, gần như ngày nào cũng tới.",
+   "ko": "네, 저예요. 여기에 아주 자주 들러요. 거의 날마다 와요."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Bạn là nghệ sĩ hả? Hôm qua tui thấy bức tranh của bạn đẹp ghê.",
+   "ko": "화가세요? 어제 그리시던 그림이 정말 예쁘던데요."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Đâu có, tui vẽ cho vui thôi. Tui làm kế toán, chẳng liên quan gì tới nghệ thuật hết.",
+   "ko": "아니에요, 그냥 재미로 그려요. 저는 회계 일을 해서 예술하고는 아무 상관이 없어요."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Vậy mà vẽ đẹp vậy. Tui ấn tượng nhất là màu sắc, nhìn rất là vui mắt.",
+   "ko": "그런데도 그렇게 잘 그리시네요. 저는 색깔이 제일 인상 깊었어요. 보기에 아주 즐거워요."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Cảm ơn bạn. Bữa nay tui vừa mới vẽ xong một bức nữa nè, bạn coi thử.",
+   "ko": "고마워요. 오늘 방금 한 장을 더 그렸어요. 한번 보세요."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Ủa, người trong tranh đội cái nón giống tui quá. Không lẽ là tui?",
+   "ko": "어, 그림 속 사람이 쓴 모자가 제 것이랑 똑같네요. 설마 저예요?"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Bị phát hiện rồi. Hôm qua bạn ngồi đọc sách, ánh sáng đẹp quá nên tui lén vẽ.",
+   "ko": "들켰네요. 어제 책을 읽고 계셨는데 빛이 너무 예뻐서 몰래 그렸어요."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Trời, lần đầu có người vẽ tui đó. Mà sao mũi tui to dữ vậy?",
+   "ko": "세상에, 누가 저를 그려 준 건 처음이에요. 그런데 제 코가 왜 이렇게 커요?"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Tại tui vẽ chưa có tự tin, tay run nên nó to ra. Xin lỗi bạn nha.",
+   "ko": "아직 자신 있게 못 그려서요. 손이 떨려서 커졌어요. 미안해요."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Hổng sao, tui thích lắm. Bạn bán bức này cho tui được hông?",
+   "ko": "괜찮아요, 정말 마음에 들어요. 이 그림을 저한테 파실 수 있어요?"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Bán gì, tui tặng bạn luôn. Coi như quà làm quen.",
+   "ko": "팔긴요, 그냥 드릴게요. 알게 된 기념 선물로 생각하세요."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Vậy để tui mời bạn ly cà phê. Tui tên Alex, rất hân hạnh được làm quen.",
+   "ko": "그럼 제가 커피 한 잔 살게요. 저는 알렉스예요. 알게 되어서 정말 반가워요.",
+   "tl_f": "Vậy để tui mời bạn ly cà phê. Tui tên Stella, rất hân hạnh được làm quen.",
+   "ko_f": "그럼 제가 커피 한 잔 살게요. 저는 스텔라예요. 알게 되어서 정말 반가워요."
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Tui tên Khánh. Mà mai bạn có tới nữa hông? Tui muốn vẽ lại cái mũi cho đàng hoàng.",
+   "ko": "저는 카인이에요. 그런데 내일도 오세요? 코를 제대로 다시 그리고 싶어요."
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Tới chứ. Mà lần này bạn nhớ vẽ mũi tui nhỏ lại một nửa nha!",
+   "ko": "당연히 오죠. 그런데 이번에는 제 코를 꼭 절반으로 줄여서 그려 주세요!"
+  }
+ ]
+}

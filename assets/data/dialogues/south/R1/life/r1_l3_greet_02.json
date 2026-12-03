@@ -1,0 +1,773 @@
+{
+ "id": "r1_l3_greet_02",
+ "region": "R1",
+ "variant": "south",
+ "place": "인사·만남",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "카페에서 또 마주친 사람",
+ "emoji": "👋",
+ "scene": "카페에서 또 마주친 사람. 함께 나오는 사람은 어제 같은 카페에 있던 손님.",
+ "speakers": {
+  "A": "{name}",
+  "B": "어제 같은 카페에 있던 손님"
+ },
+ "register": "casual",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "thì ra",
+  "vừa mới",
+  "thường xuyên",
+  "nghệ sĩ",
+  "ấn tượng",
+  "màu sắc",
+  "không lẽ",
+  "hân hạnh"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Ủa, hôm qua bạn cũng ngồi bàn này phải hông? Tui nhớ cái nón của bạn.",
+   "rd": "우어, 홈 꽈 반 꿍 응오이 반 나이 파이 홍? 뚜이 녀 까이 논 꾸어 반.",
+   "ko": "어, 어제도 이 자리에 앉아 계셨죠? 그 모자가 기억나요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hôm qua",
+     "hôm qua",
+     "홈 꽈"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "bàn",
+     "bàn",
+     "반"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "nhớ",
+     "nhớ",
+     "녀"
+    ],
+    [
+     "nón",
+     "nón",
+     "논"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Đúng rồi. Thì ra bạn là người ngồi vẽ ở tầng trên hả?",
+   "rd": "둥 로이. 티 라 반 라 응어이 응오이 베 어 떵 쩬 하?",
+   "ko": "맞아요. 알고 보니 위층에서 그림을 그리던 분이시군요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đúng",
+     "đúng",
+     "둥"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "vẽ",
+     "vẽ",
+     "베"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "tầng",
+     "tầng",
+     "떵"
+    ],
+    [
+     "trên",
+     "trên",
+     "쩬"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Ừ, tui đó. Tui ghé đây thường xuyên lắm, gần như ngày nào cũng tới.",
+   "rd": "으, 뚜이 도. 뚜이 개 더이 트엉 쑤옌 람, 건 느 응아이 나오 꿍 떠이.",
+   "ko": "네, 저예요. 여기에 아주 자주 들러요. 거의 날마다 와요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ghé",
+     "ghé",
+     "개"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "thường xuyên",
+     "thường xuyên",
+     "트엉 쑤옌"
+    ],
+    [
+     "gần",
+     "gần",
+     "건"
+    ],
+    [
+     "như",
+     "như",
+     "느"
+    ],
+    [
+     "ngày",
+     "ngày",
+     "응아이"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Bạn là nghệ sĩ hả? Hôm qua tui thấy bức tranh của bạn đẹp ghê.",
+   "rd": "반 라 응에 씨 하? 홈 꽈 뚜이 터이 븍 짠 꾸어 반 뎁 게.",
+   "ko": "화가세요? 어제 그리시던 그림이 정말 예쁘던데요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nghệ sĩ",
+     "nghệ sĩ",
+     "응에 씨"
+    ],
+    [
+     "Hôm qua",
+     "hôm qua",
+     "홈 꽈"
+    ],
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "bức",
+     "bức",
+     "븍"
+    ],
+    [
+     "đẹp",
+     "đẹp",
+     "뎁"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Đâu có, tui vẽ cho vui thôi. Tui làm kế toán, chẳng liên quan gì tới nghệ thuật hết.",
+   "rd": "더우 꼬, 뚜이 베 쪼 부이 토이. 뚜이 람 께 또안, 짱 리엔 꽌 이 떠이 응에 투엇 헷.",
+   "ko": "아니에요, 그냥 재미로 그려요. 저는 회계 일을 해서 예술하고는 아무 상관이 없어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "vẽ",
+     "vẽ",
+     "베"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "kế toán",
+     "kế toán",
+     "께 또안"
+    ],
+    [
+     "chẳng",
+     "chẳng",
+     "짱"
+    ],
+    [
+     "liên quan",
+     "liên quan",
+     "리엔 꽌"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ],
+    [
+     "nghệ thuật",
+     "nghệ thuật",
+     "응에 투엇"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Vậy mà vẽ đẹp vậy. Tui ấn tượng nhất là màu sắc, nhìn rất là vui mắt.",
+   "rd": "버이 마 베 뎁 버이. 뚜이 언 뜨엉 녓 라 마우 싹, 년 럿 라 부이 맛.",
+   "ko": "그런데도 그렇게 잘 그리시네요. 저는 색깔이 제일 인상 깊었어요. 보기에 아주 즐거워요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "vẽ",
+     "vẽ",
+     "베"
+    ],
+    [
+     "đẹp",
+     "đẹp",
+     "뎁"
+    ],
+    [
+     "ấn tượng",
+     "ấn tượng",
+     "언 뜨엉"
+    ],
+    [
+     "nhất",
+     "nhất",
+     "녓"
+    ],
+    [
+     "màu sắc",
+     "màu sắc",
+     "마우 싹"
+    ],
+    [
+     "nhìn",
+     "nhìn",
+     "년"
+    ],
+    [
+     "rất",
+     "rất",
+     "럿"
+    ],
+    [
+     "vui mắt",
+     "vui mắt",
+     "부이 맛"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Cảm ơn bạn. Bữa nay tui vừa mới vẽ xong một bức nữa nè, bạn coi thử.",
+   "rd": "깜 언 반. 브어 나이 뚜이 브어 머이 베 쏭 못 븍 느어 네, 반 꼬이 트.",
+   "ko": "고마워요. 오늘 방금 한 장을 더 그렸어요. 한번 보세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Cảm ơn",
+     "cảm ơn",
+     "깜 언"
+    ],
+    [
+     "Bữa nay",
+     "bữa nay",
+     "브어 나이"
+    ],
+    [
+     "vừa mới",
+     "vừa mới",
+     "브어 머이"
+    ],
+    [
+     "vẽ",
+     "vẽ",
+     "베"
+    ],
+    [
+     "bức",
+     "bức",
+     "븍"
+    ],
+    [
+     "thử",
+     "thử",
+     "트"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Ủa, người trong tranh đội cái nón giống tui quá. Không lẽ là tui?",
+   "rd": "우어, 응어이 쫑 짠 도이 까이 논 용 뚜이 꽈. 콩 레 라 뚜이?",
+   "ko": "어, 그림 속 사람이 쓴 모자가 제 것이랑 똑같네요. 설마 저예요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "tranh đội",
+     "tranh đội",
+     "짠 도이"
+    ],
+    [
+     "nón",
+     "nón",
+     "논"
+    ],
+    [
+     "giống",
+     "giống",
+     "용"
+    ],
+    [
+     "Không lẽ",
+     "không lẽ",
+     "콩 레"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Bị phát hiện rồi. Hôm qua bạn ngồi đọc sách, ánh sáng đẹp quá nên tui lén vẽ.",
+   "rd": "비 팟 히엔 로이. 홈 꽈 반 응오이 덥 싹, 안 쌍 뎁 꽈 넨 뚜이 랜 베.",
+   "ko": "들켰네요. 어제 책을 읽고 계셨는데 빛이 너무 예뻐서 몰래 그렸어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Bị",
+     "bị",
+     "비"
+    ],
+    [
+     "phát hiện",
+     "phát hiện",
+     "팟 히엔"
+    ],
+    [
+     "Hôm qua",
+     "hôm qua",
+     "홈 꽈"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "đọc",
+     "đọc",
+     "덥"
+    ],
+    [
+     "sách",
+     "sách",
+     "싹"
+    ],
+    [
+     "ánh sáng",
+     "ánh sáng",
+     "안 쌍"
+    ],
+    [
+     "đẹp",
+     "đẹp",
+     "뎁"
+    ],
+    [
+     "nên",
+     "nên",
+     "넨"
+    ],
+    [
+     "lén",
+     "lén",
+     "랜"
+    ],
+    [
+     "vẽ",
+     "vẽ",
+     "베"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Trời, lần đầu có người vẽ tui đó. Mà sao mũi tui to dữ vậy?",
+   "rd": "쩌이, 런 더우 꼬 응어이 베 뚜이 도. 마 싸오 무이 뚜이 또 여 버이?",
+   "ko": "세상에, 누가 저를 그려 준 건 처음이에요. 그런데 제 코가 왜 이렇게 커요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "đầu",
+     "đầu",
+     "더우"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "vẽ",
+     "vẽ",
+     "베"
+    ],
+    [
+     "mũi",
+     "mũi",
+     "무이"
+    ],
+    [
+     "dữ",
+     "dữ",
+     "여"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Tại tui vẽ chưa có tự tin, tay run nên nó to ra. Xin lỗi bạn nha.",
+   "rd": "따이 뚜이 베 쯔어 꼬 뜨 띤, 따이 룬 넨 노 또 라. 씬 로이 반 냐.",
+   "ko": "아직 자신 있게 못 그려서요. 손이 떨려서 커졌어요. 미안해요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "vẽ",
+     "vẽ",
+     "베"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "tự tin",
+     "tự tin",
+     "뜨 띤"
+    ],
+    [
+     "nên",
+     "nên",
+     "넨"
+    ],
+    [
+     "Xin lỗi",
+     "xin lỗi",
+     "씬 로이"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Hổng sao, tui thích lắm. Bạn bán bức này cho tui được hông?",
+   "rd": "홍 싸오, 뚜이 틱 람. 반 반 븍 나이 쪼 뚜이 득 홍?",
+   "ko": "괜찮아요, 정말 마음에 들어요. 이 그림을 저한테 파실 수 있어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "thích",
+     "thích",
+     "틱"
+    ],
+    [
+     "bán",
+     "bán",
+     "반"
+    ],
+    [
+     "bức",
+     "bức",
+     "븍"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Bán gì, tui tặng bạn luôn. Coi như quà làm quen.",
+   "rd": "반 이, 뚜이 땅 반 루온. 꼬이 느 꽈 람 꾸엔.",
+   "ko": "팔긴요, 그냥 드릴게요. 알게 된 기념 선물로 생각하세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Bán",
+     "bán",
+     "반"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ],
+    [
+     "tặng",
+     "tặng",
+     "땅"
+    ],
+    [
+     "như",
+     "như",
+     "느"
+    ],
+    [
+     "quà",
+     "quà",
+     "꽈"
+    ],
+    [
+     "làm quen",
+     "làm quen",
+     "람 꾸엔"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Vậy để tui mời bạn ly cà phê. Tui tên {name}, rất hân hạnh được làm quen.",
+   "rd": "버이 데 뚜이 머이 반 리 까 페. 뚜이 뗀 {name}, 럿 헌 한 득 람 꾸엔.",
+   "ko": "그럼 제가 커피 한 잔 살게요. 저는 {name}예요. 알게 되어서 정말 반가워요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "mời",
+     "mời",
+     "머이"
+    ],
+    [
+     "cà phê",
+     "cà phê",
+     "까 페"
+    ],
+    [
+     "tên",
+     "tên",
+     "뗀"
+    ],
+    [
+     "rất",
+     "rất",
+     "럿"
+    ],
+    [
+     "hân hạnh",
+     "hân hạnh",
+     "헌 한"
+    ],
+    [
+     "làm quen",
+     "làm quen",
+     "람 꾸엔"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Tui tên Khánh. Mà mai bạn có tới nữa hông? Tui muốn vẽ lại cái mũi cho đàng hoàng.",
+   "rd": "뚜이 뗀 칸. 마 마이 반 꼬 떠이 느어 홍? 뚜이 무온 베 라이 까이 무이 쪼 당 황.",
+   "ko": "저는 카인이에요. 그런데 내일도 오세요? 코를 제대로 다시 그리고 싶어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tên",
+     "tên",
+     "뗀"
+    ],
+    [
+     "Khánh",
+     "khánh",
+     "칸"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "vẽ",
+     "vẽ",
+     "베"
+    ],
+    [
+     "mũi",
+     "mũi",
+     "무이"
+    ],
+    [
+     "đàng hoàng",
+     "đàng hoàng",
+     "당 황"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Tới chứ. Mà lần này bạn nhớ vẽ mũi tui nhỏ lại một nửa nha!",
+   "rd": "떠이 쯔. 마 런 나이 반 녀 베 무이 뚜이 뇨 라이 못 느어 냐!",
+   "ko": "당연히 오죠. 그런데 이번에는 제 코를 꼭 절반으로 줄여서 그려 주세요!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "nhớ",
+     "nhớ",
+     "녀"
+    ],
+    [
+     "vẽ",
+     "vẽ",
+     "베"
+    ],
+    [
+     "mũi",
+     "mũi",
+     "무이"
+    ],
+    [
+     "nhỏ",
+     "nhỏ",
+     "뇨"
+    ],
+    [
+     "một nửa",
+     "một nửa",
+     "못 느어"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c"
+}

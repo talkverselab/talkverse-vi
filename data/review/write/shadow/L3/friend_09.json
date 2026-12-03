@@ -1,0 +1,116 @@
+{
+ "id": "friend_09",
+ "level": "L3",
+ "part": "친구",
+ "title": "서로 말 가르쳐 주기",
+ "b": "말을 가르쳐 주는 친구",
+ "writer": "claude",
+ "expressions": [
+  "gọi là",
+  "ví dụ",
+  "ý nghĩa",
+  "hiệu quả",
+  "vâng",
+  "thế nào",
+  "một tí",
+  "không chỉ"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Bạn ơi, tui coi phim Hà Nội mà nghe hổng hiểu. Người ta nói «vâng» hoài, là gì vậy?",
+   "ko": "저기, 하노이 영화를 봤는데 못 알아듣겠어. 사람들이 자꾸 «vâng»이라고 하던데 그게 뭐야?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "«Vâng» là «dạ» đó. Người miền Bắc nói «vâng», trong này mình nói «dạ».",
+   "ko": "«vâng»은 «dạ»야. 북부 사람들은 «vâng»이라고 하고 여기서는 «dạ»라고 해."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Chà, vậy mà tui tưởng là tên người. Còn «thế nào» là sao?",
+   "ko": "이야, 나는 사람 이름인 줄 알았어. 그럼 «thế nào»는 뭐야?"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Là «sao» đó. Ví dụ ngoài đó hỏi «Thế nào rồi?», trong này hỏi «Sao rồi?».",
+   "ko": "«sao»야. 예를 들면 거기서는 «Thế nào rồi?»라고 묻고 여기서는 «Sao rồi?»라고 물어."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ý nghĩa giống nhau mà chữ khác hết trơn. Còn «bố mẹ»?",
+   "ko": "뜻은 같은데 말이 완전히 다르네. 그럼 «bố mẹ»는?"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Là «ba mẹ». Còn nhiều lắm: «một tí» là «một chút», «mồm» là «miệng», «nhá» là «nha».",
+   "ko": "«ba mẹ»야. 아직 많아. «một tí»는 «một chút»이고 «mồm»은 «miệng»이고 «nhá»는 «nha»야."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Trời, vậy là tui phải học hai thứ tiếng Việt hả?",
+   "ko": "세상에, 그럼 나는 베트남어를 두 가지나 배워야 해?"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Đâu cần. Bạn nói giọng Nam, người Bắc vẫn hiểu. Mỗi vùng có cách nói riêng thôi.",
+   "ko": "그럴 필요 없어. 네가 남부 말투로 말해도 북부 사람들은 알아들어. 고장마다 말하는 방식이 따로 있을 뿐이야."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Vậy cái này gọi là gì? Tui chỉ biết chỉ tay thôi.",
+   "ko": "그럼 이건 뭐라고 불러? 나는 손가락으로 가리킬 줄밖에 몰라."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Trong này gọi là «muỗng», ngoài Bắc gọi là «thìa». Mà tới lượt bạn dạy tui tiếng Anh rồi đó.",
+   "ko": "여기서는 «muỗng»이라고 하고 북부에서는 «thìa»라고 해. 그런데 이제 네가 나한테 영어를 가르쳐 줄 차례야."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Được. Bạn muốn học câu gì?",
+   "ko": "좋아. 무슨 말을 배우고 싶어?"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Câu nào để nói với khách nước ngoài ở quán tui. Tui không chỉ muốn chào mà còn muốn mời họ ăn thử.",
+   "ko": "우리 가게에 오는 외국 손님한테 할 말이면 좋겠어. 인사만 하는 게 아니라 맛보라고 권하고도 싶어."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Vậy mỗi ngày tui dạy bạn một câu, bạn dạy tui một chữ miền Bắc. Học vậy mới hiệu quả.",
+   "ko": "그럼 날마다 내가 너한테 한 문장을 가르치고 너는 나한테 북부 말을 하나씩 가르쳐 줘. 그렇게 배워야 효과가 있어."
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Chịu. Mà hửm, sao bạn muốn học tiếng Bắc dữ vậy?",
+   "ko": "좋아. 그런데 음, 왜 그렇게 북부 말을 배우고 싶어 해?"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "Tại tháng sau tui đi Hà Nội chơi. Tui sợ ra đó kêu «muỗng» người ta đưa tui cái khác.",
+   "ko": "다음 달에 하노이에 놀러 가거든. 거기서 «muỗng»을 달라고 했다가 다른 걸 받을까 봐 걱정돼."
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "tl": "Yên tâm. Cùng lắm thì bạn chỉ tay như cũ, cách đó ở vùng nào cũng hiểu hết á!",
+   "ko": "걱정 마. 정 안 되면 예전처럼 손가락으로 가리켜. 그 방법은 어느 고장에서든 다 통해!"
+  }
+ ]
+}

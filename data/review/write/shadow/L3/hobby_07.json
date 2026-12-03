@@ -1,0 +1,116 @@
+{
+ "id": "hobby_07",
+ "level": "L3",
+ "part": "흥미·취미",
+ "title": "기타를 배우는 친구",
+ "b": "기타를 배우기 시작한 친구",
+ "writer": "claude",
+ "expressions": [
+  "nhịp",
+  "trình diễn",
+  "sân khấu",
+  "nghệ sĩ",
+  "tự hào",
+  "kiểm soát",
+  "sự kiện",
+  "sức mạnh"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Bạn ơi, coi nè! Tui mới mua cây đàn ghi-ta, học được hai tuần rồi.",
+   "ko": "이것 봐! 기타를 새로 샀어. 배운 지 두 주 됐어."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Ghê vậy. Đàn thử một bài cho tui nghe đi.",
+   "ko": "대단한데. 한 곡 쳐서 들려줘 봐."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Khoan, để tui cắt móng tay đã. Thầy nói móng dài bấm dây hổng được.",
+   "ko": "잠깐, 손톱부터 깎을게. 선생님이 손톱이 길면 줄을 못 누른다고 하셨어."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Chuyên nghiệp dữ. Rồi, nghệ sĩ bắt đầu đi.",
+   "ko": "엄청 전문가 같네. 자, 예술가님, 시작해."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Bài này tui tập hoài mà tay trái vẫn chưa kiểm soát được. Bạn đừng cười nha.",
+   "ko": "이 곡은 계속 연습했는데 왼손이 아직 마음대로 안 돼. 웃지 마."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Hổng cười. Ủa, bài gì mà nghe quen quen?",
+   "ko": "안 웃어. 어, 무슨 곡인데 귀에 익어?"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "«Chúc mừng sinh nhật» đó. Tại tui đàn sai nhịp nên bạn nghe hổng ra.",
+   "ko": "«생일 축하합니다»야. 내가 박자를 틀려서 네가 못 알아들은 거야."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "À, giờ mới nhận ra. Mà sao bạn muốn học đàn vậy?",
+   "ko": "아, 이제야 알겠다. 그런데 왜 기타를 배우고 싶어졌어?"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Tháng sau công ty tui có sự kiện, ai cũng phải trình diễn một tiết mục trên sân khấu.",
+   "ko": "다음 달에 우리 회사에 행사가 있는데 누구나 무대에서 한 가지씩 공연해야 해."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Rồi bạn đăng ký đàn hả? Gan ghê.",
+   "ko": "그래서 기타를 치겠다고 신청했어? 배짱이 대단하네."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Tại năm ngoái tui hát, cả phòng im lặng luôn. Năm nay tui đổi qua đàn, biết đâu chiến thắng.",
+   "ko": "작년에 내가 노래를 불렀는데 방 안이 온통 조용해졌거든. 올해는 기타로 바꿨어. 혹시 이길지도 모르잖아."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Còn một tháng, tập kịp mà. Tui tin vô sức mạnh của sự chăm chỉ.",
+   "ko": "한 달 남았으니까 연습하면 돼. 나는 꾸준함의 힘을 믿어."
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Cảm ơn bạn. Mà chết, tui vừa làm đứt một sợi dây rồi.",
+   "ko": "고마워. 그런데 큰일이다, 방금 줄을 하나 끊어 먹었어."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Hổng sao, còn năm sợi. Bạn cứ đàn tiếp, tui vỗ tay giữ nhịp cho.",
+   "ko": "괜찮아, 다섯 줄이 남았어. 계속 쳐, 내가 손뼉으로 박자를 맞춰 줄게."
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Bữa đó bạn tới coi nha. Lỡ tui đàn dở thì bạn nhớ vỗ tay thiệt lớn.",
+   "ko": "그날 보러 와. 혹시 내가 못 치면 꼭 아주 크게 손뼉을 쳐 줘."
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Chắc chắn rồi. Bạn mà đàn được hết bài là tui tự hào tới mức la lên luôn!",
+   "ko": "당연하지. 네가 한 곡을 끝까지 치기만 하면 나는 자랑스러워서 소리까지 지를 거야!"
+  }
+ ]
+}

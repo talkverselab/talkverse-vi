@@ -1,0 +1,116 @@
+{
+ "id": "greet_08",
+ "level": "L3",
+ "part": "인사·만남",
+ "title": "요리 수업 짝꿍",
+ "b": "요리 수업에서 짝이 된 사람",
+ "writer": "claude",
+ "expressions": [
+  "ẩm thực",
+  "dụng cụ",
+  "sạch sẽ",
+  "mỏng",
+  "nhẹ nhàng",
+  "ví dụ",
+  "quậy",
+  "trở"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Chào bạn, mình chung một bếp nha. Bạn học lớp ẩm thực này lần đầu hả?",
+   "ko": "안녕, 우리 같은 조리대를 쓰네. 이 요리 수업은 처음이야?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Ừ, lần đầu. Tui nói trước nha, ở nhà tui chỉ biết nấu mì gói thôi.",
+   "ko": "응, 처음이야. 미리 말해 두는데 나는 집에서 라면밖에 끓일 줄 몰라."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Hổng sao, tui cũng vậy. Bữa nay học món gì ta?",
+   "ko": "괜찮아, 나도 그래. 오늘은 무슨 요리를 배우지?"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Thịt heo kho với canh củ cải. Cô nói mình rửa dụng cụ cho sạch sẽ trước.",
+   "ko": "돼지고기 조림이랑 무국이야. 선생님이 먼저 조리 도구를 깨끗이 씻으라고 하셨어."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Để tui rửa. Bạn cắt củ cải đi, cắt mỏng thôi nha.",
+   "ko": "내가 씻을게. 너는 무를 썰어. 얇게 썰어야 해."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Mỏng cỡ nào? Ví dụ như vầy được chưa?",
+   "ko": "얼마나 얇게? 예를 들면 이 정도면 돼?"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Trời, cái đó là cục gạch chứ mỏng gì. Bạn cắt nhẹ nhàng thôi, đừng chặt.",
+   "ko": "세상에, 그건 벽돌이지 뭐가 얇아. 살살 썰어, 내리치지 말고."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Rồi rồi. Còn bạn, sao đổ dầu nhiều dữ vậy?",
+   "ko": "알았어, 알았어. 그런데 너는 왜 그렇게 기름을 많이 부어?"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Ủa, cô nói hai muỗng mà. Chết, tui lấy lộn cái muỗng múc canh.",
+   "ko": "어, 선생님이 두 숟갈이라고 하셨는데. 큰일 났다, 국자를 잘못 집었어."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Thôi kệ, bỏ thịt vô đi. Bạn quậy đều tay nha, tui lo nồi canh.",
+   "ko": "그냥 둬, 고기를 넣어. 네가 골고루 저어, 나는 국 냄비를 맡을게."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Bạn ơi, thịt bắt đầu bốc khói rồi. Giờ trở mặt hay để vậy?",
+   "ko": "저기, 고기에서 연기가 나기 시작했어. 지금 뒤집어, 아니면 그대로 둬?"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Trở lẹ đi! Mà khoan, cô dặn là phải hầm lửa nhỏ mà.",
+   "ko": "빨리 뒤집어! 아, 잠깐만. 선생님이 약한 불로 푹 끓이라고 당부하셨잖아."
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Lửa này là nhỏ nhất rồi đó. Hay tại tui chưa bỏ nước?",
+   "ko": "이게 제일 약한 불이야. 혹시 내가 물을 안 넣어서 그런가?"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Trời đất, kho mà hổng có nước thì thành thịt nướng rồi còn gì.",
+   "ko": "세상에, 조림에 물이 없으면 구이가 된 거잖아."
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Thì mình nói với cô là hai đứa nghĩ ra món mới. Thêm ít rau húng lên cho đẹp.",
+   "ko": "그럼 선생님께 우리 둘이 새 요리를 생각해 냈다고 하자. 보기 좋게 박하 잎을 조금 올리고."
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Được. Món này tên là «heo kho khô», đảm bảo cả lớp chưa ai ăn bao giờ!",
+   "ko": "좋아. 이 요리 이름은 «물기 없는 돼지 조림»이야. 반에서 아무도 먹어 본 적이 없는 건 내가 보장해!"
+  }
+ ]
+}

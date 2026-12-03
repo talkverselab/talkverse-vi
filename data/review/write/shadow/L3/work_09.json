@@ -1,0 +1,116 @@
+{
+ "id": "work_09",
+ "level": "L3",
+ "part": "학교·직장",
+ "title": "사무실 에어컨 온도",
+ "b": "옆자리 동료",
+ "writer": "claude",
+ "expressions": [
+  "tranh luận",
+  "giới hạn",
+  "cơ thể",
+  "phương án",
+  "công lý",
+  "quyền",
+  "vì vậy",
+  "hơn nữa"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Bạn ơi, ai chỉnh máy lạnh xuống mười tám độ vậy? Tui lạnh run rồi nè.",
+   "ko": "저기, 누가 에어컨을 18도로 내렸어? 나 추워서 떨고 있어."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Tui đó. Bữa nay nóng quá mà, ngoài trời ba mươi sáu độ.",
+   "ko": "나야. 오늘 너무 덥잖아. 바깥이 36도야."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Nhưng mà ngồi ngay dưới máy lạnh là tui chứ đâu phải bạn.",
+   "ko": "그런데 에어컨 바로 밑에 앉은 사람은 네가 아니라 나잖아."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Tui ngồi gần cửa sổ, nắng chiếu vô lưng. Cơ thể tui chịu nóng hổng nổi.",
+   "ko": "나는 창가에 앉아서 햇볕이 등에 내리쬐어. 내 몸은 더위를 못 견뎌."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Còn tui thì chịu lạnh hổng nổi. Hai hàm răng tui đánh vô nhau rồi đây.",
+   "ko": "나는 추위를 못 견뎌. 지금 위아래 이가 서로 부딪치고 있어."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Vậy bạn mặc thêm áo khoác đi. Lạnh thì mặc thêm được, nóng thì đâu có cởi hoài được.",
+   "ko": "그럼 겉옷을 더 입어. 추우면 더 입을 수 있지만 더우면 계속 벗을 수는 없잖아."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Nghe cũng có lý. Nhưng áo tui mỏng lắm, hơn nữa không khí khô làm tui ho.",
+   "ko": "그럴듯하긴 하네. 그런데 내 옷은 아주 얇아. 게다가 공기가 건조해서 기침이 나."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Thôi đừng tranh luận nữa. Mình tìm phương án cho cả hai đi.",
+   "ko": "이제 그만 다투자. 둘 다 괜찮은 방법을 찾아보자."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Hai mươi lăm độ, hổng ai chết hết.",
+   "ko": "25도로 하자. 그러면 아무도 안 죽어."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Hai mươi lăm thì tui chảy mồ hôi. Hai mươi hai, đó là giới hạn của tui.",
+   "ko": "25도면 나는 땀이 나. 22도, 그게 내 한계야."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Hai mươi bốn. Tui có quyền sống mà, công lý ở đâu?",
+   "ko": "24도. 나한테도 살 권리가 있어. 정의는 어디 있어?"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Rồi rồi, hai mươi ba, mỗi người nhường một chút. Vì vậy đừng ai đụng vô cái điều khiển nữa nha.",
+   "ko": "알았어, 알았어, 23도로 하고 서로 조금씩 양보하자. 그러니까 이제 아무도 리모컨에 손대지 마."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Đồng ý. Ủa mà sao bấm hoài nó hổng lên vậy?",
+   "ko": "좋아. 어, 그런데 왜 아무리 눌러도 온도가 안 올라가?"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Đưa tui coi. Chết, cái điều khiển hết pin rồi. Nãy giờ nó đứng ở mười tám độ.",
+   "ko": "이리 줘 봐. 큰일이네, 리모컨 건전지가 다 됐어. 아까부터 계속 18도에 멈춰 있었어."
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "Vậy là mình tranh luận mười phút cho vui hả? Ai đi mua pin đây?",
+   "ko": "그럼 우리는 10분 동안 괜히 다툰 거야? 누가 건전지를 사러 가?"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "tl": "Tui đi. Ra ngoài nắng cho ấm lại, tại tui cũng bắt đầu thấy lạnh rồi!",
+   "ko": "내가 갈게. 밖에 나가서 볕 좀 쬐고 몸을 녹여야겠어. 나도 춥기 시작했거든!"
+  }
+ ]
+}

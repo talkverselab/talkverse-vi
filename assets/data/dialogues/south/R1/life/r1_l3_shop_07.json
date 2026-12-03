@@ -1,0 +1,815 @@
+{
+ "id": "r1_l3_shop_07",
+ "region": "R1",
+ "variant": "south",
+ "place": "쇼핑·맛집",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "배달 음식 시키기",
+ "emoji": "🛍️",
+ "scene": "배달 음식 시키기. 함께 나오는 사람은 같이 사는 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "같이 사는 친구"
+ },
+ "register": "polite",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "bún quậy",
+  "siêu tốc",
+  "mã",
+  "năm mươi",
+  "tầm",
+  "liên lạc",
+  "kèo",
+  "ăn uống"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Đói quá. Tối nay tui làm biếng nấu, mình đặt đồ ăn đi.",
+   "rd": "도이 꽈. 또이 나이 뚜이 람 비엥 너우, 민 닷 도 안 디.",
+   "ko": "너무 배고파. 오늘 저녁은 요리하기 귀찮으니까 우리 배달시키자.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đói",
+     "đói",
+     "도이"
+    ],
+    [
+     "Tối",
+     "tối",
+     "또이"
+    ],
+    [
+     "làm biếng",
+     "làm biếng",
+     "람 비엥"
+    ],
+    [
+     "nấu",
+     "nấu",
+     "너우"
+    ],
+    [
+     "đặt",
+     "đặt",
+     "닷"
+    ],
+    [
+     "đồ ăn",
+     "đồ ăn",
+     "도 안"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Được. Bạn muốn ăn gì? Tui mở ứng dụng rồi nè.",
+   "rd": "득. 반 무온 안 이? 뚜이 머 응 융 로이 네.",
+   "ko": "좋아. 뭐 먹고 싶어? 나 앱을 켰어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ],
+    [
+     "mở",
+     "mở",
+     "머"
+    ],
+    [
+     "ứng dụng",
+     "ứng dụng",
+     "응 융"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Có quán bún quậy mới mở gần đây. Món này gốc ở Phú Quốc, tui thèm lâu rồi.",
+   "rd": "꼬 꽌 분 꾸어이 머이 머 건 더이. 먼 나이 곡 어 푸 꾸옥, 뚜이 탬 러우 로이.",
+   "ko": "이 근처에 분꿔이 가게가 새로 생겼어. 이 음식은 푸꾸옥에서 온 건데 오래전부터 먹고 싶었어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "quán",
+     "quán",
+     "꽌"
+    ],
+    [
+     "bún quậy",
+     "bún quậy",
+     "분 꾸어이"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "mở",
+     "mở",
+     "머"
+    ],
+    [
+     "gần",
+     "gần",
+     "건"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "Món",
+     "món",
+     "먼"
+    ],
+    [
+     "gốc",
+     "gốc",
+     "곡"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "Phú Quốc",
+     "phú quốc",
+     "푸 꾸옥"
+    ],
+    [
+     "thèm",
+     "thèm",
+     "탬"
+    ],
+    [
+     "lâu",
+     "lâu",
+     "러우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Bún quậy là sao? Tên nghe ngộ vậy.",
+   "rd": "분 꾸어이 라 싸오? 뗀 응에 응오 버이.",
+   "ko": "분꿔이가 뭐야? 이름이 재미있게 들리네.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Bún quậy",
+     "bún quậy",
+     "분 꾸어이"
+    ],
+    [
+     "Tên",
+     "tên",
+     "뗀"
+    ],
+    [
+     "ngộ",
+     "ngộ",
+     "응오"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Tại ăn là phải tự quậy nước chấm. Mà đặt về nhà thì chắc quán quậy sẵn cho mình.",
+   "rd": "따이 안 라 파이 뜨 꾸어이 느억 쩜. 마 닷 베 냐 티 짝 꽌 꾸어이 산 쪼 민.",
+   "ko": "먹을 때 찍어 먹는 소스를 직접 저어야 해서 그래. 그런데 집으로 시키면 아마 가게에서 미리 저어 줄 거야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "tự",
+     "tự",
+     "뜨"
+    ],
+    [
+     "quậy",
+     "quậy",
+     "꾸어이"
+    ],
+    [
+     "nước",
+     "nước",
+     "느억"
+    ],
+    [
+     "chấm",
+     "chấm",
+     "쩜"
+    ],
+    [
+     "đặt",
+     "đặt",
+     "닷"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ],
+    [
+     "chắc",
+     "chắc",
+     "짝"
+    ],
+    [
+     "quán",
+     "quán",
+     "꽌"
+    ],
+    [
+     "quậy",
+     "quậy",
+     "꾸어이"
+    ],
+    [
+     "sẵn",
+     "sẵn",
+     "산"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Rồi, hai tô. Ủa, có mã giảm năm mươi phần trăm cho đơn đầu tiên nè.",
+   "rd": "로이, 하이 또. 우어, 꼬 마 얌 남 므어이 펀 짬 쪼 던 더우 띠엔 네.",
+   "ko": "알았어, 두 그릇. 어, 첫 주문은 50퍼센트 깎아 주는 할인 코드가 있네.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tô",
+     "tô",
+     "또"
+    ],
+    [
+     "mã giảm",
+     "mã giảm",
+     "마 얌"
+    ],
+    [
+     "năm mươi",
+     "năm mươi",
+     "남 므어이"
+    ],
+    [
+     "phần trăm",
+     "phần trăm",
+     "펀 짬"
+    ],
+    [
+     "đơn",
+     "đơn",
+     "던"
+    ],
+    [
+     "đầu tiên",
+     "đầu tiên",
+     "더우 띠엔"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Kèo thơm vậy! Nhập lẹ đi. Giao tầm bao lâu?",
+   "rd": "깨오 텀 버이! 녑 레 디. 야오 떰 바오 러우?",
+   "ko": "이렇게 좋은 조건이! 빨리 입력해. 배달은 얼마쯤 걸려?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Kèo",
+     "kèo",
+     "깨오"
+    ],
+    [
+     "thơm",
+     "thơm",
+     "텀"
+    ],
+    [
+     "Nhập lẹ",
+     "nhập lẹ",
+     "녑 레"
+    ],
+    [
+     "tầm",
+     "tầm",
+     "떰"
+    ],
+    [
+     "bao lâu",
+     "bao lâu",
+     "바오 러우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Giao thường thì bốn mươi phút. Giao siêu tốc thì mười lăm phút, mà thêm mười ngàn.",
+   "rd": "야오 트엉 티 본 므어이 풋. 야오 씨에우 똑 티 므어이 람 풋, 마 템 므어이 응안.",
+   "ko": "일반 배달은 40분이야. 초고속 배달은 15분인데 만 동을 더 내야 해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thường",
+     "thường",
+     "트엉"
+    ],
+    [
+     "bốn mươi",
+     "bốn mươi",
+     "본 므어이"
+    ],
+    [
+     "phút",
+     "phút",
+     "풋"
+    ],
+    [
+     "siêu tốc",
+     "siêu tốc",
+     "씨에우 똑"
+    ],
+    [
+     "mười lăm",
+     "mười lăm",
+     "므어이 람"
+    ],
+    [
+     "phút",
+     "phút",
+     "풋"
+    ],
+    [
+     "thêm",
+     "thêm",
+     "템"
+    ],
+    [
+     "mười ngàn",
+     "mười ngàn",
+     "므어이 응안"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Siêu tốc đi. Bụng tui kêu nãy giờ rồi.",
+   "rd": "씨에우 똑 디. 붕 뚜이 께우 나이 여 로이.",
+   "ko": "초고속으로 해. 아까부터 배에서 소리가 나.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Siêu tốc",
+     "siêu tốc",
+     "씨에우 똑"
+    ],
+    [
+     "Bụng",
+     "bụng",
+     "붕"
+    ],
+    [
+     "kêu",
+     "kêu",
+     "께우"
+    ],
+    [
+     "nãy giờ",
+     "nãy giờ",
+     "나이 여"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Đặt rồi. Mà hẻm nhà mình khó tìm, lần nào anh giao hàng cũng lạc.",
+   "rd": "닷 로이. 마 헴 냐 민 코 띰, 런 나오 안 야오 항 꿍 락.",
+   "ko": "주문했어. 그런데 우리 집 골목은 찾기 어려워서 배달 기사님이 번번이 길을 잃어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đặt",
+     "đặt",
+     "닷"
+    ],
+    [
+     "hẻm",
+     "hẻm",
+     "헴"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ],
+    [
+     "khó",
+     "khó",
+     "코"
+    ],
+    [
+     "tìm",
+     "tìm",
+     "띰"
+    ],
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "hàng",
+     "hàng",
+     "항"
+    ],
+    [
+     "lạc",
+     "lạc",
+     "락"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Thì bạn ghi chú vô: “Nhà cổng xanh, kế tiệm tạp hóa”. Có gì người ta liên lạc.",
+   "rd": "티 반 기 쭈 보: “냐 꽁 싼, 께 띠엠 땁 화”. 꼬 이 응어이 따 리엔 락.",
+   "ko": "그럼 메모에 “파란 대문 집, 구멍가게 옆”이라고 적어. 무슨 일이 있으면 연락이 올 거야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Nhà cổng",
+     "nhà cổng",
+     "냐 꽁"
+    ],
+    [
+     "kế tiệm",
+     "kế tiệm",
+     "께 띠엠"
+    ],
+    [
+     "tạp hóa",
+     "tạp hóa",
+     "땁 화"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "liên lạc",
+     "liên lạc",
+     "리엔 락"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Ghi rồi. Ủa, người ta gọi nè. Alo? Dạ, anh đang ở đâu?",
+   "rd": "기 로이. 우어, 응어이 따 고이 네. 알로? 야, 안 당 어 더우?",
+   "ko": "적었어. 어, 전화가 왔네. 여보세요? 네, 지금 어디 계세요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "gọi",
+     "gọi",
+     "고이"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Sao rồi? Tới chưa?",
+   "rd": "싸오 로이? 떠이 쯔어?",
+   "ko": "어떻게 됐어? 도착했어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Ảnh nói ảnh đứng trước cổng xanh mà hổng thấy ai. Mà mình có nghe tiếng xe đâu.",
+   "rd": "안 노이 안 등 쯔억 꽁 싼 마 홍 터이 아이. 마 민 꼬 응에 띠엥 쎄 더우.",
+   "ko": "파란 대문 앞에 서 있는데 아무도 안 보인대. 그런데 우리는 오토바이 소리를 못 들었잖아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ảnh",
+     "ảnh",
+     "안"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "ảnh",
+     "ảnh",
+     "안"
+    ],
+    [
+     "đứng",
+     "đứng",
+     "등"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ],
+    [
+     "cổng",
+     "cổng",
+     "꽁"
+    ],
+    [
+     "hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Chết, hẻm kế bên cũng có một nhà cổng xanh. Chạy qua lẹ đi, bún nguội bây giờ!",
+   "rd": "쩻, 헴 께 벤 꿍 꼬 못 냐 꽁 싼. 짜이 꽈 레 디, 분 응우오이 버이 여!",
+   "ko": "큰일이다, 옆 골목에도 파란 대문 집이 하나 있어. 빨리 뛰어가, 국수 식겠어!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chết",
+     "chết",
+     "쩻"
+    ],
+    [
+     "hẻm",
+     "hẻm",
+     "헴"
+    ],
+    [
+     "kế",
+     "kế",
+     "께"
+    ],
+    [
+     "bên",
+     "bên",
+     "벤"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ],
+    [
+     "cổng",
+     "cổng",
+     "꽁"
+    ],
+    [
+     "Chạy",
+     "chạy",
+     "짜이"
+    ],
+    [
+     "lẹ",
+     "lẹ",
+     "레"
+    ],
+    [
+     "bún nguội",
+     "bún nguội",
+     "분 응우오이"
+    ],
+    [
+     "bây giờ",
+     "bây giờ",
+     "버이 여"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Rồi rồi. Chuyện ăn uống ở nhà này lần nào cũng phải chạy bộ mới có ăn!",
+   "rd": "로이 로이. 쭈옌 안 우옹 어 냐 나이 런 나오 꿍 파이 짜이 보 머이 꼬 안!",
+   "ko": "알았어, 알았어. 이 집에서는 뭘 먹으려면 번번이 달리기를 해야 한다니까!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Chuyện",
+     "chuyện",
+     "쭈옌"
+    ],
+    [
+     "ăn uống",
+     "ăn uống",
+     "안 우옹"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ],
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ],
+    [
+     "bộ",
+     "bộ",
+     "보"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ]
+   ],
+   "emotion": "cheerful"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c"
+}

@@ -1,0 +1,116 @@
+{
+ "id": "shop_02",
+ "level": "L3",
+ "part": "쇼핑·맛집",
+ "title": "옷 치수 바꾸기",
+ "b": "옷 가게 점원",
+ "writer": "claude",
+ "expressions": [
+  "vừa rồi",
+  "thủ tục",
+  "đảm bảo",
+  "mã",
+  "tạm thời",
+  "cửa hàng",
+  "gọn",
+  "thực hiện"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Chị ơi, em muốn đổi cái áo này. Hôm qua em mua ở đây mà về mặc thì chật quá.",
+   "ko": "저기요, 이 옷을 바꾸고 싶어요. 어제 여기서 샀는데 집에 가서 입어 보니까 너무 꽉 껴요."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Dạ được em. Em còn giữ hóa đơn hông?",
+   "ko": "네, 돼요. 영수증은 갖고 계세요?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ còn. Em chưa cắt mác luôn, mới mặc thử đúng một lần.",
+   "ko": "네, 있어요. 상표도 안 뗐어요. 딱 한 번 입어 봤을 뿐이에요."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Vậy là đổi được. Thủ tục gọn lắm, em chờ chị kiểm tra mã hàng chút nha.",
+   "ko": "그럼 바꿀 수 있어요. 절차는 아주 간단해요. 상품 번호를 확인할 테니까 잠깐만 기다리세요."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Dạ. Em mặc cỡ vừa mà chật, chắc phải lấy cỡ lớn.",
+   "ko": "네. 중간 치수를 입었는데 끼니까 큰 치수로 가져가야 할 것 같아요."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Tiếc quá, mẫu này cỡ lớn tạm thời hết hàng rồi em. Vừa rồi có khách lấy cái cuối cùng.",
+   "ko": "아쉽지만 이 디자인은 큰 치수가 지금 다 떨어졌어요. 방금 손님 한 분이 마지막 한 장을 가져가셨어요."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Trời. Vậy em phải làm sao chị?",
+   "ko": "저런. 그럼 저는 어떻게 해야 해요?"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Có hai cách. Một là em chờ thứ sáu hàng về. Hai là em đổi qua mẫu khác cùng giá.",
+   "ko": "두 가지 방법이 있어요. 하나는 금요일에 물건이 들어올 때까지 기다리시는 거예요. 다른 하나는 값이 같은 다른 디자인으로 바꾸시는 거예요."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Thứ sáu em đi Đà Nẵng rồi. Có mẫu nào giống giống hông chị?",
+   "ko": "금요일에는 제가 다낭에 가요. 비슷한 디자인이 있어요?"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Có cái áo sọc này, vải mỏng hơn, mặc mát. Em vô thử đi.",
+   "ko": "이 줄무늬 옷이 있어요. 천이 더 얇아서 입으면 시원해요. 들어가서 입어 보세요."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Dạ... Chị ơi, cái này vừa nè. Mà em mặc sọc ngang nhìn có mập hông?",
+   "ko": "네... 저기요, 이건 맞아요. 그런데 제가 가로줄 무늬를 입으면 뚱뚱해 보여요?"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Hổng có đâu, nhìn gọn lắm. Chị đảm bảo, hổng đẹp em đem lại chị đổi tiếp.",
+   "ko": "전혀요, 아주 날씬해 보여요. 제가 보장해요. 안 예쁘면 다시 가져오세요, 또 바꿔 드릴게요."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Thôi, đổi một lần là em ngại lắm rồi. Em lấy cái này.",
+   "ko": "아니에요, 한 번 바꾸는 것도 아주 죄송해요. 이걸로 할게요."
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Dạ. Cửa hàng chị thực hiện đổi hàng trong bảy ngày, em cứ thoải mái.",
+   "ko": "네. 우리 가게는 7일 안에는 교환해 드리니까 마음 편히 오세요."
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "Dạ em cảm ơn chị. Mà sao hôm qua em mặc cỡ vừa ở đây thì đâu có chật ta?",
+   "ko": "감사합니다. 그런데 어제 여기서 중간 치수를 입었을 때는 왜 안 꼈을까요?"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "tl": "Chắc tại hôm qua em thử áo lúc chưa ăn tối đó em. Lần sau ăn no rồi hãy đi mua đồ nha!",
+   "ko": "아마 어제는 저녁을 먹기 전에 입어 보셔서 그럴 거예요. 다음에는 배부르게 먹고 나서 옷을 사러 오세요!"
+  }
+ ]
+}

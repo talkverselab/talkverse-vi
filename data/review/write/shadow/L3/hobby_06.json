@@ -1,0 +1,138 @@
+{
+ "id": "hobby_06",
+ "level": "L3",
+ "part": "흥미·취미",
+ "title": "커피 취향 이야기",
+ "b": "단골 카페 바리스타",
+ "writer": "claude",
+ "expressions": [
+  "thường xuyên",
+  "luôn luôn",
+  "quá trình",
+  "ban đầu",
+  "cực kỳ",
+  "xuất sắc",
+  "tạm thời",
+  "phục vụ"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Chào anh. Bữa nay vẫn cà phê sữa đá, ít ngọt như mọi khi hả?",
+   "ko": "어서 오세요. 오늘도 늘 드시던 대로 덜 달게 한 아이스 연유 커피죠?",
+   "tl_f": "Chào chị. Bữa nay vẫn cà phê sữa đá, ít ngọt như mọi khi hả?",
+   "ko_f": "어서 오세요. 오늘도 늘 드시던 대로 덜 달게 한 아이스 연유 커피죠?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Em nhớ hay ghê. Mà bữa nay anh muốn thử cái gì mới, em tư vấn đi.",
+   "ko": "기억력이 정말 좋네요. 그런데 오늘은 새로운 걸 마셔 보고 싶어요. 추천해 주세요.",
+   "tl_f": "Em nhớ hay ghê. Mà bữa nay chị muốn thử cái gì mới, em tư vấn đi.",
+   "ko_f": "기억력이 정말 좋네요. 그런데 오늘은 새로운 걸 마셔 보고 싶어요. 추천해 주세요."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Dạ. Anh thích vị đậm hay nhẹ nhàng?",
+   "ko": "네. 진한 맛이 좋으세요, 부드러운 맛이 좋으세요?",
+   "tl_f": "Dạ. Chị thích vị đậm hay nhẹ nhàng?",
+   "ko_f": "네. 진한 맛이 좋으세요, 부드러운 맛이 좋으세요?"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Ban đầu anh chỉ uống được loại nhẹ. Mà ghé đây thường xuyên quá nên giờ thích đậm rồi.",
+   "ko": "처음에는 연한 것만 마실 수 있었어요. 그런데 여기에 너무 자주 들르다 보니까 이제는 진한 게 좋아졌어요.",
+   "tl_f": "Ban đầu chị chỉ uống được loại nhẹ. Mà ghé đây thường xuyên quá nên giờ thích đậm rồi.",
+   "ko_f": "처음에는 연한 것만 마실 수 있었어요. 그런데 여기에 너무 자주 들르다 보니까 이제는 진한 게 좋아졌어요."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Vậy anh thử cà phê pha phin đi. Cực kỳ thơm, uống xong tỉnh tới chiều.",
+   "ko": "그럼 핀으로 내린 커피를 드셔 보세요. 향이 아주 진하고 마시고 나면 오후까지 정신이 말짱해요.",
+   "tl_f": "Vậy chị thử cà phê pha phin đi. Cực kỳ thơm, uống xong tỉnh tới chiều.",
+   "ko_f": "그럼 핀으로 내린 커피를 드셔 보세요. 향이 아주 진하고 마시고 나면 오후까지 정신이 말짱해요."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Nghe hấp dẫn. Mà pha phin thì chờ lâu hông em?",
+   "ko": "끌리네요. 그런데 핀으로 내리면 오래 기다려야 해요?"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Dạ tầm năm phút. Quá trình nhỏ giọt chậm vậy mới ngon, anh ngồi coi cho vui.",
+   "ko": "5분쯤이요. 그렇게 천천히 방울방울 떨어져야 맛있어요. 앉아서 재미 삼아 구경하세요.",
+   "tl_f": "Dạ tầm năm phút. Quá trình nhỏ giọt chậm vậy mới ngon, chị ngồi coi cho vui.",
+   "ko_f": "5분쯤이요. 그렇게 천천히 방울방울 떨어져야 맛있어요. 앉아서 재미 삼아 구경하세요."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Được. Em làm ở đây lâu chưa mà rành quá vậy?",
+   "ko": "좋아요. 여기서 얼마나 오래 일했길래 그렇게 잘 알아요?"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Dạ ba năm rồi. Hồi đầu em chỉ phục vụ bàn, sau đó chị quản lý dạy em pha.",
+   "ko": "3년 됐어요. 처음에는 서빙만 했는데 나중에 매니저 언니가 내리는 법을 가르쳐 주셨어요."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Hèn chi ly nào em pha cũng xuất sắc. Anh uống chỗ khác luôn luôn thấy thiếu thiếu.",
+   "ko": "어쩐지 내려 주는 잔마다 훌륭하더라고요. 다른 데서 마시면 언제나 뭔가 모자란 느낌이에요.",
+   "tl_f": "Hèn chi ly nào em pha cũng xuất sắc. Chị uống chỗ khác luôn luôn thấy thiếu thiếu.",
+   "ko_f": "어쩐지 내려 주는 잔마다 훌륭하더라고요. 다른 데서 마시면 언제나 뭔가 모자란 느낌이에요."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Anh khen vậy em vui lắm. Cà phê của anh nè, uống thử đi.",
+   "ko": "그렇게 칭찬해 주시니까 정말 기뻐요. 커피 나왔어요, 한번 드셔 보세요.",
+   "tl_f": "Chị khen vậy em vui lắm. Cà phê của chị nè, uống thử đi.",
+   "ko_f": "그렇게 칭찬해 주시니까 정말 기뻐요. 커피 나왔어요, 한번 드셔 보세요."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Ừm... đắng mà thơm, hậu ngọt nữa. Ngon thiệt đó em.",
+   "ko": "음... 쓴데 향이 좋고 끝맛은 달아요. 정말 맛있네요."
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Dạ. Mà tiếc là tháng sau quán tạm thời đóng cửa hai tuần để sửa lại.",
+   "ko": "네. 그런데 아쉽게도 다음 달에 가게가 수리 때문에 두 주 동안 잠시 문을 닫아요."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Trời, hai tuần hả? Vậy anh biết uống ở đâu?",
+   "ko": "세상에, 두 주나요? 그럼 저는 어디서 마셔요?",
+   "tl_f": "Trời, hai tuần hả? Vậy chị biết uống ở đâu?",
+   "ko_f": "세상에, 두 주나요? 그럼 저는 어디서 마셔요?"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Em chỉ anh cách pha phin ở nhà. Dễ lắm, mua cái phin với ít cà phê là được.",
+   "ko": "집에서 핀으로 내리는 법을 알려 드릴게요. 아주 쉬워요. 핀 하나랑 커피를 조금 사시면 돼요.",
+   "tl_f": "Em chỉ chị cách pha phin ở nhà. Dễ lắm, mua cái phin với ít cà phê là được.",
+   "ko_f": "집에서 핀으로 내리는 법을 알려 드릴게요. 아주 쉬워요. 핀 하나랑 커피를 조금 사시면 돼요."
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Thôi, anh mà pha thì đôi khi nước sôi còn bị khét. Hai tuần đó anh uống trà đá chờ em vậy!",
+   "ko": "아니에요, 제가 하면 가끔 끓는 물도 태워요. 그 두 주 동안은 아이스티를 마시면서 기다릴게요!",
+   "tl_f": "Thôi, chị mà pha thì đôi khi nước sôi còn bị khét. Hai tuần đó chị uống trà đá chờ em vậy!",
+   "ko_f": "아니에요, 제가 하면 가끔 끓는 물도 태워요. 그 두 주 동안은 아이스티를 마시면서 기다릴게요!"
+  }
+ ]
+}

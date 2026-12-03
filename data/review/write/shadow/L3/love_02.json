@@ -1,0 +1,142 @@
+{
+ "id": "love_02",
+ "level": "L3",
+ "part": "연애·남녀 관계",
+ "title": "첫 데이트 장소 정하기",
+ "b": "처음 데이트하기로 한 사람",
+ "writer": "claude",
+ "expressions": [
+  "hẹn hò",
+  "địa điểm",
+  "không khí",
+  "hoàn hảo",
+  "phương án",
+  "lo lắng",
+  "động vật",
+  "tận hưởng"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Em ơi, chủ nhật này mình đi đâu? Lần đầu hẹn hò nên anh hơi lo lắng.",
+   "ko": "저기, 이번 일요일에 우리 어디 갈까요? 첫 데이트라서 좀 걱정돼요.",
+   "tl_f": "Anh ơi, chủ nhật này mình đi đâu? Lần đầu hẹn hò nên em hơi lo lắng.",
+   "ko_f": "저기, 이번 일요일에 우리 어디 갈까요? 첫 데이트라서 좀 걱정돼요."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Em cũng vậy. Anh có địa điểm nào trong đầu chưa?",
+   "ko": "저도 그래요. 생각해 둔 장소가 있어요?",
+   "tl_f": "Anh cũng vậy. Em có địa điểm nào trong đầu chưa?",
+   "ko_f": "저도 그래요. 생각해 둔 장소가 있어요?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Anh có ba phương án. Một là quán cà phê trên tầng thượng, không khí lãng mạn lắm.",
+   "ko": "세 가지 안이 있어요. 첫째는 옥상에 있는 카페예요. 분위기가 아주 낭만적이에요.",
+   "tl_f": "Em có ba phương án. Một là quán cà phê trên tầng thượng, không khí lãng mạn lắm.",
+   "ko_f": "세 가지 안이 있어요. 첫째는 옥상에 있는 카페예요. 분위기가 아주 낭만적이에요."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Nghe được đó. Nhưng em sợ độ cao, lên đó là em chỉ nhìn xuống đất thôi.",
+   "ko": "괜찮게 들리네요. 그런데 저는 높은 곳이 무서워서 거기 올라가면 바닥만 볼 거예요.",
+   "tl_f": "Nghe được đó. Nhưng anh sợ độ cao, lên đó là anh chỉ nhìn xuống đất thôi.",
+   "ko_f": "괜찮게 들리네요. 그런데 저는 높은 곳이 무서워서 거기 올라가면 바닥만 볼 거예요."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Vậy phương án hai, đi coi phim. Đang có phim tình cảm mới ra.",
+   "ko": "그럼 둘째 안으로 영화를 보러 가요. 새로 나온 멜로 영화가 있어요."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Coi phim thì hai tiếng ngồi im, đâu có nói chuyện được.",
+   "ko": "영화를 보면 두 시간 동안 가만히 앉아 있어야 해서 이야기를 못 하잖아요."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Cũng đúng. Còn phương án ba, anh nói ra sợ em cười.",
+   "ko": "그것도 맞네요. 셋째 안은 말하면 웃으실까 봐 걱정이에요.",
+   "tl_f": "Cũng đúng. Còn phương án ba, em nói ra sợ anh cười.",
+   "ko_f": "그것도 맞네요. 셋째 안은 말하면 웃으실까 봐 걱정이에요."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Anh nói đi, em hứa hổng cười.",
+   "ko": "말해 보세요. 안 웃겠다고 약속할게요.",
+   "tl_f": "Em nói đi, anh hứa hổng cười.",
+   "ko_f": "말해 보세요. 안 웃겠다고 약속할게요."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Sở thú. Anh thích coi động vật lắm, nhất là voi với mấy con khỉ.",
+   "ko": "동물원이요. 저는 동물 구경을 정말 좋아해요. 특히 코끼리랑 원숭이를요.",
+   "tl_f": "Sở thú. Em thích coi động vật lắm, nhất là voi với mấy con khỉ.",
+   "ko_f": "동물원이요. 저는 동물 구경을 정말 좋아해요. 특히 코끼리랑 원숭이를요."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Thiệt hả? Em cũng mê sở thú! Hồi nhỏ tuần nào ba cũng dẫn em đi coi chim.",
+   "ko": "정말요? 저도 동물원을 아주 좋아해요! 어릴 때는 아빠가 매주 새를 보여 주러 데려가셨어요.",
+   "tl_f": "Thiệt hả? Anh cũng mê sở thú! Hồi nhỏ tuần nào ba cũng dẫn anh đi coi chim.",
+   "ko_f": "정말요? 저도 동물원을 아주 좋아해요! 어릴 때는 아빠가 매주 새를 보여 주러 데려가셨어요."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Vậy là hoàn hảo rồi. Mình đi buổi sáng cho mát, rồi ăn trưa gần đó.",
+   "ko": "그럼 완벽하네요. 시원하게 아침에 가고 점심은 그 근처에서 먹어요."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Được. Mà anh đừng mặc đồ đẹp quá nha, đi bộ nhiều lắm đó.",
+   "ko": "좋아요. 그런데 옷을 너무 차려입지는 마세요. 아주 많이 걸어야 해요.",
+   "tl_f": "Được. Mà em đừng mặc đồ đẹp quá nha, đi bộ nhiều lắm đó.",
+   "ko_f": "좋아요. 그런데 옷을 너무 차려입지는 마세요. 아주 많이 걸어야 해요."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Rồi, anh mang giày thể thao. Bữa đó mình cứ tận hưởng thôi, khỏi lo gì hết.",
+   "ko": "알겠어요, 운동화를 신을게요. 그날은 아무 걱정 말고 그냥 즐겨요.",
+   "tl_f": "Rồi, em mang giày thể thao. Bữa đó mình cứ tận hưởng thôi, khỏi lo gì hết.",
+   "ko_f": "알겠어요, 운동화를 신을게요. 그날은 아무 걱정 말고 그냥 즐겨요."
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Mà anh đảm bảo là hổng sợ con gì hết hả?",
+   "ko": "그런데 정말 무서워하는 동물이 하나도 없어요?",
+   "tl_f": "Mà em đảm bảo là hổng sợ con gì hết hả?",
+   "ko_f": "그런데 정말 무서워하는 동물이 하나도 없어요?"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "Đôi khi anh hơi sợ con tê giác. Nó nhìn anh giống như anh thiếu tiền nó vậy.",
+   "ko": "가끔 코뿔소가 좀 무서워요. 꼭 제가 돈을 떼먹은 것처럼 저를 쳐다봐요.",
+   "tl_f": "Đôi khi em hơi sợ con tê giác. Nó nhìn em giống như em thiếu tiền nó vậy.",
+   "ko_f": "가끔 코뿔소가 좀 무서워요. 꼭 제가 돈을 떼먹은 것처럼 저를 쳐다봐요."
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "tl": "Vậy tới chuồng tê giác em nắm tay anh cho đỡ sợ. Coi như có lý do rồi nha!",
+   "ko": "그럼 코뿔소 우리에 가면 덜 무섭게 제가 손을 잡아 줄게요. 이제 핑계가 생겼네요!",
+   "tl_f": "Vậy tới chuồng tê giác anh nắm tay em cho đỡ sợ. Coi như có lý do rồi nha!",
+   "ko_f": "그럼 코뿔소 우리에 가면 덜 무섭게 제가 손을 잡아 줄게요. 이제 핑계가 생겼네요!"
+  }
+ ]
+}

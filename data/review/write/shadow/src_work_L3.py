@@ -122,3 +122,60 @@ A|«Xôi má tui». Nghèo hay giàu gì ăn cũng được.|«우리 엄마 찹
 B|Tên hay đó! Vậy bạn có muốn góp tiền chung với tui hông?|이름 좋다! 그럼 너도 나랑 같이 돈을 보탤래?
 A|Tiền thì tui chưa có, nhưng tui xin làm khách đầu tiên, ngày nào cũng ăn!|돈은 아직 없지만 내가 첫 손님이 될게. 날마다 먹을 거야!""",
 }
+
+# ── 12-03 밤 2차: 남은 상황 3편(work_01·06·09). Claude 가 씀. work_06 새 동료는 em, 학습자는 {anh}. ──
+EP.update({
+'work_01': ['ban đầu', 'quá trình', 'một vài', 'lo lắng', 'thân thiện', 'giúp đỡ', 'tranh luận', 'trưởng'],
+'work_06': ['hồ sơ', 'thủ tục', 'liên lạc', 'tình hình', 'quản lý', 'đầy đủ', 'đồng đội', 'xử lý'],
+'work_09': ['tranh luận', 'giới hạn', 'cơ thể', 'phương án', 'công lý', 'quyền', 'vì vậy', 'hơn nữa'],
+})
+T.update({
+'work_01': """B|Chào bạn, chỗ này trống hông? Tui là học viên mới của lớp này.|안녕, 이 자리 비었어? 나는 이 반에 새로 온 수강생이야.
+A|Trống đó, ngồi đi. Tui cũng mới, bữa nay là buổi đầu tiên.|비었어, 앉아. 나도 새로 왔어. 오늘이 첫 수업이야.
+B|May quá. Tui lo lắng từ tối qua tới giờ, sợ vô lớp ai cũng giỏi hơn mình.|다행이다. 어젯밤부터 지금까지 걱정했어. 반에 들어오면 다들 나보다 잘할까 봐.
+A|Tui cũng vậy. Mà nhìn quanh thấy ai cũng run giống mình, nên đỡ rồi.|나도 그래. 그런데 둘러보니까 다들 우리처럼 떨고 있어서 좀 나아졌어.
+B|Lớp mình đông ghê. Có bạn từ Mỹ, từ Nga, hình như có cả Hàn Quốc với Hồng Kông nữa.|우리 반은 사람이 정말 많네. 미국에서 온 친구, 러시아에서 온 친구가 있고 한국이랑 홍콩에서 온 친구도 있는 것 같아.
+A|Vui ha. Cô giáo nói mình chỉ được nói tiếng Việt trong lớp thôi.|재미있겠다. 선생님이 반에서는 베트남어로만 말해야 한다고 하셨어.
+B|Chết, tui mới biết một vài câu chào hỏi. Ban đầu chắc tui ngồi im quá.|큰일이네, 나는 인사말을 몇 마디밖에 몰라. 처음에는 아마 가만히 앉아만 있을 것 같아.
+A|Thì mình giúp đỡ nhau. Câu nào bạn hổng hiểu, tui giải thích. Câu nào tui hổng hiểu, mình cùng đoán.|그럼 서로 도우면 되지. 네가 모르는 말은 내가 설명해 줄게. 내가 모르는 말은 같이 짐작해 보고.
+B|Nghe ổn đó. Mà cô nói lớp cần bầu một lớp trưởng. Bạn làm đi.|괜찮은데. 그런데 선생님이 반에서 반장을 한 명 뽑아야 한다고 하셨어. 네가 해.
+A|Tui hả? Tui còn chưa nhớ hết tên các bạn nữa.|내가? 나는 아직 친구들 이름도 다 못 외웠어.
+B|Thì quá trình làm lớp trưởng sẽ giúp bạn nhớ. Bạn thân thiện mà, hợp lắm.|반장을 하다 보면 외워지겠지. 너는 친절하니까 아주 잘 어울려.
+A|Thôi, bạn mới hợp. Bạn vô lớp năm phút mà đã thuyết phục được tui rồi.|아니야, 네가 더 어울려. 반에 들어온 지 5분 만에 벌써 나를 설득했잖아.
+B|Đừng tranh luận nữa, cô đang nhìn hai đứa mình kìa.|그만 다투자, 선생님이 우리 둘을 보고 계셔.
+A|Cô hỏi ai muốn làm lớp trưởng. Sao bạn lại chỉ tay qua tui?|선생님이 누가 반장을 하고 싶은지 물으시네. 왜 나를 손가락으로 가리켜?
+B|Thì bạn cũng đang chỉ qua tui mà. Giờ cả lớp vỗ tay cho hai đứa rồi đó.|너도 나를 가리키고 있잖아. 이제 반 친구들이 모두 우리 둘한테 손뼉을 치고 있어.
+A|Thôi xong. Buổi đầu tiên mà lớp mình có luôn hai lớp trưởng, hỗ trợ nhau mà làm vậy!|끝났네. 첫 수업부터 우리 반에 반장이 둘이나 생겼어. 서로 도우면서 해야겠다!""",
+'work_06': """B|Dạ em chào {anh}. Em là Hằng, bữa nay là ngày đầu em đi làm.|안녕하세요. 저는 항이에요. 오늘이 첫 출근이에요.
+A|Chào em. {Anh} là {name}, ngồi bàn kế bên. Em nộp hồ sơ cho phòng nhân sự chưa?|안녕하세요. 저는 {name}예요. 옆자리에 앉아요. 인사팀에 서류는 냈어요?
+B|Dạ rồi. Mà thủ tục nhiều quá, em ký tên mỏi cả tay.|네, 냈어요. 그런데 절차가 너무 많아서 서명하느라 손이 다 아파요.
+A|Ai mới vô cũng vậy hết. Em có thẻ ra vô chưa?|새로 들어오면 누구나 다 그래요. 출입 카드는 받았어요?
+B|Dạ chưa. Chị quản lý nói chiều mới có, tạm thời em đi chung với người khác.|아직이요. 매니저님이 오후에나 나온다고 하셔서 당분간은 다른 분이랑 같이 다녀요.
+A|Vậy trưa nay đi ăn với nhóm {anh} đi. Cả nhóm ăn cơm ở tầng một.|그럼 오늘 점심은 우리 팀이랑 같이 가요. 팀 전체가 1층에서 밥을 먹어요.
+B|Dạ em cảm ơn {anh}. Mà {anh} ơi, có việc gì thì em liên lạc với ai?|감사합니다. 그런데 일이 있으면 누구한테 연락해야 해요?
+A|Việc giấy tờ thì hỏi chị Vân. Máy tính hư thì kêu anh Long. Còn lại cứ hỏi {anh}.|서류 일은 번 씨한테 물어보세요. 컴퓨터가 고장 나면 롱 씨를 부르고요. 나머지는 그냥 저한테 물어보세요.
+B|Dạ. Tình hình công việc dạo này có bận lắm hông {anh}?|네. 요즘 업무 상황은 많이 바빠요?
+A|Cuối tháng thì bận, còn giờ thì bình thường. Trưởng phòng mình hiền lắm, em khỏi lo.|월말에는 바쁜데 지금은 보통이에요. 우리 팀장님은 아주 좋은 분이니까 걱정하지 마세요.
+B|Dạ may quá. Em sợ nhất là làm sai mà hổng ai chỉ.|다행이에요. 저는 일을 틀리게 했는데 아무도 안 알려 주는 게 제일 무서워요.
+A|Ở đây ai cũng là đồng đội hết. Có gì khó cả nhóm cùng xử lý, hổng ai bỏ ai đâu.|여기서는 모두가 한 팀이에요. 어려운 일이 있으면 팀 전체가 같이 해결해요. 누구도 누구를 내버려 두지 않아요.
+B|Nghe vậy em yên tâm rồi. À, em có đem ít bánh nhà làm, mời {anh} với mọi người.|그 말씀을 들으니까 마음이 놓여요. 아, 집에서 만든 과자를 조금 가져왔어요. 다 같이 드세요.
+A|Trời, ngày đầu mà chuẩn bị đầy đủ ghê. Bánh gì vậy em?|세상에, 첫날인데 정말 빈틈없이 준비했네요. 무슨 과자예요?
+B|Dạ bánh dừa. Mẹ em dặn là đi làm ngày đầu phải có quà cho đồng nghiệp.|코코넛 과자예요. 엄마가 첫 출근 날에는 동료들한테 줄 선물이 있어야 한다고 당부하셨어요.
+A|Mẹ em nói đúng đó. Ăn bánh này rồi thì từ giờ em hỏi gì cả phòng cũng trả lời liền!|어머니 말씀이 맞아요. 이 과자를 먹었으니까 이제부터는 뭘 물어봐도 사무실 사람들이 다 바로 대답해 줄 거예요!""",
+'work_09': """A|Bạn ơi, ai chỉnh máy lạnh xuống mười tám độ vậy? Tui lạnh run rồi nè.|저기, 누가 에어컨을 18도로 내렸어? 나 추워서 떨고 있어.
+B|Tui đó. Bữa nay nóng quá mà, ngoài trời ba mươi sáu độ.|나야. 오늘 너무 덥잖아. 바깥이 36도야.
+A|Nhưng mà ngồi ngay dưới máy lạnh là tui chứ đâu phải bạn.|그런데 에어컨 바로 밑에 앉은 사람은 네가 아니라 나잖아.
+B|Tui ngồi gần cửa sổ, nắng chiếu vô lưng. Cơ thể tui chịu nóng hổng nổi.|나는 창가에 앉아서 햇볕이 등에 내리쬐어. 내 몸은 더위를 못 견뎌.
+A|Còn tui thì chịu lạnh hổng nổi. Hai hàm răng tui đánh vô nhau rồi đây.|나는 추위를 못 견뎌. 지금 위아래 이가 서로 부딪치고 있어.
+B|Vậy bạn mặc thêm áo khoác đi. Lạnh thì mặc thêm được, nóng thì đâu có cởi hoài được.|그럼 겉옷을 더 입어. 추우면 더 입을 수 있지만 더우면 계속 벗을 수는 없잖아.
+A|Nghe cũng có lý. Nhưng áo tui mỏng lắm, hơn nữa không khí khô làm tui ho.|그럴듯하긴 하네. 그런데 내 옷은 아주 얇아. 게다가 공기가 건조해서 기침이 나.
+B|Thôi đừng tranh luận nữa. Mình tìm phương án cho cả hai đi.|이제 그만 다투자. 둘 다 괜찮은 방법을 찾아보자.
+A|Hai mươi lăm độ, hổng ai chết hết.|25도로 하자. 그러면 아무도 안 죽어.
+B|Hai mươi lăm thì tui chảy mồ hôi. Hai mươi hai, đó là giới hạn của tui.|25도면 나는 땀이 나. 22도, 그게 내 한계야.
+A|Hai mươi bốn. Tui có quyền sống mà, công lý ở đâu?|24도. 나한테도 살 권리가 있어. 정의는 어디 있어?
+B|Rồi rồi, hai mươi ba, mỗi người nhường một chút. Vì vậy đừng ai đụng vô cái điều khiển nữa nha.|알았어, 알았어, 23도로 하고 서로 조금씩 양보하자. 그러니까 이제 아무도 리모컨에 손대지 마.
+A|Đồng ý. Ủa mà sao bấm hoài nó hổng lên vậy?|좋아. 어, 그런데 왜 아무리 눌러도 온도가 안 올라가?
+B|Đưa tui coi. Chết, cái điều khiển hết pin rồi. Nãy giờ nó đứng ở mười tám độ.|이리 줘 봐. 큰일이네, 리모컨 건전지가 다 됐어. 아까부터 계속 18도에 멈춰 있었어.
+A|Vậy là mình tranh luận mười phút cho vui hả? Ai đi mua pin đây?|그럼 우리는 10분 동안 괜히 다툰 거야? 누가 건전지를 사러 가?
+B|Tui đi. Ra ngoài nắng cho ấm lại, tại tui cũng bắt đầu thấy lạnh rồi!|내가 갈게. 밖에 나가서 볕 좀 쬐고 몸을 녹여야겠어. 나도 춥기 시작했거든!""",
+})

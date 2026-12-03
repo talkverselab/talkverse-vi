@@ -1,0 +1,803 @@
+{
+ "id": "r1_l3_greet_10",
+ "region": "R1",
+ "variant": "south",
+ "place": "인사·만남",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "영어를 배우는 대학생",
+ "emoji": "👋",
+ "scene": "영어를 배우는 대학생. 함께 나오는 사람은 영어를 배우는 대학생.",
+ "speakers": {
+  "A": "{name}",
+  "B": "영어를 배우는 대학생"
+ },
+ "register": "casual",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "kiến thức",
+  "tương lai",
+  "trở thành",
+  "luật sư",
+  "thực tế",
+  "tự tin",
+  "văn hóa",
+  "thậm chí"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Chào bạn! Xin lỗi, bạn nói tiếng Việt được hông?",
+   "rd": "짜오 반! 씬 로이, 반 노이 띠엥 비엣 득 홍?",
+   "ko": "안녕하세요! 죄송한데 베트남어 하실 수 있어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chào",
+     "chào",
+     "짜오"
+    ],
+    [
+     "Xin lỗi",
+     "xin lỗi",
+     "씬 로이"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "Việt",
+     "việt",
+     "비엣"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Được chút chút. Bạn cần gì hả?",
+   "rd": "득 쭛 쭛. 반 껀 이 하?",
+   "ko": "조금 해요. 뭐 필요하신 게 있어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chút",
+     "chút",
+     "쭛"
+    ],
+    [
+     "chút",
+     "chút",
+     "쭛"
+    ],
+    [
+     "cần",
+     "cần",
+     "껀"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Tui là sinh viên, đang học tiếng Anh. Thầy dặn phải ra công viên tìm người nước ngoài để luyện nói.",
+   "rd": "뚜이 라 씬 비엔, 당 혹 띠엥 안. 터이 얀 파이 라 꽁 비엔 띰 응어이 느억 응오아이 데 루옌 노이.",
+   "ko": "저는 대학생이고 영어를 배우고 있어요. 선생님이 공원에 나가서 외국 사람을 찾아 말하기 연습을 하라고 당부하셨어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "sinh viên",
+     "sinh viên",
+     "씬 비엔"
+    ],
+    [
+     "học",
+     "học",
+     "혹"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "Thầy",
+     "thầy",
+     "터이"
+    ],
+    [
+     "dặn",
+     "dặn",
+     "얀"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "công viên",
+     "công viên",
+     "꽁 비엔"
+    ],
+    [
+     "tìm",
+     "tìm",
+     "띰"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "nước ngoài",
+     "nước ngoài",
+     "느억 응오아이"
+    ],
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "luyện",
+     "luyện",
+     "루옌"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Vậy hả? Bạn học ngành gì?",
+   "rd": "버이 하? 반 혹 응안 이?",
+   "ko": "그래요? 무슨 전공이에요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "học",
+     "học",
+     "혹"
+    ],
+    [
+     "ngành",
+     "ngành",
+     "응안"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Tui học luật. Tui muốn trở thành luật sư, trong tương lai làm cho công ty nước ngoài.",
+   "rd": "뚜이 혹 루엇. 뚜이 무온 쩌 탄 루엇 쓰, 쫑 뜨엉 라이 람 쪼 꽁 띠 느억 응오아이.",
+   "ko": "법을 공부해요. 변호사가 되어서 앞으로 외국 회사에서 일하고 싶어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "học",
+     "học",
+     "혹"
+    ],
+    [
+     "luật",
+     "luật",
+     "루엇"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "trở thành",
+     "trở thành",
+     "쩌 탄"
+    ],
+    [
+     "luật sư",
+     "luật sư",
+     "루엇 쓰"
+    ],
+    [
+     "tương lai",
+     "tương lai",
+     "뜨엉 라이"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "công ty",
+     "công ty",
+     "꽁 띠"
+    ],
+    [
+     "nước ngoài",
+     "nước ngoài",
+     "느억 응오아이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Giỏi ghê. Vậy thì phải giỏi tiếng Anh rồi.",
+   "rd": "요이 게. 버이 티 파이 요이 띠엥 안 로이.",
+   "ko": "대단하네요. 그럼 영어를 잘해야겠네요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Giỏi",
+     "giỏi",
+     "요이"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "giỏi",
+     "giỏi",
+     "요이"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Đúng rồi. Kiến thức trong sách thì tui có, mà thực tế gặp người nước ngoài là tui quên hết.",
+   "rd": "둥 로이. 끼엔 특 쫑 싹 티 뚜이 꼬, 마 특 떼 갑 응어이 느억 응오아이 라 뚜이 꾸엔 헷.",
+   "ko": "맞아요. 책에 있는 지식은 아는데 실제로 외국 사람을 만나면 다 잊어버려요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đúng",
+     "đúng",
+     "둥"
+    ],
+    [
+     "Kiến thức",
+     "kiến thức",
+     "끼엔 특"
+    ],
+    [
+     "sách",
+     "sách",
+     "싹"
+    ],
+    [
+     "thực tế",
+     "thực tế",
+     "특 떼"
+    ],
+    [
+     "gặp",
+     "gặp",
+     "갑"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "nước ngoài",
+     "nước ngoài",
+     "느억 응오아이"
+    ],
+    [
+     "quên",
+     "quên",
+     "꾸엔"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Tui hiểu mà. Tui học tiếng Việt cũng vậy, thậm chí có bữa kêu ly cà phê cũng nói sai.",
+   "rd": "뚜이 히에우 마. 뚜이 혹 띠엥 비엣 꿍 버이, 텀 찌 꼬 브어 께우 리 까 페 꿍 노이 싸이.",
+   "ko": "이해해요. 저도 베트남어를 배울 때 그래요. 심지어 커피 한 잔을 주문하다가 틀리게 말한 날도 있어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hiểu",
+     "hiểu",
+     "히에우"
+    ],
+    [
+     "học",
+     "học",
+     "혹"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "Việt",
+     "việt",
+     "비엣"
+    ],
+    [
+     "thậm chí",
+     "thậm chí",
+     "텀 찌"
+    ],
+    [
+     "bữa",
+     "bữa",
+     "브어"
+    ],
+    [
+     "kêu",
+     "kêu",
+     "께우"
+    ],
+    [
+     "cà phê",
+     "cà phê",
+     "까 페"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Mà bạn nói tự tin lắm. Bí quyết là gì vậy?",
+   "rd": "마 반 노이 뜨 띤 람. 비 꾸엣 라 이 버이?",
+   "ko": "그런데 아주 자신 있게 말씀하시는데요. 비결이 뭐예요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "tự tin",
+     "tự tin",
+     "뜨 띤"
+    ],
+    [
+     "Bí quyết",
+     "bí quyết",
+     "비 꾸엣"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Thực ra tui sai hoài à. Nhưng tui nghĩ sai thì người ta sửa, có mất gì đâu.",
+   "rd": "특 라 뚜이 싸이 호아이 아. 니응 뚜이 응이 싸이 티 응어이 따 스어, 꼬 멋 이 더우.",
+   "ko": "사실은 저도 늘 틀려요. 그래도 틀리면 사람들이 고쳐 주니까 잃을 게 없다고 생각해요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thực",
+     "thực",
+     "특"
+    ],
+    [
+     "hoài",
+     "hoài",
+     "호아이"
+    ],
+    [
+     "Nhưng",
+     "nhưng",
+     "니응"
+    ],
+    [
+     "nghĩ",
+     "nghĩ",
+     "응이"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "sửa",
+     "sửa",
+     "스어"
+    ],
+    [
+     "mất",
+     "mất",
+     "멋"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Nghe hay đó. Vậy mình nói tiếng Anh một vài phút được hông? Tui hỏi trước nha.",
+   "rd": "응에 하이 도. 버이 민 노이 띠엥 안 못 바이 풋 득 홍? 뚜이 호이 쯔억 냐.",
+   "ko": "좋은 말이네요. 그럼 우리 몇 분만 영어로 말해도 돼요? 제가 먼저 물어볼게요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "một vài",
+     "một vài",
+     "못 바이"
+    ],
+    [
+     "phút",
+     "phút",
+     "풋"
+    ],
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Được. Mà hay là bạn nói tiếng Anh, tui trả lời tiếng Việt, hai đứa cùng luyện.",
+   "rd": "득. 마 하이 라 반 노이 띠엥 안, 뚜이 짜 러이 띠엥 비엣, 하이 드어 꿍 루옌.",
+   "ko": "좋아요. 아니면 이렇게 해요. 영어로 말씀하시면 저는 베트남어로 대답할게요. 둘이 같이 연습하는 거예요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "trả lời",
+     "trả lời",
+     "짜 러이"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "Việt",
+     "việt",
+     "비엣"
+    ],
+    [
+     "đứa",
+     "đứa",
+     "드어"
+    ],
+    [
+     "cùng",
+     "cùng",
+     "꿍"
+    ],
+    [
+     "luyện",
+     "luyện",
+     "루옌"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Ý hay! Mà bạn tới từ đâu? Mỹ hả? Tui mê văn hóa Mỹ lắm.",
+   "rd": "이 하이! 마 반 떠이 뜨 더우? 미 하? 뚜이 메 반 화 미 람.",
+   "ko": "좋은 생각이에요! 그런데 어디에서 오셨어요? 미국이에요? 저는 미국 문화를 정말 좋아해요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ý",
+     "ý",
+     "이"
+    ],
+    [
+     "từ",
+     "từ",
+     "뜨"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "Mỹ",
+     "mỹ",
+     "미"
+    ],
+    [
+     "mê văn hóa",
+     "mê văn hóa",
+     "메 반 화"
+    ],
+    [
+     "Mỹ",
+     "mỹ",
+     "미"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Bí mật. Bạn đoán bằng tiếng Anh đi, đoán trúng tui mời nước mía.",
+   "rd": "비 멋. 반 도안 방 띠엥 안 디, 도안 쭝 뚜이 머이 느억 미어.",
+   "ko": "비밀이에요. 영어로 맞혀 보세요. 맞히면 사탕수수 주스를 살게요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Bí mật",
+     "bí mật",
+     "비 멋"
+    ],
+    [
+     "đoán",
+     "đoán",
+     "도안"
+    ],
+    [
+     "bằng",
+     "bằng",
+     "방"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "đoán",
+     "đoán",
+     "도안"
+    ],
+    [
+     "trúng",
+     "trúng",
+     "쭝"
+    ],
+    [
+     "mời",
+     "mời",
+     "머이"
+    ],
+    [
+     "nước",
+     "nước",
+     "느억"
+    ],
+    [
+     "mía",
+     "mía",
+     "미어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Trời, vậy là tui phải nói tên hết các nước trên thế giới bằng tiếng Anh hả?",
+   "rd": "쩌이, 버이 라 뚜이 파이 노이 뗀 헷 깍 느억 쩬 테 여이 방 띠엥 안 하?",
+   "ko": "세상에, 그럼 제가 세상 모든 나라 이름을 영어로 말해야 해요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "tên",
+     "tên",
+     "뗀"
+    ],
+    [
+     "nước",
+     "nước",
+     "느억"
+    ],
+    [
+     "trên",
+     "trên",
+     "쩬"
+    ],
+    [
+     "thế giới",
+     "thế giới",
+     "테 여이"
+    ],
+    [
+     "bằng",
+     "bằng",
+     "방"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Đúng rồi. Luật sư tương lai thì phải biết kiên nhẫn chứ!",
+   "rd": "둥 로이. 루엇 쓰 뜨엉 라이 티 파이 비엣 끼엔 년 쯔!",
+   "ko": "맞아요. 미래의 변호사라면 참을성이 있어야죠!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Đúng",
+     "đúng",
+     "둥"
+    ],
+    [
+     "Luật sư",
+     "luật sư",
+     "루엇 쓰"
+    ],
+    [
+     "tương lai",
+     "tương lai",
+     "뜨엉 라이"
+    ],
+    [
+     "phải biết",
+     "phải biết",
+     "파이 비엣"
+    ],
+    [
+     "kiên nhẫn",
+     "kiên nhẫn",
+     "끼엔 년"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c"
+}

@@ -1,0 +1,138 @@
+{
+ "id": "love_04",
+ "level": "L3",
+ "part": "연애·남녀 관계",
+ "title": "선물 고르는 걸 도와줌",
+ "b": "선물 가게에서 만난 점원",
+ "writer": "claude",
+ "expressions": [
+  "phụ nữ",
+  "ý nghĩa",
+  "yêu thích",
+  "trái tim",
+  "cửa hàng",
+  "duy nhất",
+  "thuyết phục",
+  "bất kỳ"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Chào anh. Anh tìm quà cho ai vậy? Cửa hàng em có đủ thứ hết.",
+   "ko": "어서 오세요. 누구한테 줄 선물을 찾으세요? 우리 가게에는 없는 게 없어요.",
+   "tl_f": "Chào em. Em tìm quà cho ai vậy? Cửa hàng anh có đủ thứ hết.",
+   "ko_f": "어서 오세요. 누구한테 줄 선물을 찾으세요? 우리 가게에는 없는 게 없어요."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Anh tìm quà sinh nhật cho mẹ. Mà anh hổng biết phụ nữ lớn tuổi thích gì.",
+   "ko": "엄마 생신 선물을 찾고 있어요. 그런데 나이 드신 여자분들이 뭘 좋아하시는지 모르겠어요.",
+   "tl_f": "Em tìm quà sinh nhật cho mẹ. Mà em hổng biết phụ nữ lớn tuổi thích gì.",
+   "ko_f": "엄마 생신 선물을 찾고 있어요. 그런데 나이 드신 여자분들이 뭘 좋아하시는지 모르겠어요."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Mẹ anh có màu nào yêu thích hông?",
+   "ko": "어머니께서 좋아하시는 색이 있어요?",
+   "tl_f": "Mẹ em có màu nào yêu thích hông?",
+   "ko_f": "어머니께서 좋아하시는 색이 있어요?"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Hình như màu tím. Mẹ có cái váy tím mặc hoài luôn.",
+   "ko": "보라색인 것 같아요. 엄마한테 보라색 치마가 있는데 늘 입으세요."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Vậy anh coi cái khăn lụa này. Màu sắc nhẹ nhàng, hợp với váy tím lắm.",
+   "ko": "그럼 이 비단 스카프를 보세요. 색이 은은해서 보라색 치마하고 아주 잘 어울려요.",
+   "tl_f": "Vậy em coi cái khăn lụa này. Màu sắc nhẹ nhàng, hợp với váy tím lắm.",
+   "ko_f": "그럼 이 비단 스카프를 보세요. 색이 은은해서 보라색 치마하고 아주 잘 어울려요."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Đẹp đó. Mà khăn thì mẹ anh có nhiều rồi.",
+   "ko": "예쁘네요. 그런데 스카프는 엄마가 이미 많이 갖고 계세요.",
+   "tl_f": "Đẹp đó. Mà khăn thì mẹ em có nhiều rồi.",
+   "ko_f": "예쁘네요. 그런데 스카프는 엄마가 이미 많이 갖고 계세요."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Vậy cái hộp gỗ hình trái tim này thì sao? Bên trong để được nhẫn với bông tai.",
+   "ko": "그럼 이 하트 모양 나무 상자는 어때요? 안에 반지랑 귀걸이를 넣을 수 있어요."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Dễ thương ghê. Cái này có ý nghĩa gì đặc biệt hông?",
+   "ko": "정말 귀엽네요. 이건 무슨 특별한 뜻이 있어요?"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Có chứ. Mỗi cái làm bằng một mảnh gỗ riêng, nên cái nào cũng là duy nhất.",
+   "ko": "있죠. 하나하나를 서로 다른 나무 조각으로 만들어서 어느 것이든 세상에 하나뿐이에요."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Nghe hay ha. Mà bốn trăm ngàn thì hơi mắc.",
+   "ko": "그럴듯하네요. 그런데 40만 동은 좀 비싸요."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Anh nghĩ coi, quà cho mẹ mà. Bất kỳ người mẹ nào nhận cũng cảm động hết.",
+   "ko": "생각해 보세요, 어머니께 드릴 선물이잖아요. 어느 어머니든 받으면 다 감동하세요.",
+   "tl_f": "Em nghĩ coi, quà cho mẹ mà. Bất kỳ người mẹ nào nhận cũng cảm động hết.",
+   "ko_f": "생각해 보세요, 어머니께 드릴 선물이잖아요. 어느 어머니든 받으면 다 감동하세요."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Em thuyết phục giỏi ghê. Vậy em có khắc tên lên được hông?",
+   "ko": "설득을 정말 잘하시네요. 그럼 이름을 새겨 줄 수 있어요?",
+   "tl_f": "Anh thuyết phục giỏi ghê. Vậy anh có khắc tên lên được hông?",
+   "ko_f": "설득을 정말 잘하시네요. 그럼 이름을 새겨 줄 수 있어요?"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Được, khắc miễn phí. Anh muốn khắc chữ gì?",
+   "ko": "그럼요, 공짜로 새겨 드려요. 무슨 글자를 새길까요?",
+   "tl_f": "Được, khắc miễn phí. Em muốn khắc chữ gì?",
+   "ko_f": "그럼요, 공짜로 새겨 드려요. 무슨 글자를 새길까요?"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Khắc là «Con thương mẹ». Mà khắc tiếng Việt thì mẹ anh đọc hổng hiểu.",
+   "ko": "«Con thương mẹ»라고 새겨 주세요. 그런데 베트남어로 새기면 엄마가 읽어도 모르실 거예요.",
+   "tl_f": "Khắc là «Con thương mẹ». Mà khắc tiếng Việt thì mẹ em đọc hổng hiểu.",
+   "ko_f": "«Con thương mẹ»라고 새겨 주세요. 그런데 베트남어로 새기면 엄마가 읽어도 모르실 거예요."
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Vậy mới quý. Mẹ hỏi thì anh gọi điện giải thích, vậy là có cớ nói chuyện với mẹ lâu hơn.",
+   "ko": "그래서 더 귀한 거예요. 어머니께서 물어보시면 전화로 설명해 드리세요. 그러면 어머니와 더 오래 이야기할 핑계가 생기잖아요.",
+   "tl_f": "Vậy mới quý. Mẹ hỏi thì em gọi điện giải thích, vậy là có cớ nói chuyện với mẹ lâu hơn.",
+   "ko_f": "그래서 더 귀한 거예요. 어머니께서 물어보시면 전화로 설명해 드리세요. 그러면 어머니와 더 오래 이야기할 핑계가 생기잖아요."
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Trời, em không chỉ bán quà mà còn bán luôn cảm xúc. Anh lấy hai cái!",
+   "ko": "세상에, 선물만 파는 게 아니라 감동까지 파시네요. 두 개 주세요!",
+   "tl_f": "Trời, anh không chỉ bán quà mà còn bán luôn cảm xúc. Em lấy hai cái!",
+   "ko_f": "세상에, 선물만 파는 게 아니라 감동까지 파시네요. 두 개 주세요!"
+  }
+ ]
+}

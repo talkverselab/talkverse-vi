@@ -1,0 +1,852 @@
+{
+ "id": "r1_l3_shop_02",
+ "region": "R1",
+ "variant": "south",
+ "place": "쇼핑·맛집",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "옷 치수 바꾸기",
+ "emoji": "🛍️",
+ "scene": "옷 치수 바꾸기. 함께 나오는 사람은 옷 가게 점원.",
+ "speakers": {
+  "A": "{name}",
+  "B": "옷 가게 점원"
+ },
+ "register": "polite",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "vừa rồi",
+  "thủ tục",
+  "đảm bảo",
+  "mã",
+  "tạm thời",
+  "cửa hàng",
+  "gọn",
+  "thực hiện"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Chị ơi, em muốn đổi cái áo này. Hôm qua em mua ở đây mà về mặc thì chật quá.",
+   "rd": "찌 어이, 엠 무온 도이 까이 아오 나이. 홈 꽈 엠 무어 어 더이 마 베 막 티 쩟 꽈.",
+   "ko": "저기요, 이 옷을 바꾸고 싶어요. 어제 여기서 샀는데 집에 가서 입어 보니까 너무 꽉 껴요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "đổi",
+     "đổi",
+     "도이"
+    ],
+    [
+     "áo",
+     "áo",
+     "아오"
+    ],
+    [
+     "Hôm qua",
+     "hôm qua",
+     "홈 꽈"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "mặc",
+     "mặc",
+     "막"
+    ],
+    [
+     "chật",
+     "chật",
+     "쩟"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Dạ được em. Em còn giữ hóa đơn hông?",
+   "rd": "야 득 엠. 엠 꼰 여 화 던 홍?",
+   "ko": "네, 돼요. 영수증은 갖고 계세요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "giữ",
+     "giữ",
+     "여"
+    ],
+    [
+     "hóa",
+     "hóa",
+     "화"
+    ],
+    [
+     "đơn",
+     "đơn",
+     "던"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ còn. Em chưa cắt mác luôn, mới mặc thử đúng một lần.",
+   "rd": "야 꼰. 엠 쯔어 깟 막 루온, 머이 막 트 둥 못 런.",
+   "ko": "네, 있어요. 상표도 안 뗐어요. 딱 한 번 입어 봤을 뿐이에요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "cắt",
+     "cắt",
+     "깟"
+    ],
+    [
+     "mác",
+     "mác",
+     "막"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "mặc",
+     "mặc",
+     "막"
+    ],
+    [
+     "thử",
+     "thử",
+     "트"
+    ],
+    [
+     "đúng",
+     "đúng",
+     "둥"
+    ],
+    [
+     "lần",
+     "lần",
+     "런"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Vậy là đổi được. Thủ tục gọn lắm, em chờ chị kiểm tra mã hàng chút nha.",
+   "rd": "버이 라 도이 득. 투 뚝 곤 람, 엠 쩌 찌 끼엠 짜 마 항 쭛 냐.",
+   "ko": "그럼 바꿀 수 있어요. 절차는 아주 간단해요. 상품 번호를 확인할 테니까 잠깐만 기다리세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đổi",
+     "đổi",
+     "도이"
+    ],
+    [
+     "Thủ tục",
+     "thủ tục",
+     "투 뚝"
+    ],
+    [
+     "gọn",
+     "gọn",
+     "곤"
+    ],
+    [
+     "chờ",
+     "chờ",
+     "쩌"
+    ],
+    [
+     "kiểm tra",
+     "kiểm tra",
+     "끼엠 짜"
+    ],
+    [
+     "mã",
+     "mã",
+     "마"
+    ],
+    [
+     "hàng",
+     "hàng",
+     "항"
+    ],
+    [
+     "chút",
+     "chút",
+     "쭛"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Dạ. Em mặc cỡ vừa mà chật, chắc phải lấy cỡ lớn.",
+   "rd": "야. 엠 막 꺼 브어 마 쩟, 짝 파이 러이 꺼 런.",
+   "ko": "네. 중간 치수를 입었는데 끼니까 큰 치수로 가져가야 할 것 같아요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mặc",
+     "mặc",
+     "막"
+    ],
+    [
+     "cỡ",
+     "cỡ",
+     "꺼"
+    ],
+    [
+     "vừa",
+     "vừa",
+     "브어"
+    ],
+    [
+     "chật",
+     "chật",
+     "쩟"
+    ],
+    [
+     "chắc",
+     "chắc",
+     "짝"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "lấy",
+     "lấy",
+     "러이"
+    ],
+    [
+     "cỡ",
+     "cỡ",
+     "꺼"
+    ],
+    [
+     "lớn",
+     "lớn",
+     "런"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Tiếc quá, mẫu này cỡ lớn tạm thời hết hàng rồi em. Vừa rồi có khách lấy cái cuối cùng.",
+   "rd": "띠엑 꽈, 머우 나이 꺼 런 땀 터이 헷 항 로이 엠. 브어 로이 꼬 칵 러이 까이 꾸오이 꿍.",
+   "ko": "아쉽지만 이 디자인은 큰 치수가 지금 다 떨어졌어요. 방금 손님 한 분이 마지막 한 장을 가져가셨어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tiếc",
+     "tiếc",
+     "띠엑"
+    ],
+    [
+     "mẫu",
+     "mẫu",
+     "머우"
+    ],
+    [
+     "cỡ",
+     "cỡ",
+     "꺼"
+    ],
+    [
+     "lớn",
+     "lớn",
+     "런"
+    ],
+    [
+     "tạm thời",
+     "tạm thời",
+     "땀 터이"
+    ],
+    [
+     "hàng",
+     "hàng",
+     "항"
+    ],
+    [
+     "Vừa",
+     "vừa",
+     "브어"
+    ],
+    [
+     "khách",
+     "khách",
+     "칵"
+    ],
+    [
+     "lấy",
+     "lấy",
+     "러이"
+    ],
+    [
+     "cuối cùng",
+     "cuối cùng",
+     "꾸오이 꿍"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Trời. Vậy em phải làm sao chị?",
+   "rd": "쩌이. 버이 엠 파이 람 싸오 찌?",
+   "ko": "저런. 그럼 저는 어떻게 해야 해요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "làm sao",
+     "làm sao",
+     "람 싸오"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Có hai cách. Một là em chờ thứ sáu hàng về. Hai là em đổi qua mẫu khác cùng giá.",
+   "rd": "꼬 하이 깍. 못 라 엠 쩌 트 싸우 항 베. 하이 라 엠 도이 꽈 머우 칵 꿍 야.",
+   "ko": "두 가지 방법이 있어요. 하나는 금요일에 물건이 들어올 때까지 기다리시는 거예요. 다른 하나는 값이 같은 다른 디자인으로 바꾸시는 거예요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "cách",
+     "cách",
+     "깍"
+    ],
+    [
+     "chờ",
+     "chờ",
+     "쩌"
+    ],
+    [
+     "thứ",
+     "thứ",
+     "트"
+    ],
+    [
+     "hàng",
+     "hàng",
+     "항"
+    ],
+    [
+     "đổi",
+     "đổi",
+     "도이"
+    ],
+    [
+     "mẫu",
+     "mẫu",
+     "머우"
+    ],
+    [
+     "khác",
+     "khác",
+     "칵"
+    ],
+    [
+     "cùng",
+     "cùng",
+     "꿍"
+    ],
+    [
+     "giá",
+     "giá",
+     "야"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Thứ sáu em đi Đà Nẵng rồi. Có mẫu nào giống giống hông chị?",
+   "rd": "트 싸우 엠 디 다 낭 로이. 꼬 머우 나오 용 용 홍 찌?",
+   "ko": "금요일에는 제가 다낭에 가요. 비슷한 디자인이 있어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thứ",
+     "thứ",
+     "트"
+    ],
+    [
+     "Đà Nẵng",
+     "đà nẵng",
+     "다 낭"
+    ],
+    [
+     "mẫu",
+     "mẫu",
+     "머우"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "giống",
+     "giống",
+     "용"
+    ],
+    [
+     "giống",
+     "giống",
+     "용"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Có cái áo sọc này, vải mỏng hơn, mặc mát. Em vô thử đi.",
+   "rd": "꼬 까이 아오 쏙 나이, 바이 몽 헌, 막 맛. 엠 보 트 디.",
+   "ko": "이 줄무늬 옷이 있어요. 천이 더 얇아서 입으면 시원해요. 들어가서 입어 보세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "áo",
+     "áo",
+     "아오"
+    ],
+    [
+     "sọc",
+     "sọc",
+     "쏙"
+    ],
+    [
+     "vải",
+     "vải",
+     "바이"
+    ],
+    [
+     "mỏng",
+     "mỏng",
+     "몽"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ],
+    [
+     "mặc mát",
+     "mặc mát",
+     "막 맛"
+    ],
+    [
+     "thử",
+     "thử",
+     "트"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Dạ... Chị ơi, cái này vừa nè. Mà em mặc sọc ngang nhìn có mập hông?",
+   "rd": "야... 찌 어이, 까이 나이 브어 네. 마 엠 막 쏙 응앙 년 꼬 멉 홍?",
+   "ko": "네... 저기요, 이건 맞아요. 그런데 제가 가로줄 무늬를 입으면 뚱뚱해 보여요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "vừa",
+     "vừa",
+     "브어"
+    ],
+    [
+     "mặc",
+     "mặc",
+     "막"
+    ],
+    [
+     "sọc",
+     "sọc",
+     "쏙"
+    ],
+    [
+     "nhìn",
+     "nhìn",
+     "년"
+    ],
+    [
+     "mập",
+     "mập",
+     "멉"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Hổng có đâu, nhìn gọn lắm. Chị đảm bảo, hổng đẹp em đem lại chị đổi tiếp.",
+   "rd": "홍 꼬 더우, 년 곤 람. 찌 담 바오, 홍 뎁 엠 뎀 라이 찌 도이 띠엡.",
+   "ko": "전혀요, 아주 날씬해 보여요. 제가 보장해요. 안 예쁘면 다시 가져오세요, 또 바꿔 드릴게요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "nhìn",
+     "nhìn",
+     "년"
+    ],
+    [
+     "gọn",
+     "gọn",
+     "곤"
+    ],
+    [
+     "đảm bảo",
+     "đảm bảo",
+     "담 바오"
+    ],
+    [
+     "hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "đẹp",
+     "đẹp",
+     "뎁"
+    ],
+    [
+     "đem",
+     "đem",
+     "뎀"
+    ],
+    [
+     "đổi",
+     "đổi",
+     "도이"
+    ],
+    [
+     "tiếp",
+     "tiếp",
+     "띠엡"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Thôi, đổi một lần là em ngại lắm rồi. Em lấy cái này.",
+   "rd": "토이, 도이 못 런 라 엠 응아이 람 로이. 엠 러이 까이 나이.",
+   "ko": "아니에요, 한 번 바꾸는 것도 아주 죄송해요. 이걸로 할게요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đổi",
+     "đổi",
+     "도이"
+    ],
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "ngại",
+     "ngại",
+     "응아이"
+    ],
+    [
+     "lấy",
+     "lấy",
+     "러이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Dạ. Cửa hàng chị thực hiện đổi hàng trong bảy ngày, em cứ thoải mái.",
+   "rd": "야. 끄어 항 찌 특 히엔 도이 항 쫑 바이 응아이, 엠 끄 토아이 마이.",
+   "ko": "네. 우리 가게는 7일 안에는 교환해 드리니까 마음 편히 오세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Cửa hàng",
+     "cửa hàng",
+     "끄어 항"
+    ],
+    [
+     "thực hiện",
+     "thực hiện",
+     "특 히엔"
+    ],
+    [
+     "đổi",
+     "đổi",
+     "도이"
+    ],
+    [
+     "hàng",
+     "hàng",
+     "항"
+    ],
+    [
+     "ngày",
+     "ngày",
+     "응아이"
+    ],
+    [
+     "cứ",
+     "cứ",
+     "끄"
+    ],
+    [
+     "thoải mái",
+     "thoải mái",
+     "토아이 마이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "Dạ em cảm ơn chị. Mà sao hôm qua em mặc cỡ vừa ở đây thì đâu có chật ta?",
+   "rd": "야 엠 깜 언 찌. 마 싸오 홈 꽈 엠 막 꺼 브어 어 더이 티 더우 꼬 쩟 따?",
+   "ko": "감사합니다. 그런데 어제 여기서 중간 치수를 입었을 때는 왜 안 꼈을까요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "cảm ơn",
+     "cảm ơn",
+     "깜 언"
+    ],
+    [
+     "hôm qua",
+     "hôm qua",
+     "홈 꽈"
+    ],
+    [
+     "mặc",
+     "mặc",
+     "막"
+    ],
+    [
+     "cỡ",
+     "cỡ",
+     "꺼"
+    ],
+    [
+     "vừa",
+     "vừa",
+     "브어"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "chật",
+     "chật",
+     "쩟"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "tl": "Chắc tại hôm qua em thử áo lúc chưa ăn tối đó em. Lần sau ăn no rồi hãy đi mua đồ nha!",
+   "rd": "짝 따이 홈 꽈 엠 트 아오 룩 쯔어 안 또이 도 엠. 런 싸우 안 노 로이 하이 디 무어 도 냐!",
+   "ko": "아마 어제는 저녁을 먹기 전에 입어 보셔서 그럴 거예요. 다음에는 배부르게 먹고 나서 옷을 사러 오세요!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Chắc",
+     "chắc",
+     "짝"
+    ],
+    [
+     "tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "hôm qua",
+     "hôm qua",
+     "홈 꽈"
+    ],
+    [
+     "thử",
+     "thử",
+     "트"
+    ],
+    [
+     "áo",
+     "áo",
+     "아오"
+    ],
+    [
+     "lúc",
+     "lúc",
+     "룩"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "tối",
+     "tối",
+     "또이"
+    ],
+    [
+     "Lần",
+     "lần",
+     "런"
+    ],
+    [
+     "ăn no",
+     "ăn no",
+     "안 노"
+    ],
+    [
+     "hãy",
+     "hãy",
+     "하이"
+    ],
+    [
+     "đồ",
+     "đồ",
+     "도"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c"
+}
