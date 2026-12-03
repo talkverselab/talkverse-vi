@@ -1,0 +1,101 @@
+{
+ "id": "greet_10",
+ "level": "L2",
+ "part": "인사·만남",
+ "title": "영어를 배우는 대학생",
+ "b": "영어를 배우는 대학생",
+ "writer": "claude",
+ "expressions": [
+  "được chứ",
+  "chịu hông",
+  "mắc cỡ",
+  "oẳn tù tì",
+  "hết trơn"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Anh ơi, em hỏi cái này được hông?",
+   "ko": "저기요, 뭐 하나 물어봐도 돼요?",
+   "tl_f": "Chị ơi, em hỏi cái này được hông?",
+   "ko_f": "저기요, 뭐 하나 물어봐도 돼요?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Được chứ, em hỏi đi.",
+   "ko": "그럼, 물어봐."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Em đang học tiếng Anh. Anh nói chuyện với em mười phút nha?",
+   "ko": "제가 영어를 배우고 있는데요. 10분만 얘기해 주실래요?",
+   "tl_f": "Em đang học tiếng Anh. Chị nói chuyện với em mười phút nha?",
+   "ko_f": "제가 영어를 배우고 있는데요. 10분만 얘기해 주실래요?"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Được, mà anh cũng đang học tiếng Việt đó.",
+   "ko": "좋아, 그런데 나도 베트남어를 배우는 중이야.",
+   "tl_f": "Được, mà chị cũng đang học tiếng Việt đó.",
+   "ko_f": "좋아, 그런데 나도 베트남어를 배우는 중이야."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Vậy năm phút tiếng Anh, năm phút tiếng Việt, chịu hông?",
+   "ko": "그럼 영어 5분, 베트남어 5분, 어때요?"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Chịu. Ai nói trước?",
+   "ko": "좋아. 누가 먼저 해?"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Anh nói trước đi, em mắc cỡ lắm.",
+   "ko": "먼저 하세요, 저는 부끄러워서요.",
+   "tl_f": "Chị nói trước đi, em mắc cỡ lắm.",
+   "ko_f": "먼저 하세요, 저는 부끄러워서요."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Anh cũng mắc cỡ. Hay là mình oẳn tù tì đi?",
+   "ko": "나도 부끄러워. 그럼 가위바위보를 할까?",
+   "tl_f": "Chị cũng mắc cỡ. Hay là mình oẳn tù tì đi?",
+   "ko_f": "나도 부끄러워. 그럼 가위바위보를 할까?"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Rồi. Oẳn tù tì ra cái gì, ra cái này!",
+   "ko": "좋아요. 가위바위보!"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Em thua rồi nha. Nói đi.",
+   "ko": "네가 졌다. 말해 봐."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Ơ… hello. Hết rồi, em quên hết trơn.",
+   "ko": "어… 헬로. 끝이에요, 다 까먹었어요."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Hổng sao, anh cũng chỉ biết \"xin chào\" thôi.",
+   "ko": "괜찮아, 나도 \"씬 짜오\"밖에 몰라.",
+   "tl_f": "Hổng sao, chị cũng chỉ biết \"xin chào\" thôi.",
+   "ko_f": "괜찮아, 나도 \"씬 짜오\"밖에 몰라."
+  }
+ ]
+}

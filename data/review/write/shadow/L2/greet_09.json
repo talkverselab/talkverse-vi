@@ -1,0 +1,89 @@
+{
+ "id": "greet_09",
+ "level": "L2",
+ "part": "인사·만남",
+ "title": "호스텔 공용 주방",
+ "b": "같은 호스텔에 묵는 사람",
+ "writer": "claude",
+ "expressions": [
+  "của chung",
+  "xài",
+  "ghiền",
+  "ăn chung",
+  "coi như"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Bạn ơi, cái nồi này của ai vậy?",
+   "ko": "저기요, 이 냄비는 누구 거예요?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Của chung đó, bạn xài đi.",
+   "ko": "같이 쓰는 거예요, 써요."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Cảm ơn nha. Bạn nấu gì mà thơm dữ vậy?",
+   "ko": "고마워요. 뭘 만드는데 이렇게 냄새가 좋아요?"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Mình kho cá. Bạn ăn được nước mắm hông?",
+   "ko": "생선 조림이요. 느억맘을 먹을 수 있어요?"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Được chứ. Mình ghiền nước mắm luôn.",
+   "ko": "그럼요. 느억맘에 푹 빠졌어요."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ghê vậy. Vậy lát ăn chung nha.",
+   "ko": "대단하네요. 그럼 이따 같이 먹어요."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Thiệt hả? Vậy mình góp trứng chiên.",
+   "ko": "정말요? 그럼 나는 계란부침을 낼게요."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Hay đó. Mà bạn ở phòng mấy?",
+   "ko": "좋네요. 그런데 몇 호실이에요?"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Phòng sáu người, giường trên.",
+   "ko": "6인실, 위층 침대요."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Ủa, vậy bạn là người ngáy tối qua hả?",
+   "ko": "어, 그럼 어젯밤에 코를 곤 사람이 그쪽이에요?"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Đâu có! Mình tưởng bạn ngáy chứ.",
+   "ko": "아니에요! 나는 그쪽이 고는 줄 알았는데요."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Thôi, coi như cái quạt nó ngáy đi.",
+   "ko": "됐어요, 선풍기가 곤 걸로 해요."
+  }
+ ]
+}

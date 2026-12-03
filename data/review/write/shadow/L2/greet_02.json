@@ -1,0 +1,89 @@
+{
+ "id": "greet_02",
+ "level": "L2",
+ "part": "인사·만남",
+ "title": "카페에서 또 마주친 사람",
+ "b": "어제 같은 카페에 있던 손님",
+ "writer": "claude",
+ "expressions": [
+  "phải hông",
+  "quê muốn chết",
+  "hên ghê",
+  "đâu có",
+  "được luôn"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Ủa, hôm qua bạn cũng ngồi bàn này phải hông?",
+   "ko": "어, 어제도 이 자리에 앉아 있었죠?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Đúng rồi. Bạn ngồi kế cửa sổ, uống cà phê sữa đá.",
+   "ko": "맞아요. 창가에 앉아서 연유 커피를 마셨잖아요."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Trời, nhớ kỹ dữ vậy?",
+   "ko": "와, 그걸 그렇게 자세히 기억해요?"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Tại bạn làm đổ ly nước lên máy tính mà.",
+   "ko": "컴퓨터에 물을 쏟았잖아요."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Thôi, đừng nhắc nữa, quê muốn chết.",
+   "ko": "아, 그 얘기는 그만해요, 창피해 죽겠어요."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Máy còn chạy hông?",
+   "ko": "컴퓨터는 아직 돼요?"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Còn, hên ghê. Mà bạn là khách du lịch hả?",
+   "ko": "돼요, 정말 다행이죠. 그런데 여행 왔어요?"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Ừ, mình mới tới Sài Gòn được ba ngày.",
+   "ko": "네, 사이공에 온 지 사흘 됐어요."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Ba ngày mà nói tiếng Việt giỏi vậy?",
+   "ko": "사흘 됐는데 베트남어를 그렇게 잘해요?"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Đâu có, mình chỉ biết gọi cà phê thôi.",
+   "ko": "아니에요, 커피 주문하는 것밖에 몰라요."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Vậy mai ra đây, mình chỉ thêm cho.",
+   "ko": "그럼 내일 또 나와요, 내가 더 알려 줄게요."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Được luôn. Nhưng mai bạn ngồi xa ly nước ra nha.",
+   "ko": "좋아요. 대신 내일은 물컵에서 멀리 앉아요."
+  }
+ ]
+}

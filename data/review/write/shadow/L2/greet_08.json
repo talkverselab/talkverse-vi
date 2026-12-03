@@ -1,0 +1,89 @@
+{
+ "id": "greet_08",
+ "level": "L2",
+ "part": "인사·만남",
+ "title": "요리 수업 짝꿍",
+ "b": "요리 수업에서 짝이 된 사람",
+ "writer": "claude",
+ "expressions": [
+  "mì gói",
+  "khôn quá ha",
+  "bự chảng",
+  "tùm lum",
+  "hổng sao"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Bạn với mình chung nhóm nha. Bạn biết nấu ăn hông?",
+   "ko": "우리 같은 조예요. 요리할 줄 알아요?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Mình biết nấu mì gói thôi.",
+   "ko": "라면만 끓일 줄 알아요."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Vậy là hơn mình rồi. Mình nấu mì còn khét.",
+   "ko": "그럼 나보다 낫네요. 나는 라면도 태워요."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Ủa, vậy sao bạn đi học lớp này?",
+   "ko": "어, 그런데 왜 이 수업을 들어요?"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Tại má mình bắt đi đó.",
+   "ko": "엄마가 가라고 해서요."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Rồi, bữa nay mình làm gỏi cuốn hả?",
+   "ko": "자, 오늘은 고이꾸온을 만드는 거죠?"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ừ. Bạn cuốn đi, mình ngồi coi cho.",
+   "ko": "네. 그쪽이 말아요, 나는 앉아서 봐 줄게요."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Khôn quá ha! Thôi, mỗi người cuốn một nửa.",
+   "ko": "머리 잘 쓰네요! 됐고, 반씩 말아요."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Rồi rồi. Ủa, sao cuốn của bạn bự chảng vậy?",
+   "ko": "알았어요. 어, 그쪽 건 왜 그렇게 커요?"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Tại mình bỏ tôm nhiều quá.",
+   "ko": "새우를 너무 많이 넣어서요."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Còn của mình bị rách tùm lum rồi nè.",
+   "ko": "내 건 여기저기 다 찢어졌어요."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Hổng sao, gỏi cuốn rách thì mình kêu là gỏi trộn.",
+   "ko": "괜찮아요, 찢어진 고이꾸온은 비빔 샐러드라고 부르면 돼요."
+  }
+ ]
+}

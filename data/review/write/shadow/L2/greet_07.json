@@ -1,0 +1,89 @@
+{
+ "id": "greet_07",
+ "level": "L2",
+ "part": "인사·만남",
+ "title": "단골이 된 반미 가게",
+ "b": "반미 가게 주인 아주머니",
+ "writer": "claude",
+ "expressions": [
+  "như cũ",
+  "ăn hoài",
+  "miệng dẻo",
+  "khách quen",
+  "thiếu gì"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Ủa, con lại tới nữa hả? Bữa nay ăn gì?",
+   "ko": "어, 또 왔어? 오늘은 뭘 먹을래?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Dạ, như cũ nha cô. Một ổ bánh mì thịt, hổng ớt.",
+   "ko": "네, 늘 먹던 걸로요. 고기 반미 하나, 고추는 빼고요."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Ăn hoài hổng ngán hả con?",
+   "ko": "맨날 먹어도 안 질리니?"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Dạ hông. Bánh mì cô ngon nhứt xóm mà.",
+   "ko": "아니요. 아주머니 반미가 동네에서 제일 맛있잖아요."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Cái miệng dẻo ghê. Rồi, thêm chả cho con nè.",
+   "ko": "말도 예쁘게 하네. 자, 햄을 더 넣어 줄게."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Con cảm ơn cô. Bao nhiêu vậy cô?",
+   "ko": "감사합니다. 얼마예요?"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Hai chục ngàn. Khách quen, cô hổng lấy thêm.",
+   "ko": "2만 동. 단골이라 더 안 받아."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Dạ, con gởi cô. Mai con ghé nữa nha.",
+   "ko": "네, 여기요. 내일 또 올게요."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Mai cô nghỉ bán rồi con ơi.",
+   "ko": "내일은 장사를 쉬는데."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Hả? Vậy mai con ăn gì bây giờ?",
+   "ko": "네? 그럼 저는 내일 뭘 먹어요?"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Thì ăn phở, ăn cơm tấm. Sài Gòn thiếu gì đồ ăn.",
+   "ko": "쌀국수도 먹고 껌땀도 먹고. 사이공에 먹을 게 얼마나 많은데."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Dạ… mà con chỉ biết nói \"một ổ bánh mì\" thôi cô ơi.",
+   "ko": "네… 그런데 저는 \"반미 하나요\"밖에 말할 줄 몰라요."
+  }
+ ]
+}

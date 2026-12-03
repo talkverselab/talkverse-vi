@@ -1,0 +1,105 @@
+{
+ "id": "greet_03",
+ "level": "L2",
+ "part": "인사·만남",
+ "title": "언어 교환 모임 첫날",
+ "b": "모임에서 처음 만난 대학생",
+ "writer": "claude",
+ "expressions": [
+  "hết trơn",
+  "yên tâm",
+  "chịu liền",
+  "hổng sao",
+  "hợp nhau"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Chào anh, anh mới tới nhóm lần đầu hả?",
+   "ko": "안녕하세요, 모임에 처음 오셨어요?",
+   "tl_f": "Chào chị, chị mới tới nhóm lần đầu hả?",
+   "ko_f": "안녕하세요, 모임에 처음 오셨어요?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Ừ, lần đầu. Anh hơi run.",
+   "ko": "응, 처음이야. 좀 떨리네.",
+   "tl_f": "Ừ, lần đầu. Chị hơi run.",
+   "ko_f": "응, 처음이야. 좀 떨리네."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Run gì, ở đây ai cũng nói sai hết trơn.",
+   "ko": "떨긴요, 여기서는 다들 틀리게 말해요."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Vậy hả? Vậy thì anh yên tâm rồi.",
+   "ko": "그래? 그럼 안심이다.",
+   "tl_f": "Vậy hả? Vậy thì chị yên tâm rồi.",
+   "ko_f": "그래? 그럼 안심이다."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Em tên Vy. Còn anh tên gì?",
+   "ko": "저는 비예요. 이름이 뭐예요?",
+   "tl_f": "Em tên Vy. Còn chị tên gì?",
+   "ko_f": "저는 비예요. 이름이 뭐예요?"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Anh tên Alex. Vy học năm mấy rồi?",
+   "ko": "나는 알렉스야. 비는 몇 학년이야?",
+   "tl_f": "Chị tên Stella. Vy học năm mấy rồi?",
+   "ko_f": "나는 스텔라야. 비는 몇 학년이야?"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Em năm ba. Em đang học tiếng Anh, mà khó muốn xỉu.",
+   "ko": "3학년이에요. 영어를 배우는데 어려워서 쓰러질 것 같아요."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Tiếng Việt cũng vậy đó. Mấy cái dấu làm anh nhức đầu.",
+   "ko": "베트남어도 그래. 성조 때문에 머리가 아파.",
+   "tl_f": "Tiếng Việt cũng vậy đó. Mấy cái dấu làm chị nhức đầu.",
+   "ko_f": "베트남어도 그래. 성조 때문에 머리가 아파."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Vậy mình trao đổi đi. Em dạy dấu, anh dạy em tiếng Anh.",
+   "ko": "그럼 우리 서로 가르쳐 줘요. 저는 성조를 가르치고, 영어는 가르쳐 주세요.",
+   "tl_f": "Vậy mình trao đổi đi. Em dạy dấu, chị dạy em tiếng Anh.",
+   "ko_f": "그럼 우리 서로 가르쳐 줘요. 저는 성조를 가르치고, 영어는 가르쳐 주세요."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Chịu liền. Nhưng anh dạy dở lắm nha.",
+   "ko": "바로 좋아. 그런데 나는 가르치는 걸 영 못해.",
+   "tl_f": "Chịu liền. Nhưng chị dạy dở lắm nha.",
+   "ko_f": "바로 좋아. 그런데 나는 가르치는 걸 영 못해."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Hổng sao, em học cũng dở lắm.",
+   "ko": "괜찮아요, 저도 배우는 걸 영 못해요."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Vậy là hợp nhau quá rồi còn gì.",
+   "ko": "그럼 우리 딱 맞네."
+  }
+ ]
+}
