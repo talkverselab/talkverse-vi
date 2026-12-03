@@ -85,5 +85,141 @@
    "tl": "Dạ, giữ nước thì em làm được liền.",
    "ko": "네, 물 지키는 건 당장 할 수 있어요."
   }
+ ],
+ "para_raw": {
+  "1": [
+   "Em muốn vô nhóm chạy bộ hả?",
+   "Em định tham gia hội chạy bộ đúng hông?"
+  ],
+  "2": [
+   "Dạ. Sáng mai em ghé được hông anh?",
+   "Dạ. Sáng mai em tới chơi được hông anh?"
+  ],
+  "3": [
+   "Được chớ. Năm giờ sáng ở công viên nghen.",
+   "Được chứ. Năm giờ sáng gặp ở công viên nha."
+  ],
+  "4": [
+   "Năm giờ luôn hả? Sớm quá vậy?",
+   "Năm giờ lận hả? Sớm ghê vậy?"
+  ],
+  "5": [
+   "Chạy sớm cho nó mát. Em chuẩn bị xong chưa?",
+   "Chạy sớm cho khỏe. Em sẵn sàng hết chưa?"
+  ],
+  "6": [
+   "Dạ xong rồi. Mà nhóm mình chạy mấy cây?",
+   "Dạ sẵn rồi. Mà tụi mình chạy bao nhiêu cây?"
+  ],
+  "7": [
+   "Mười cây hà.",
+   "Mười cây thôi hà."
+  ],
+  "8": [
+   "Mười cây luôn? Em mới chạy hai cây là hụt hơi rồi.",
+   "Mười cây lận? Em chạy hai cây là mệt xỉu rồi."
+  ],
+  "9": [
+   "Hổng sao đâu, ai mới bắt đầu cũng vậy hết.",
+   "Không sao, mấy bạn mới vô ai cũng vậy à."
+  ],
+  "10": [
+   "Vậy sao em chạy theo kịp mọi người được?",
+   "Vậy rồi em làm sao theo kịp mấy anh chị?"
+  ],
+  "11": [
+   "Từ từ. Em chạy hai cây, rồi ngồi coi nước giùm cả nhóm.",
+   "Cứ từ từ. Em chạy hai cây, rồi đứng giữ nước cho mọi người."
+  ],
+  "12": [
+   "Dạ, giữ nước thì em làm được ngay.",
+   "Dạ, coi nước thì em làm được liền."
+  ]
+ },
+ "para": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Em định tham gia hội chạy bộ đúng hông?",
+   "ko": "달리기 모임에 들어오고 싶다고요?",
+   "from": "gemma"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Dạ. Sáng mai em ghé được hông anh?",
+   "ko": "네. 내일 아침에 가도 돼요?",
+   "from": "gemma"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Được chớ. Năm giờ sáng ở công viên nghen.",
+   "ko": "그럼요. 새벽 5시에 공원에서 봐요.",
+   "from": "gemma"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Năm giờ luôn hả? Sớm quá vậy?",
+   "ko": "5시나요? 그렇게 일찍요?",
+   "from": "gemma"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Chạy sớm cho khỏe. Em sẵn sàng hết chưa?",
+   "ko": "시원할 때 뛰려고요. 준비됐어요?",
+   "from": "gemma"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Dạ sẵn sàng rồi. Mà nhóm mình chạy mấy cây?",
+   "ko": "네, 준비됐어요. 그런데 우리 모임은 몇 킬로를 뛰어요?",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Mười cây hà.",
+   "ko": "10킬로만요.",
+   "from": "gemma"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Mười cây lận? Em mới chạy hai cây là hết hơi rồi.",
+   "ko": "10킬로요? 저는 2킬로만 뛰어도 숨이 차는데요.",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Hổng sao đâu, ai mới bắt đầu cũng vậy hết.",
+   "ko": "괜찮아요, 처음 온 사람은 다 그래요.",
+   "from": "gemma"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Vậy rồi em làm sao theo kịp mấy anh chị?",
+   "ko": "그럼 제가 어떻게 다른 분들을 따라가요?",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Từ từ. Em chạy hai cây, rồi ngồi coi nước giùm cả nhóm.",
+   "ko": "천천히 해요. 2킬로를 뛰고 나서 앉아서 모임 물을 지켜요.",
+   "from": "gemma"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Dạ, giữ nước thì em làm được ngay.",
+   "ko": "네, 물 지키는 건 당장 할 수 있어요.",
+   "from": "gemma"
+  }
  ]
 }

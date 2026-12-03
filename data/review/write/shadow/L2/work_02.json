@@ -85,5 +85,141 @@
    "tl": "Hai cái đầu của mình cộng lại chắc mới bằng một.",
    "ko": "우리 머리 둘을 합쳐야 겨우 하나일걸."
   }
+ ],
+ "para_raw": {
+  "1": [
+   "Bạn xong bài tập chưa? Mai cô kiểm tra rồi đó.",
+   "Làm bài tập xong chưa bạn? Mai cô coi bài đó."
+  ],
+  "2": [
+   "Chưa, tui mới làm được phân nửa hà.",
+   "Hổng xong. Tui mới làm được một nửa thôi."
+  ],
+  "3": [
+   "Câu ba bạn làm sao rồi?",
+   "Câu ba bạn giải thế nào?"
+  ],
+  "4": [
+   "Câu ba tui chả hiểu gì luôn.",
+   "Câu ba tui nhìn vô hổng hiểu gì hết."
+  ],
+  "5": [
+   "Tui cũng thế. Còn câu bốn thì sao?",
+   "Tui cũng vậy nè. Còn câu bốn làm được hông?"
+  ],
+  "6": [
+   "Câu bốn tui định hỏi bạn nè.",
+   "Câu bốn tui đang tính hỏi bạn đây."
+  ],
+  "7": [
+   "Ủa, vậy rồi bạn làm được câu nào đâu?",
+   "Hả, vậy nãy giờ bạn làm được câu nào vậy?"
+  ],
+  "8": [
+   "Câu một, ghi tên với ngày tháng thôi.",
+   "Câu một, điền tên với ngày tháng nè."
+  ],
+  "9": [
+   "Trời ơi. Thôi, cho tui mượn chép câu một đi.",
+   "Trời đất ơi. Thôi, cho tui chép câu một cho rồi."
+  ],
+  "10": [
+   "Câu đó bạn tự làm đi chứ, tên bạn mà.",
+   "Câu đó phải tự viết chứ, tên bạn chứ ai."
+  ],
+  "11": [
+   "Ờ ha. Vậy mình làm chung đi, hai người tính chắc hơn.",
+   "Ờ đúng rồi. Vậy mình ngồi làm cùng, hai cái đầu chắc hơn một."
+  ],
+  "12": [
+   "Hai cái đầu mình cộng lại chắc chưa bằng một nữa.",
+   "Hai cái đầu tụi mình gộp lại chắc mới được một."
+  ]
+ },
+ "para": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Bạn xong bài tập chưa? Mai cô kiểm tra rồi đó.",
+   "ko": "숙제 다 했어? 내일 선생님이 검사하셔.",
+   "from": "gemma"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Chưa, tui mới hoàn thành được phân nửa hà.",
+   "ko": "아직. 이제 절반을 끝냈어.",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Câu ba bạn làm sao rồi?",
+   "ko": "3번은 어떻게 했어?",
+   "from": "gemma"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Câu ba tui chả hiểu gì luôn.",
+   "ko": "3번은 하나도 모르겠어.",
+   "from": "gemma"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Tui cũng vậy nè. Còn câu bốn làm được hông?",
+   "ko": "나도 그래. 4번은?",
+   "from": "gemma"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Câu bốn tui định hỏi bạn nè.",
+   "ko": "4번은 너한테 물어보려고 했는데.",
+   "from": "gemma"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ủa, vậy rồi bạn làm được câu nào đâu?",
+   "ko": "어, 그럼 너는 몇 번을 풀었어?",
+   "from": "gemma"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Câu một, ghi tên với ngày tháng thôi.",
+   "ko": "1번, 이름이랑 날짜 쓰기.",
+   "from": "gemma"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Trời ơi. Thôi, cho tui mượn chép câu một đi.",
+   "ko": "세상에. 됐어, 1번을 베끼게 해 줘.",
+   "from": "gemma"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Câu đó bạn tự làm đi chứ, tên bạn mà.",
+   "ko": "그건 네가 직접 써야지, 네 이름이잖아.",
+   "from": "gemma"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Ờ ha. Vậy mình làm chung đi, hai người tính chắc hơn.",
+   "ko": "아 참. 그럼 같이 앉아서 하자, 머리 둘이 하나보다 낫겠지.",
+   "from": "gemma"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Hai cái đầu mình cộng lại chắc chưa bằng một nữa.",
+   "ko": "우리 머리 둘을 합쳐야 겨우 하나일걸.",
+   "from": "gemma"
+  }
  ]
 }

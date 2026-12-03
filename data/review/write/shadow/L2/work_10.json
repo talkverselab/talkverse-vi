@@ -85,5 +85,141 @@
    "tl": "Bạn cũng vậy. Mai đừng họp ba lần nữa nha.",
    "ko": "너도. 내일은 회의를 세 번 하지 말자."
   }
+ ],
+ "para_raw": {
+  "1": [
+   "Tan ca rồi. Bạn về chưa?",
+   "Hết giờ làm rồi. Bạn về chưa?"
+  ],
+  "2": [
+   "Về nè. Nay mệt muốn chết luôn.",
+   "Về rồi. Bữa nay đuối quá chừng."
+  ],
+  "3": [
+   "Tui cũng thế. Một ngày họp tới ba lần.",
+   "Tui cũng vậy nè. Sáng giờ họp ba bận rồi."
+  ],
+  "4": [
+   "Đi làm là vậy đó mà.",
+   "Kiếp đi làm nó vậy rồi."
+  ],
+  "5": [
+   "Bạn đi thẳng về nhà hay đi đâu?",
+   "Bạn về nhà luôn hay ghé đâu hông?"
+  ],
+  "6": [
+   "Về gọi cho ba mẹ. Lâu rồi tui hông gọi.",
+   "Về điện cho ba mẹ. Hết mấy bữa rồi tui chưa gọi."
+  ],
+  "7": [
+   "Ba mẹ bạn có hay hối 'chừng nào về' hông?",
+   "Ba mẹ bạn có hay hỏi 'khi nào mới về' hông?"
+  ],
+  "8": [
+   "Hỏi suốt. Rồi còn hỏi 'ăn gì chưa' nữa.",
+   "Hỏi miết hà. Còn hỏi 'ăn cơm chưa' nữa chớ."
+  ],
+  "9": [
+   "Ba mẹ ở đâu cũng vậy hết ha.",
+   "Ba mẹ chỗ nào cũng giống nhau thiệt ha."
+  ],
+  "10": [
+   "Ừ. Thôi, tui đi đây. Bye nha.",
+   "Ừ. Thôi, tui về nha. Tạm biệt."
+  ],
+  "11": [
+   "Tạm biệt. Mai gặp, nhớ ngủ sớm đó.",
+   "Bye nha. Mai gặp, ngủ sớm đi nhen."
+  ],
+  "12": [
+   "Bạn cũng vậy. Mai đừng để họp ba lần nữa nha.",
+   "Bạn cũng thế. Mai mong là hông bị họp ba lần nữa."
+  ]
+ },
+ "para": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Tan làm rồi. Bạn về chưa nè?",
+   "ko": "퇴근 시간이야. 이제 가?",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Về nè. Nay mệt muốn xỉu luôn.",
+   "ko": "가. 오늘은 피곤해서 쓰러질 것 같아.",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Tui cũng vậy nè. Sáng giờ họp ba bận rồi.",
+   "ko": "나도 그래. 하루에 회의를 세 번이나 했어.",
+   "from": "gemma"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Cuộc sống đi làm nó vậy rồi.",
+   "ko": "직장 생활이 그런 거지.",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Bạn đi thẳng về nhà hay đi đâu?",
+   "ko": "집으로 가, 아니면 어디 들러?",
+   "from": "gemma"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Về gọi cho ba mẹ. Lâu rồi tui hông gọi.",
+   "ko": "가서 부모님께 전화하려고. 전화한 지 오래됐어.",
+   "from": "gemma"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ba mẹ bạn có hay hối \"chừng nào về\" hông?",
+   "ko": "부모님이 \"언제 오니\" 하고 자주 물으셔?",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Hỏi suốt. Rồi còn hỏi \"ăn gì chưa\" nữa.",
+   "ko": "맨날 물으셔. \"밥은 먹었니\"도 물으시고.",
+   "from": "gemma"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Ba mẹ ở đâu cũng vậy hết ha.",
+   "ko": "부모님은 어디나 똑같네.",
+   "from": "gemma"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Ừ. Thôi, tui về nha. Tạm biệt.",
+   "ko": "응. 그럼 나 간다. 안녕.",
+   "from": "gemma"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Tạm biệt. Mai gặp, nhớ ngủ sớm đó.",
+   "ko": "잘 가. 내일 봐, 일찍 자.",
+   "from": "gemma"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Bạn cũng vậy. Mai đừng để họp ba lần nữa nha.",
+   "ko": "너도. 내일은 회의를 세 번 하지 말자.",
+   "from": "gemma"
+  }
  ]
 }

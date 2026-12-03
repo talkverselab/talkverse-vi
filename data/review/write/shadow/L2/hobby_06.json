@@ -101,5 +101,157 @@
    "tl_f": "Thì chị hy vọng tuần sau chị dám thử.",
    "ko_f": "다음 주에는 용기가 나기를 바라는 거죠."
   }
+ ],
+ "para_raw": {
+  "1": [
+   "Nay anh uống món cũ hả?",
+   "Hôm nay anh lấy như mọi khi hả?"
+  ],
+  "2": [
+   "Chờ chút, nay anh tính đổi món xíu.",
+   "Khoan đã, bữa nay anh muốn thử cái khác."
+  ],
+  "3": [
+   "Dạ, vậy anh uống thử cà phê muối nha?",
+   "Dạ, hay anh thử món cà phê muối xem sao?"
+  ],
+  "4": [
+   "Cà phê mà cho muối vô hả? Để anh coi đã.",
+   "Cà phê mà bỏ muối thiệt hả? Để anh nghĩ xíu."
+  ],
+  "5": [
+   "Ngon lắm luôn. Vừa mặn vừa béo.",
+   "Đậm đà lắm. Có vị mặn mặn béo béo."
+  ],
+  "6": [
+   "Hay uống cà phê trứng đi?",
+   "Còn cà phê trứng thì sao?"
+  ],
+  "7": [
+   "Dạ có. Hoặc cà phê dừa, uống mát lắm.",
+   "Có luôn. Hay anh thử cà phê dừa cho mát."
+  ],
+  "8": [
+   "Nhiều món quá, anh hổng biết chọn cái nào.",
+   "Nhiều quá hà, anh phân vân hổng biết sao."
+  ],
+  "9": [
+   "Vậy để em chọn cho anh nha?",
+   "Hay là để em chọn giúp cho nè?"
+  ],
+  "10": [
+   "Thôi... cứ cho anh cà phê sữa đá như cũ đi.",
+   "Thôi... lấy cho anh sữa đá như mọi khi đi."
+  ],
+  "11": [
+   "Dạ, em biết liền mà. Tuần nào anh cũng đòi đổi.",
+   "Dạ, đúng rồi. Tuần nào anh cũng nói muốn thử món mới."
+  ],
+  "12": [
+   "Thì anh mong là tuần sau anh dám thử.",
+   "Thì anh hy vọng tuần tới anh sẽ dám đổi."
+  ]
+ },
+ "para": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Nay anh uống như cũ hả?",
+   "ko": "오늘도 늘 드시던 걸로 드려요?",
+   "from": "gemma+claude",
+   "tl_f": "Nay chị uống như cũ hả?",
+   "ko_f": "오늘도 늘 드시던 걸로 드려요?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Khoan đã, bữa nay anh muốn thay đổi xíu.",
+   "ko": "잠깐만요, 오늘은 좀 바꿔 보고 싶어요.",
+   "from": "gemma+claude",
+   "tl_f": "Khoan đã, bữa nay chị muốn thay đổi xíu.",
+   "ko_f": "잠깐만요, 오늘은 좀 바꿔 보고 싶어요."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Dạ, vậy anh uống thử cà phê muối nha?",
+   "ko": "네, 그럼 소금 커피는 어떠세요?",
+   "from": "gemma",
+   "tl_f": "Dạ, vậy chị uống thử cà phê muối nha?",
+   "ko_f": "네, 그럼 소금 커피는 어떠세요?"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Cà phê mà bỏ muối thiệt hả? Để anh suy nghĩ xíu.",
+   "ko": "커피에 소금을 넣어요? 좀 생각해 볼게요.",
+   "from": "gemma+claude",
+   "tl_f": "Cà phê mà bỏ muối thiệt hả? Để chị suy nghĩ xíu.",
+   "ko_f": "커피에 소금을 넣어요? 좀 생각해 볼게요."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Ngon lắm luôn. Vừa mặn vừa béo.",
+   "ko": "맛있어요. 짭짤하고 고소해요.",
+   "from": "gemma"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Hay uống cà phê trứng đi?",
+   "ko": "아니면 달걀 커피는요?",
+   "from": "gemma"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Dạ có. Hoặc cà phê dừa, uống mát lắm.",
+   "ko": "그것도 있어요. 아니면 코코넛 커피요, 시원해요.",
+   "from": "gemma"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Nhiều món quá, anh hổng biết quyết định sao.",
+   "ko": "너무 많아서 어떻게 정해야 할지 모르겠어요.",
+   "from": "gemma+claude",
+   "tl_f": "Nhiều món quá, chị hổng biết quyết định sao.",
+   "ko_f": "너무 많아서 어떻게 정해야 할지 모르겠어요."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Vậy để em chọn cho anh nha?",
+   "ko": "그럼 제가 골라 드릴까요?",
+   "from": "gemma"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Thôi... cứ cho anh cà phê sữa đá như cũ đi.",
+   "ko": "아니에요… 그냥 늘 먹던 연유 커피로 주세요.",
+   "from": "gemma",
+   "tl_f": "Thôi... cứ cho chị cà phê sữa đá như cũ đi.",
+   "ko_f": "아니에요… 그냥 늘 먹던 연유 커피로 주세요."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Dạ, em biết liền mà. Tuần nào anh cũng đòi thay đổi.",
+   "ko": "네, 그럴 줄 알았어요. 매주 바꿔 보고 싶다고 하시잖아요.",
+   "from": "gemma+claude",
+   "tl_f": "Dạ, em biết liền mà. Tuần nào chị cũng đòi thay đổi.",
+   "ko_f": "네, 그럴 줄 알았어요. 매주 바꿔 보고 싶다고 하시잖아요."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Thì anh hy vọng tuần tới anh sẽ dám đổi.",
+   "ko": "다음 주에는 용기가 나기를 바라는 거죠.",
+   "from": "gemma",
+   "tl_f": "Thì chị hy vọng tuần tới chị sẽ dám đổi.",
+   "ko_f": "다음 주에는 용기가 나기를 바라는 거죠."
+  }
  ]
 }

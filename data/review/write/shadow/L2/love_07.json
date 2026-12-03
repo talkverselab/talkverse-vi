@@ -103,5 +103,159 @@
    "tl": "Thích mới khó trả lời đó.",
    "ko": "좋아하니까 답하기가 어려운 거예요."
   }
+ ],
+ "para_raw": {
+  "1": [
+   "Tối qua sao em hổng rep tin nhắn anh vậy?",
+   "Hồi tối qua sao em hổng trả lời anh?"
+  ],
+  "2": [
+   "Xin lỗi anh, tại em ngủ quên mất rồi.",
+   "Em xin lỗi, nãy em ngủ quên mất tiêu."
+  ],
+  "3": [
+   "Anh đợi tới tận mười hai giờ luôn đó.",
+   "Anh chờ tới mười hai giờ đêm luôn đó."
+  ],
+  "4": [
+   "Vậy hả? Thương anh ghê.",
+   "Thiệt vậy luôn? Tội nghiệp anh quá."
+  ],
+  "5": [
+   "Mà anh thấy em có đăng hình lúc mười một giờ.",
+   "Mà anh thấy em đăng hình lúc mười một giờ nè."
+  ],
+  "6": [
+   "Ủa... anh thấy rồi hả?",
+   "Ơ... anh coi thấy hả?"
+  ],
+  "7": [
+   "Thấy chớ. Hình tô phở to đùng à.",
+   "Thấy chớ. Cái hình tô phở bự chà bá."
+  ],
+  "8": [
+   "Thôi được rồi, em khai thiệt nè.",
+   "Thôi thôi, để em nói thiệt cho anh nghe."
+  ],
+  "9": [
+   "Ừ, nói tui nghe coi.",
+   "Ừ, nói đi xem nào."
+  ],
+  "10": [
+   "Em viết rồi xóa hoài, hổng biết trả lời sao cho đúng.",
+   "Em cứ viết đi viết lại, mà hổng biết nói sao cho hay."
+  ],
+  "11": [
+   "Trời, làm anh cứ tưởng em hổng thích anh.",
+   "Trời đất, vậy mà anh cứ ngỡ em hổng thích anh."
+  ],
+  "12": [
+   "Vì thích nên mới khó trả lời đó.",
+   "Tại thích nên em mới khó nói đó."
+  ]
+ },
+ "para": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Tối qua sao em hổng rep tin nhắn anh vậy?",
+   "ko": "어젯밤에 왜 내 문자에 답을 안 했어요?",
+   "from": "gemma",
+   "tl_f": "Tối qua sao anh hổng rep tin nhắn em vậy?",
+   "ko_f": "어젯밤에 왜 내 문자에 답을 안 했어요?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Em xin lỗi, nãy em ngủ quên mất tiêu.",
+   "ko": "미안해요, 깜빡 잠들어 버렸어요.",
+   "from": "gemma",
+   "tl_f": "Anh xin lỗi, nãy anh ngủ quên mất tiêu.",
+   "ko_f": "미안해요, 깜빡 잠들어 버렸어요."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Anh đợi tới tận mười hai giờ lận đó.",
+   "ko": "12시까지나 기다렸어요.",
+   "from": "gemma+claude",
+   "tl_f": "Em đợi tới tận mười hai giờ lận đó.",
+   "ko_f": "12시까지나 기다렸어요."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Vậy hả? Thương anh ghê.",
+   "ko": "정말요? 미안해서 어떡해요.",
+   "from": "gemma",
+   "tl_f": "Vậy hả? Thương em ghê.",
+   "ko_f": "정말요? 미안해서 어떡해요."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Mà anh thấy em có đăng hình lúc mười một giờ.",
+   "ko": "그런데 11시에 사진을 올린 걸 봤는데요.",
+   "from": "gemma",
+   "tl_f": "Mà em thấy anh có đăng hình lúc mười một giờ.",
+   "ko_f": "그런데 11시에 사진을 올린 걸 봤는데요."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ủa... anh thấy rồi hả?",
+   "ko": "어… 봤어요?",
+   "from": "gemma",
+   "tl_f": "Ủa... em thấy rồi hả?",
+   "ko_f": "어… 봤어요?"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Thấy chớ. Cái hình tô phở bự chảng.",
+   "ko": "봤죠. 엄청 큰 쌀국수 사진을요.",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Thôi thôi, để em nói thiệt cho anh nghe.",
+   "ko": "알았어요, 솔직히 말할게요.",
+   "from": "gemma",
+   "tl_f": "Thôi thôi, để anh nói thiệt cho em nghe.",
+   "ko_f": "알았어요, 솔직히 말할게요."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Ừ, nói đi xem nào.",
+   "ko": "네, 말해 봐요.",
+   "from": "gemma"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Em viết rồi xóa hoài, hổng biết trả lời sao cho đúng.",
+   "ko": "썼다 지웠다를 계속했는데, 어떻게 답해야 좋을지 모르겠더라고요.",
+   "from": "gemma",
+   "tl_f": "Anh viết rồi xóa hoài, hổng biết trả lời sao cho đúng.",
+   "ko_f": "썼다 지웠다를 계속했는데, 어떻게 답해야 좋을지 모르겠더라고요."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Trời, làm anh cứ tưởng em hổng thích anh.",
+   "ko": "아이고, 나는 나를 안 좋아하는 줄 알았잖아요.",
+   "from": "gemma",
+   "tl_f": "Trời, làm em cứ tưởng anh hổng thích em.",
+   "ko_f": "아이고, 나는 나를 안 좋아하는 줄 알았잖아요."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Vì thích nên mới khó trả lời đó.",
+   "ko": "좋아하니까 답하기가 어려운 거예요.",
+   "from": "gemma"
+  }
  ]
 }

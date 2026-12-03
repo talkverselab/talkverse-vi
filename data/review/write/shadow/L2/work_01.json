@@ -85,5 +85,141 @@
    "tl": "Được. Mà nếu cô hỏi thì tui hổng quen bạn đó nha.",
    "ko": "좋아. 근데 선생님이 물으시면 나는 너를 모르는 거야."
   }
+ ],
+ "para_raw": {
+  "1": [
+   "Chào bạn nha. Chỗ này có ai ngồi chưa vậy?",
+   "Hi bạn. Chỗ này có người ngồi chưa?"
+  ],
+  "2": [
+   "Chưa nè. Bạn mới nhập học lớp mình hả?",
+   "Hổng có. Bạn mới vô học lớp này hả?"
+  ],
+  "3": [
+   "Ừ, nay buổi đầu tui đi học. Thấy hơi run.",
+   "Đúng rồi, nay buổi đầu tiên. Tui hơi lo lắng."
+  ],
+  "4": [
+   "Lo chi vậy. Cô hiền lắm, có điều bài tập hơi bị nhiều.",
+   "Lo gì đâu. Cô dễ tính lắm, mà bài tập thì hơi nhiều."
+  ],
+  "5": [
+   "Nhiều tới mức nào?",
+   "Mà nhiều cỡ nào vậy?"
+  ],
+  "6": [
+   "Mỗi ngày phải viết tới hai chục câu đó.",
+   "Ngày nào cũng viết hai chục câu hết."
+  ],
+  "7": [
+   "Hai chục câu luôn? thiệt tình tui mới biết viết mười câu.",
+   "Hai chục câu hả? Tui mới biết có mười câu thôi hà."
+  ],
+  "8": [
+   "Thì viết mười câu đó hai lần là xong.",
+   "Vậy thì cứ viết mười câu đó hai lượt đi."
+  ],
+  "9": [
+   "Ha ha, làm vậy mà cũng được hả trời?",
+   "Ha ha, làm kiểu đó mà được luôn hả?"
+  ],
+  "10": [
+   "Tui toàn làm vậy không hà, cô hổng nói gì đâu.",
+   "Tui làm vậy suốt, cô cũng đâu có nói gì."
+  ],
+  "11": [
+   "Vậy mình làm quen nha. Ngồi chung bàn luôn đi.",
+   "Vậy mình làm quen nhen. Ngồi cùng bàn cho vui."
+  ],
+  "12": [
+   "Ok. Mà lát cô hỏi thì tui hổng quen bạn nha.",
+   "Được thôi. Mà nếu cô có hỏi thì tui giả bộ hổng quen nha."
+  ]
+ },
+ "para": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Chào bạn nha. Chỗ này có ai ngồi chưa vậy?",
+   "ko": "안녕. 여기 자리 있어?",
+   "from": "gemma"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Chưa nè. Bạn mới nhập học lớp mình hả?",
+   "ko": "아니. 우리 반에 새로 왔어?",
+   "from": "gemma"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Ừ, nay buổi đầu tui đi học. Thấy hơi run.",
+   "ko": "응, 오늘이 첫날이야. 좀 걱정돼.",
+   "from": "gemma"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Lo gì đâu. Cô dễ tính lắm, mà bài tập thì hơi nhiều.",
+   "ko": "걱정은 뭘. 선생님은 편한데 숙제가 많아.",
+   "from": "gemma"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Nhiều tới mức nào?",
+   "ko": "얼마나 많아?",
+   "from": "gemma"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Mỗi ngày phải viết tới hai chục câu đó.",
+   "ko": "매일 문장 스무 개를 써.",
+   "from": "gemma"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Hai chục câu luôn? Thật sự tui mới biết viết mười câu.",
+   "ko": "스무 개? 솔직히 나는 문장을 열 개밖에 몰라.",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Thì viết mười câu đó hai lần là xong.",
+   "ko": "그럼 그 열 개를 두 번 써.",
+   "from": "gemma"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Ha ha, làm như vậy mà cũng được hả trời?",
+   "ko": "하하, 그렇게 해도 돼?",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Tui toàn làm vậy không hà, cô hổng nói gì đâu.",
+   "ko": "나는 맨날 그렇게 해, 선생님이 아직 아무 말도 안 하셨어.",
+   "from": "gemma"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Vậy mình làm quen nhen. Ngồi cùng bàn cho vui.",
+   "ko": "그럼 우리 친하게 지내자. 짝이 되는 거야.",
+   "from": "gemma"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Được thôi. Mà nếu cô có hỏi thì tui giả bộ hổng quen nha.",
+   "ko": "좋아. 근데 선생님이 물으시면 나는 너를 모르는 거야.",
+   "from": "gemma"
+  }
  ]
 }

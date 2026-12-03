@@ -104,5 +104,161 @@
    "tl": "Dạ, chừng bốn trăm ngàn nữa.",
    "ko": "네, 한 40만 동어치요."
   }
+ ],
+ "para_raw": {
+  "1": [
+   "Em ơi, tính tiền cho anh với.",
+   "Em ơi, thanh toán giùm anh nha."
+  ],
+  "2": [
+   "Dạ, tổng cộng là bốn mươi lăm ngàn ạ.",
+   "Dạ, hết bốn mươi lăm ngàn nha anh."
+  ],
+  "3": [
+   "Anh thanh toán thẻ được hông?",
+   "Anh dùng thẻ được hông em?"
+  ],
+  "4": [
+   "Dạ được. Anh có cần lấy túi hông?",
+   "Dạ được. Anh có lấy bịch nilon hông?"
+  ],
+  "5": [
+   "Hổng cần em, anh có túi rồi.",
+   "Thôi em, anh có mang túi theo rồi."
+  ],
+  "6": [
+   "Dạ. Mà thẻ này hổng quẹt được anh ơi.",
+   "Dạ. Ủa, cái thẻ này hổng nhận anh ơi."
+  ],
+  "7": [
+   "Vậy sao? Vậy anh trả tiền mặt nha.",
+   "Vậy hả? Để anh trả tiền mặt cho."
+  ],
+  "8": [
+   "Dạ. Anh đưa tờ năm trăm ngàn hả? Em hổng đủ tiền thối.",
+   "Dạ. Anh trả năm trăm ngàn ạ? Em hổng có đủ tiền trả lại."
+  ],
+  "9": [
+   "Anh hổng có tờ nào nhỏ hơn.",
+   "Anh hổng có tiền lẻ em ơi."
+  ],
+  "10": [
+   "Dạ, vậy anh lấy thêm món gì đi cho đủ.",
+   "Dạ, vậy anh mua thêm cái gì cho vừa đủ đi."
+  ],
+  "11": [
+   "Thêm bao nhiêu nữa thì đủ em?",
+   "Còn thiếu bao nhiêu nữa mới đủ?"
+  ],
+  "12": [
+   "Dạ, tầm bốn trăm ngàn nữa anh.",
+   "Dạ, khoảng bốn trăm ngàn nữa ạ."
+  ]
+ },
+ "para": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Em ơi, tính tiền cho anh với.",
+   "ko": "저기요, 계산해 주세요.",
+   "from": "gemma",
+   "tl_f": "Em ơi, tính tiền cho chị với.",
+   "ko_f": "저기요, 계산해 주세요."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Dạ, hết bốn mươi lăm ngàn nha anh.",
+   "ko": "네, 전부 4만 5천 동입니다.",
+   "from": "gemma",
+   "tl_f": "Dạ, hết bốn mươi lăm ngàn nha chị.",
+   "ko_f": "네, 전부 4만 5천 동입니다."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Anh quẹt thẻ được hông em?",
+   "ko": "카드로 돼요?",
+   "from": "gemma+claude",
+   "tl_f": "Chị quẹt thẻ được hông em?",
+   "ko_f": "카드로 돼요?"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Dạ được. Anh có cần lấy túi hông?",
+   "ko": "네, 됩니다. 봉투 드릴까요?",
+   "from": "gemma",
+   "tl_f": "Dạ được. Chị có cần lấy túi hông?",
+   "ko_f": "네, 됩니다. 봉투 드릴까요?"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Khỏi em, anh có mang túi theo rồi.",
+   "ko": "괜찮아요, 가방이 있어요.",
+   "from": "gemma+claude",
+   "tl_f": "Khỏi em, chị có mang túi theo rồi.",
+   "ko_f": "괜찮아요, 가방이 있어요."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Dạ. Mà thẻ này hổng quẹt được anh ơi.",
+   "ko": "네. 어, 이 카드는 결제가 안 되는데요.",
+   "from": "gemma",
+   "tl_f": "Dạ. Mà thẻ này hổng quẹt được chị ơi.",
+   "ko_f": "네. 어, 이 카드는 결제가 안 되는데요."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Vậy sao? Vậy anh trả tiền mặt nha.",
+   "ko": "그래요? 그럼 현금으로 낼게요.",
+   "from": "gemma",
+   "tl_f": "Vậy sao? Vậy chị trả tiền mặt nha.",
+   "ko_f": "그래요? 그럼 현금으로 낼게요."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Dạ. Anh đưa tờ năm trăm ngàn hả? Em hổng đủ tiền thối.",
+   "ko": "네. 50만 동짜리를 주시는 거예요? 거스름돈이 모자라요.",
+   "from": "gemma",
+   "tl_f": "Dạ. Chị đưa tờ năm trăm ngàn hả? Em hổng đủ tiền thối.",
+   "ko_f": "네. 50만 동짜리를 주시는 거예요? 거스름돈이 모자라요."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Anh hổng có tờ nào nhỏ hơn.",
+   "ko": "더 작은 돈이 없어요.",
+   "from": "gemma",
+   "tl_f": "Chị hổng có tờ nào nhỏ hơn.",
+   "ko_f": "더 작은 돈이 없어요."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Dạ, vậy anh lấy thêm món gì đi cho đủ.",
+   "ko": "네, 그럼 뭘 더 사서 맞춰 주세요.",
+   "from": "gemma",
+   "tl_f": "Dạ, vậy chị lấy thêm món gì đi cho đủ.",
+   "ko_f": "네, 그럼 뭘 더 사서 맞춰 주세요."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Thêm bao nhiêu nữa thì đủ em?",
+   "ko": "얼마나 더 사면 돼요?",
+   "from": "gemma"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Dạ, tầm bốn trăm ngàn nữa anh.",
+   "ko": "네, 한 40만 동어치요.",
+   "from": "gemma"
+  }
  ]
 }

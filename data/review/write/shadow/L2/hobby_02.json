@@ -85,5 +85,141 @@
    "tl": "Tui đâu có kể. Tui chỉ nói bạn nhớ chuẩn bị khăn giấy thôi.",
    "ko": "말한 게 아니야. 휴지를 준비하라고만 한 거지."
   }
+ ],
+ "para_raw": {
+  "1": [
+   "Sao mắt đỏ ngầu vậy? Mới khóc hả?",
+   "Sao mắt bạn đỏ thế kia? Có khóc không vậy?"
+  ],
+  "2": [
+   "Hổng có. Tối qua tui cày phim, thức trắng đêm luôn.",
+   "Đâu có đâu. Tối qua tui mải coi phim nên thức tới sáng."
+  ],
+  "3": [
+   "Phim gì mà cuốn dữ vậy?",
+   "Phim gì mà hấp dẫn dữ vậy trời?"
+  ],
+  "4": [
+   "Phim về bác sĩ đó. Coi một tập là ghiền hổng dứt được.",
+   "Phim bác sĩ nè. Vô coi một tập là hổng dừng lại được."
+  ],
+  "5": [
+   "Rồi cuối cùng hai nhân vật chính có yêu nhau hông?",
+   "Thế cuối cùng hai người đó có tới với nhau hông?"
+  ],
+  "6": [
+   "Ủa, bạn cũng đang coi phim này hả?",
+   "Ơ, bạn cũng biết phim này hả?"
+  ],
+  "7": [
+   "Tui mới coi tới tập năm thôi.",
+   "Tui coi được tới tập năm rồi."
+  ],
+  "8": [
+   "Vậy cấm nói trước nha, tui mới coi tới tập mười.",
+   "Vậy đừng có spoil nha, tui mới coi tới tập mười thôi."
+  ],
+  "9": [
+   "Ủa, bạn coi xa hơn tui mà. Bạn mới là người hổng được kể.",
+   "Ơ, bạn coi nhiều hơn tui mà. Bạn mới là người đừng kể đó."
+  ],
+  "10": [
+   "Ờ ha. Mà tới tập tám là chắc chắn bạn khóc cho coi.",
+   "Đúng rồi ha. Mà coi tới tập tám là bạn sẽ khóc chắc."
+  ],
+  "11": [
+   "Trời đất, đã kêu đừng kể rồi mà!",
+   "Trời ơi, tui nói là đừng có kể mà!"
+  ],
+  "12": [
+   "Tui có kể đâu. Tui chỉ nhắc bạn chuẩn bị sẵn khăn giấy thôi.",
+   "Tui đâu có spoil. Tui chỉ dặn bạn lo kiếm khăn giấy đi."
+  ]
+ },
+ "para": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Sao mắt đỏ ngầu vậy? Mới khóc hả?",
+   "ko": "눈이 왜 그렇게 빨개? 울었어?",
+   "from": "gemma"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Đâu có đâu. Tối qua tui mải coi phim nên thức tới sáng.",
+   "ko": "아니야. 어젯밤에 드라마를 보느라 아침까지 안 잤어.",
+   "from": "gemma"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Phim gì mà thú vị dữ vậy trời?",
+   "ko": "무슨 드라마인데 그렇게 재미있어?",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Phim về bác sĩ đó. Coi một tập là ghiền hổng dứt được.",
+   "ko": "의사 드라마. 한 편을 보면 멈출 수가 없어.",
+   "from": "gemma"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Rồi cuối cùng hai nhân vật chính có yêu nhau hông?",
+   "ko": "그래서 결국 주인공 둘은 서로 좋아하게 돼?",
+   "from": "gemma"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ủa, bạn cũng đang coi phim này hả?",
+   "ko": "어, 너도 그 드라마를 봐?",
+   "from": "gemma"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Tui mới coi tới tập năm thôi.",
+   "ko": "나는 5화까지 봤어.",
+   "from": "gemma"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Vậy đừng kể trước nha, tui mới coi tới tập mười thôi.",
+   "ko": "그럼 말하지 마, 나는 이제 10화까지 봤어.",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Ơ, bạn coi nhiều hơn tui mà. Bạn mới là người đừng kể đó.",
+   "ko": "어, 네가 나보다 많이 봤잖아. 말하면 안 되는 사람은 너지.",
+   "from": "gemma"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Ờ ha. Mà tới tập tám là chắc chắn bạn khóc cho coi.",
+   "ko": "아 참. 근데 8화에서는 너 틀림없이 울 거야.",
+   "from": "gemma"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Trời đất, đã kêu đừng kể rồi mà!",
+   "ko": "아이고, 말하지 말라니까!",
+   "from": "gemma"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Tui có kể đâu. Tui chỉ nhắc bạn chuẩn bị sẵn khăn giấy thôi.",
+   "ko": "말한 게 아니야. 휴지를 준비하라고만 한 거지.",
+   "from": "gemma"
+  }
  ]
 }

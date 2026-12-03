@@ -85,5 +85,141 @@
    "tl": "Ba tô cũng được. Tui ghi vô điện thoại rồi, lần này nhớ đời.",
    "ko": "세 그릇도 좋아. 휴대폰에 적어 놨어, 이번에는 평생 안 잊을게."
   }
+ ],
+ "para_raw": {
+  "1": [
+   "Alô, bạn đang ở đâu thế?",
+   "Alô, đang ở đâu vậy bạn?"
+  ],
+  "2": [
+   "Tui đang ở nhà. Sao vậy bạn?",
+   "Tui ở nhà nè. Có gì hông?"
+  ],
+  "3": [
+   "Nay mình hẹn đi ăn bún chả mà ta.",
+   "Hôm nay tụi mình hẹn đi ăn bún chả mà."
+  ],
+  "4": [
+   "Trời ơi... tui quên sạch sành sanh!",
+   "Chết tui rồi... tui quên khuấy mất!"
+  ],
+  "5": [
+   "Tui đợi nãy giờ gần tiếng đồng hồ rồi.",
+   "Tui đứng chờ nãy giờ bốn mươi phút rồi đó."
+  ],
+  "6": [
+   "Xin lỗi nha, tại tui đoảng quá.",
+   "Cho tui xin lỗi, lỗi tại tui hết."
+  ],
+  "7": [
+   "Tui quất hết một tô rồi nè.",
+   "Tui ăn xong một tô luôn rồi nè."
+  ],
+  "8": [
+   "Đợi tui mười phút, tui phi ra liền.",
+   "Chờ tui mười phút thôi, tui chạy qua liền."
+  ],
+  "9": [
+   "Thôi bỏ đi, tui no căng rồi.",
+   "Thôi khỏi đi, tui ăn no rồi."
+  ],
+  "10": [
+   "Đừng quạu mà. Lần này thôi, tui thề.",
+   "Đừng giận tui nha. Lần cuối thôi, tui hứa."
+  ],
+  "11": [
+   "Vậy lần tới bạn bao, hai tô luôn nha.",
+   "Thế bữa sau bạn khao, hai tô luôn đó."
+  ],
+  "12": [
+   "Mười tô cũng được. Tui lưu vô máy rồi, hứa không quên.",
+   "Ba tô cũng xong. Tui ghi vô máy rồi, lần này nhớ kỹ."
+  ]
+ },
+ "para": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Alô, đang ở đâu vậy bạn?",
+   "ko": "여보세요, 지금 어디야?",
+   "from": "gemma"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Tui đang ở nhà. Sao vậy bạn?",
+   "ko": "집이야. 무슨 일 있어?",
+   "from": "gemma"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Nay mình hẹn đi ăn bún chả mà ta.",
+   "ko": "오늘 우리 분짜 먹으러 가기로 했잖아.",
+   "from": "gemma"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Chết tui rồi... tui quên mất tiêu luôn!",
+   "ko": "아이고… 완전히 까먹었다!",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Tui đứng chờ nãy giờ bốn mươi phút rồi đó.",
+   "ko": "나 여태 40분이나 기다렸어.",
+   "from": "gemma"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Cho tui xin lỗi, lỗi tại tui hết.",
+   "ko": "미안, 미안. 다 내 잘못이야.",
+   "from": "gemma"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Tui quất hết một tô rồi nè.",
+   "ko": "나 벌써 한 그릇을 다 먹었어.",
+   "from": "gemma"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Đợi tui mười phút, tui phi ra liền.",
+   "ko": "그럼 10분만 기다려, 바로 나갈게.",
+   "from": "gemma"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Thôi bỏ đi, tui no căng rồi.",
+   "ko": "됐어, 배불러.",
+   "from": "gemma"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Đừng quạu mà. Lần này thôi, tui thề.",
+   "ko": "화내지 마. 이번 한 번뿐이야, 약속할게.",
+   "from": "gemma"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Vậy lần tới bạn bao, hai tô luôn nha.",
+   "ko": "그럼 다음에는 네가 사, 두 그릇으로.",
+   "from": "gemma"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Ba tô cũng xong. Tui ghi vô máy rồi, lần này nhớ đời.",
+   "ko": "세 그릇도 좋아. 휴대폰에 적어 놨어, 이번에는 평생 안 잊을게.",
+   "from": "gemma+claude"
+  }
  ]
 }

@@ -97,5 +97,153 @@
    "tl_f": "Hổng sao, chị cũng chỉ biết \"xin chào\" thôi.",
    "ko_f": "괜찮아, 나도 \"씬 짜오\"밖에 몰라."
   }
+ ],
+ "para_raw": {
+  "1": [
+   "Anh ơi, cho em hỏi xíu được hông?",
+   "Anh ơi, em hỏi cái này xíu nha?"
+  ],
+  "2": [
+   "Được chứ, em cứ hỏi đi.",
+   "Được mà, em hỏi gì nói đi."
+  ],
+  "3": [
+   "Em đang tập tiếng Anh. Anh nói chuyện với em mười phút nha?",
+   "Em đang học tiếng Anh. Anh nói chuyện với em chừng mười phút được hông?"
+  ],
+  "4": [
+   "Được, mà anh cũng đang tập tiếng Việt nè.",
+   "Ok, mà anh cũng đang học tiếng Việt luôn."
+  ],
+  "5": [
+   "Vậy năm phút tiếng Anh, năm phút tiếng Việt, được hông?",
+   "Vậy chia ra năm phút tiếng Anh, năm phút tiếng Việt, chịu hông?"
+  ],
+  "6": [
+   "Chịu. Ai nói trước nè?",
+   "Đồng ý. Giờ ai nói trước đây?"
+  ],
+  "7": [
+   "Anh nói trước đi, em ngại quá.",
+   "Anh nói trước đi, em thấy mắc cỡ quá."
+  ],
+  "8": [
+   "Anh cũng ngại. Hay là mình oẳn tù tì đi?",
+   "Anh cũng mắc cỡ nè. Hay mình oẳn tù tì cho lẹ?"
+  ],
+  "9": [
+   "Ok. Oẳn tù tì ra cái gì, ra cái này nè!",
+   "Rồi. Oẳn tù tì ra cái gì, ra cái này!"
+  ],
+  "10": [
+   "Em thua rồi nha. Nói đi chớ.",
+   "Em thua rồi đó. Nói đi nè."
+  ],
+  "11": [
+   "Ơ... hello. Hết rồi, em quên sạch trơn.",
+   "Ơ... hello. Xong rồi, em quên hết trơn rồi."
+  ],
+  "12": [
+   "Hổng sao, anh cũng chỉ biết nói 'xin chào' hà.",
+   "Không sao đâu, anh cũng chỉ biết mỗi câu 'xin chào' thôi."
+  ]
+ },
+ "para": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Anh ơi, cho em hỏi xíu được hông?",
+   "ko": "저기요, 뭐 하나 물어봐도 돼요?",
+   "from": "gemma",
+   "tl_f": "Chị ơi, cho em hỏi xíu được hông?",
+   "ko_f": "저기요, 뭐 하나 물어봐도 돼요?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Được chứ, em cứ hỏi đi.",
+   "ko": "그럼, 물어봐.",
+   "from": "gemma"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Em đang tập tiếng Anh. Anh nói chuyện với em mười phút nha?",
+   "ko": "제가 영어를 배우고 있는데요. 10분만 얘기해 주실래요?",
+   "from": "gemma",
+   "tl_f": "Em đang tập tiếng Chị. Chị nói chuyện với em mười phút nha?",
+   "ko_f": "제가 영어를 배우고 있는데요. 10분만 얘기해 주실래요?"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Được, mà anh cũng đang tập tiếng Việt nè.",
+   "ko": "좋아, 그런데 나도 베트남어를 배우는 중이야.",
+   "from": "gemma",
+   "tl_f": "Được, mà chị cũng đang tập tiếng Việt nè.",
+   "ko_f": "좋아, 그런데 나도 베트남어를 배우는 중이야."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Vậy chia ra năm phút tiếng Anh, năm phút tiếng Việt, chịu hông?",
+   "ko": "그럼 영어 5분, 베트남어 5분, 어때요?",
+   "from": "gemma"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Chịu. Ai nói trước nè?",
+   "ko": "좋아. 누가 먼저 해?",
+   "from": "gemma"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Anh nói trước đi, em thấy mắc cỡ quá.",
+   "ko": "먼저 하세요, 저는 부끄러워서요.",
+   "from": "gemma",
+   "tl_f": "Chị nói trước đi, em thấy mắc cỡ quá.",
+   "ko_f": "먼저 하세요, 저는 부끄러워서요."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Anh cũng mắc cỡ nè. Hay mình oẳn tù tì cho lẹ?",
+   "ko": "나도 부끄러워. 그럼 가위바위보를 할까?",
+   "from": "gemma",
+   "tl_f": "Chị cũng mắc cỡ nè. Hay mình oẳn tù tì cho lẹ?",
+   "ko_f": "나도 부끄러워. 그럼 가위바위보를 할까?"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Rồi. Oẳn tù tì ra cái gì, ra cái này nè!",
+   "ko": "좋아요. 가위바위보!",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Em thua rồi nha. Nói đi chớ.",
+   "ko": "네가 졌다. 말해 봐.",
+   "from": "gemma"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Ơ... hello. Xong rồi, em quên hết trơn rồi.",
+   "ko": "어… 헬로. 끝이에요, 다 까먹었어요.",
+   "from": "gemma"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Hổng sao, anh cũng chỉ biết nói \"xin chào\" hà.",
+   "ko": "괜찮아, 나도 \"씬 짜오\"밖에 몰라.",
+   "from": "gemma",
+   "tl_f": "Hổng sao, chị cũng chỉ biết nói \"xin chào\" hà.",
+   "ko_f": "괜찮아, 나도 \"씬 짜오\"밖에 몰라."
+  }
  ]
 }

@@ -53,5 +53,516 @@
   "10": [
    "=Chú bảy chục rồi mà nhìn khỏe quá trời."
   ]
+ },
+ "friend_01": {
+  "1": [
+   "=Cuối tuần này tính làm gì, có gì vui hông?"
+  ],
+  "4": [
+   "=Nghe được đó. Mà đi bằng cái gì?"
+  ]
+ },
+ "friend_02": {
+  "7": [
+   "=Má nói bạn đừng khách sáo, cứ tự nhiên, thoải mái như ở nhà."
+  ],
+  "12": [
+   "=Trời đất… bữa khác tui tới, chắc phải nhịn đói một ngày mới nổi."
+  ]
+ },
+ "friend_03": {
+  "3": [
+   "=Rồi. Mà cẩn thận đừng có lỡ miệng nói cho Lan nghe nha."
+  ],
+  "11": [
+   "=Trời đất, vậy là bị lộ hết trơn rồi!"
+  ]
+ },
+ "friend_04": {
+  "6": [
+   "=Hổng sao đâu. Mà sao cây dù nhìn ngắn hơn vậy?"
+  ],
+  "9": [
+   "=Thì tui lấy băng keo dán lại rồi. Xài đỡ được mà."
+  ]
+ },
+ "friend_05": {
+  "1": [
+   "=Sao nay mặt mày buồn hiu vậy?"
+  ],
+  "9": [
+   "=Thôi kệ đi, nói ra cho nhẹ lòng. Lần sau tui tập chung."
+  ],
+  "12": [
+   "=Ừ... thôi vậy. Có tui đây, có bạn đó, chắc lần bốn là qua."
+  ]
+ },
+ "friend_06": {
+  "1": [
+   "=Bạn ghi ra giấy chưa? Mua cái gì vậy?"
+  ],
+  "3": [
+   "=Ê, bánh này đang giảm giá nè."
+  ],
+  "8": [
+   "=Bạn ơi, mình mua dư quá trời đồ rồi đó."
+  ],
+  "12": [
+   "=Vậy tối nay ăn bánh uống nước ngọt thôi, trứng để dành mai mua sau."
+  ]
+ },
+ "friend_07": {
+  "1": [
+   "=Coi nè, mấy tấm đi Đà Lạt đợt trước."
+  ],
+  "8": [
+   "=Thôi, xóa giùm tui đi."
+  ]
+ },
+ "friend_08": {
+  "2": [
+   "=Chưa, bên ngoài mưa bự quá."
+  ],
+  "3": [
+   "=Chỗ tui cũng vậy. Chắc phải hủy kèo đi công viên rồi."
+  ],
+  "4": [
+   "=Tiếc ghê hà. Tui làm đồ ăn sẵn hết trơn rồi."
+  ]
+ },
+ "friend_09": {
+  "2": [
+   "=Khó cỡ nào nè? Tui mới học được ba tháng hà."
+  ],
+  "5": [
+   "=Gần đúng rồi đó. Giờ đọc: \"lúa nếp là lúa nếp làng\"."
+  ],
+  "6": [
+   "=Lúa... nếp... Thôi, lặp lại chậm chậm xíu giùm tui."
+  ]
+ },
+ "friend_10": {
+  "4": [
+   "=Chết tui rồi... tui quên mất tiêu luôn!"
+  ],
+  "12": [
+   "=Ba tô cũng xong. Tui ghi vô máy rồi, lần này nhớ đời."
+  ]
+ },
+ "greet_07": {
+  "5": [
+   "=Miệng dẻo thiệt chớ. Nè, cô bỏ thêm chả cho con."
+  ]
+ },
+ "greet_08": {
+  "8": [
+   "=Khôn quá ha! Thôi, chia ra mỗi người cuốn một nửa."
+  ],
+  "9": [
+   "=Rồi rồi. Ủa, sao bạn cuốn cái cuốn bự chảng vậy?"
+  ],
+  "11": [
+   "=Còn của mình thì rách tùm lum hết trơn rồi nè."
+  ],
+  "12": [
+   "=Hổng sao, rách thì mình nói là gỏi trộn cho rồi."
+  ]
+ },
+ "greet_09": {
+  "2": [
+   "=Của chung đó, bạn cứ xài đi."
+  ],
+  "5": [
+   "=Được chớ. Mình ghiền nước mắm lắm luôn."
+  ]
+ },
+ "greet_10": {
+  "9": [
+   "=Rồi. Oẳn tù tì ra cái gì, ra cái này nè!"
+  ]
+ },
+ "hobby_01": {
+  "2": [
+   "=Nhạc Việt nè. Tui nghe hoài, nghe đi nghe lại một bài."
+  ],
+  "4": [
+   "=Hổng có. Thật ra tui nghe để tập tiếng Việt."
+  ],
+  "5": [
+   "=Vậy bạn có hiểu tất cả lời bài hát hông?"
+  ],
+  "8": [
+   "=Vậy là tui hiểu tất cả nhạc Việt rồi còn gì."
+  ],
+  "9": [
+   "=Có vẻ bạn ghiền nhạc buồn đúng hông?"
+  ]
+ },
+ "hobby_02": {
+  "3": [
+   "=Phim gì mà thú vị dữ vậy trời?"
+  ],
+  "8": [
+   "=Vậy đừng kể trước nha, tui mới coi tới tập mười thôi."
+  ]
+ },
+ "hobby_03": {
+  "6": [
+   "=Dạ sẵn sàng rồi. Mà nhóm mình chạy mấy cây?"
+  ],
+  "8": [
+   "=Mười cây lận? Em mới chạy hai cây là hết hơi rồi."
+  ],
+  "10": [
+   "=Vậy rồi em làm sao theo kịp mấy anh chị?"
+  ]
+ },
+ "hobby_04": {
+  "2": [
+   "=Được. Vô bếp lẹ đi. Món này đơn giản lắm."
+  ]
+ },
+ "hobby_05": {
+  "4": [
+   "=Vậy thì đi chợ là lựa chọn hợp lý nhất luôn."
+  ],
+  "8": [
+   "=Năm năm rồi đó. Mà có lẽ tui chụp mèo nhiều hơn là chụp người."
+  ]
+ },
+ "hobby_06": {
+  "1": [
+   "=Nay anh uống như cũ hả?"
+  ],
+  "2": [
+   "=Khoan đã, bữa nay anh muốn thay đổi xíu."
+  ],
+  "4": [
+   "=Cà phê mà bỏ muối thiệt hả? Để anh suy nghĩ xíu."
+  ],
+  "8": [
+   "=Nhiều món quá, anh hổng biết quyết định sao."
+  ],
+  "11": [
+   "=Dạ, em biết liền mà. Tuần nào anh cũng đòi thay đổi."
+  ]
+ },
+ "hobby_07": {
+  "1": [
+   "=Bạn mới mua cây đàn ghi-ta hả?"
+  ],
+  "9": [
+   "=Thiệt luôn? Tui nghe không thể nào đoán ra luôn á."
+  ],
+  "10": [
+   "=Đó thấy chưa. Ngón tay tui đau muốn chết, khó khăn ghê."
+  ],
+  "11": [
+   "=Ráng đi. Bao giờ đàn hay thì đàn sinh nhật tui đó."
+  ]
+ },
+ "hobby_08": {
+  "4": [
+   "=Hai giờ sáng luôn? Tại sao mà trễ quá vậy?"
+  ],
+  "6": [
+   "=Bạn mê đá banh quá chừng."
+  ],
+  "10": [
+   "=Tui ghét thức khuya lắm, nhưng thôi, qua coi cho vui."
+  ]
+ },
+ "hobby_09": {
+  "2": [
+   "=Đưa cô coi thử. Con chăm sóc nó sao vậy?"
+  ],
+  "8": [
+   "=Rồi con có cho nó ra tắm nắng hông?"
+  ],
+  "11": [
+   "=Dạ. Nếu như nó sống lại, con hứa hổng chăm kỹ quá nữa."
+  ]
+ },
+ "hobby_10": {
+  "3": [
+   "=Ghê vậy. Lý do gì mà bạn khoái đi dữ vậy?"
+  ],
+  "5": [
+   "=Rồi trải nghiệm nào là nhớ nhất vậy?"
+  ]
+ },
+ "love_01": {
+  "3": [
+   "=Hông có gì đâu. Em hỏi vậy thôi."
+  ],
+  "4": [
+   "=Ủa, hỏi vậy thôi hả? Anh cứ tưởng em rủ đi ăn."
+  ],
+  "8": [
+   "=Khờ quá. Anh đợi em rủ cả tuần nay rồi."
+  ]
+ },
+ "love_02": {
+  "10": [
+   "=Thì sao cũng được, miễn là đừng đi ba chỗ đó."
+  ],
+  "12": [
+   "=Vậy đi ăn kem đi, em tính sẵn từ hôm qua rồi."
+  ]
+ },
+ "love_03": {
+  "7": [
+   "=Giận chớ. Đứng đợi mỏi chân muốn chết luôn."
+  ],
+  "5": [
+   "=Biết ngay mà, đúng như anh nghĩ."
+  ]
+ },
+ "love_04": {
+  "5": [
+   "=Anh cũng hổng biết nữa."
+  ],
+  "10": [
+   "=Trời, dễ thương ghê vậy. Vậy lấy cái móc khóa mặt cười này nè."
+  ],
+  "11": [
+   "=Được đó. Gói giùm anh cho đẹp đẹp nha."
+  ]
+ },
+ "love_05": {
+  "1": [
+   "=Bạn ơi, chụp giùm mình tấm hình nha?"
+  ],
+  "3": [
+   "=Cho mình coi thử… Ủa, sao bị mất cái đầu rồi?"
+  ],
+  "7": [
+   "=Đẹp thiệt hông vậy?"
+  ],
+  "9": [
+   "=Khéo nói ghê. Để mình chụp lại cho bạn một tấm."
+  ]
+ },
+ "love_06": {
+  "3": [
+   "=Hổng sao đâu, em chạy từ từ thôi."
+  ],
+  "6": [
+   "=Vậy để anh vịn vai nha."
+  ],
+  "8": [
+   "=Úi! Chậm chậm thôi em ơi!"
+  ]
+ },
+ "love_07": {
+  "3": [
+   "=Anh đợi tới tận mười hai giờ lận đó."
+  ],
+  "7": [
+   "=Thấy chớ. Cái hình tô phở bự chảng."
+  ]
+ },
+ "love_08": {
+  "1": [
+   "=Nè, tui nói cái này, đừng nói ai nghe nha."
+  ],
+  "7": [
+   "=Ờ, uống riết giờ tối tui mất ngủ luôn."
+  ],
+  "11": [
+   "=Thì từ từ. Mai tui tính dặn thêm là \"ít ngọt\"."
+  ]
+ },
+ "love_09": {
+  "11": [
+   "=Trời đất… cho em xin lỗi. Em ghen bậy rồi."
+  ],
+  "12": [
+   "=Hổng sao. Biết em ghen anh còn thấy vui hơn."
+  ]
+ },
+ "love_10": {
+  "3": [
+   "=Lẹ ghê. Mới đó mà hết tháng rồi."
+  ]
+ },
+ "shop_01": {
+  "1": [
+   "=Cô ơi, cái áo này bao nhiêu tiền vậy cô?"
+  ],
+  "3": [
+   "=Sao mắc quá vậy cô. Bớt chút đi cô."
+  ],
+  "6": [
+   "=Trời đất, trả vậy cô lỗ vốn sao chịu nổi."
+  ]
+ },
+ "shop_02": {
+  "7": [
+   "=Thật ra là… em mới ăn hai tô phở xong."
+  ],
+  "11": [
+   "=Vừa khít luôn. Lấy cái này cho em."
+  ]
+ },
+ "shop_03": {
+  "2": [
+   "=Dạ, con định mua ít quà cho người thân ở nhà."
+  ],
+  "4": [
+   "=Dạ, tính hết tất cả là tám người."
+  ]
+ },
+ "shop_05": {
+  "3": [
+   "=Xếp hàng chờ lâu hông bạn?"
+  ]
+ },
+ "shop_06": {
+  "1": [
+   "=Em ơi, ly này hổng phải của anh rồi."
+  ],
+  "4": [
+   "=Dạ chết, em kêu lộn rồi. Em xin lỗi anh."
+  ],
+  "11": [
+   "=Thôi, có lẽ bữa nay anh uống ba ly cho rồi."
+  ]
+ },
+ "shop_07": {
+  "3": [
+   "=Cơm gà đi. Chỗ này phí giao có mười ngàn hà."
+  ],
+  "6": [
+   "=Hết một tiếng rồi. Tới chưa ta?"
+  ]
+ },
+ "shop_08": {
+  "3": [
+   "=Anh quẹt thẻ được hông em?"
+  ],
+  "5": [
+   "=Khỏi em, anh có mang túi theo rồi."
+  ]
+ },
+ "shop_09": {
+  "2": [
+   "=Dạ. Ngọt lịm luôn cô. Mấy tiền một ký vậy cô?"
+  ],
+  "4": [
+   "=Dạ, lấy con một ký. Cô lựa giùm con mấy trái chín nha."
+  ]
+ },
+ "shop_10": {
+  "10": [
+   "=Giỡn thôi mà. Hôm nay tui mời."
+  ],
+  "11": [
+   "=Thiệt hả? Vậy lần sau tui mời lại, coi như huề nha."
+  ],
+  "12": [
+   "=Được. Mà lần sau mình đi chỗ nào mắc hơn nha."
+  ]
+ },
+ "work_01": {
+  "7": [
+   "=Hai chục câu luôn? Thật sự tui mới biết viết mười câu."
+  ],
+  "9": [
+   "=Ha ha, làm như vậy mà cũng được hả trời?"
+  ]
+ },
+ "work_02": {
+  "2": [
+   "=Chưa, tui mới hoàn thành được phân nửa hà."
+  ]
+ },
+ "work_03": {
+  "1": [
+   "=Tới lượt tụi mình rồi. Tui run quá."
+  ],
+  "6": [
+   "=Vậy thì tập trung nhìn tui nè, đừng nhìn ai khác hết."
+  ],
+  "9": [
+   "=Có vẻ cô đang nhìn tụi mình kìa."
+  ]
+ },
+ "work_05": {
+  "6": [
+   "=Hay ghé nhà hàng mới mở sát bên?"
+  ],
+  "12": [
+   "=Được, mỗi đứa nửa ổ. Có lương rồi mình ra nhà hàng bù lại."
+  ]
+ },
+ "work_06": {
+  "1": [
+   "=Chào anh, em tên Minh, nay em mới vô làm việc."
+  ],
+  "2": [
+   "=Chào em. Em làm vị trí nào vậy?"
+  ],
+  "4": [
+   "=Vậy ngồi sát anh nè. Có gì cứ hỏi anh nha."
+  ]
+ },
+ "work_07": {
+  "1": [
+   "=Chị ơi, cho em xin lỗi. Lỗi của em."
+  ],
+  "10": [
+   "=Ha ha! Thôi, lần sau nhớ kiểm tra kỹ tên rồi mới gởi nha."
+  ]
+ },
+ "work_08": {
+  "2": [
+   "=Phần nghe khó khăn quá trời. Tui nghe như vịt nghe sấm vậy."
+  ],
+  "10": [
+   "=Thôi kệ đi, thi xong rồi. Đi ăn kem cho mát hông?"
+  ]
+ },
+ "work_10": {
+  "1": [
+   "=Tan làm rồi. Bạn về chưa nè?"
+  ],
+  "2": [
+   "=Về nè. Nay mệt muốn xỉu luôn."
+  ],
+  "4": [
+   "=Cuộc sống đi làm nó vậy rồi."
+  ],
+  "7": [
+   "=Ba mẹ bạn có hay hối \"chừng nào về\" hông?"
+  ]
+ },
+ "work_04": {
+  "1": [
+   "=Alô, anh có nghe rõ hông nè?"
+  ],
+  "3": [
+   "=Dạ, máy em đang có vấn đề. Anh chờ em chút."
+  ],
+  "10": [
+   "=Em mở máy lên cho anh xem thử coi."
+  ],
+  "11": [
+   "=Dạ thôi, em tắt tiếng xíu nha, tại quán ồn quá."
+  ]
+ },
+ "shop_04": {
+  "4": [
+   "=Rồi. Ăn liền hay đem về con?"
+  ],
+  "7": [
+   "=Dạ. Trời ơi, ngon bá cháy luôn cô!"
+  ],
+  "11": [
+   "=Vậy lấy con thêm một phần nữa, cay hơn xíu."
+  ],
+  "12": [
+   "=Rồi. Phần này cô làm cho \"bá cháy\" hơn luôn."
+  ]
  }
 }

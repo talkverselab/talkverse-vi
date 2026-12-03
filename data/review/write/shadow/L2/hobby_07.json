@@ -85,5 +85,141 @@
    "tl": "Sinh nhật bạn tháng mấy? Chắc tui cần thêm ba năm.",
    "ko": "네 생일이 몇 월이지? 아마 3년은 더 필요할 것 같은데."
   }
+ ],
+ "para_raw": {
+  "1": [
+   "Bạn mới mua cây ghi-ta hả?",
+   "Mua cây ghi-ta mới hả bạn?"
+  ],
+  "2": [
+   "Ừ, tui mới tập được một tuần.",
+   "Ờ, tui mới học được tuần nay à."
+  ],
+  "3": [
+   "Đàn thử bài nào cho tui nghe coi.",
+   "Thử đàn một bài cho tui nghe với."
+  ],
+  "4": [
+   "Thôi, tui đánh dở ẹc hà.",
+   "Thôi đi, tui đàn tệ lắm."
+  ],
+  "5": [
+   "Kệ đi, đàn thử coi sao.",
+   "Không sao đâu, cứ đàn đi."
+  ],
+  "6": [
+   "Rồi nè... Sao, nghe ổn hông?",
+   "Đây nha... Thấy sao, nghe được không?"
+  ],
+  "7": [
+   "Ờ... mà bài gì thế?",
+   "Ờ... bài gì vậy ta?"
+  ],
+  "8": [
+   "Bài 'Chúc mừng sinh nhật' đó mà.",
+   "Là bài 'Chúc mừng sinh nhật' đó."
+  ],
+  "9": [
+   "Thiệt luôn? Tui nghe hổng ra luôn á.",
+   "Vậy hả? Tui nghe chả biết bài gì luôn."
+  ],
+  "10": [
+   "Đó thấy chưa. Ngón tay tui đau muốn chết, cực ghê.",
+   "Thấy chưa. Mấy ngón tay tui đau quá, khó thiệt sự."
+  ],
+  "11": [
+   "Cố lên. Khi nào đánh được thì đàn sinh nhật tui nha.",
+   "Ráng đi. Lúc nào đàn hay thì đàn sinh nhật tui đó."
+  ],
+  "12": [
+   "Sinh nhật bạn tháng mấy? Chắc tui tập thêm ba năm nữa.",
+   "Tháng mấy sinh nhật bạn? Chắc tui cần ba năm nữa mới xong."
+  ]
+ },
+ "para": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Bạn mới mua cây đàn ghi-ta hả?",
+   "ko": "기타를 샀어?",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Ừ, tui mới tập được một tuần.",
+   "ko": "응, 배운 지 일주일 됐어.",
+   "from": "gemma"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Đàn thử bài nào cho tui nghe coi.",
+   "ko": "한 곡 쳐서 들려줘.",
+   "from": "gemma"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Thôi đi, tui đàn tệ lắm.",
+   "ko": "아니야, 나 정말 못 쳐.",
+   "from": "gemma"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Kệ đi, đàn thử coi sao.",
+   "ko": "괜찮아, 쳐 봐.",
+   "from": "gemma"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Rồi nè... Sao, nghe ổn hông?",
+   "ko": "그럼 친다… 어때, 들을 만해?",
+   "from": "gemma"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Ờ... bài gì vậy ta?",
+   "ko": "어… 무슨 곡이야?",
+   "from": "gemma"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Bài \"Chúc mừng sinh nhật\" đó mà.",
+   "ko": "\"생일 축하합니다\"야.",
+   "from": "gemma"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Thiệt luôn? Tui nghe không thể nào đoán ra luôn á.",
+   "ko": "진짜? 들어도 도저히 못 맞히겠던데.",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Đó thấy chưa. Ngón tay tui đau muốn chết, khó khăn ghê.",
+   "ko": "거봐. 손가락이 너무 아파, 진짜 힘들어.",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Ráng đi. Bao giờ đàn hay thì đàn sinh nhật tui đó.",
+   "ko": "힘내. 칠 수 있게 되면 내 생일에 쳐 줘.",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Sinh nhật bạn tháng mấy? Chắc tui tập thêm ba năm nữa.",
+   "ko": "네 생일이 몇 월이지? 아마 3년은 더 필요할 것 같은데.",
+   "from": "gemma"
+  }
  ]
 }

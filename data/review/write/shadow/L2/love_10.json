@@ -101,5 +101,157 @@
    "tl_f": "Em đặt vé rồi. Ba tháng nữa gặp lại nha.",
    "ko_f": "벌써 표를 끊었어요. 석 달 뒤에 다시 만나요."
   }
+ ],
+ "para_raw": {
+  "1": [
+   "Mai anh đi bay rồi hả?",
+   "Mai anh bay rồi đúng hông?"
+  ],
+  "2": [
+   "Ừ, tám giờ sáng.",
+   "Ừ, tám giờ sáng đó."
+  ],
+  "3": [
+   "Nhanh quá. Mới đó mà hết tháng rồi.",
+   "Mau ghê. Chớp mắt cái là hết một tháng."
+  ],
+  "4": [
+   "Anh cũng hổng muốn về chút nào.",
+   "Anh cũng hổng muốn đi tí nào hết."
+  ],
+  "5": [
+   "Vậy thôi ở lại luôn đi.",
+   "Thế thì ở lại đây luôn đi."
+  ],
+  "6": [
+   "Ở lại rồi ai lo cho anh?",
+   "Ở lại rồi ai nuôi anh đây?"
+  ],
+  "7": [
+   "Em nuôi cho. Ngày ba bữa cơm tấm.",
+   "Để em nuôi. Sáng trưa chiều cơm tấm."
+  ],
+  "8": [
+   "Nghe ngon lành dữ ha.",
+   "Nghe hấp dẫn quá chừng ha."
+  ],
+  "9": [
+   "Đùa thôi. Mà nhớ nhắn tin em nha.",
+   "Giỡn thôi. Mà nhớ nhắn tin cho em đó."
+  ],
+  "10": [
+   "Nhớ chớ. Ngày nào anh cũng nhắn.",
+   "Biết rồi. Ngày nào anh chả nhắn."
+  ],
+  "11": [
+   "Nói thì dễ lắm. Khi nào anh quay lại?",
+   "Nói thì hay à. Rồi chừng nào anh về lại?"
+  ],
+  "12": [
+   "Anh mua vé rồi. Ba tháng nữa gặp lại nhen.",
+   "Anh đặt vé rồi. Ba tháng nữa gặp lại nha."
+  ]
+ },
+ "para": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Mai anh đi bay rồi hả?",
+   "ko": "내일 비행기를 타요?",
+   "from": "gemma",
+   "tl_f": "Mai em đi bay rồi hả?",
+   "ko_f": "내일 비행기를 타요?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Ừ, tám giờ sáng đó.",
+   "ko": "네, 아침 8시요.",
+   "from": "gemma"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Lẹ ghê. Mới đó mà hết tháng rồi.",
+   "ko": "진짜 빠르네요. 어느새 한 달이 다 갔어요.",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Anh cũng hổng muốn về chút nào.",
+   "ko": "나도 정말 가기 싫어요.",
+   "from": "gemma",
+   "tl_f": "Em cũng hổng muốn về chút nào.",
+   "ko_f": "나도 정말 가기 싫어요."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Vậy thôi ở lại luôn đi.",
+   "ko": "그럼 가지 마요.",
+   "from": "gemma"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Ở lại rồi ai lo cho anh?",
+   "ko": "여기 남으면 누가 나를 먹여 살려요?",
+   "from": "gemma",
+   "tl_f": "Ở lại rồi ai lo cho em?",
+   "ko_f": "여기 남으면 누가 나를 먹여 살려요?"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Em nuôi cho. Ngày ba bữa cơm tấm.",
+   "ko": "내가요. 하루 세 끼를 껌땀으로요.",
+   "from": "gemma",
+   "tl_f": "Anh nuôi cho. Ngày ba bữa cơm tấm.",
+   "ko_f": "내가요. 하루 세 끼를 껌땀으로요."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Nghe ngon lành dữ ha.",
+   "ko": "그거 꽤 끌리는데요.",
+   "from": "gemma"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Giỡn thôi. Mà nhớ nhắn tin cho em đó.",
+   "ko": "농담이에요. 그런데 문자는 꼭 해요.",
+   "from": "gemma",
+   "tl_f": "Giỡn thôi. Mà nhớ nhắn tin cho anh đó.",
+   "ko_f": "농담이에요. 그런데 문자는 꼭 해요."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Nhớ chớ. Ngày nào anh cũng nhắn.",
+   "ko": "당연하죠. 매일 할게요.",
+   "from": "gemma",
+   "tl_f": "Nhớ chớ. Ngày nào em cũng nhắn.",
+   "ko_f": "당연하죠. 매일 할게요."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Nói thì hay à. Rồi chừng nào anh về lại?",
+   "ko": "말은 잘해요. 그래서 언제 다시 와요?",
+   "from": "gemma",
+   "tl_f": "Nói thì hay à. Rồi chừng nào em về lại?",
+   "ko_f": "말은 잘해요. 그래서 언제 다시 와요?"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Anh mua vé rồi. Ba tháng nữa gặp lại nhen.",
+   "ko": "벌써 표를 끊었어요. 석 달 뒤에 다시 만나요.",
+   "from": "gemma",
+   "tl_f": "Em mua vé rồi. Ba tháng nữa gặp lại nhen.",
+   "ko_f": "벌써 표를 끊었어요. 석 달 뒤에 다시 만나요."
+  }
  ]
 }

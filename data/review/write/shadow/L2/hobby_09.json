@@ -85,5 +85,141 @@
    "tl": "Ừ, thương vừa vừa thôi, cây mới sống được.",
    "ko": "그래, 적당히 아껴야 화분이 살지."
   }
+ ],
+ "para_raw": {
+  "1": [
+   "Cô ơi, cây này con mua hồi tuần trước, mà giờ lá vàng xịt rồi.",
+   "Cô ơi, cây con mua tuần trước giờ bị vàng lá hết trơn rồi."
+  ],
+  "2": [
+   "Đưa cô xem coi. Con chăm nó sao vậy?",
+   "Đưa cô coi thử. Con chăm sóc nó thế nào?"
+  ],
+  "3": [
+   "Dạ, ngày nào con cũng tưới nước tới ba lần.",
+   "Dạ, ngày nào con cũng tưới cho nó ba lần lận."
+  ],
+  "4": [
+   "Trời ơi, ba lần luôn hả? Tại vậy đó.",
+   "Trời đất, tận ba lần luôn? Vấn đề nằm ở chỗ đó đó."
+  ],
+  "5": [
+   "Ủa, tưới nhiều vậy hổng ổn hả cô?",
+   "Ủa, tưới nhiều quá hổng tốt sao cô?"
+  ],
+  "6": [
+   "Cây này một tuần con tưới một lần là đủ rồi.",
+   "Loại này một tuần tưới một lần thôi con ơi."
+  ],
+  "7": [
+   "Chết rồi, con cứ tưởng nó bị khát.",
+   "Tiêu rồi, con cứ nghĩ là nó thiếu nước."
+  ],
+  "8": [
+   "Rồi con có cho nó ra nắng hông?",
+   "Con có đem nó ra phơi nắng hông vậy?"
+  ],
+  "9": [
+   "Dạ hông, con để trong nhà tắm cho nó mát.",
+   "Dạ không, con đặt trong phòng tắm cho mát mẻ."
+  ],
+  "10": [
+   "Thôi xong. Để cô chỉ cho cách cứu nó.",
+   "Phen này rồi. Để cô chỉ con cách cứu cây này."
+  ],
+  "11": [
+   "Dạ. Nếu nó sống lại, con hứa hổng chăm kỹ quá nữa.",
+   "Dạ. Nếu mà nó hồi phục, con hứa hổng thương nó quá mức nữa."
+  ],
+  "12": [
+   "Ừ, thương vừa đủ thôi thì cây mới sống nổi.",
+   "Ừ, chăm vừa vừa thôi thì cây nó mới sống được."
+  ]
+ },
+ "para": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Cô ơi, cây này con mua hồi tuần trước, mà giờ lá vàng xịt rồi.",
+   "ko": "아주머니, 이 화분을 지난주에 샀는데 잎이 다 노래졌어요.",
+   "from": "gemma"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Đưa cô coi thử. Con chăm sóc nó sao vậy?",
+   "ko": "어디 보자. 어떻게 돌봤어?",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ, ngày nào con cũng tưới nước tới ba lần.",
+   "ko": "네, 매일 물을 세 번씩 줬어요.",
+   "from": "gemma"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Trời đất, tận ba lần luôn? Vấn đề nằm ở chỗ đó đó.",
+   "ko": "세상에, 세 번이나? 문제가 바로 그거야.",
+   "from": "gemma"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ủa, tưới nhiều vậy hổng ổn hả cô?",
+   "ko": "어, 많이 주면 안 좋아요?",
+   "from": "gemma"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Cây này một tuần con tưới một lần là đủ rồi.",
+   "ko": "이 화분은 일주일에 한 번만 주는 거야.",
+   "from": "gemma"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Chết rồi, con cứ tưởng nó bị khát.",
+   "ko": "아이고, 목마른 줄 알았어요.",
+   "from": "gemma"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Rồi con có cho nó ra tắm nắng hông?",
+   "ko": "햇볕은 쬐어 줬어?",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Dạ hông, con để trong nhà tắm cho nó mát.",
+   "ko": "아니요, 시원하라고 욕실에 뒀어요.",
+   "from": "gemma"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Thôi xong. Để cô chỉ cho cách cứu nó.",
+   "ko": "큰일이네. 살리는 방법을 알려 줄게.",
+   "from": "gemma"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Dạ. Nếu như nó sống lại, con hứa hổng chăm kỹ quá nữa.",
+   "ko": "네. 다시 살아나면 너무 많이 아끼지 않겠다고 약속할게요.",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Ừ, thương vừa đủ thôi thì cây mới sống nổi.",
+   "ko": "그래, 적당히 아껴야 화분이 살지.",
+   "from": "gemma"
+  }
  ]
 }

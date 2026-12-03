@@ -85,5 +85,141 @@
    "tl": "Thôi, coi như cái quạt nó ngáy đi.",
    "ko": "됐어요, 선풍기가 곤 걸로 해요."
   }
+ ],
+ "para_raw": {
+  "1": [
+   "Bạn ơi, cái nồi này ai của vậy?",
+   "Ê bạn, cái nồi này của ai thế?"
+  ],
+  "2": [
+   "Đồ chung đó, bạn cứ dùng đi.",
+   "Cái đó dùng chung, bạn xài luôn đi."
+  ],
+  "3": [
+   "Cảm ơn nhen. Bạn nấu món gì mà thơm quá chừng?",
+   "Thanks nha. Bạn nấu gì mà thơm xỉu vậy?"
+  ],
+  "4": [
+   "Mình đang kho cá. Bạn ăn nước mắm được không?",
+   "Mình kho cá nè. Bạn có ăn được nước mắm hông?"
+  ],
+  "5": [
+   "Được chớ. Mình mê nước mắm lắm luôn.",
+   "Được chứ. Mình là fan cuồng nước mắm luôn."
+  ],
+  "6": [
+   "Khiếp vậy. Vậy xíu ăn chung cho vui nha.",
+   "Ghê ta. Vậy lát nữa ăn chung nhen."
+  ],
+  "7": [
+   "Thật không? Vậy để mình chiên trứng góp vô.",
+   "Thiệt hả? Vậy mình làm thêm trứng chiên nha."
+  ],
+  "8": [
+   "Được đó. Mà bạn ở phòng số mấy vậy?",
+   "Hay đó. Mà bạn ở phòng nào thế?"
+  ],
+  "9": [
+   "Phòng tập thể sáu người, mình nằm giường trên.",
+   "Phòng sáu, mình nằm cái giường trên á."
+  ],
+  "10": [
+   "Ủa, vậy tối qua bạn là người ngáy hả?",
+   "Hèn chi, tối qua bạn ngáy dữ vậy hả?"
+  ],
+  "11": [
+   "Đâu có! Mình cứ tưởng bạn ngáy chớ.",
+   "Sai rồi! Mình tưởng bạn ngáy chứ bộ."
+  ],
+  "12": [
+   "Thôi, coi như tại cái quạt nó kêu đi.",
+   "Thôi, cứ coi như cái quạt ngáy cho rồi."
+  ]
+ },
+ "para": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Bạn ơi, cái nồi này ai của vậy?",
+   "ko": "저기요, 이 냄비는 누구 거예요?",
+   "from": "gemma"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Của chung đó, bạn cứ xài đi.",
+   "ko": "같이 쓰는 거예요, 써요.",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Cảm ơn nhen. Bạn nấu món gì mà thơm quá chừng?",
+   "ko": "고마워요. 뭘 만드는데 이렇게 냄새가 좋아요?",
+   "from": "gemma"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Mình đang kho cá. Bạn ăn nước mắm được không?",
+   "ko": "생선 조림이요. 느억맘을 먹을 수 있어요?",
+   "from": "gemma"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Được chớ. Mình ghiền nước mắm lắm luôn.",
+   "ko": "그럼요. 느억맘에 푹 빠졌어요.",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Khiếp vậy. Vậy xíu ăn chung cho vui nha.",
+   "ko": "대단하네요. 그럼 이따 같이 먹어요.",
+   "from": "gemma"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Thật không? Vậy để mình chiên trứng góp vô.",
+   "ko": "정말요? 그럼 나는 계란부침을 낼게요.",
+   "from": "gemma"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Được đó. Mà bạn ở phòng số mấy vậy?",
+   "ko": "좋네요. 그런데 몇 호실이에요?",
+   "from": "gemma"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Phòng tập thể sáu người, mình nằm giường trên.",
+   "ko": "6인실, 위층 침대요.",
+   "from": "gemma"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Ủa, vậy tối qua bạn là người ngáy hả?",
+   "ko": "어, 그럼 어젯밤에 코를 곤 사람이 그쪽이에요?",
+   "from": "gemma"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Đâu có! Mình cứ tưởng bạn ngáy chớ.",
+   "ko": "아니에요! 나는 그쪽이 고는 줄 알았는데요.",
+   "from": "gemma"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Thôi, coi như tại cái quạt nó kêu đi.",
+   "ko": "됐어요, 선풍기가 곤 걸로 해요.",
+   "from": "gemma"
+  }
  ]
 }

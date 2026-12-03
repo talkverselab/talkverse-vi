@@ -85,5 +85,141 @@
    "tl": "Khỏi. Bao tui ly trà sữa là huề.",
    "ko": "됐어. 밀크티 한 잔 사면 퉁치는 거야."
   }
+ ],
+ "para_raw": {
+  "1": [
+   "Nè, tui trả cây dù cho bạn nè.",
+   "Đây, trả lại bạn cây dù nè."
+  ],
+  "2": [
+   "Ủa, tui cho bạn mượn hồi nào ta?",
+   "Ủa, tui mượn bạn hồi nào vậy?"
+  ],
+  "3": [
+   "Tháng trước, hồi bữa mưa lớn đó.",
+   "Tháng trước, cái bữa mưa tầm tã đó."
+  ],
+  "4": [
+   "À nhớ rồi. Tui cứ tưởng để quên ở quán cà phê.",
+   "À nhớ rồi. Tưởng là tui bỏ quên ở quán cà phê rồi chớ."
+  ],
+  "5": [
+   "Xin lỗi nha, tui cầm lâu quá.",
+   "Xin lỗi bạn nha, tui giữ hơi lâu."
+  ],
+  "6": [
+   "Không sao đâu. Mà sao cây dù bị ngắn vậy?",
+   "Hổng sao. Mà sao cây dù nhìn ngắn hơn vậy?"
+  ],
+  "7": [
+   "Ờ... tại gió mạnh quá, nó bị gãy một khúc.",
+   "Ờ... tại gió to quá, nên nó gãy một đoạn."
+  ],
+  "8": [
+   "Gãy rồi mà vẫn đem trả tui hả?",
+   "Gãy rồi mà cũng đem trả cho tui luôn?"
+  ],
+  "9": [
+   "Thì tui dán băng keo lại rồi. Vẫn xài được mà.",
+   "Thì tui lấy băng keo dán lại rồi. Xài tạm được mà."
+  ],
+  "10": [
+   "Thôi, bạn cứ lấy luôn đi.",
+   "Thôi, bạn cứ giữ lấy xài đi."
+  ],
+  "11": [
+   "Vậy để tui mua cây khác đền bạn.",
+   "Vậy để tui mua cây mới trả bạn nha."
+  ],
+  "12": [
+   "Khỏi đi. Bao tui ly trà sữa là huề nha.",
+   "Thôi khỏi. Mời tui ly trà sữa là coi như huề."
+  ]
+ },
+ "para": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Đây, trả lại bạn cây dù nè.",
+   "ko": "자, 우산 돌려줄게.",
+   "from": "gemma"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Ủa, tui cho bạn mượn hồi nào ta?",
+   "ko": "어, 내가 언제 빌려줬지?",
+   "from": "gemma"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Tháng trước, hồi bữa mưa lớn đó.",
+   "ko": "지난달, 비가 엄청 온 날.",
+   "from": "gemma"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "À nhớ rồi. Tui cứ tưởng để quên ở quán cà phê.",
+   "ko": "아, 기억났다. 카페에 두고 온 줄 알았어.",
+   "from": "gemma"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Xin lỗi nha, tui cầm lâu quá.",
+   "ko": "미안해, 너무 오래 갖고 있었네.",
+   "from": "gemma"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Hổng sao đâu. Mà sao cây dù nhìn ngắn hơn vậy?",
+   "ko": "괜찮아. 근데 우산이 왜 더 짧아졌어?",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Ờ... tại gió mạnh quá, nó bị gãy một khúc.",
+   "ko": "어… 바람이 너무 세서 한 토막이 부러졌어.",
+   "from": "gemma"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Gãy rồi mà vẫn đem trả tui hả?",
+   "ko": "부러졌는데 그걸 돌려주는 거야?",
+   "from": "gemma"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Thì tui lấy băng keo dán lại rồi. Xài đỡ được mà.",
+   "ko": "테이프로 붙였어. 그럭저럭 쓸 수 있어.",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Thôi, bạn cứ lấy luôn đi.",
+   "ko": "됐어, 그냥 네가 가져.",
+   "from": "gemma"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Vậy để tui mua cây khác đền bạn.",
+   "ko": "그럼 내가 새것을 사 줄게.",
+   "from": "gemma"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Khỏi đi. Bao tui ly trà sữa là huề nha.",
+   "ko": "됐어. 밀크티 한 잔 사면 퉁치는 거야.",
+   "from": "gemma"
+  }
  ]
 }

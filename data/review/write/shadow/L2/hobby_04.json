@@ -85,5 +85,141 @@
    "tl": "Thấy chưa, thành công rồi đó. Lần sau bạn nấu, tui ngồi ăn.",
    "ko": "거봐, 성공했잖아. 다음에는 네가 끓여, 나는 앉아서 먹을게."
   }
+ ],
+ "para_raw": {
+  "1": [
+   "Nay bạn chỉ tui nấu canh chua nha.",
+   "Hôm nay bạn dạy tui làm canh chua nghen."
+  ],
+  "2": [
+   "Ok. Vào bếp đi. Món này dễ ợt hà.",
+   "Được. Vô bếp lẹ đi. Cái này làm dễ lắm."
+  ],
+  "3": [
+   "Đầu tiên làm cái gì?",
+   "Hồi đầu làm sao trước?"
+  ],
+  "4": [
+   "Thái cà chua với thơm đi. Coi chừng con dao đó.",
+   "Cắt cà chua với thơm nha. Cẩn thận kẻo đứt tay."
+  ],
+  "5": [
+   "Xong. Giờ cho cá vô hả?",
+   "Rồi. Giờ bỏ cá vô luôn hả?"
+  ],
+  "6": [
+   "Đợi xíu, nước chưa sôi mà.",
+   "Từ từ, nước còn chưa sôi nữa."
+  ],
+  "7": [
+   "Sôi rồi nè. Giờ nêm gì?",
+   "Sôi rồi đó. Cho thêm gì vô nữa?"
+  ],
+  "8": [
+   "Xíu đường, xíu nước mắm, xíu me.",
+   "Ít đường, ít nước mắm với ít me."
+  ],
+  "9": [
+   "'Chút' là nhiêu vậy?",
+   "'Chút' là bao nhiêu mới đúng?"
+  ],
+  "10": [
+   "Thì... cứ nêm cho tới khi thấy vừa.",
+   "Thì... nêm sao cho thấy vừa miệng là được."
+  ],
+  "11": [
+   "Trời, nói dễ vậy thôi. Để tui nếm... Ủa, ngon thiệt chớ!",
+   "Trời, bảo đơn giản mà vậy. Để tui thử... Ơ, ngon thiệt nha!"
+  ],
+  "12": [
+   "Đó thấy chưa, làm được rồi. Bữa sau bạn nấu, tui ăn thôi.",
+   "Thấy chưa, thành công rồi đó. Lần tới bạn làm, tui ngồi chờ ăn."
+  ]
+ },
+ "para": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Nay bạn chỉ tui nấu canh chua nha.",
+   "ko": "오늘 나한테 까인쭈어 끓이는 걸 가르쳐 줘.",
+   "from": "gemma"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Được. Vô bếp lẹ đi. Món này đơn giản lắm.",
+   "ko": "좋아. 부엌으로 와. 이 요리는 아주 간단해.",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Đầu tiên làm cái gì?",
+   "ko": "먼저 뭘 해?",
+   "from": "gemma"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Cắt cà chua với thơm nha. Cẩn thận kẻo đứt tay.",
+   "ko": "토마토랑 파인애플을 썰어. 칼 조심해.",
+   "from": "gemma"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Xong. Giờ cho cá vô hả?",
+   "ko": "됐어. 이제 생선을 넣어?",
+   "from": "gemma"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Đợi xíu, nước chưa sôi mà.",
+   "ko": "잠깐, 물이 아직 안 끓었잖아.",
+   "from": "gemma"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Sôi rồi nè. Giờ nêm gì?",
+   "ko": "이제 끓는다. 간은 뭘로 해?",
+   "from": "gemma"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Xíu đường, xíu nước mắm, xíu me.",
+   "ko": "설탕 조금, 느억맘 조금, 타마린드 조금.",
+   "from": "gemma"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "\"Chút\" là nhiêu vậy?",
+   "ko": "\"조금\"이 얼마큼이야?",
+   "from": "gemma"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Thì... cứ nêm cho tới khi thấy vừa.",
+   "ko": "그게… 맛있어질 때까지 넣는 거야.",
+   "from": "gemma"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Trời, bảo đơn giản mà vậy. Để tui thử... Ơ, ngon thiệt nha!",
+   "ko": "아이고, 그런데 간단하다고 했어? 한번 먹어 볼게… 어, 진짜 맛있네!",
+   "from": "gemma"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Thấy chưa, thành công rồi đó. Lần tới bạn làm, tui ngồi chờ ăn.",
+   "ko": "거봐, 성공했잖아. 다음에는 네가 끓여, 나는 앉아서 먹을게.",
+   "from": "gemma"
+  }
  ]
 }

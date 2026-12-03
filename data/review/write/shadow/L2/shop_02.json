@@ -93,5 +93,149 @@
    "tl_f": "Dạ. Mà lần sau chị nhớ đi mua đồ sau khi ăn nha.",
    "ko_f": "네. 그리고 다음에는 꼭 식사하신 뒤에 옷을 사러 오세요."
   }
+ ],
+ "para_raw": {
+  "1": [
+   "Chị ơi, em muốn đổi cái quần này nha.",
+   "Chị ơi, cho em đổi cái quần này với."
+  ],
+  "2": [
+   "Dạ, sao vậy anh?",
+   "Dạ, anh muốn đổi sao ạ?"
+  ],
+  "3": [
+   "Nó hơi chật. Hôm qua mặc thử thấy vừa mà.",
+   "Hơi bị chật. Hôm qua thử thấy vừa khít luôn."
+  ],
+  "4": [
+   "Dạ, hôm qua anh thử lúc mấy giờ vậy?",
+   "Dạ, cho em hỏi hôm qua anh thử lúc mấy giờ?"
+  ],
+  "5": [
+   "Hồi sáng, lúc chưa ăn gì.",
+   "Buổi sáng, trước khi ăn cơm."
+  ],
+  "6": [
+   "Còn hôm nay thì sao?",
+   "Vậy còn bữa nay thì sao anh?"
+  ],
+  "7": [
+   "Thì là... em mới quất hai tô phở.",
+   "Tại là... em mới ăn hai tô phở xong."
+  ],
+  "8": [
+   "Dạ, vậy là cái quần hổng có sai rồi.",
+   "Dạ, vậy là cái quần hổng có vấn đề gì rồi."
+  ],
+  "9": [
+   "Chị nói đúng. Nhưng em vẫn muốn đổi size lớn hơn.",
+   "Đúng rồi đó. Mà em vẫn muốn đổi cái bự hơn."
+  ],
+  "10": [
+   "Dạ được. Anh mặc thử cái này xem.",
+   "Dạ được ạ. Anh thử cái này coi sao."
+  ],
+  "11": [
+   "Vừa in luôn. Lấy cái này cho em.",
+   "Vừa đẹp luôn. Chốt cái này nha."
+  ],
+  "12": [
+   "Dạ. Lần sau anh nhớ ăn xong rồi hãy đi mua đồ nha.",
+   "Dạ. Lần sau anh nhớ đi mua đồ sau khi ăn cho chắc nha."
+  ]
+ },
+ "para": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Chị ơi, em muốn đổi cái quần này nha.",
+   "ko": "저기요, 이 바지를 바꾸고 싶어요.",
+   "from": "gemma"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Dạ, sao vậy anh?",
+   "ko": "네, 무슨 문제가 있으세요?",
+   "from": "gemma",
+   "tl_f": "Dạ, sao vậy chị?",
+   "ko_f": "네, 무슨 문제가 있으세요?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Nó hơi chật. Hôm qua mặc thử thấy vừa mà.",
+   "ko": "좀 작아요. 어제 입어 봤을 때는 맞았는데요.",
+   "from": "gemma"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Dạ, hôm qua anh thử lúc mấy giờ vậy?",
+   "ko": "네, 어제 몇 시에 입어 보셨어요?",
+   "from": "gemma",
+   "tl_f": "Dạ, hôm qua chị thử lúc mấy giờ vậy?",
+   "ko_f": "네, 어제 몇 시에 입어 보셨어요?"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Hồi sáng, lúc chưa ăn gì.",
+   "ko": "아침에, 밥 먹기 전에요.",
+   "from": "gemma"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Còn hôm nay thì sao?",
+   "ko": "오늘은요?",
+   "from": "gemma"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Thật ra là… em mới ăn hai tô phở xong.",
+   "ko": "사실… 방금 쌀국수를 두 그릇 먹었어요.",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Dạ, vậy là cái quần hổng có sai rồi.",
+   "ko": "네, 그럼 바지 잘못은 아니네요.",
+   "from": "gemma"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Chị nói đúng. Nhưng em vẫn muốn đổi size lớn hơn.",
+   "ko": "맞는 말씀이에요. 그래도 큰 치수로 바꾸고 싶어요.",
+   "from": "gemma"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Dạ được. Anh mặc thử cái này xem.",
+   "ko": "네, 됩니다. 이걸 입어 보세요.",
+   "from": "gemma",
+   "tl_f": "Dạ được. Chị mặc thử cái này xem.",
+   "ko_f": "네, 됩니다. 이걸 입어 보세요."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Vừa khít luôn. Lấy cái này cho em.",
+   "ko": "딱 맞네요. 이걸로 할게요.",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Dạ. Lần sau anh nhớ ăn xong rồi hãy đi mua đồ nha.",
+   "ko": "네. 그리고 다음에는 꼭 식사하신 뒤에 옷을 사러 오세요.",
+   "from": "gemma",
+   "tl_f": "Dạ. Lần sau chị nhớ ăn xong rồi hãy đi mua đồ nha.",
+   "ko_f": "네. 그리고 다음에는 꼭 식사하신 뒤에 옷을 사러 오세요."
+  }
  ]
 }

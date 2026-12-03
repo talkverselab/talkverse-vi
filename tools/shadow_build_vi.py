@@ -43,34 +43,43 @@ def build():
     print(n, '편')
 
 
+def para_one(p):
+    e = json.loads(open(p, encoding='utf-8').read())
+    lines = '\n'.join(f"{t['num']}. {t['speaker']}: {t['tl']}" for t in e['turns'])
+    msg = ("Đây là một đoạn hội thoại tiếng Việt giọng miền Nam (Sài Gòn) cho người học. Tình huống: " + e['title'] + " (tiếng Hàn).\n"
+           "Với MỖI câu, hãy viết 2 cách nói khác: cùng nghĩa, cùng giọng thân mật miền Nam, cùng cách xưng hô, độ dài và độ khó tương đương. Chỉ dùng tiếng Việt.\n"
+           'Chỉ trả về JSON, không giải thích: [{"n":1,"v":["…","…"]}, …]\n\n' + lines)
+    body = json.dumps({'model': 'gemma4:31b-it-qat', 'stream': False, 'think': False, 'options': {'temperature': 0.7, 'num_ctx': 4096}, 'messages': [{'role': 'user', 'content': msg}]}).encode()
+    for attempt in range(3):
+        try:
+            t0 = time.time()
+            r = json.loads(urllib.request.urlopen(urllib.request.Request(GEMMA, body, {'Content-Type': 'application/json'}), timeout=1800).read())
+            c = r['message']['content']; a = json.loads(c[c.index('['):c.rindex(']') + 1])
+            e = json.loads(open(p, encoding='utf-8').read())          # 그사이 검토가 파일을 고쳤을 수 있다
+            e['para_raw'] = {str(x['n']): x['v'][:2] for x in a}
+            open(p, 'w', encoding='utf-8').write(json.dumps(e, ensure_ascii=False, indent=1) + '\n')
+            print(time.strftime('%H:%M'), e['id'], len(a), '줄', int(time.time() - t0), '초', flush=True); return
+        except Exception as x:
+            print(time.strftime('%H:%M'), e['id'], '실패', str(x)[:80], flush=True); time.sleep(300)
+
+
 def para(ids):
-    files = sorted(glob.glob(str(W / 'L*/*.json')))
-    for p in files:
-        e = json.loads(open(p, encoding='utf-8').read())
-        if (ids and e['id'] not in ids) or e.get('para_raw'): continue
-        lines = '\n'.join(f"{t['num']}. {t['speaker']}: {t['tl']}" for t in e['turns'])
-        msg = ("Đây là một đoạn hội thoại tiếng Việt giọng miền Nam (Sài Gòn) cho người học. Tình huống: " + e['title'] + " (tiếng Hàn).\n"
-               "Với MỖI câu, hãy viết 2 cách nói khác: cùng nghĩa, cùng giọng thân mật miền Nam, cùng cách xưng hô, độ dài và độ khó tương đương. Chỉ dùng tiếng Việt.\n"
-               'Chỉ trả về JSON, không giải thích: [{"n":1,"v":["…","…"]}, …]\n\n' + lines)
-        body = json.dumps({'model': 'gemma4:31b-it-qat', 'stream': False, 'think': False, 'options': {'temperature': 0.7, 'num_ctx': 4096}, 'messages': [{'role': 'user', 'content': msg}]}).encode()
-        for attempt in range(3):
-            try:
-                t0 = time.time()
-                r = json.loads(urllib.request.urlopen(urllib.request.Request(GEMMA, body, {'Content-Type': 'application/json'}), timeout=1800).read())
-                c = r['message']['content']; a = json.loads(c[c.index('['):c.rindex(']') + 1])
-                e['para_raw'] = {str(x['n']): x['v'][:2] for x in a}
-                open(p, 'w', encoding='utf-8').write(json.dumps(e, ensure_ascii=False, indent=1) + '\n')
-                print(time.strftime('%H:%M'), e['id'], len(a), '줄', int(time.time() - t0), '초', flush=True); break
-            except Exception as x:
-                print(time.strftime('%H:%M'), e['id'], '실패', str(x)[:80], flush=True); time.sleep(300)
-
-
+    """한 편짜리 요청을 세 개까지 동시에(2026-12-03 uk: 세 편씩, GB10 동시 4개를 넘기지 않음)."""
+    from concurrent.futures import ThreadPoolExecutor
+    todo = [p for p in sorted(glob.glob(str(W / 'L*/*.json'))) if (not ids or Path(p).stem in ids) and not json.loads(open(p, encoding='utf-8').read()).get('para_raw')]
+    with ThreadPoolExecutor(3) as ex:
+        list(ex.map(para_one, todo))
 
 
 # ── 검토(2026-12-03 uk 정정: 저장하는 본문 = 젬마 문장, 통과한 변형이 없는 줄만 밑글을 두고 표시) ──
 NORTH = re.compile(r'\b(nhé|nhỉ|thế|đấy|cơ|ạ|vâng|đắt|tớ|cậu|bố|mẹ ơi|đùa|ngượng|chi|răng|mô|ok|okay|oke)\b', re.I)   # 북부·중부 말, 영어
 PRON = ['anh', 'chị', 'em', 'con', 'cô', 'chú', 'tui', 'bạn', 'mình', 'má', 'tôi']
 DROP = json.loads((W / 'para_drop.json').read_text(encoding='utf-8')) if (W / 'para_drop.json').exists() else {}   # 내가 읽고 버린 변형 {편: {줄: [변형 번호(0·1) 또는 고친 문장]}}
+
+
+def qnorm(v):
+    """젬마가 작은따옴표로 바꾼 인용을 밑글과 같은 큰따옴표로."""
+    return re.sub(r"(?<![\w])'([^']+)'(?![\w])", r'"\1"', v.replace('“', '"').replace('”', '"').replace('‘', "'").replace('’', "'"))
 
 
 def bad(v, base, expr=(), eppron=frozenset()):
@@ -106,7 +115,7 @@ def review():
         for t in e['turns']:
             n = str(t['num']); pick = None; mine = DROP.get(e['id'], {}).get(n, [])
             fix = next((x[1:] for x in mine if x.startswith('=')), None)   # '-조각' = 그 조각이 든 변형을 버림, '=문장' = 고쳐서 씀
-            for i, v in enumerate(e['para_raw'].get(n, [])):
+            for i, v in enumerate(qnorm(x) for x in e['para_raw'].get(n, [])):
                 why = '읽고 버림' if any(isinstance(x, str) and x.startswith('-') and x[1:] in v for x in mine) else bad(v, t['tl'], e['expressions'], epp)
                 if why: drop += 1; rep.append(f"  {n} ✗ {v}  ← {why}")
                 elif pick is None: pick = v; ok += 1

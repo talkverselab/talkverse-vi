@@ -85,5 +85,141 @@
    "tl": "Vậy tui tới để ăn, bạn lo coi đá banh đi.",
    "ko": "그럼 나는 먹으러 가는 거야, 축구는 네가 봐."
   }
+ ],
+ "para_raw": {
+  "1": [
+   "Tối nay có trận banh, ghé nhà tui coi chơi hông?",
+   "Tối nay đá banh nè, qua nhà tui coi chung hông?"
+  ],
+  "2": [
+   "Mấy giờ thì đá?",
+   "Đá lúc mấy giờ vậy?"
+  ],
+  "3": [
+   "Tới hai giờ sáng lận.",
+   "Hai giờ sáng nha."
+  ],
+  "4": [
+   "Hai giờ sáng luôn? Sao mà trễ quá vậy?",
+   "Hai giờ sáng hả? Sao đá muộn dữ vậy?"
+  ],
+  "5": [
+   "Thì tại đá bên kia thế giới mà.",
+   "Do đá bên nước ngoài nên vậy đó."
+  ],
+  "6": [
+   "Ông ghiền đá banh thiệt nha.",
+   "Bạn cuồng đá banh quá chừng."
+  ],
+  "7": [
+   "Đương nhiên rồi. Đội tui kiểu gì cũng thắng.",
+   "Mê chớ. Đội tui chắc chắn là thắng rồi."
+  ],
+  "8": [
+   "Bữa trước bạn cũng nói thế, xong thua ba bàn.",
+   "Lần trước cũng nói vậy đó, rồi thua tận ba trái."
+  ],
+  "9": [
+   "Vụ đó là do ông trọng tài thôi.",
+   "Lần đó tại ông trọng tài bắt bậy."
+  ],
+  "10": [
+   "Tui ngại thức khuya lắm, mà thôi, qua coi với bạn.",
+   "Tui ghét thức đêm lắm, nhưng thôi, qua coi cho vui."
+  ],
+  "11": [
+   "Ok luôn. Tui chuẩn bị đồ ăn hết rồi.",
+   "Được đó. Tui mua đồ ăn sẵn rồi nè."
+  ],
+  "12": [
+   "Vậy tui qua để ăn, còn bạn cứ lo coi banh đi.",
+   "Thế tui tới để ăn thôi, bạn cứ tập trung coi đá banh đi."
+  ]
+ },
+ "para": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Tối nay có trận banh, ghé nhà tui coi chơi hông?",
+   "ko": "오늘 밤에 축구 하는데, 우리 집에 와서 볼래?",
+   "from": "gemma"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Mấy giờ thì đá?",
+   "ko": "몇 시에 해?",
+   "from": "gemma"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Tới hai giờ sáng lận.",
+   "ko": "새벽 2시.",
+   "from": "gemma"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Hai giờ sáng luôn? Tại sao mà trễ quá vậy?",
+   "ko": "새벽 2시? 왜 그렇게 늦어?",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Thì tại đá bên kia thế giới mà.",
+   "ko": "지구 반대편에서 하니까.",
+   "from": "gemma"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Bạn mê đá banh quá chừng.",
+   "ko": "너 축구를 엄청 좋아하는구나.",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Mê chớ. Đội tui chắc chắn là thắng rồi.",
+   "ko": "좋아하지. 우리 팀이 틀림없이 이겨.",
+   "from": "gemma"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Lần trước cũng nói vậy đó, rồi thua tận ba trái.",
+   "ko": "저번에도 그렇게 말했는데 세 골 차로 졌잖아.",
+   "from": "gemma"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Vụ đó là do ông trọng tài thôi.",
+   "ko": "그때는 심판 때문이었어.",
+   "from": "gemma"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Tui ghét thức khuya lắm, nhưng thôi, qua coi cho vui.",
+   "ko": "나는 밤새우는 걸 정말 싫어하는데, 됐다, 가서 같이 볼게.",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Được đó. Tui mua đồ ăn sẵn rồi nè.",
+   "ko": "좋아. 먹을 건 미리 사 놨어.",
+   "from": "gemma"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Vậy tui qua để ăn, còn bạn cứ lo coi banh đi.",
+   "ko": "그럼 나는 먹으러 가는 거야, 축구는 네가 봐.",
+   "from": "gemma"
+  }
  ]
 }

@@ -99,5 +99,155 @@
    "tl": "Dạ, ly thứ ba em hứa là đúng. Còn hổng đúng nữa thì em mời luôn bánh.",
    "ko": "네, 세 번째 잔은 꼭 맞게 드릴게요. 또 틀리면 케이크도 드릴게요."
   }
+ ],
+ "para_raw": {
+  "1": [
+   "Em ơi, ly này hổng đúng của anh.",
+   "Em ơi, ly này không phải của anh rồi."
+  ],
+  "2": [
+   "Dạ? Nãy anh gọi trà đào mà?",
+   "Dạ? Anh đặt trà đào đúng hông?"
+  ],
+  "3": [
+   "Hông, anh gọi cà phê sữa mới đúng.",
+   "Đâu có, anh kêu cà phê sữa mà."
+  ],
+  "4": [
+   "Chết rồi, em lấy nhầm rồi. Cho em xin lỗi.",
+   "Dạ chết, em làm lộn rồi. Em xin lỗi anh."
+  ],
+  "5": [
+   "Không sao đâu. Đổi lại cho anh nha.",
+   "Hổng sao. Em lấy ly khác giùm anh nhé."
+  ],
+  "6": [
+   "Dạ. Ly trà đào này anh cứ lấy đi, em tặng.",
+   "Dạ. Ly trà đào này anh uống luôn đi, em mời nè."
+  ],
+  "7": [
+   "Vậy hả? Cảm ơn em nhiều nha.",
+   "Thiệt không? Vậy anh cảm ơn em."
+  ],
+  "8": [
+   "Dạ, cà phê của anh nè.",
+   "Dạ, đây là cà phê của anh ạ."
+  ],
+  "9": [
+   "Ủa, ly này là cà phê đen mà em?",
+   "Ủa, sao ly này lại là cà phê đen vậy em?"
+  ],
+  "10": [
+   "Trời đất, em lại nhầm nữa rồi.",
+   "Trời ơi, em lại làm lộn nữa rồi."
+  ],
+  "11": [
+   "Thôi, chắc nay anh uống hết ba ly luôn quá.",
+   "Thôi, chắc bữa nay anh uống ba ly cho rồi."
+  ],
+  "12": [
+   "Dạ, ly thứ ba chắc chắn đúng. Hổng đúng em mời bánh luôn.",
+   "Dạ, ly này em hứa là đúng. Còn sai nữa em tặng anh cái bánh."
+  ]
+ },
+ "para": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Em ơi, ly này hổng phải của anh rồi.",
+   "ko": "저기요, 이건 제 것이 아닌데요.",
+   "from": "gemma+claude",
+   "tl_f": "Em ơi, ly này hổng phải của chị rồi.",
+   "ko_f": "저기요, 이건 제 것이 아닌데요."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Dạ? Nãy anh gọi trà đào mà?",
+   "ko": "네? 복숭아차를 시키셨잖아요?",
+   "from": "gemma",
+   "tl_f": "Dạ? Nãy chị gọi trà đào mà?",
+   "ko_f": "네? 복숭아차를 시키셨잖아요?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Hông, anh gọi cà phê sữa mới đúng.",
+   "ko": "아니요, 연유 커피를 시켰어요.",
+   "from": "gemma",
+   "tl_f": "Hông, chị gọi cà phê sữa mới đúng.",
+   "ko_f": "아니요, 연유 커피를 시켰어요."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Dạ chết, em kêu lộn rồi. Em xin lỗi anh.",
+   "ko": "아이고, 제가 주문을 잘못 넣었네요. 죄송합니다.",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Không sao đâu. Đổi lại cho anh nha.",
+   "ko": "괜찮아요. 바꿔 주세요.",
+   "from": "gemma",
+   "tl_f": "Không sao đâu. Đổi lại cho chị nha.",
+   "ko_f": "괜찮아요. 바꿔 주세요."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Dạ. Ly trà đào này anh uống luôn đi, em mời nè.",
+   "ko": "네. 그런데 이 복숭아차는 그냥 드세요, 제가 드리는 거예요.",
+   "from": "gemma",
+   "tl_f": "Dạ. Ly trà đào này chị uống luôn đi, em mời nè.",
+   "ko_f": "네. 그런데 이 복숭아차는 그냥 드세요, 제가 드리는 거예요."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Vậy hả? Cảm ơn em nhiều nha.",
+   "ko": "정말요? 그럼 고마워요.",
+   "from": "gemma"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Dạ, cà phê của anh nè.",
+   "ko": "네, 커피 나왔습니다.",
+   "from": "gemma",
+   "tl_f": "Dạ, cà phê của chị nè.",
+   "ko_f": "네, 커피 나왔습니다."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Ủa, ly này là cà phê đen mà em?",
+   "ko": "어, 이건 블랙커피인데요.",
+   "from": "gemma"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Trời đất, em lại nhầm nữa rồi.",
+   "ko": "아이고, 제가 또 틀렸네요.",
+   "from": "gemma"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Thôi, có lẽ bữa nay anh uống ba ly cho rồi.",
+   "ko": "됐어요, 오늘은 세 잔을 다 마셔야 할 것 같네요.",
+   "from": "gemma+claude",
+   "tl_f": "Thôi, có lẽ bữa nay chị uống ba ly cho rồi.",
+   "ko_f": "됐어요, 오늘은 세 잔을 다 마셔야 할 것 같네요."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Dạ, ly thứ ba chắc chắn đúng. Hổng đúng em mời bánh luôn.",
+   "ko": "네, 세 번째 잔은 꼭 맞게 드릴게요. 또 틀리면 케이크도 드릴게요.",
+   "from": "gemma"
+  }
  ]
 }

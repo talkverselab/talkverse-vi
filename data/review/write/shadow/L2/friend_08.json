@@ -85,5 +85,141 @@
    "tl": "Thì bạn coi tui ăn. Vậy cũng vui mà.",
    "ko": "그럼 너는 내가 먹는 걸 봐. 그것도 재미있잖아."
   }
+ ],
+ "para_raw": {
+  "1": [
+   "Alô, bạn đi chưa?",
+   "Alô, bạn xuất phát chưa?"
+  ],
+  "2": [
+   "Chưa, ngoài trời mưa to quá.",
+   "Chưa, bên ngoài mưa lớn quá."
+  ],
+  "3": [
+   "Chỗ tui cũng vậy. Chắc bỏ kèo đi công viên rồi.",
+   "Bên tui cũng thế. Chắc thôi không đi công viên nữa."
+  ],
+  "4": [
+   "Uổng quá. Tui chuẩn bị đồ ăn xong hết rồi.",
+   "Tiếc quá hà. Tui làm đồ ăn sẵn hết trơn rồi."
+  ],
+  "5": [
+   "Bạn làm món gì vậy?",
+   "Bạn chuẩn bị món gì thế?"
+  ],
+  "6": [
+   "Bánh mì kẹp với trứng luộc nè.",
+   "Bánh mì kẹp thêm trứng luộc nữa."
+  ],
+  "7": [
+   "Trời, nghe thôi mà thấy đói rồi.",
+   "Chu cha, nghe kể thôi là thấy đói."
+  ],
+  "8": [
+   "Hay là bạn ghé nhà tui ăn đi?",
+   "Hay bạn qua nhà tui ăn cho vui?"
+  ],
+  "9": [
+   "Mưa vầy sao mà qua nổi.",
+   "Mưa thế này sao qua được."
+  ],
+  "10": [
+   "Vậy gọi video đi, mình vừa ăn vừa tám.",
+   "Vậy mở máy lên, tụi mình vừa ăn vừa kể chuyện."
+  ],
+  "11": [
+   "Nhưng mà tui có gì ăn đâu.",
+   "Mà tui đâu có đồ ăn gì đâu."
+  ],
+  "12": [
+   "Thì bạn nhìn tui ăn. Vậy cũng vui mà.",
+   "Thì bạn coi tui ăn thôi. Như vậy cũng vui."
+  ]
+ },
+ "para": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Alô, bạn đi chưa?",
+   "ko": "여보세요, 집에서 나왔어?",
+   "from": "gemma"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Chưa, bên ngoài mưa bự quá.",
+   "ko": "아직, 여기 비가 엄청 와.",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Chỗ tui cũng vậy. Chắc phải hủy kèo đi công viên rồi.",
+   "ko": "여기도 그래. 공원 가는 건 취소해야겠다.",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Tiếc ghê hà. Tui làm đồ ăn sẵn hết trơn rồi.",
+   "ko": "진짜 아쉽다. 먹을 것도 다 준비했는데.",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Bạn làm món gì vậy?",
+   "ko": "뭘 만들었어?",
+   "from": "gemma"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Bánh mì kẹp với trứng luộc nè.",
+   "ko": "샌드위치랑 삶은 계란.",
+   "from": "gemma"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Trời, nghe thôi mà thấy đói rồi.",
+   "ko": "아, 듣기만 해도 배고프다.",
+   "from": "gemma"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Hay là bạn ghé nhà tui ăn đi?",
+   "ko": "아니면 네가 우리 집에 와서 먹을래?",
+   "from": "gemma"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Mưa vầy sao mà qua nổi.",
+   "ko": "비가 이렇게 오는데 어떻게 가.",
+   "from": "gemma"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Vậy gọi video đi, mình vừa ăn vừa tám.",
+   "ko": "그럼 영상 통화를 켜고, 먹으면서 얘기하자.",
+   "from": "gemma"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Nhưng mà tui có gì ăn đâu.",
+   "ko": "근데 나는 먹을 게 없는데.",
+   "from": "gemma"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Thì bạn nhìn tui ăn. Vậy cũng vui mà.",
+   "ko": "그럼 너는 내가 먹는 걸 봐. 그것도 재미있잖아.",
+   "from": "gemma"
+  }
  ]
 }

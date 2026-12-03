@@ -85,5 +85,141 @@
    "tl": "Dạ… mà con chỉ biết nói \"một ổ bánh mì\" thôi cô ơi.",
    "ko": "네… 그런데 저는 \"반미 하나요\"밖에 말할 줄 몰라요."
   }
+ ],
+ "para_raw": {
+  "1": [
+   "Ủa, lại ghé nữa hả con? Nay ăn món gì?",
+   "Ơ, lại tới nữa hả? Nay muốn ăn gì nè?"
+  ],
+  "2": [
+   "Dạ, cho con như mọi khi. Một ổ thịt, đừng bỏ ớt.",
+   "Dạ, vẫn như cũ cô ơi. Một ổ thịt, hổng lấy ớt nha."
+  ],
+  "3": [
+   "Ăn hoài vậy hổng chán hả con?",
+   "Ngày nào cũng ăn hổng thấy ngán sao con?"
+  ],
+  "4": [
+   "Dạ hông. Bánh mì cô là số một xóm này luôn.",
+   "Dạ đâu có. Bánh mì cô ngon nhất vùng này mà."
+  ],
+  "5": [
+   "Khéo mồm quá chừng. Rồi, cô cho thêm chả nè.",
+   "Dẻo miệng thiệt chớ. Nè, cô bỏ thêm chả cho con."
+  ],
+  "6": [
+   "Con cảm ơn cô. Hết bao nhiêu tiền vậy cô?",
+   "Con cảm ơn cô nha. Tổng cộng bao nhiêu cô?"
+  ],
+  "7": [
+   "Hai chục ngàn thôi. Khách quen nên cô lấy rẻ.",
+   "Hai chục ngàn. Thôi khách quen cô hổng tính thêm."
+  ],
+  "8": [
+   "Dạ, con gửi cô. Mai con lại ghé nha.",
+   "Dạ, tiền cô nè. Mai con lại tới mua nha."
+  ],
+  "9": [
+   "Mai cô nghỉ bán rồi con à.",
+   "Ngày mai cô hổng bán đâu con ơi."
+  ],
+  "10": [
+   "Ủa? Vậy mai con biết ăn gì bây giờ?",
+   "Hả? Vậy rồi mai con ăn gì đây cô?"
+  ],
+  "11": [
+   "Thì ăn phở hay cơm tấm đi. Sài Gòn đầy đồ ăn mà.",
+   "Thì đi ăn phở, ăn cơm tấm. Sài Gòn thiếu gì món ngon."
+  ],
+  "12": [
+   "Dạ... mà con chỉ biết gọi 'một ổ bánh mì' thôi cô.",
+   "Dạ... mà con chỉ biết nói 'một ổ bánh mì' thôi hà."
+  ]
+ },
+ "para": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Ủa, lại ghé nữa hả con? Nay ăn món gì?",
+   "ko": "어, 또 왔어? 오늘은 뭘 먹을래?",
+   "from": "gemma"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Dạ, vẫn như cũ cô ơi. Một ổ thịt, hổng lấy ớt nha.",
+   "ko": "네, 늘 먹던 걸로요. 고기 반미 하나, 고추는 빼고요.",
+   "from": "gemma"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Ăn hoài vậy hổng chán hả con?",
+   "ko": "맨날 먹어도 안 질리니?",
+   "from": "gemma"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Dạ hông. Bánh mì cô là số một xóm này luôn.",
+   "ko": "아니요. 아주머니 반미가 동네에서 제일 맛있잖아요.",
+   "from": "gemma"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Miệng dẻo thiệt chớ. Nè, cô bỏ thêm chả cho con.",
+   "ko": "말도 예쁘게 하네. 자, 햄을 더 넣어 줄게.",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Con cảm ơn cô. Hết bao nhiêu tiền vậy cô?",
+   "ko": "감사합니다. 얼마예요?",
+   "from": "gemma"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Hai chục ngàn thôi. Khách quen nên cô lấy rẻ.",
+   "ko": "2만 동. 단골이라 더 안 받아.",
+   "from": "gemma"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Dạ, con gửi cô. Mai con lại ghé nha.",
+   "ko": "네, 여기요. 내일 또 올게요.",
+   "from": "gemma"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Mai cô nghỉ bán rồi con à.",
+   "ko": "내일은 장사를 쉬는데.",
+   "from": "gemma"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Ủa? Vậy mai con biết ăn gì bây giờ?",
+   "ko": "네? 그럼 저는 내일 뭘 먹어요?",
+   "from": "gemma"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Thì đi ăn phở, ăn cơm tấm. Sài Gòn thiếu gì món ngon.",
+   "ko": "쌀국수도 먹고 껌땀도 먹고. 사이공에 먹을 게 얼마나 많은데.",
+   "from": "gemma"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Dạ... mà con chỉ biết gọi \"một ổ bánh mì\" thôi cô.",
+   "ko": "네… 그런데 저는 \"반미 하나요\"밖에 말할 줄 몰라요.",
+   "from": "gemma"
+  }
  ]
 }

@@ -103,5 +103,159 @@
    "tl_f": "Vậy mai em rủ liền.",
    "ko_f": "그럼 내일 바로 부를게요."
   }
+ ],
+ "para_raw": {
+  "1": [
+   "Anh ơi, tối nay anh có rảnh hông?",
+   "Anh ơi, tối nay anh có bận gì hông?"
+  ],
+  "2": [
+   "Rảnh. Sao vậy em?",
+   "Rảnh nè. Có việc gì hông em?"
+  ],
+  "3": [
+   "Dạ hông có gì. Em hỏi chơi vậy thôi.",
+   "Hông có gì đâu. Em hỏi cho biết thôi."
+  ],
+  "4": [
+   "Ủa, hỏi cho vui thôi hả? Anh cứ tưởng em rủ đi ăn.",
+   "Sao kỳ vậy, hỏi thôi hả? Anh tưởng em định rủ đi ăn chớ."
+  ],
+  "5": [
+   "Thì... em cũng định rủ anh đó.",
+   "Thì... thiệt ra em cũng muốn rủ mà."
+  ],
+  "6": [
+   "Ủa vậy sao hổng nói sớm?",
+   "Sao hổng nói quách cho xong luôn?"
+  ],
+  "7": [
+   "Tại em sợ anh hổng chịu đi.",
+   "Tại em ngại, sợ anh từ chối."
+  ],
+  "8": [
+   "Ngốc quá. Anh đợi em rủ nãy giờ luôn nè.",
+   "Khờ thiệt sự. Anh hóng em rủ cả tuần nay rồi."
+  ],
+  "9": [
+   "Thiệt không? Vậy 7 giờ nha, quán bún bò đầu hẻm.",
+   " thiệt hả? Vậy chốt 7 giờ, ra quán bún bò đầu hẻm nha."
+  ],
+  "10": [
+   "Ok. Mà ai bao nè?",
+   "Được. Mà tới lúc tính tiền ai trả?"
+  ],
+  "11": [
+   "Ai rủ người đó bao. Lần sau tới lượt anh rủ đó nha.",
+   "Người rủ thì trả. Nhưng lần sau anh phải rủ em đó."
+  ],
+  "12": [
+   "Vậy mai anh rủ luôn cho nóng.",
+   "Ok, vậy mai anh rủ liền luôn."
+  ]
+ },
+ "para": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Anh ơi, tối nay anh có rảnh hông?",
+   "ko": "오늘 저녁에 시간 있어요?",
+   "from": "gemma",
+   "tl_f": "Em ơi, tối nay em có rảnh hông?",
+   "ko_f": "오늘 저녁에 시간 있어요?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Rảnh. Sao vậy em?",
+   "ko": "있어요. 무슨 일 있어요?",
+   "from": "gemma",
+   "tl_f": "Rảnh. Sao vậy anh?",
+   "ko_f": "있어요. 무슨 일 있어요?"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Hông có gì đâu. Em hỏi vậy thôi.",
+   "ko": "아니에요. 그냥 물어봤어요.",
+   "from": "gemma+claude",
+   "tl_f": "Hông có gì đâu. Anh hỏi vậy thôi.",
+   "ko_f": "아니에요. 그냥 물어봤어요."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Ủa, hỏi vậy thôi hả? Anh cứ tưởng em rủ đi ăn.",
+   "ko": "어, 그냥 물어본 거예요? 밥 먹자고 하는 줄 알았는데요.",
+   "from": "gemma+claude",
+   "tl_f": "Ủa, hỏi vậy thôi hả? Em cứ tưởng anh rủ đi ăn.",
+   "ko_f": "어, 그냥 물어본 거예요? 밥 먹자고 하는 줄 알았는데요."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Thì... em cũng định rủ anh đó.",
+   "ko": "그게… 사실 그러려고 했어요.",
+   "from": "gemma",
+   "tl_f": "Thì... anh cũng định rủ em đó.",
+   "ko_f": "그게… 사실 그러려고 했어요."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Ủa vậy sao hổng nói sớm?",
+   "ko": "그럼 왜 바로 말하지 않았어요?",
+   "from": "gemma"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Tại em ngại, sợ anh từ chối.",
+   "ko": "거절할까 봐요.",
+   "from": "gemma",
+   "tl_f": "Tại anh ngại, sợ em từ chối.",
+   "ko_f": "거절할까 봐요."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Khờ quá. Anh đợi em rủ cả tuần nay rồi.",
+   "ko": "바보같이. 일주일 내내 기다렸는데요.",
+   "from": "gemma+claude",
+   "tl_f": "Khờ quá. Em đợi anh rủ cả tuần nay rồi.",
+   "ko_f": "바보같이. 일주일 내내 기다렸는데요."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Thiệt không? Vậy 7 giờ nha, quán bún bò đầu hẻm.",
+   "ko": "정말요? 그럼 7시에요, 골목 어귀 분보 집에서.",
+   "from": "gemma"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Được. Mà tới lúc tính tiền ai trả?",
+   "ko": "좋아요. 그런데 누가 내요?",
+   "from": "gemma"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Ai rủ người đó bao. Lần sau tới lượt anh rủ đó nha.",
+   "ko": "부른 사람이 내죠. 대신 다음에는 그쪽이 부를 차례예요.",
+   "from": "gemma",
+   "tl_f": "Ai rủ người đó bao. Lần sau tới lượt em rủ đó nha.",
+   "ko_f": "부른 사람이 내죠. 대신 다음에는 그쪽이 부를 차례예요."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Vậy mai anh rủ luôn cho nóng.",
+   "ko": "그럼 내일 바로 부를게요.",
+   "from": "gemma",
+   "tl_f": "Vậy mai em rủ luôn cho nóng.",
+   "ko_f": "그럼 내일 바로 부를게요."
+  }
  ]
 }

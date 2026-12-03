@@ -85,5 +85,141 @@
    "tl": "Kiểu này chắc sang năm mới xin được số điện thoại.",
    "ko": "이러다가는 내년에나 번호를 받겠다."
   }
+ ],
+ "para_raw": {
+  "1": [
+   "Nè, tui nói cái này, cấm kể ai nghe nha.",
+   "Ê, tui kể cái này, giữ bí mật cho tui nha."
+  ],
+  "2": [
+   "Ok, nói đi. Vụ gì mà kín tiếng dữ vậy?",
+   "Rồi, kể đi. Có chuyện gì mà bí mật dữ vậy?"
+  ],
+  "3": [
+   "Tui đang crush một người rồi.",
+   "Tui lỡ thích một người mất rồi."
+  ],
+  "4": [
+   "Thiệt không? Ai thế? Tui có quen hông?",
+   "Vậy hả? Ai vậy? Tui biết người đó hông?"
+  ],
+  "5": [
+   "Biết chứ. Cái người làm ở tiệm cà phê đầu hẻm đó.",
+   "Biết. Người đứng bán cà phê ngay đầu hẻm mình nè."
+  ],
+  "6": [
+   "À, hèn gì ngày nào bạn cũng ghé uống ba ly.",
+   "Hèn chi hèn chi bữa nào bạn cũng uống tới ba ly."
+  ],
+  "7": [
+   "Ờ, uống hoài giờ tối tui mất ngủ luôn.",
+   "Ừ, uống nhiều quá nên tối hổng ngủ nổi luôn."
+  ],
+  "8": [
+   "Rồi có nói chuyện gì với người ta chưa?",
+   "Vậy rồi đã bắt chuyện với người ta chưa?"
+  ],
+  "9": [
+   "Rồi. Tui nói 'lấy tui ly cà phê sữa đá'.",
+   "Nói rồi. Tui bảo 'cho tui một ly cà phê sữa đá'."
+  ],
+  "10": [
+   "Trời ơi, cái đó là gọi món thôi mà!",
+   "Trời đất, vậy là đang gọi nước thôi chứ gì nữa!"
+  ],
+  "11": [
+   "Thì từ từ. Mai tui tính dặn thêm là 'ít ngọt'.",
+   "Thì từ từ thôi. Mai tui định nói thêm là 'uống ít ngọt'."
+  ],
+  "12": [
+   "Cứ kiểu này chắc năm sau mới xin được số.",
+   "Đà này chắc tới sang năm mới xin được số điện thoại."
+  ]
+ },
+ "para": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Nè, tui nói cái này, đừng nói ai nghe nha.",
+   "ko": "있잖아, 내가 얘기를 하나 할 건데, 아무한테도 말하지 마.",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Rồi, kể đi. Có chuyện gì mà bí mật dữ vậy?",
+   "ko": "알았어, 말해 봐. 무슨 일인데 그렇게 비밀이야?",
+   "from": "gemma"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Tui đang crush một người rồi.",
+   "ko": "나 좋아하는 사람이 생겼어.",
+   "from": "gemma"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Vậy hả? Ai vậy? Tui biết người đó hông?",
+   "ko": "진짜? 누구야? 내가 아는 사람이야?",
+   "from": "gemma"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Biết chứ. Cái người làm ở tiệm cà phê đầu hẻm đó.",
+   "ko": "알아. 골목 어귀 카페에서 일하는 사람이야.",
+   "from": "gemma"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Hèn chi hèn chi bữa nào bạn cũng uống tới ba ly.",
+   "ko": "아, 그래서 네가 맨날 커피를 세 잔씩 마셨구나.",
+   "from": "gemma"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Ờ, uống riết giờ tối tui mất ngủ luôn.",
+   "ko": "응, 하도 마셔서 밤에 잠을 못 자.",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Rồi có nói chuyện gì với người ta chưa?",
+   "ko": "그래서 그 사람이랑 얘기는 해 봤어?",
+   "from": "gemma"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Rồi. Tui nói \"lấy tui ly cà phê sữa đá\".",
+   "ko": "해 봤지. \"연유 커피 한 잔 주세요\"라고 했어.",
+   "from": "gemma"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Trời ơi, cái đó là gọi món thôi mà!",
+   "ko": "세상에, 그건 주문이잖아!",
+   "from": "gemma"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Thì từ từ. Mai tui tính dặn thêm là \"ít ngọt\".",
+   "ko": "천천히 하는 거지. 내일은 \"덜 달게\"도 말해 볼 거야.",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Cứ kiểu này chắc năm sau mới xin được số.",
+   "ko": "이러다가는 내년에나 번호를 받겠다.",
+   "from": "gemma"
+  }
  ]
 }

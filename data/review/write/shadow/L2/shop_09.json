@@ -85,5 +85,141 @@
    "tl": "Dạ thôi, con no rồi. Con ăn thử mà no thiệt đó cô.",
    "ko": "아니에요, 배불러요. 맛만 봤는데 진짜로 배가 불러요."
   }
+ ],
+ "para_raw": {
+  "1": [
+   "Xoài đây con, ngọt lắm, ăn thử coi.",
+   "Có xoài nè con, ngọt lắm, nếm thử đi."
+  ],
+  "2": [
+   "Dạ. Ngọt thiệt luôn cô. Mấy tiền một ký vậy cô?",
+   "Dạ. Ngọt hịt luôn cô. Bao nhiêu tiền một ký vậy cô?"
+  ],
+  "3": [
+   "Sáu mươi ngàn một ký.",
+   "Sáu chục một ký thôi."
+  ],
+  "4": [
+   "Dạ, lấy con một ký. Cô chọn giùm con mấy trái chín nha.",
+   "Dạ, cho con một ký. Cô coi lựa trái chín chín cho con nha."
+  ],
+  "5": [
+   "Rồi. Ăn thử chôm chôm luôn đi nè.",
+   "Xong rồi. Nếm thử chôm chôm luôn nè con."
+  ],
+  "6": [
+   "Dạ, cũng ngon. Mà con lấy xoài thôi cô.",
+   "Dạ, ngon thiệt. Mà con mua mỗi xoài thôi cô."
+  ],
+  "7": [
+   "Thử măng cụt đi. Tầm này ngon nhất luôn.",
+   "Ăn măng cụt nữa nè. Mùa này là ngon nhất đó."
+  ],
+  "8": [
+   "Dạ ngon. Mà cô ơi, con nếm nhiều quá, con ngại ghê.",
+   "Dạ ngon. Mà cô ơi, con ăn thử hoài, con ngại quá."
+  ],
+  "9": [
+   "Ngại chi, ăn đi. Sầu riêng nè, dám ăn thử hông?",
+   "Ngại gì đâu, ăn đi. Có sầu riêng nè, dám thử hông?"
+  ],
+  "10": [
+   "Dạ… để con nếm. Ủa, thơm ghê!",
+   "Dạ… để con thử coi. Ủa, thơm thiệt chớ!"
+  ],
+  "11": [
+   "Đó thấy chưa. Vậy lấy mỗi loại một ký nha?",
+   "Thấy chưa. Vậy chốt mỗi thứ một ký nha?"
+  ],
+  "12": [
+   "Dạ thôi, con no rồi. Con ăn thử mà no thiệt luôn cô.",
+   "Dạ thôi, con no quá. Ăn thử thôi mà cũng no thiệt cô."
+  ]
+ },
+ "para": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Xoài đây con, ngọt lắm, ăn thử coi.",
+   "ko": "망고야, 아주 달아, 먹어 봐.",
+   "from": "gemma"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Dạ. Ngọt lịm luôn cô. Mấy tiền một ký vậy cô?",
+   "ko": "네. 정말 꿀맛이네요. 1킬로에 얼마예요?",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Sáu mươi ngàn một ký.",
+   "ko": "1킬로에 6만 동.",
+   "from": "gemma"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Dạ, lấy con một ký. Cô lựa giùm con mấy trái chín nha.",
+   "ko": "네, 1킬로 주세요. 익은 걸로 골라 주세요.",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Rồi. Ăn thử chôm chôm luôn đi nè.",
+   "ko": "그래. 람부탄도 먹어 봐.",
+   "from": "gemma"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Dạ, cũng ngon. Mà con lấy xoài thôi cô.",
+   "ko": "네, 이것도 맛있네요. 그런데 망고만 살게요.",
+   "from": "gemma"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Thử măng cụt đi. Tầm này ngon nhất luôn.",
+   "ko": "망고스틴도 먹어 봐. 지금이 제일 맛있는 철이야.",
+   "from": "gemma"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Dạ ngon. Mà cô ơi, con ăn thử hoài, con ngại quá.",
+   "ko": "맛있어요. 그런데 너무 많이 먹어 봐서 죄송해요.",
+   "from": "gemma"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Ngại gì đâu, ăn đi. Có sầu riêng nè, dám thử hông?",
+   "ko": "죄송하긴, 먹어. 두리안인데, 먹어 볼 용기 있어?",
+   "from": "gemma"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Dạ… để con nếm. Ủa, thơm ghê!",
+   "ko": "네… 먹어 볼게요. 어, 향이 좋은데요!",
+   "from": "gemma"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Đó thấy chưa. Vậy lấy mỗi loại một ký nha?",
+   "ko": "거봐. 그럼 한 가지씩 1킬로 줄까?",
+   "from": "gemma"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Dạ thôi, con no rồi. Con ăn thử mà no thiệt luôn cô.",
+   "ko": "아니에요, 배불러요. 맛만 봤는데 진짜로 배가 불러요.",
+   "from": "gemma"
+  }
  ]
 }

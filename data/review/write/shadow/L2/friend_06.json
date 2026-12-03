@@ -85,5 +85,141 @@
    "tl": "Vậy tối nay ăn bánh uống nước ngọt, trứng để dành mai mua.",
    "ko": "그럼 오늘 저녁은 과자에 음료수고, 계란은 내일 사는 걸로 남겨 두자."
   }
+ ],
+ "para_raw": {
+  "1": [
+   "Bạn viết ra giấy chưa? Mua cái gì vậy?",
+   "Bạn liệt kê ra chưa? Định mua gì thế?"
+  ],
+  "2": [
+   "Xong rồi. Trứng, sữa, mì gói, nhiêu đó thôi.",
+   "Rồi nè. Trứng, sữa, mì gói, vậy là đủ."
+  ],
+  "3": [
+   "Ê, bánh này đang khuyến mãi nè.",
+   "Ủa, bánh này đang hạ giá nè."
+  ],
+  "4": [
+   "Trong giấy đâu có ghi.",
+   "Cái này hổng có trong danh sách."
+  ],
+  "5": [
+   "Mua một được một đó. Hổng mua uổng lắm.",
+   "Mua một tặng một kìa. Không mua là tiếc đó."
+  ],
+  "6": [
+   "Thôi được rồi, lấy một gói đi.",
+   "Ừ thôi, lấy một bịch cho rồi."
+  ],
+  "7": [
+   "Nước ngọt cũng đang giảm giá luôn nè.",
+   "Ủa, nước ngọt cũng khuyến mãi luôn kìa."
+  ],
+  "8": [
+   "Bạn ơi, mình mua quá trời đồ rồi đó.",
+   "Bạn ơi, mình mua nhiều quá rồi đó."
+  ],
+  "9": [
+   "Mua thêm ít kem nữa thôi mà.",
+   "Lấy thêm chút kem nữa là xong."
+  ],
+  "10": [
+   "Xong rồi. Tính tiền nha... Ơ, trứng với sữa đâu?",
+   "Rồi. Đi tính tiền thôi... Ủa, trứng với sữa đâu mất tiêu rồi?"
+  ],
+  "11": [
+   "Chết rồi, quên mất tiêu. Mà hết tiền rồi, hổng mua nổi.",
+   "Thôi chết, quên rồi. Mà lố tiền rồi, không mua thêm được."
+  ],
+  "12": [
+   "Vậy tối nay ăn bánh uống nước ngọt, mai mới mua trứng.",
+   "Vậy tối nay ăn bánh uống nước ngọt thôi, trứng mai mua sau."
+  ]
+ },
+ "para": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Bạn ghi ra giấy chưa? Mua cái gì vậy?",
+   "ko": "종이에 적었어? 뭘 사?",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Xong rồi. Trứng, sữa, mì gói, nhiêu đó thôi.",
+   "ko": "응. 계란, 우유, 라면, 그게 다야.",
+   "from": "gemma"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Ê, bánh này đang giảm giá nè.",
+   "ko": "어, 이 과자 지금 할인 중이네.",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Trong giấy đâu có ghi.",
+   "ko": "종이에 없잖아.",
+   "from": "gemma"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Mua một được một đó. Hổng mua uổng lắm.",
+   "ko": "하나 사면 하나 더 줘. 안 사면 손해야.",
+   "from": "gemma"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Thôi được rồi, lấy một gói đi.",
+   "ko": "알았어, 한 봉지만 집어.",
+   "from": "gemma"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Nước ngọt cũng đang giảm giá luôn nè.",
+   "ko": "음료수도 할인하네.",
+   "from": "gemma"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Bạn ơi, mình mua dư quá trời đồ rồi đó.",
+   "ko": "야, 우리 벌써 너무 많이 샀어.",
+   "from": "gemma+claude"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Mua thêm ít kem nữa thôi mà.",
+   "ko": "아이스크림만 조금 더.",
+   "from": "gemma"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Xong rồi. Tính tiền nha... Ơ, trứng với sữa đâu?",
+   "ko": "자, 끝. 계산은… 어, 계란이랑 우유는?",
+   "from": "gemma"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Thôi chết, quên rồi. Mà lố tiền rồi, không mua thêm được.",
+   "ko": "아이고, 깜빡했다. 근데 돈이 넘쳐서 더는 못 사.",
+   "from": "gemma"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Vậy tối nay ăn bánh uống nước ngọt thôi, trứng để dành mai mua sau.",
+   "ko": "그럼 오늘 저녁은 과자에 음료수고, 계란은 내일 사는 걸로 남겨 두자.",
+   "from": "gemma+claude"
+  }
  ]
 }
