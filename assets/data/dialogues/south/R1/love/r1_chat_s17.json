@@ -54,10 +54,10 @@
      "년"
     ]
    ],
-   "emoji": "🥰",
    "emotion": "gentle",
    "tl_f": "Em ngủ chưa vậy? Nhìn lên trời coi nha.",
-   "rd_f": "엠 응우 쯔어 버이? 년 렌 쩌이 꼬이 냐."
+   "rd_f": "엠 응우 쯔어 버이? 년 렌 쩌이 꼬이 냐.",
+   "emoji": "🥰"
   },
   {
    "num": 2,
@@ -183,11 +183,6 @@
      "벤"
     ],
     [
-     "Hàn Quốc",
-     "hàn quốc",
-     "한 꾸옥"
-    ],
-    [
      "mưa",
      "mưa",
      "므어"
@@ -228,10 +223,10 @@
      "이"
     ]
    ],
-   "emoji": "😲",
    "emotion": "surprised",
    "tl_f": "Ủa vậy hồi nãy em thấy gì vậy?",
-   "rd_f": "우어 버이 호이 나이 엠 터이 이 버이?"
+   "rd_f": "우어 버이 호이 나이 엠 터이 이 버이?",
+   "emoji": "😲"
   },
   {
    "num": 8,
@@ -268,6 +263,5 @@
  "b_gender_f": "male",
  "f_written": true,
  "cliff": "L4",
- "written_by": "x",
- "review": "2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정"
+ "written_by": "x"
 }

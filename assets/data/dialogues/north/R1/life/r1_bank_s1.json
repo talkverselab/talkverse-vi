@@ -57,7 +57,29 @@
    "emotion": "worried",
    "tl_f": "Cô ơi, thẻ con bị kẹt trong máy không ra.",
    "rd_f": "꼬 어이, 테 꼰 비 깻 쫑 마이 콩 자.",
-   "ko_f": "아주머니, 제 카드가 기계에 걸려서 안 나와요."
+   "ko_f": "아주머니, 제 카드가 기계에 걸려서 안 나와요.",
+   "lemmas_f": [
+    [
+     "thẻ",
+     "thẻ",
+     "테"
+    ],
+    [
+     "bị",
+     "bị",
+     "비"
+    ],
+    [
+     "kẹt",
+     "kẹt",
+     "깻"
+    ],
+    [
+     "máy",
+     "máy",
+     "마이"
+    ]
+   ]
   },
   {
    "num": 2,
@@ -86,10 +108,10 @@
      "쯔어"
     ]
    ],
-   "emoji": "😊",
    "emotion": "cheerful",
    "tl_f": "Con bấm nút xanh chưa thế?",
-   "rd_f": "꼰 밤 눗 싼 쯔어 테?"
+   "rd_f": "꼰 밤 눗 싼 쯔어 테?",
+   "emoji": "😊"
   },
   {
    "num": 3,
@@ -160,17 +182,12 @@
      "tiếng",
      "tiếng",
      "띠엥"
-    ],
-    [
-     "Hàn",
-     "hàn",
-     "한"
     ]
    ],
-   "emoji": "😲",
    "emotion": "surprised",
    "tl_f": "Để cô xem này. Ơ máy để tiếng Anh à?",
-   "rd_f": "데 꼬 쌤 나이. 어 마이 데 띠엥 안 아?"
+   "rd_f": "데 꼬 쌤 나이. 어 마이 데 띠엥 안 아?",
+   "emoji": "😲"
   },
   {
    "num": 5,
@@ -190,11 +207,6 @@
      "tiếng",
      "tiếng",
      "띠엥"
-    ],
-    [
-     "Hàn",
-     "hàn",
-     "한"
     ]
    ],
    "emotion": "flustered",
@@ -230,11 +242,6 @@
      "tiếng",
      "tiếng",
      "띠엥"
-    ],
-    [
-     "Hàn",
-     "hàn",
-     "한"
     ]
    ],
    "emotion": "shout"
@@ -297,6 +304,5 @@
  "b_gender": "female",
  "f_written": true,
  "cliff": "L4",
- "written_by": "x",
- "review": "2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정"
+ "written_by": "x"
 }

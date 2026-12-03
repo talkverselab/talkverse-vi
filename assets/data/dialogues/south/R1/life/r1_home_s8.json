@@ -39,9 +39,9 @@
    "twist": false,
    "lemmas": [
     [
-     "Hàn Quốc",
-     "hàn quốc",
-     "한 꾸옥"
+     "nước",
+     "nước",
+     "느억"
     ]
    ],
    "emotion": "polite"
@@ -118,8 +118,8 @@
      "도 안"
     ]
    ],
-   "emoji": "😊",
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "emoji": "😊"
   },
   {
    "num": 5,
@@ -175,8 +175,8 @@
      "녀"
     ]
    ],
-   "emoji": "🥰",
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "emoji": "🥰"
   },
   {
    "num": 7,
@@ -199,8 +199,8 @@
      "탐"
     ]
    ],
-   "emoji": "☺️",
-   "emotion": "shy"
+   "emotion": "shy",
+   "emoji": "☺️"
   },
   {
    "num": 8,
@@ -228,12 +228,11 @@
      "더우"
     ]
    ],
-   "emoji": "🥰",
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "emoji": "🥰"
   }
  ],
  "f_written": true,
  "cliff": "L2",
- "written_by": "x",
- "review": "2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정"
+ "written_by": "x"
 }

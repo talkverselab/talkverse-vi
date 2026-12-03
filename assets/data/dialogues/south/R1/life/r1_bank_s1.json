@@ -56,7 +56,29 @@
    "emotion": "worried",
    "tl_f": "Cô ơi, thẻ con bị kẹt trong máy hông ra.",
    "rd_f": "꼬 어이, 테 꼰 비 깻 쫑 마이 홍 라.",
-   "ko_f": "아주머니, 제 카드가 기계에 걸려서 안 나와요."
+   "ko_f": "아주머니, 제 카드가 기계에 걸려서 안 나와요.",
+   "lemmas_f": [
+    [
+     "thẻ",
+     "thẻ",
+     "테"
+    ],
+    [
+     "bị",
+     "bị",
+     "비"
+    ],
+    [
+     "kẹt",
+     "kẹt",
+     "깻"
+    ],
+    [
+     "máy",
+     "máy",
+     "마이"
+    ]
+   ]
   },
   {
    "num": 2,
@@ -84,10 +106,10 @@
      "쯔어"
     ]
    ],
-   "emoji": "😊",
    "emotion": "cheerful",
    "tl_f": "Con bấm nút xanh chưa vậy?",
-   "rd_f": "꼰 밤 눗 싼 쯔어 버이?"
+   "rd_f": "꼰 밤 눗 싼 쯔어 버이?",
+   "emoji": "😊"
   },
   {
    "num": 3,
@@ -158,17 +180,12 @@
      "tiếng",
      "tiếng",
      "띠엥"
-    ],
-    [
-     "Hàn",
-     "hàn",
-     "한"
     ]
    ],
-   "emoji": "😲",
    "emotion": "surprised",
    "tl_f": "Để cô coi nè. Ủa máy để tiếng Anh hả?",
-   "rd_f": "데 꼬 꼬이 네. 우어 마이 데 띠엥 안 하?"
+   "rd_f": "데 꼬 꼬이 네. 우어 마이 데 띠엥 안 하?",
+   "emoji": "😲"
   },
   {
    "num": 5,
@@ -189,11 +206,6 @@
      "tiếng",
      "tiếng",
      "띠엥"
-    ],
-    [
-     "Hàn",
-     "hàn",
-     "한"
     ]
    ],
    "emotion": "flustered",
@@ -228,15 +240,10 @@
      "tiếng",
      "tiếng",
      "띠엥"
-    ],
-    [
-     "Hàn",
-     "hàn",
-     "한"
     ]
    ],
-   "emoji": "😱",
-   "emotion": "shout"
+   "emotion": "shout",
+   "emoji": "😱"
   },
   {
    "num": 7,
@@ -298,6 +305,5 @@
  "b_gender": "female",
  "f_written": true,
  "cliff": "L4",
- "written_by": "x",
- "review": "2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정"
+ "written_by": "x"
 }

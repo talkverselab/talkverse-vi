@@ -9,7 +9,7 @@ read hốc=혹 like=라이 bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm
 5 B teasing | Không được đâu con, năm trăm người bấm like rồi. | 안 돼, 벌써 500명이 좋아요 눌렀어.
 6 A flustered | Trời, ai like ảnh đấy thế bà? | 헐, 누가 그 사진에 좋아요 눌러요 할머니?
 7 B excited | Mấy bà bạn của bà ấy. Đòi làm mối cho con này. | 다 내 친구들이야. 너 중매 서 주겠대.
-8 A worried | Dạ thôi bà ơi… con về Hàn Quốc liền luôn! | 됐어요 할머니… 저 바로 한국으로 돌아갈게요!
+8 A worried | Dạ thôi bà ơi… con về nước liền luôn! | 됐어요 할머니… 저 바로 우리나라로 돌아갈게요!
 [f]
 1 B cheerful | Con ơi, bà mới đăng hình con lên mạng rồi này. | 얘야, 네 사진 방금 인터넷에 올렸어.
 2 A surprised | Dạ? Hình gì thế bà ơi? | 네? 무슨 사진이요, 할머니?
@@ -18,4 +18,4 @@ read hốc=혹 like=라이 bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm
 5 B teasing | Không được đâu con, năm trăm người bấm like rồi. | 안 돼, 벌써 500명이 좋아요 눌렀어.
 6 A flustered | Trời, ai like ảnh đấy thế bà? | 헐, 누가 그 사진에 좋아요 눌러요 할머니?
 7 B excited | Mấy bà bạn của bà ấy. Đòi làm mối cho con này. | 다 내 친구들이야. 너 중매 서 주겠대.
-8 A worried | Dạ thôi bà ơi… con về Hàn Quốc liền luôn! | 됐어요 할머니… 저 바로 한국으로 돌아갈게요!
+8 A worried | Dạ thôi bà ơi… con về nước liền luôn! | 됐어요 할머니… 저 바로 우리나라로 돌아갈게요!

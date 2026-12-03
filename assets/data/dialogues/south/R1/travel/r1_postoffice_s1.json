@@ -54,8 +54,8 @@
      "브우 티엡"
     ]
    ],
-   "emoji": "🙏",
-   "emotion": "polite"
+   "emotion": "polite",
+   "emoji": "🙏"
   },
   {
    "num": 2,
@@ -92,9 +92,9 @@
    "twist": false,
    "lemmas": [
     [
-     "Hàn Quốc",
-     "hàn quốc",
-     "한 꾸옥"
+     "nước",
+     "nước",
+     "느억"
     ]
    ],
    "emotion": "cheerful",
@@ -136,11 +136,33 @@
      "뗀"
     ]
    ],
-   "emoji": "😲",
    "emotion": "surprised",
    "tl_f": "Ủa, người nhận trùng tên con nè.",
    "rd_f": "우어, 응어이 년 쭝 뗀 꼰 네.",
-   "ko_f": "어, 받는 사람이 네 이름이랑 같네."
+   "ko_f": "어, 받는 사람이 네 이름이랑 같네.",
+   "lemmas_f": [
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "nhận",
+     "nhận",
+     "년"
+    ],
+    [
+     "trùng",
+     "trùng",
+     "쭝"
+    ],
+    [
+     "tên",
+     "tên",
+     "뗀"
+    ]
+   ],
+   "emoji": "😲"
   },
   {
    "num": 5,
@@ -183,7 +205,14 @@
    ],
    "emotion": "amused",
    "tl_f": "Gửi cho mình chi vậy con?",
-   "rd_f": "그이 쪼 민 찌 버이 꼰?"
+   "rd_f": "그이 쪼 민 찌 버이 꼰?",
+   "lemmas_f": [
+    [
+     "Gửi",
+     "gửi",
+     "그이"
+    ]
+   ]
   },
   {
    "num": 7,
@@ -242,13 +271,12 @@
      "뎁"
     ]
    ],
-   "emoji": "😄",
    "emotion": "cheerful",
-   "emotion_f": "gentle"
+   "emotion_f": "gentle",
+   "emoji": "😄"
   }
  ],
  "f_written": true,
  "cliff": "L2",
- "written_by": "x",
- "review": "2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정"
+ "written_by": "x"
 }

@@ -70,9 +70,9 @@
      "응어이"
     ],
     [
-     "Hàn Quốc",
-     "hàn quốc",
-     "한 꾸옥"
+     "nước ngoài",
+     "nước ngoài",
+     "느억 응오아이"
     ],
     [
      "mươi lăm",
@@ -240,13 +240,12 @@
      "둥"
     ]
    ],
-   "emoji": "😅",
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "emoji": "😅"
   }
  ],
  "f_written": true,
  "cliff": "L3",
  "free": true,
- "written_by": "x",
- "review": "2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정"
+ "written_by": "x"
 }

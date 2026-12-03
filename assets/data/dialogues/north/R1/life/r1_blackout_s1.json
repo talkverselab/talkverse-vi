@@ -48,8 +48,8 @@
      "디엔"
     ]
    ],
-   "emoji": "😟",
-   "emotion": "worried"
+   "emotion": "worried",
+   "emoji": "😟"
   },
   {
    "num": 2,
@@ -81,12 +81,29 @@
      "빈 트엉"
     ]
    ],
-   "emoji_f": "😊",
    "emotion": "cheerful",
    "tl_f": "Không ạ. Nhà em vẫn có điện mà.",
    "rd_f": "콩 아. 냐 엠 번 꼬 디엔 마.",
    "ko_f": "아니요. 우리 집은 전기 들어와요.",
-   "emotion_f": "polite"
+   "emotion_f": "polite",
+   "lemmas_f": [
+    [
+     "Nhà",
+     "nhà",
+     "냐"
+    ],
+    [
+     "vẫn",
+     "vẫn",
+     "번"
+    ],
+    [
+     "điện",
+     "điện",
+     "디엔"
+    ]
+   ],
+   "emoji_f": "😊"
   },
   {
    "num": 3,
@@ -118,12 +135,12 @@
      "디엔"
     ]
    ],
-   "emoji": "😲",
-   "emoji_f": "",
    "emotion": "surprised",
    "tl_f": "Ơ, sao mỗi nhà chị cúp điện thế ta?",
    "rd_f": "어, 싸오 모이 냐 찌 꿉 디엔 테 따?",
-   "ko_f": "어, 왜 우리 집만 나갔지?"
+   "ko_f": "어, 왜 우리 집만 나갔지?",
+   "emoji": "😲",
+   "emoji_f": ""
   },
   {
    "num": 4,
@@ -160,11 +177,11 @@
      "쯔어"
     ]
    ],
-   "emoji": "😊",
-   "emoji_f": "",
    "emotion": "polite",
    "tl_f": "Chị đóng tiền điện tháng này chưa?",
-   "rd_f": "찌 동 띠엔 디엔 탕 나이 쯔어?"
+   "rd_f": "찌 동 띠엔 디엔 탕 나이 쯔어?",
+   "emoji": "😊",
+   "emoji_f": ""
   },
   {
    "num": 5,
@@ -255,9 +272,14 @@
      "어"
     ],
     [
-     "Hàn",
-     "hàn",
-     "한"
+     "bên",
+     "bên",
+     "벤"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
     ],
     [
      "tự trừ",
@@ -270,12 +292,12 @@
      "띠엔"
     ]
    ],
-   "emoji": "☺️",
    "emotion": "shy",
    "tl_f": "Bốn tháng rồi. Ở bên nhà tự trừ tiền mà.",
    "rd_f": "본 탕 조이. 어 벤 냐 뜨 쯔 띠엔 마.",
    "ko_f": "넉 달이요. 우리나라는 자동으로 빠지는데요.",
-   "emotion_f": "flustered"
+   "emotion_f": "flustered",
+   "emoji": "☺️"
   },
   {
    "num": 8,
@@ -302,14 +324,13 @@
      "디엔 토아이"
     ]
    ],
-   "emoji": "😌",
    "emotion": "gentle",
    "tl_f": "Thôi chị qua nhà em sạc điện thoại đi nhé.",
-   "rd_f": "토이 찌 꽈 냐 엠 싹 디엔 토아이 디 녜."
+   "rd_f": "토이 찌 꽈 냐 엠 싹 디엔 토아이 디 녜.",
+   "emoji": "😌"
   }
  ],
  "f_written": true,
  "cliff": "L4",
- "written_by": "x",
- "review": "2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정"
+ "written_by": "x"
 }

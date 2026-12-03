@@ -78,8 +78,8 @@
      "나오"
     ]
    ],
-   "emoji": "😊",
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "emoji": "😊"
   },
   {
    "num": 3,
@@ -97,9 +97,9 @@
      "벤"
     ],
     [
-     "Hàn",
-     "hàn",
-     "한"
+     "nhà",
+     "nhà",
+     "냐"
     ],
     [
      "mặc",
@@ -160,8 +160,8 @@
      "엑스엑스엘 아"
     ]
    ],
-   "emoji": "😮",
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "emoji": "😮"
   },
   {
    "num": 5,
@@ -283,6 +283,5 @@
  ],
  "f_written": true,
  "cliff": "L4",
- "written_by": "x",
- "review": "2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정"
+ "written_by": "x"
 }

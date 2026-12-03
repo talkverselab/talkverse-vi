@@ -49,9 +49,9 @@
      "응어이"
     ],
     [
-     "Hàn",
-     "hàn",
-     "한"
+     "nước ngoài",
+     "nước ngoài",
+     "느억 응오아이"
     ],
     [
      "thật",
@@ -59,10 +59,10 @@
      "텃"
     ]
    ],
-   "emoji": "😄",
    "emotion": "cheerful",
    "tl_f": "Chào em! Em là người nước ngoài thật à?",
-   "rd_f": "짜오 엠! 엠 라 응어이 느억 응오아이 텃 아?"
+   "rd_f": "짜오 엠! 엠 라 응어이 느억 응오아이 텃 아?",
+   "emoji": "😄"
   },
   {
    "num": 2,
@@ -94,11 +94,33 @@
      "저"
     ]
    ],
-   "emoji": "☺️",
    "emotion": "shy",
    "tl_f": "Dạ đúng rồi, em {name} này. Tiếng Việt dở ghê.",
    "rd_f": "자 둥 조이, 엠 {name} 나이. 띠엥 비엣 저 게.",
-   "ko_f": "네, 저 {name}이에요. 베트남어 진짜 못해요."
+   "ko_f": "네, 저 {name}이에요. 베트남어 진짜 못해요.",
+   "lemmas_f": [
+    [
+     "đúng",
+     "đúng",
+     "둥"
+    ],
+    [
+     "Tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "Việt",
+     "việt",
+     "비엣"
+    ],
+    [
+     "dở",
+     "dở",
+     "저"
+    ]
+   ],
+   "emoji": "☺️"
   },
   {
    "num": 3,
@@ -127,10 +149,10 @@
      "지"
     ]
    ],
-   "emoji": "😌",
    "emotion": "gentle",
    "tl_f": "Không sao đâu nhé. Em đang làm gì đấy?",
-   "rd_f": "콩 싸오 더우 녜. 엠 당 람 지 더이?"
+   "rd_f": "콩 싸오 더우 녜. 엠 당 람 지 더이?",
+   "emoji": "😌"
   },
   {
    "num": 4,
@@ -154,11 +176,11 @@
      "냑 띤"
     ]
    ],
-   "emoji": "😆",
    "emotion": "amused",
    "tl_f": "Em đang tập nhắn tin với anh đấy.",
    "rd_f": "엠 당 떱 냑 띤 버이 안 더이.",
-   "ko_f": "오빠랑 채팅 연습 중이에요."
+   "ko_f": "오빠랑 채팅 연습 중이에요.",
+   "emoji": "😆"
   },
   {
    "num": 5,
@@ -180,10 +202,10 @@
      "응어이"
     ]
    ],
-   "emoji": "😜",
    "emotion": "teasing",
    "tl_f": "Tập với anh à? Mấy người rồi thế?",
-   "rd_f": "떱 버이 안 아? 머이 응어이 조이 테?"
+   "rd_f": "떱 버이 안 아? 머이 응어이 조이 테?",
+   "emoji": "😜"
   },
   {
    "num": 6,
@@ -207,11 +229,11 @@
      "더우 띠엔"
     ]
    ],
-   "emoji": "😳",
    "emotion": "shy",
    "tl_f": "Anh là người đầu tiên đấy.",
    "rd_f": "안 라 응어이 더우 띠엔 더이.",
-   "ko_f": "오빠가 처음이에요."
+   "ko_f": "오빠가 처음이에요.",
+   "emoji": "😳"
   },
   {
    "num": 7,
@@ -289,6 +311,5 @@
  "b_gender_f": "male",
  "f_written": true,
  "cliff": "L4",
- "written_by": "x",
- "review": "2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정"
+ "written_by": "x"
 }

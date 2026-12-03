@@ -53,10 +53,10 @@
      "년"
     ]
    ],
-   "emoji": "🥰",
    "emotion": "gentle",
    "tl_f": "Em ngủ chưa thế? Nhìn lên trời xem nhé.",
-   "rd_f": "엠 응우 쯔어 테? 년 렌 쩌이 쌤 녜."
+   "rd_f": "엠 응우 쯔어 테? 년 렌 쩌이 쌤 녜.",
+   "emoji": "🥰"
   },
   {
    "num": 2,
@@ -180,11 +180,6 @@
      "벤"
     ],
     [
-     "Hàn Quốc",
-     "hàn quốc",
-     "한 꾸옥"
-    ],
-    [
      "mưa",
      "mưa",
      "므어"
@@ -224,10 +219,10 @@
      "지"
     ]
    ],
-   "emoji": "😲",
    "emotion": "surprised",
    "tl_f": "Ơ thế lúc nãy em thấy gì thế?",
-   "rd_f": "어 테 룩 나이 엠 터이 지 테?"
+   "rd_f": "어 테 룩 나이 엠 터이 지 테?",
+   "emoji": "😲"
   },
   {
    "num": 8,
@@ -265,6 +260,5 @@
  "b_gender_f": "male",
  "f_written": true,
  "cliff": "L4",
- "written_by": "x",
- "review": "2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정"
+ "written_by": "x"
 }

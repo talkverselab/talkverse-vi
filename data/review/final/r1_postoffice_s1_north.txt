@@ -3,7 +3,7 @@ read bưu=브우 chính=찐 dán=얀 tem=뗌 thiếp=티엡 trùng=쭝 bát=밧 
 [m]
 1 A polite | Dạ cô ơi, con muốn gửi tấm bưu thiếp này. | 저기요, 이 엽서 보내고 싶어요.
 2 B polite | Gửi đi đâu thế con? | 어디로 보내니?
-3 A cheerful | Dạ về Hàn Quốc đấy cô. | 한국으로요.
+3 A cheerful | Dạ về nước đấy cô. | 우리나라로요.
 4 B surprised | Ơ, tên người nhận giống tên con này. | 어, 받는 사람 이름이 너랑 똑같네.
 5 A shy | Dạ, con gửi cho con đấy cô. | 네, 저한테 보내는 거예요.
 6 B amused | Gửi cho mình làm chi thế con? | 자기한테는 왜 보내?
@@ -12,7 +12,7 @@ read bưu=브우 chính=찐 dán=얀 tem=뗌 thiếp=티엡 trùng=쭝 bát=밧 
 [f]
 1 A polite | Dạ cô ơi, con muốn gửi tấm bưu thiếp này. | 저기요, 이 엽서 보내고 싶어요.
 2 B cheerful | Gửi đi đâu thế con? | 어디로 보내니?
-3 A polite | Dạ về Hàn Quốc đấy cô. | 한국으로요.
+3 A polite | Dạ về nước đấy cô. | 우리나라로요.
 4 B surprised | Ơ, người nhận trùng tên con này. | 어, 받는 사람이 네 이름이랑 같네.
 5 A shy | Dạ, con gửi cho con đấy cô. | 네, 저한테 보내는 거예요.
 6 B amused | Gửi cho mình chi thế con? | 자기한테는 왜 보내?

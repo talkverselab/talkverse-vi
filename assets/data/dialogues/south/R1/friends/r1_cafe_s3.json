@@ -59,7 +59,29 @@
    ],
    "emotion": "polite",
    "tl_f": "Xin lỗi, bàn này còn trống hông em?",
-   "rd_f": "씬 로이, 반 나이 꼰 쫑 홍 엠?"
+   "rd_f": "씬 로이, 반 나이 꼰 쫑 홍 엠?",
+   "lemmas_f": [
+    [
+     "Xin lỗi",
+     "xin lỗi",
+     "씬 로이"
+    ],
+    [
+     "bàn",
+     "bàn",
+     "반"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "trống",
+     "trống",
+     "쫑"
+    ]
+   ]
   },
   {
    "num": 2,
@@ -92,11 +114,28 @@
      "응오이"
     ]
    ],
-   "emoji": "😌",
    "emotion": "gentle",
    "tl_f": "Dạ còn. Mời anh ngồi nha.",
    "rd_f": "야 꼰. 머이 안 응오이 냐.",
-   "emotion_f": "polite"
+   "emotion_f": "polite",
+   "lemmas_f": [
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "Mời",
+     "mời",
+     "머이"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ]
+   ],
+   "emoji": "😌"
   },
   {
    "num": 3,
@@ -114,9 +153,9 @@
      "응어이"
     ],
     [
-     "Hàn",
-     "hàn",
-     "한"
+     "nước ngoài",
+     "nước ngoài",
+     "느억 응오아이"
     ],
     [
      "đúng",
@@ -124,10 +163,10 @@
      "둥"
     ]
    ],
-   "emoji": "😊",
    "emotion": "cheerful",
    "tl_f": "Em là người nước ngoài đúng hông?",
-   "rd_f": "엠 라 응어이 느억 응오아이 둥 홍?"
+   "rd_f": "엠 라 응어이 느억 응오아이 둥 홍?",
+   "emoji": "😊"
   },
   {
    "num": 4,
@@ -150,10 +189,22 @@
      "비엣"
     ]
    ],
-   "emoji": "😮",
    "emotion": "surprised",
    "tl_f": "Dạ đúng. Sao anh biết hay vậy?",
-   "rd_f": "야 둥. 싸오 안 비엣 하이 버이?"
+   "rd_f": "야 둥. 싸오 안 비엣 하이 버이?",
+   "lemmas_f": [
+    [
+     "đúng",
+     "đúng",
+     "둥"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ]
+   ],
+   "emoji": "😮"
   },
   {
    "num": 5,
@@ -276,10 +327,10 @@
      "예 트엉"
     ]
    ],
-   "emoji": "🥰",
    "emotion": "gentle",
    "tl_f": "Anh biết. Nhưng mà em khóc nhìn dễ thương ghê.",
-   "rd_f": "안 비엣. 니응 마 엠 콕 년 예 트엉 게."
+   "rd_f": "안 비엣. 니응 마 엠 콕 년 예 트엉 게.",
+   "emoji": "🥰"
   },
   {
    "num": 8,
@@ -302,8 +353,8 @@
      "반 미"
     ]
    ],
-   "emoji": "😳",
-   "emotion": "shy"
+   "emotion": "shy",
+   "emoji": "😳"
   }
  ],
  "b_gender": "female",
@@ -315,6 +366,5 @@
  "b_gender_f": "male",
  "f_written": true,
  "cliff": "L4",
- "written_by": "x",
- "review": "2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정"
+ "written_by": "x"
 }

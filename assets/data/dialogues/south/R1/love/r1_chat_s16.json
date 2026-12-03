@@ -21,7 +21,7 @@
  "twist_type": "emotion",
  "flags": [],
  "expressions": [
-  "về Hàn Quốc",
+  "về nước",
   "vali",
   "lá thư",
   "đừng đi"
@@ -39,16 +39,16 @@
    "twist": false,
    "lemmas": [
     [
-     "Hàn Quốc",
-     "hàn quốc",
-     "한 꾸옥"
+     "nước",
+     "nước",
+     "느억"
     ]
    ],
-   "emoji": "😢",
    "emotion": "sad",
    "tl_f": "Ủa mai em về nước rồi hả?",
    "rd_f": "우어 마이 엠 베 느억 로이 하?",
-   "ko_f": "어, 내일 우리나라로 돌아가는 거야?"
+   "ko_f": "어, 내일 우리나라로 돌아가는 거야?",
+   "emoji": "😢"
   },
   {
    "num": 2,
@@ -107,10 +107,10 @@
      "더이"
     ]
    ],
-   "emoji": "😟",
    "emotion": "worried",
    "tl_f": "Em có quên gì ở đây hông?",
-   "rd_f": "엠 꼬 꾸엔 이 어 더이 홍?"
+   "rd_f": "엠 꼬 꾸엔 이 어 더이 홍?",
+   "emoji": "😟"
   },
   {
    "num": 4,
@@ -122,11 +122,11 @@
    "tags": [],
    "twist": false,
    "lemmas": [],
-   "emoji": "🙏",
    "emotion": "polite",
    "tl_f": "Dạ hông, em coi vali rồi nè.",
    "rd_f": "야 홍, 엠 꼬이 발리 로이 네.",
-   "ko_f": "아니요 캐리어 확인했어요."
+   "ko_f": "아니요 캐리어 확인했어요.",
+   "emoji": "🙏"
   },
   {
    "num": 5,
@@ -174,11 +174,11 @@
      "트"
     ]
    ],
-   "emoji": "😲",
    "emotion": "surprised",
    "tl_f": "Ủa sao trong giày em có lá thư vậy?",
    "rd_f": "우어 싸오 쫑 야이 엠 꼬 라 트 버이?",
-   "ko_f": "어 왜 신발 안에 편지가 있어요?"
+   "ko_f": "어 왜 신발 안에 편지가 있어요?",
+   "emoji": "😲"
   },
   {
    "num": 7,
@@ -221,11 +221,11 @@
      "끄어이"
     ]
    ],
-   "emoji": "😳",
    "emotion": "shy",
    "tl_f": "Anh viết vài chữ thôi. Đọc đi đừng cười nha.",
    "rd_f": "안 비엣 바이 쯔 토이. 덥 디 등 끄어이 냐.",
-   "ko_f": "몇 글자만 썼어. 읽어 봐 웃지 말고."
+   "ko_f": "몇 글자만 썼어. 읽어 봐 웃지 말고.",
+   "emoji": "😳"
   },
   {
    "num": 8,
@@ -273,6 +273,5 @@
  "f_written": true,
  "cliff": "L2",
  "free": true,
- "written_by": "x",
- "review": "2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정"
+ "written_by": "x"
 }

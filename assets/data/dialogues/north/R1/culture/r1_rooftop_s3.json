@@ -132,13 +132,13 @@
      "바이"
     ],
     [
-     "Hàn",
-     "hàn",
-     "한"
+     "tiếng",
+     "tiếng",
+     "띠엥"
     ]
    ],
-   "emoji": "😏",
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "emoji": "😏"
   },
   {
    "num": 4,
@@ -163,8 +163,8 @@
     ]
    ],
    "note": "nhé = ~할게(북부 말끝)",
-   "emoji": "😳",
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "emoji": "😳"
   },
   {
    "num": 5,
@@ -206,9 +206,9 @@
      "까 씨"
     ],
     [
-     "Hàn",
-     "hàn",
-     "한"
+     "nước ngoài",
+     "nước ngoài",
+     "느억 응오아이"
     ]
    ],
    "note": "phòng bên = 옆방 · sang = 건너오다",
@@ -252,8 +252,8 @@
      "년"
     ]
    ],
-   "emoji": "😳",
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "emoji": "😳"
   },
   {
    "num": 7,
@@ -339,6 +339,5 @@
  "b_gender": "female",
  "f_written": true,
  "cliff": "L4",
- "written_by": "x",
- "review": "2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정"
+ "written_by": "x"
 }

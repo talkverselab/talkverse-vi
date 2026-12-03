@@ -49,9 +49,9 @@
      "응어이"
     ],
     [
-     "Hàn",
-     "hàn",
-     "한"
+     "nước ngoài",
+     "nước ngoài",
+     "느억 응오아이"
     ],
     [
      "đúng",
@@ -98,15 +98,10 @@
      "tiếng",
      "tiếng",
      "띠엥"
-    ],
-    [
-     "Hàn",
-     "hàn",
-     "한"
     ]
    ],
-   "emoji": "😲",
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "emoji": "😲"
   },
   {
    "num": 3,
@@ -146,8 +141,8 @@
      "더우 띠엔"
     ]
    ],
-   "emoji": "☺️",
-   "emotion": "shy"
+   "emotion": "shy",
+   "emoji": "☺️"
   },
   {
    "num": 4,
@@ -258,8 +253,8 @@
     ]
    ],
    "note": "thật á = 진짜?(북부)",
-   "emoji": "😳",
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "emoji": "😳"
   },
   {
    "num": 7,
@@ -339,13 +334,12 @@
      "쯔억"
     ]
    ],
-   "emoji": "☺️",
-   "emotion": "shy"
+   "emotion": "shy",
+   "emoji": "☺️"
   }
  ],
  "b_gender": "female",
  "f_written": true,
  "cliff": "L3",
- "written_by": "x",
- "review": "2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정"
+ "written_by": "x"
 }

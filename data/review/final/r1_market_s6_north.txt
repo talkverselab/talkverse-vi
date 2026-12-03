@@ -3,7 +3,7 @@ read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=�
 [m]
 1 A polite | Dạ chị ơi, cái áo này có size lớn hơn không chị? | 이 옷 더 큰 사이즈 있어요?
 2 B cheerful | Có này! Em mặc size nào thế? | 있어요! 사이즈 뭐 입으세요?
-3 A polite | Dạ bên Hàn em mặc size M thôi à chị. | 한국에선 M밖에 안 입어요.
+3 A polite | Dạ bên nhà em mặc size M thôi à chị. | 고향에선 M밖에 안 입어요.
 4 B surprised | Ơ thật à? Bên đây chắc em phải mặc XXL ấy. | 진짜요? 여기선 아마 XXL 입으셔야 할 거예요.
 5 A flustered | Trời, em không béo thế đâu chị! | 에이, 저 그렇게 안 뚱뚱해요!
 6 B amused | Áo bên đây nhỏ lắm, thử đi em! | 여기 옷이 작아서 그래요, 입어 보세요!
@@ -12,7 +12,7 @@ read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=�
 [f]
 1 A polite | Dạ chị ơi, cái áo này có size lớn hơn không chị? | 이 옷 더 큰 사이즈 있어요?
 2 B cheerful | Có này! Em mặc size nào thế? | 있어요! 사이즈 뭐 입으세요?
-3 A polite | Dạ bên Hàn em mặc size M thôi à chị. | 한국에선 M밖에 안 입어요.
+3 A polite | Dạ bên nhà em mặc size M thôi à chị. | 고향에선 M밖에 안 입어요.
 4 B surprised | Ơ thật à? Bên đây chắc em phải mặc XXL ấy. | 진짜요? 여기선 아마 XXL 입으셔야 할 거예요.
 5 A flustered | Trời, em không béo thế đâu chị! | 에이, 저 그렇게 안 뚱뚱해요!
 6 B amused | Áo bên đây nhỏ lắm, thử đi em! | 여기 옷이 작아서 그래요, 입어 보세요!

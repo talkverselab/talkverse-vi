@@ -60,8 +60,8 @@
      "헨"
     ]
    ],
-   "emoji": "😊",
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "emoji": "😊"
   },
   {
    "num": 2,
@@ -214,9 +214,9 @@
      "뇨"
     ],
     [
-     "Hàn Quốc",
-     "hàn quốc",
-     "한 꾸옥"
+     "nước ngoài",
+     "nước ngoài",
+     "느억 응오아이"
     ],
     [
      "trúng",
@@ -227,7 +227,24 @@
    "emotion": "shout",
    "tl_f": "Bà con ơi, con nhỏ nước ngoài này trúng rồi!",
    "rd_f": "바 꼰 어이, 꼰 뇨 느억 응오아이 나이 쭝 로이!",
-   "ko_f": "동네 사람들! 이 외국 아가씨가 당첨됐대요!"
+   "ko_f": "동네 사람들! 이 외국 아가씨가 당첨됐대요!",
+   "lemmas_f": [
+    [
+     "con nhỏ",
+     "con nhỏ",
+     "꼰 뇨"
+    ],
+    [
+     "nước ngoài",
+     "nước ngoài",
+     "느억 응오아이"
+    ],
+    [
+     "trúng",
+     "trúng",
+     "쭝"
+    ]
+   ]
   },
   {
    "num": 8,
@@ -245,12 +262,11 @@
      "께우"
     ]
    ],
-   "emoji": "😅",
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "emoji": "😅"
   }
  ],
  "f_written": true,
  "cliff": "L4",
- "written_by": "x",
- "review": "2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정"
+ "written_by": "x"
 }

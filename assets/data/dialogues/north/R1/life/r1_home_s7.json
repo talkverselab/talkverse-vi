@@ -50,13 +50,13 @@
      "젠 비엔"
     ],
     [
-     "Hàn",
-     "hàn",
-     "한"
+     "nước ngoài",
+     "nước ngoài",
+     "느억 응오아이"
     ]
    ],
-   "emoji": "🤩",
-   "emotion": "excited"
+   "emotion": "excited",
+   "emoji": "🤩"
   },
   {
    "num": 2,
@@ -83,8 +83,8 @@
      "빈 트엉"
     ]
    ],
-   "emoji": "😳",
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "emoji": "😳"
   },
   {
    "num": 3,
@@ -103,9 +103,9 @@
      "메"
     ],
     [
-     "Hàn",
-     "hàn",
-     "한"
+     "nước ngoài",
+     "nước ngoài",
+     "느억 응오아이"
     ],
     [
      "đóng",
@@ -170,8 +170,8 @@
      "쯔 끼"
     ]
    ],
-   "emoji": "😜",
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "emoji": "😜"
   },
   {
    "num": 6,
@@ -214,9 +214,9 @@
      "젠 비엔"
     ],
     [
-     "Hàn",
-     "hàn",
-     "한"
+     "nước ngoài",
+     "nước ngoài",
+     "느억 응오아이"
     ],
     [
      "ở",
@@ -229,8 +229,8 @@
      "냐"
     ]
    ],
-   "emoji": "😱",
-   "emotion": "shout"
+   "emotion": "shout",
+   "emoji": "😱"
   },
   {
    "num": 8,
@@ -264,6 +264,5 @@
  ],
  "f_written": true,
  "cliff": "L4",
- "written_by": "x",
- "review": "2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정"
+ "written_by": "x"
 }

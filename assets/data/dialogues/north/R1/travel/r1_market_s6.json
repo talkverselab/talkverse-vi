@@ -80,8 +80,8 @@
      "나오"
     ]
    ],
-   "emoji": "😊",
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "emoji": "😊"
   },
   {
    "num": 3,
@@ -100,9 +100,9 @@
      "벤"
     ],
     [
-     "Hàn",
-     "hàn",
-     "한"
+     "nhà",
+     "nhà",
+     "냐"
     ],
     [
      "mặc",
@@ -162,8 +162,8 @@
      "어이"
     ]
    ],
-   "emoji": "😮",
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "emoji": "😮"
   },
   {
    "num": 5,
@@ -286,6 +286,5 @@
  ],
  "f_written": true,
  "cliff": "L4",
- "written_by": "x",
- "review": "2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정"
+ "written_by": "x"
 }

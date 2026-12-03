@@ -77,8 +77,8 @@
      "여"
     ]
    ],
-   "emoji": "☺️",
-   "emotion": "shy"
+   "emotion": "shy",
+   "emoji": "☺️"
   },
   {
    "num": 3,
@@ -127,15 +127,10 @@
      "tiếng",
      "tiếng",
      "띠엥"
-    ],
-    [
-     "Hàn",
-     "hàn",
-     "한"
     ]
    ],
-   "emoji": "😄",
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "emoji": "😄"
   },
   {
    "num": 5,
@@ -168,8 +163,8 @@
      "더이"
     ]
    ],
-   "emoji": "😮",
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "emoji": "😮"
   },
   {
    "num": 6,
@@ -202,8 +197,8 @@
      "힌"
     ]
    ],
-   "emoji": "😮",
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "emoji": "😮"
   },
   {
    "num": 7,
@@ -231,9 +226,9 @@
      "까 씨"
     ],
     [
-     "Hàn",
-     "hàn",
-     "한"
+     "nước ngoài",
+     "nước ngoài",
+     "느억 응오아이"
     ],
     [
      "Giọng",
@@ -241,10 +236,10 @@
      "영"
     ]
    ],
-   "emoji": "😆",
    "emotion": "excited",
    "tl_f": "Người ta tưởng bà là ca sĩ nước ngoài đó! Giọng hay ghê…",
-   "rd_f": "응어이 따 뜨엉 바 라 까 씨 느억 응오아이 도! 영 하이 게…"
+   "rd_f": "응어이 따 뜨엉 바 라 까 씨 느억 응오아이 도! 영 하이 게…",
+   "emoji": "😆"
   },
   {
    "num": 8,
@@ -278,6 +273,5 @@
  "b_gender": "female",
  "f_written": true,
  "cliff": "L4",
- "written_by": "x",
- "review": "2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정"
+ "written_by": "x"
 }

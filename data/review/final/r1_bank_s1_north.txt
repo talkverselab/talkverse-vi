@@ -4,17 +4,17 @@ read bát=밧 béo=배오 bì=비 bố=보 chát=짯 chăm=짬 chả=짜 cốc=�
 1 A worried | Cô ơi, thẻ của con bị kẹt không ra được. | 아주머니, 제 카드가 걸려서 안 나와요.
 2 B cheerful | Con bấm cái nút xanh chưa thế? | 파란 버튼 눌러봤어?
 3 A stiff | Dạ bấm rồi. Máy hiện chữ gì thế cô? | 네 눌렀어요. 화면에 뭐라고 떠요?
-4 B surprised | Để cô xem cho này. Ơ máy để tiếng Hàn à? | 내가 좀 볼게. 어, 기계가 한국어로 돼 있네?
-5 A flustered | Dạ con chọn tiếng Hàn đấy cô. | 네 제가 한국어로 선택했어요.
-6 B shout | Mọi người ơi! Ai biết tiếng Hàn không? | 여러분! 한국어 아는 분 계세요?
+4 B surprised | Để cô xem cho này. Ơ máy để tiếng Anh à? | 내가 좀 볼게. 어, 기계가 영어로 돼 있네?
+5 A flustered | Dạ con chọn tiếng Anh đấy cô. | 네 제가 영어로 선택했어요.
+6 B shout | Mọi người ơi! Ai biết tiếng Anh không? | 여러분! 영어 아는 분 계세요?
 7 A surprised | Ơ… sao mọi người đến xem hết thế cô? | 어… 왜 사람들이 다 보러 와요?
 8 B excited | Thẻ ra rồi này! Mọi người vỗ tay luôn! | 카드 나왔다! 다들 박수 치네!
 [f]
 1 A worried | Cô ơi, thẻ con bị kẹt trong máy không ra. | 아주머니, 제 카드가 기계에 걸려서 안 나와요.
 2 B cheerful | Con bấm nút xanh chưa thế? | 파란 버튼 눌러봤어?
 3 A stiff | Dạ con bấm rồi. Máy hiện chữ gì thế cô? | 네 눌렀어요. 화면에 뭐라고 떠요?
-4 B surprised | Để cô xem này. Ơ máy để tiếng Hàn à? | 내가 좀 볼게. 어, 기계가 한국어로 돼 있네?
-5 A flustered | Dạ con chọn tiếng Hàn đấy cô. | 네 제가 한국어를 선택했어요.
-6 B shout | Mọi người ơi! Ai biết tiếng Hàn không? | 여러분! 한국어 아는 분 계세요?
+4 B surprised | Để cô xem này. Ơ máy để tiếng Anh à? | 내가 좀 볼게. 어, 기계가 영어로 돼 있네?
+5 A flustered | Dạ con chọn tiếng Anh đấy cô. | 네 제가 영어를 선택했어요.
+6 B shout | Mọi người ơi! Ai biết tiếng Anh không? | 여러분! 영어 아는 분 계세요?
 7 A surprised | Ơ… sao mọi người đến xem hết thế cô? | 어… 왜 사람들이 다 보러 와요?
 8 B excited | Thẻ ra rồi này! Mọi người vỗ tay luôn! | 카드 나왔다! 다들 박수 치네!

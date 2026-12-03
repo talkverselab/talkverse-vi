@@ -4,7 +4,7 @@ expr mướn|hông|đâu có|hông sao|luôn
 [m]
 1 A polite | Chú ơi, cho con mướn xe một ngày nha chú. | 아저씨, 오토바이 하루 빌려주세요.
 2 B cheerful | Được nha. Con biết chạy xe số hông? | 그래. 기어 있는 오토바이 탈 줄 알아?
-3 A cheerful | Dạ biết! Ở bên Hàn con chạy xe đạp hoài à. | 네! 한국에서 자전거 맨날 타거든요.
+3 A cheerful | Dạ biết! Ở bên nhà con chạy xe đạp hoài à. | 네! 고향에서 자전거 맨날 타거든요.
 4 B surprised | Xe đạp?! Thiệt hả? Xe đạp đâu có máy đâu con! | 자전거?! 진짜? 자전거엔 엔진이 없잖아!
 5 A polite | Dạ hông sao đâu, cho con chạy thử một vòng nha chú? | 괜찮아요, 한 바퀴만 타 봐도 될까요?
 6 B shout | Trời ơi! Thắng lại! Sắp tông vô tiệm bánh mì rồi kìa! | 세상에! 브레이크! 반미 가게에 박겠어!
@@ -13,7 +13,7 @@ expr mướn|hông|đâu có|hông sao|luôn
 [f]
 1 A polite | Chú ơi, cho con mướn xe một ngày nha chú. | 아저씨, 오토바이 하루 빌려주세요.
 2 B cheerful | Được nha. Con biết chạy xe số hông? | 그래. 기어 있는 오토바이 탈 줄 알아?
-3 A cheerful | Dạ biết! Ở bên Hàn con chạy xe đạp hoài à. | 네! 한국에서 자전거 맨날 타거든요.
+3 A cheerful | Dạ biết! Ở bên nhà con chạy xe đạp hoài à. | 네! 고향에서 자전거 맨날 타거든요.
 4 B surprised | Xe đạp?! Thiệt hả? Xe đạp đâu có máy đâu con! | 자전거?! 진짜? 자전거엔 엔진이 없잖아!
 5 A polite | Dạ hông sao đâu, cho con chạy thử một vòng nha chú? | 괜찮아요, 한 바퀴만 타 봐도 될까요?
 6 B shout | Trời ơi! Thắng lại! Sắp tông vô tiệm bánh mì rồi kìa! | 세상에! 브레이크! 반미 가게에 박겠어!

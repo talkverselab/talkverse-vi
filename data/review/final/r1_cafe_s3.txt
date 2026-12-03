@@ -2,7 +2,7 @@ twist 5
 [m]
 1 B polite | Anh ơi, bàn này còn trống hông anh? | 저기요, 이 테이블 비었어요?
 2 A gentle | Dạ còn trống. Mời em ngồi nha. | 네, 비었어요. 앉으세요.
-3 B cheerful | Anh là người Hàn đúng hông? | 한국 분 맞죠?
+3 B cheerful | Anh là người nước ngoài đúng hông? | 외국 분 맞죠?
 4 A surprised | Đúng rồi. Sao em biết hay vậy? | 네. 어떻게 그렇게 잘 아세요?
 5 B teasing | Hôm qua em thấy anh khóc ở xe bánh mì. | 어제 반미 수레 앞에서 우시는 거 봤어요.
 6 A flustered | Trời… tại ớt chứ bộ, đâu phải tại anh! | 아이고… 고추 때문이지, 제 탓 아니에요!
@@ -11,7 +11,7 @@ twist 5
 [f]
 1 B polite | Xin lỗi, bàn này còn trống hông em? | 저기요, 이 테이블 비었어요?
 2 A polite | Dạ còn. Mời anh ngồi nha. | 네, 비었어요. 앉으세요.
-3 B cheerful | Em là người Hàn đúng hông? | 한국 분 맞죠?
+3 B cheerful | Em là người nước ngoài đúng hông? | 외국 분 맞죠?
 4 A surprised | Dạ đúng. Sao anh biết hay vậy? | 네. 어떻게 그렇게 잘 아세요?
 5 B teasing | Hôm qua anh thấy em khóc ở xe bánh mì. | 어제 반미 수레 앞에서 우시는 거 봤어요.
 6 A flustered | Trời… tại ớt chứ bộ, đâu phải tại em! | 아이고… 고추 때문이지, 제 탓 아니에요!
