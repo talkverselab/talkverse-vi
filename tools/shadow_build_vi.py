@@ -37,7 +37,7 @@ def build():
             miss = [x for x in m.EP[eid] if x.lower() not in low]
             if miss: print(f'{eid}: 대사에 없는 표현은 뺌 {miss}')
             e = {'id': eid, 'level': lv, 'part': part, 'title': s['title'], 'b': s['b'], 'writer': 'claude', 'expressions': [x for x in m.EP[eid] if x not in miss], 'turns': turns}
-            for k in ('para_raw', 'para'):
+            for k in ('para_raw',):
                 if k in old and [t['tl'] for t in old.get('turns', [])] == [t['tl'] for t in turns]: e[k] = old[k]
             out.write_text(json.dumps(e, ensure_ascii=False, indent=1) + '\n', encoding='utf-8'); n += 1
     print(n, '편')
@@ -65,6 +65,62 @@ def para(ids):
                 print(time.strftime('%H:%M'), e['id'], '실패', str(x)[:80], flush=True); time.sleep(300)
 
 
+
+
+# ── 검토(2026-12-03 uk 정정: 저장하는 본문 = 젬마 문장, 통과한 변형이 없는 줄만 밑글을 두고 표시) ──
+NORTH = re.compile(r'\b(nhé|nhỉ|thế|đấy|cơ|ạ|vâng|đắt|tớ|cậu|bố|mẹ ơi|đùa|ngượng|chi|răng|mô|ok|okay|oke)\b', re.I)   # 북부·중부 말, 영어
+PRON = ['anh', 'chị', 'em', 'con', 'cô', 'chú', 'tui', 'bạn', 'mình', 'má', 'tôi']
+DROP = json.loads((W / 'para_drop.json').read_text(encoding='utf-8')) if (W / 'para_drop.json').exists() else {}   # 내가 읽고 버린 변형 {편: {줄: [변형 번호(0·1) 또는 고친 문장]}}
+
+
+def bad(v, base, expr=()):
+    lv, lb = v.lower(), base.lower()
+    if re.search(r'[^\s\w.,!?…"“”\'’:;()\-–—]', v) or re.search(r'[　-鿿가-힣]', v): return '다른 글자'
+    if NORTH.search(lv) and not NORTH.search(lb): return '북부 말'
+    pv = {p for p in PRON if re.search(rf'\b{p}\b', lv)}; pb = {p for p in PRON if re.search(rf'\b{p}\b', lb)}
+    if pv - pb: return f'호칭 다름 {sorted(pv - pb)}'
+    if ('"' in base) != ('"' in v.replace('“', '"')): return '인용 빠짐'
+    if not (0.5 <= len(v.split()) / max(1, len(base.split())) <= 1.8): return '길이'
+    if v.strip() == base.strip(): return '밑글과 같음'
+    if any(x.lower() in lb and x.lower() not in lv for x in expr): return '익힐 표현 빠짐'
+    return ''
+
+
+def to_f(e, v, t):
+    if 'tl_f' not in t: return None
+    love = e['id'].startswith('love_') and e['id'] != 'love_04'
+    def sw(m):
+        w = m[0]; lw = w.lower()
+        r = ({'anh': 'em', 'em': 'anh'} if love else {'anh': 'chị'}).get(lw, lw)
+        return r.capitalize() if w[0].isupper() else r
+    return re.sub(r'\b(anh|em)\b' if love else r'\banh\b', sw, v, flags=re.I).replace('Alex', 'Stella')
+
+
+def review():
+    tot = ok = drop = keep = 0; rep = []
+    for p in sorted(glob.glob(str(W / 'L*/*.json'))):
+        e = json.loads(open(p, encoding='utf-8').read())
+        if not e.get('para_raw'): continue
+        tot += 1; e['para'] = []; rep.append(f"## {e['id']} {e['title']}")
+        for t in e['turns']:
+            n = str(t['num']); pick = None; mine = DROP.get(e['id'], {}).get(n, [])
+            fix = next((x[1:] for x in mine if x.startswith('=')), None)   # '-조각' = 그 조각이 든 변형을 버림, '=문장' = 고쳐서 씀
+            for i, v in enumerate(e['para_raw'].get(n, [])):
+                why = '읽고 버림' if any(isinstance(x, str) and x.startswith('-') and x[1:] in v for x in mine) else bad(v, t['tl'], e['expressions'])
+                if why: drop += 1; rep.append(f"  {n} ✗ {v}  ← {why}")
+                elif pick is None: pick = v; ok += 1
+                else: ok += 1
+            if fix: pick = fix
+            row = {'num': t['num'], 'speaker': t['speaker'], 'tl': pick or t['tl'], 'ko': t['ko'], 'from': 'gemma+fix' if fix else 'gemma' if pick else 'base'}
+            f = to_f(e, row['tl'], t)
+            if f: row['tl_f'] = f; row['ko_f'] = t['ko_f']
+            if not pick: keep += 1
+            e['para'].append(row); rep.append(f"  {n} {row['speaker']} [{row['from']}] {row['tl']}   ({t['tl']})")
+        open(p, 'w', encoding='utf-8').write(json.dumps(e, ensure_ascii=False, indent=1) + '\n')
+    (W / 'review_report.md').write_text('\n'.join(rep) + '\n', encoding='utf-8')
+    print(f'{tot}편 · 변형 통과 {ok} / 버림 {drop} · 밑글 그대로 둔 줄 {keep}')
+
+
 if __name__ == '__main__':
     a = sys.argv[1:]
-    build() if a[0] == 'build' else para(a[1:])
+    build() if a[0] == 'build' else review() if a[0] == 'review' else para(a[1:])
