@@ -67,17 +67,6 @@
    }
   },
   {
-   "vi": "Anh mời em uống gì không?",
-   "ko": "뭐 마실래? 내가 살게.",
-   "freq": 0,
-   "len": 6,
-   "stage": 5,
-   "addr": {
-    "self": "anh",
-    "other": "em"
-   }
-  },
-  {
    "vi": "Em cười đẹp quá.",
    "ko": "미소가 정말 예뻐.",
    "freq": 0,
@@ -91,17 +80,6 @@
   {
    "vi": "Này em, khỏe không?",
    "ko": "뭐 해? 괜찮아?",
-   "freq": 0,
-   "len": 4,
-   "stage": 5,
-   "addr": {
-    "self": "anh",
-    "other": "em"
-   }
-  },
-  {
-   "vi": "Em nhảy giỏi quá!",
-   "ko": "춤 진짜 잘 춰!",
    "freq": 0,
    "len": 4,
    "stage": 5,
@@ -276,17 +254,6 @@
    }
   },
   {
-   "vi": "Nhảy cùng anh không?",
-   "ko": "나랑 춤출까?",
-   "freq": 0,
-   "len": 4,
-   "stage": 5,
-   "addr": {
-    "self": "anh",
-    "other": "em"
-   }
-  },
-  {
    "vi": "Em có bạn trai chưa?",
    "ko": "남자친구 있어?",
    "freq": 0,
@@ -302,17 +269,6 @@
    "ko": "나는 민수, 너는?",
    "freq": 0,
    "len": 6,
-   "stage": 5,
-   "addr": {
-    "self": "anh",
-    "other": "em"
-   }
-  },
-  {
-   "vi": "Đêm nay đông vui quá!",
-   "ko": "오늘 밤 사람 많고 재밌다!",
-   "freq": 0,
-   "len": 5,
    "stage": 5,
    "addr": {
     "self": "anh",
@@ -617,17 +573,6 @@
    }
   },
   {
-   "vi": "Em làm đêm nay đặc biệt.",
-   "ko": "너 때문에 오늘 밤 특별해.",
-   "freq": 0,
-   "len": 6,
-   "stage": 6,
-   "addr": {
-    "self": "anh",
-    "other": "em"
-   }
-  },
-  {
    "vi": "Em tuyệt vời.",
    "ko": "최고야.",
    "freq": 0,
@@ -782,17 +727,6 @@
    }
   },
   {
-   "vi": "Em thích uống gì?",
-   "ko": "뭐 마실래?",
-   "freq": 0,
-   "len": 4,
-   "stage": 7,
-   "addr": {
-    "self": "anh",
-    "other": "em"
-   }
-  },
-  {
    "vi": "Anh mời em nhé.",
    "ko": "내가 살게.",
    "freq": 0,
@@ -907,17 +841,6 @@
    "ko": "다음에 또 만나자.",
    "freq": 0,
    "len": 6,
-   "stage": 8,
-   "addr": {
-    "self": "anh",
-    "other": "em"
-   }
-  },
-  {
-   "vi": "Em nhảy cùng anh đi.",
-   "ko": "나랑 춤춰.",
-   "freq": 0,
-   "len": 5,
    "stage": 8,
    "addr": {
     "self": "anh",

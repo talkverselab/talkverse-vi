@@ -43,15 +43,17 @@ if REFS:
         sh(sys.executable, f'{HERE}/make_jobs.py', *G, f'{work}/job', '--refs', *A)
     pc_run('vox_jobs.json'); log('참고 음성 끝'); sys.exit()
 done = set(open(f'{work}/done.txt').read().split()) if os.path.exists(f'{work}/done.txt') else set()
-ids = [e for e in (A or L.planned()) if e not in done]
+QA_ONLY = os.environ.get('TTS_QA_ONLY') == '1'  # 이미 만든 음성을 받아쓰기 검사만 다시(검사 없이 올라간 편 구제) — 처음 생성은 건너뛴다
+ids = [e for e in (A or L.planned()) if QA_ONLY or e not in done]
 log('남은 편', len(ids))
 for i in range(0, len(ids), N):
     eps = ids[i:i + N]
     if os.path.exists(f'{work}/job/moss_jobs.json'):
         os.remove(f'{work}/job/moss_jobs.json')
-    sh(sys.executable, f'{HERE}/make_jobs.py', *G, f'{work}/job', *eps); pc_run()
-    for ep in eps:
-        fetch(ep)
+    if not QA_ONLY:
+        sh(sys.executable, f'{HERE}/make_jobs.py', *G, f'{work}/job', *eps); pc_run()
+        for ep in eps:
+            fetch(ep)
     for rnd in range(3):
         # whisper 가 한 파일에서 멈추는 일이 있어(일본어 7시간) 편별 하위 프로세스 + 600초 제한. 넘기면 그 편 재생성본은 버리고 넘어간다.
         tot = 0
