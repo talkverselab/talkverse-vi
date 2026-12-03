@@ -156,10 +156,10 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Chào anh, anh mới tới nhóm lần đầu hả?",
+   "tl": "Chào anh, anh mới tham gia nhóm mình lần đầu hả?",
    "ko": "안녕하세요, 모임에 처음 오셨어요?",
-   "from": "base",
-   "tl_f": "Chào chị, chị mới tới nhóm lần đầu hả?",
+   "from": "gemma",
+   "tl_f": "Chào chị, chị mới tham gia nhóm mình lần đầu hả?",
    "ko_f": "안녕하세요, 모임에 처음 오셨어요?"
   },
   {
@@ -174,17 +174,17 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Run gì, ở đây ai cũng nói sai hết trơn.",
+   "tl": "Run gì chứ, ở đây ai nói cũng sai hết trơn á.",
    "ko": "떨긴요, 여기서는 다들 틀리게 말해요.",
-   "from": "base"
+   "from": "gemma+claude"
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Vậy hả? Vậy thì anh yên tâm rồi.",
+   "tl": "Vậy sao? Vậy thì anh yên tâm rồi.",
    "ko": "그래? 그럼 안심이다.",
-   "from": "base",
-   "tl_f": "Vậy hả? Vậy thì chị yên tâm rồi.",
+   "from": "gemma+claude",
+   "tl_f": "Vậy sao? Vậy thì chị yên tâm rồi.",
    "ko_f": "그래? 그럼 안심이다."
   },
   {
@@ -233,10 +233,10 @@
   {
    "num": 10,
    "speaker": "A",
-   "tl": "Chịu liền. Nhưng anh dạy dở lắm nha.",
+   "tl": "Chịu liền. Nhưng mà anh dạy dở lắm đó.",
    "ko": "바로 좋아. 그런데 나는 가르치는 걸 영 못해.",
-   "from": "base",
-   "tl_f": "Chịu liền. Nhưng chị dạy dở lắm nha.",
+   "from": "gemma+claude",
+   "tl_f": "Chịu liền. Nhưng mà chị dạy dở lắm đó.",
    "ko_f": "바로 좋아. 그런데 나는 가르치는 걸 영 못해."
   },
   {

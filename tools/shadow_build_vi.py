@@ -73,12 +73,12 @@ PRON = ['anh', 'chị', 'em', 'con', 'cô', 'chú', 'tui', 'bạn', 'mình', 'm�
 DROP = json.loads((W / 'para_drop.json').read_text(encoding='utf-8')) if (W / 'para_drop.json').exists() else {}   # 내가 읽고 버린 변형 {편: {줄: [변형 번호(0·1) 또는 고친 문장]}}
 
 
-def bad(v, base, expr=()):
+def bad(v, base, expr=(), eppron=frozenset()):
     lv, lb = v.lower(), base.lower()
     if re.search(r'[^\s\w.,!?…"“”\'’:;()\-–—]', v) or re.search(r'[　-鿿가-힣]', v): return '다른 글자'
     if NORTH.search(lv) and not NORTH.search(lb): return '북부 말'
     pv = {p for p in PRON if re.search(rf'\b{p}\b', lv)}; pb = {p for p in PRON if re.search(rf'\b{p}\b', lb)}
-    if pv - pb: return f'호칭 다름 {sorted(pv - pb)}'
+    if pv - pb - eppron: return f'호칭 다름 {sorted(pv - pb - eppron)}'   # 그 편에 나오는 호칭이면 덧붙여도 됨
     if ('"' in base) != ('"' in v.replace('“', '"')): return '인용 빠짐'
     if not (0.5 <= len(v.split()) / max(1, len(base.split())) <= 1.8): return '길이'
     if v.strip() == base.strip(): return '밑글과 같음'
@@ -102,16 +102,17 @@ def review():
         e = json.loads(open(p, encoding='utf-8').read())
         if not e.get('para_raw'): continue
         tot += 1; e['para'] = []; rep.append(f"## {e['id']} {e['title']}")
+        allb = ' '.join(t['tl'] for t in e['turns']).lower(); epp = frozenset(p for p in PRON if re.search(rf'\b{p}\b', allb))
         for t in e['turns']:
             n = str(t['num']); pick = None; mine = DROP.get(e['id'], {}).get(n, [])
             fix = next((x[1:] for x in mine if x.startswith('=')), None)   # '-조각' = 그 조각이 든 변형을 버림, '=문장' = 고쳐서 씀
             for i, v in enumerate(e['para_raw'].get(n, [])):
-                why = '읽고 버림' if any(isinstance(x, str) and x.startswith('-') and x[1:] in v for x in mine) else bad(v, t['tl'], e['expressions'])
+                why = '읽고 버림' if any(isinstance(x, str) and x.startswith('-') and x[1:] in v for x in mine) else bad(v, t['tl'], e['expressions'], epp)
                 if why: drop += 1; rep.append(f"  {n} ✗ {v}  ← {why}")
                 elif pick is None: pick = v; ok += 1
                 else: ok += 1
             if fix: pick = fix
-            row = {'num': t['num'], 'speaker': t['speaker'], 'tl': pick or t['tl'], 'ko': t['ko'], 'from': 'gemma+fix' if fix else 'gemma' if pick else 'base'}
+            row = {'num': t['num'], 'speaker': t['speaker'], 'tl': pick or t['tl'], 'ko': t['ko'], 'from': 'gemma+claude' if fix else 'gemma' if pick else 'base'}   # 젬마 그대로 / 젬마를 Claude 가 고침 / 밑글
             f = to_f(e, row['tl'], t)
             if f: row['tl_f'] = f; row['ko_f'] = t['ko_f']
             if not pick: keep += 1

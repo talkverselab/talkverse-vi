@@ -2,11 +2,56 @@
  "greet_03": {
   "12": [
    "-đúng bài"
+  ],
+  "3": [
+   "=Run gì chứ, ở đây ai nói cũng sai hết trơn á."
+  ],
+  "4": [
+   "=Vậy sao? Vậy thì anh yên tâm rồi."
+  ],
+  "10": [
+   "=Chịu liền. Nhưng mà anh dạy dở lắm đó."
   ]
  },
  "greet_04": {
   "10": [
    "-dẫn đường"
+  ],
+  "5": [
+   "=Sao? Thiệt hông? Thôi chết rồi!"
+  ],
+  "6": [
+   "=Giỡn thôi mà, đi Mũi Né đó."
+  ]
+ },
+ "greet_01": {
+  "2": [
+   "=Ủa, mới sáng mà em dậy sớm dữ vậy?"
+  ],
+  "6": [
+   "=Thôi thôi, khỏi nịnh. Ăn sáng chưa em?"
+  ],
+  "10": [
+   "=Có gì mà ngại, hàng xóm mà."
+  ]
+ },
+ "greet_02": {
+  "5": [
+   "=Thôi, đừng nhắc lại, mình quê muốn chết luôn."
+  ],
+  "7": [
+   "=Vẫn chạy, hên ghê. Mà bạn là khách du lịch đúng hông?"
+  ],
+  "12": [
+   "=Được luôn. Mà mai bạn nhớ để ly nước cho xa máy tính nha."
+  ]
+ },
+ "greet_06": {
+  "5": [
+   "=Dễ ẹc hà. Giơ tay lên, hít vô, rồi thở ra."
+  ],
+  "10": [
+   "=Chú bảy chục rồi mà nhìn khỏe quá trời."
   ]
  }
 }

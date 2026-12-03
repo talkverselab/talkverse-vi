@@ -140,7 +140,7 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Xin lỗi, chỗ này có người ngồi chưa bạn?",
+   "tl": "Cho mình hỏi, chỗ này có ai ngồi chưa bạn?",
    "ko": "실례해요, 여기 자리 있어요?",
    "from": "gemma"
   },
@@ -168,16 +168,16 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Hả? Thiệt hông? Chết rồi!",
+   "tl": "Sao? Thiệt hông? Thôi chết rồi!",
    "ko": "네? 진짜요? 큰일 났네!",
-   "from": "base"
+   "from": "gemma+claude"
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Giỡn thôi, đi Mũi Né đó.",
+   "tl": "Giỡn thôi mà, đi Mũi Né đó.",
    "ko": "장난이에요, 무이네 가요.",
-   "from": "base"
+   "from": "gemma+claude"
   },
   {
    "num": 7,

@@ -167,9 +167,9 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Thôi, đừng nhắc nữa, quê muốn chết.",
+   "tl": "Thôi, đừng nhắc lại, mình quê muốn chết luôn.",
    "ko": "아, 그 얘기는 그만해요, 창피해 죽겠어요.",
-   "from": "base"
+   "from": "gemma+claude"
   },
   {
    "num": 6,
@@ -181,9 +181,9 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Còn, hên ghê. Mà bạn là khách du lịch hả?",
+   "tl": "Vẫn chạy, hên ghê. Mà bạn là khách du lịch đúng hông?",
    "ko": "돼요, 정말 다행이죠. 그런데 여행 왔어요?",
-   "from": "base"
+   "from": "gemma+claude"
   },
   {
    "num": 8,
@@ -216,9 +216,9 @@
   {
    "num": 12,
    "speaker": "A",
-   "tl": "Được luôn. Nhưng mai bạn ngồi xa ly nước ra nha.",
+   "tl": "Được luôn. Mà mai bạn nhớ để ly nước cho xa máy tính nha.",
    "ko": "좋아요. 대신 내일은 물컵에서 멀리 앉아요.",
-   "from": "base"
+   "from": "gemma+claude"
   }
  ]
 }

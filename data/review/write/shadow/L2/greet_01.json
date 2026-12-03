@@ -147,9 +147,9 @@
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Ủa, em dậy sớm dữ vậy?",
+   "tl": "Ủa, mới sáng mà em dậy sớm dữ vậy?",
    "ko": "어머, 왜 이렇게 일찍 일어났어?",
-   "from": "base"
+   "from": "gemma+claude"
   },
   {
    "num": 3,
@@ -175,9 +175,9 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Thôi đi, khỏi nịnh. Em ăn sáng chưa?",
+   "tl": "Thôi thôi, khỏi nịnh. Ăn sáng chưa em?",
    "ko": "됐어, 아부는 안 해도 돼. 아침은 먹었어?",
-   "from": "base"
+   "from": "gemma+claude"
   },
   {
    "num": 7,
@@ -196,16 +196,16 @@
   {
    "num": 9,
    "speaker": "A",
-   "tl": "Thiệt hả chị? Ngại quá à.",
+   "tl": "Thiệt không chị? Em ngại quá đi.",
    "ko": "정말요? 너무 죄송한데요.",
-   "from": "base"
+   "from": "gemma"
   },
   {
    "num": 10,
    "speaker": "B",
-   "tl": "Ngại gì mà ngại, hàng xóm mà.",
+   "tl": "Có gì mà ngại, hàng xóm mà.",
    "ko": "죄송하긴 뭘, 이웃끼린데.",
-   "from": "base"
+   "from": "gemma+claude"
   },
   {
    "num": 11,
