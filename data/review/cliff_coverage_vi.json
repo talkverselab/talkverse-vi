@@ -1,7 +1,7 @@
 {
  "episodes": {
   "app": 189,
-  "new": 57
+  "new": 60
  },
  "levels": [
   {
@@ -32,17 +32,17 @@
    "level": "L3",
    "words": 752,
    "app": 233,
-   "app_new": 275,
+   "app_new": 276,
    "pct_app": 31.0,
-   "pct_all": 36.6
+   "pct_all": 36.7
   },
   {
    "level": "L4",
    "words": 1004,
    "app": 134,
-   "app_new": 184,
+   "app_new": 185,
    "pct_app": 13.3,
-   "pct_all": 18.3
+   "pct_all": 18.4
   }
  ]
 }
