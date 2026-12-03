@@ -12,7 +12,7 @@
  ],
  "title": "엄마, 저 잊으셨어요?",
  "emoji": "📱",
- "scene": "홈스테이 집. 학습자가 한국의 엄마와 영상통화를 하는데 할머니와 엄마가 손짓으로 신나서 학습자는 뒷전이 된다",
+ "scene": "홈스테이 집. 학습자가 고향의 엄마와 영상통화를 하는데 할머니와 엄마가 손짓으로 신나서 학습자는 뒷전이 된다",
  "speakers": {
   "A": "{name}",
   "B": "bà(집주인 할머니)"
@@ -60,8 +60,8 @@
      "메"
     ]
    ],
-   "emotion": "cheerful",
-   "emoji": "😄"
+   "emoji": "😄",
+   "emotion": "cheerful"
   },
   {
    "num": 2,
@@ -130,8 +130,8 @@
      "똣"
     ]
    ],
-   "emotion": "polite",
-   "emoji": "😊"
+   "emoji": "😊",
+   "emotion": "polite"
   },
   {
    "num": 4,
@@ -160,8 +160,8 @@
      "너우 안"
     ]
    ],
-   "emotion": "cheerful",
-   "emoji": "😊"
+   "emoji": "😊",
+   "emotion": "cheerful"
   },
   {
    "num": 5,
@@ -190,9 +190,9 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Bà không biết tiếng Hàn. Không sao, ra hiệu được mà!",
-   "rd": "바 콩 비엣 띠엥 한. 콩 싸오, 자 히에우 득 마!",
-   "ko": "할머니 한국말 몰라. 괜찮아, 몸짓으로 하면 돼!",
+   "tl": "Bà không biết tiếng Anh. Không sao, ra hiệu được mà!",
+   "rd": "바 콩 비엣 띠엥 안. 콩 싸오, 자 히에우 득 마!",
+   "ko": "할머니 영어 몰라. 괜찮아, 몸짓으로 하면 돼!",
    "tags": [
     "expr:không sao"
    ],
@@ -219,8 +219,8 @@
      "자 히에우"
     ]
    ],
-   "emotion": "excited",
-   "emoji": "🤩"
+   "emoji": "🤩",
+   "emotion": "excited"
   },
   {
    "num": 7,
@@ -257,8 +257,8 @@
      "멋"
     ]
    ],
-   "emotion": "surprised",
-   "emoji": "😲"
+   "emoji": "😲",
+   "emotion": "surprised"
   },
   {
    "num": 8,
@@ -283,11 +283,13 @@
      "메"
     ]
    ],
-   "emotion": "gentle",
-   "emoji": "😌"
+   "emoji": "😌",
+   "emotion": "gentle"
   }
  ],
  "b_gender": "female",
  "f_written": true,
- "cliff": "L4"
+ "cliff": "L4",
+ "written_by": "x",
+ "review": "2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정"
 }

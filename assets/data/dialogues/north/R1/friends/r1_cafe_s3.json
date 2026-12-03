@@ -198,10 +198,10 @@
      "꺼"
     ]
    ],
+   "emoji": "😆",
    "emotion": "amused",
    "tl_f": "Em ăn ớt rồi khóc đúng không? Đáng yêu lắm cơ mà.",
-   "rd_f": "엠 안 엇 조이 콕 둥 콩? 당 이에우 람 꺼 마.",
-   "emoji": "😆"
+   "rd_f": "엠 안 엇 조이 콕 둥 콩? 당 이에우 람 꺼 마."
   },
   {
    "num": 6,
@@ -265,10 +265,10 @@
      "엇"
     ]
    ],
+   "emoji": "🥰",
    "emotion": "gentle",
    "tl_f": "Không sao đâu. Anh cũng hay khóc vì ớt mà.",
-   "rd_f": "콩 싸오 더우. 안 꿍 하이 콕 비 엇 마.",
-   "emoji": "🥰"
+   "rd_f": "콩 싸오 더우. 안 꿍 하이 콕 비 엇 마."
   },
   {
    "num": 8,
@@ -300,10 +300,10 @@
      "헌"
     ]
    ],
+   "emoji": "😳",
    "emotion": "shy",
    "tl_f": "Cảm ơn anh. Lần sau em cẩn thận hơn nhé.",
-   "rd_f": "깜 언 안. 런 싸우 엠 껀 턴 헌 녜.",
-   "emoji": "😳"
+   "rd_f": "깜 언 안. 런 싸우 엠 껀 턴 헌 녜."
   }
  ],
  "b_gender": "female",
@@ -314,5 +314,7 @@
  "scene_f": "저녁 카페. 그가 먼저 합석을 청하더니, 어제 반미 수레 앞에서 고추 때문에 울던 학습자를 봤다고 한다(r1_market_s2 콜백)",
  "b_gender_f": "male",
  "f_written": true,
- "cliff": "L4"
+ "cliff": "L4",
+ "written_by": "x",
+ "review": "2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정"
 }

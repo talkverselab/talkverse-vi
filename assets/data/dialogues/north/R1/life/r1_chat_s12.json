@@ -55,8 +55,8 @@
      "망"
     ]
    ],
-   "emotion": "cheerful",
-   "emoji": "😄"
+   "emoji": "😄",
+   "emotion": "cheerful"
   },
   {
    "num": 2,
@@ -179,7 +179,7 @@
    "num": 6,
    "speaker": "A",
    "tl": "Trời, ai like ảnh đấy thế bà?",
-   "rd": "쩌이, 아이 라이 안 더이 테 바?",
+   "rd": "쩌이, 아이 라이 아인 더이 테 바?",
    "ko": "헐, 누가 그 사진에 좋아요 눌러요 할머니?",
    "tags": [],
    "twist": false,
@@ -222,15 +222,15 @@
      "모이"
     ]
    ],
-   "emotion": "excited",
-   "emoji": "😆"
+   "emoji": "😆",
+   "emotion": "excited"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Dạ thôi bà ơi… con về Hàn Quốc liền luôn!",
-   "rd": "자 토이 바 어이… 꼰 베 한 꾸옥 리엔 루온!",
-   "ko": "됐어요 할머니… 저 바로 한국으로 돌아갈게요!",
+   "tl": "Dạ thôi bà ơi… con về nước liền luôn!",
+   "rd": "자 토이 바 어이… 꼰 베 느억 리엔 루온!",
+   "ko": "됐어요 할머니… 저 바로 우리나라로 돌아갈게요!",
    "tags": [],
    "twist": false,
    "lemmas": [
@@ -249,5 +249,7 @@
   }
  ],
  "f_written": true,
- "cliff": "L4"
+ "cliff": "L4",
+ "written_by": "x",
+ "review": "2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정"
 }

@@ -31,12 +31,10 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Ơ mai anh về Hàn Quốc rồi à?",
-   "rd": "어 마이 안 베 한 꾸옥 조이 아?",
-   "ko": "어, 내일 한국 가는 거예요?",
-   "tags": [
-    "expr:về Hàn Quốc"
-   ],
+   "tl": "Ơ mai anh về nước rồi à?",
+   "rd": "어 마이 안 베 느억 조이 아?",
+   "ko": "어, 내일 우리나라로 돌아가는 거예요?",
+   "tags": [],
    "twist": false,
    "lemmas": [
     [
@@ -50,11 +48,11 @@
      "한 꾸옥"
     ]
    ],
+   "emoji": "😢",
    "emotion": "sad",
-   "tl_f": "Ơ mai em về Hàn Quốc rồi à?",
-   "rd_f": "어 마이 엠 베 한 꾸옥 조이 아?",
-   "ko_f": "어, 내일 한국 가는 거야?",
-   "emoji": "😢"
+   "tl_f": "Ơ mai em về nước rồi à?",
+   "rd_f": "어 마이 엠 베 느억 조이 아?",
+   "ko_f": "어, 내일 우리나라로 돌아가는 거야?"
   },
   {
    "num": 2,
@@ -126,11 +124,11 @@
    ],
    "twist": false,
    "lemmas": [],
+   "emoji": "🙏",
    "emotion": "polite",
    "tl_f": "Không ạ, em xem vali rồi này.",
    "rd_f": "콩 아, 엠 쌤 발리 조이 나이.",
-   "ko_f": "아니요 캐리어 확인했어요.",
-   "emoji": "🙏"
+   "ko_f": "아니요 캐리어 확인했어요."
   },
   {
    "num": 5,
@@ -183,11 +181,11 @@
      "트"
     ]
    ],
+   "emoji": "😲",
    "emotion": "surprised",
    "tl_f": "Ơ sao trong giày em có lá thư thế?",
    "rd_f": "어 싸오 쫑 자이 엠 꼬 라 트 테?",
-   "ko_f": "어 왜 신발 안에 편지가 있어요?",
-   "emoji": "😲"
+   "ko_f": "어 왜 신발 안에 편지가 있어요?"
   },
   {
    "num": 7,
@@ -229,11 +227,11 @@
      "끄어이"
     ]
    ],
+   "emoji": "😳",
    "emotion": "shy",
    "tl_f": "Anh viết vài chữ thôi. Đọc đi đừng cười nhé.",
    "rd_f": "안 비엣 바이 쯔 토이. 덥 디 등 끄어이 녜.",
-   "ko_f": "몇 글자만 썼어. 읽어 봐 웃지 말고.",
-   "emoji": "😳"
+   "ko_f": "몇 글자만 썼어. 읽어 봐 웃지 말고."
   },
   {
    "num": 8,
@@ -281,5 +279,7 @@
  "b_gender_f": "male",
  "f_written": true,
  "cliff": "L2",
- "free": true
+ "free": true,
+ "written_by": "x",
+ "review": "2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정"
 }

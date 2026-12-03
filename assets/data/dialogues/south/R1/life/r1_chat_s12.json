@@ -54,8 +54,8 @@
      "망"
     ]
    ],
-   "emotion": "cheerful",
-   "emoji": "😄"
+   "emoji": "😄",
+   "emotion": "cheerful"
   },
   {
    "num": 2,
@@ -218,15 +218,15 @@
      "람"
     ]
    ],
-   "emotion": "excited",
-   "emoji": "😆"
+   "emoji": "😆",
+   "emotion": "excited"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Dạ thôi bà ơi… con về Hàn Quốc liền luôn!",
-   "rd": "야 토이 바 어이… 꼰 베 한 꾸옥 리엔 루온!",
-   "ko": "됐어요 할머니… 저 바로 한국으로 돌아갈게요!",
+   "tl": "Dạ thôi bà ơi… con về nước liền luôn!",
+   "rd": "야 토이 바 어이… 꼰 베 느억 리엔 루온!",
+   "ko": "됐어요 할머니… 저 바로 우리나라로 돌아갈게요!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -246,5 +246,7 @@
   }
  ],
  "f_written": true,
- "cliff": "L4"
+ "cliff": "L4",
+ "written_by": "x",
+ "review": "2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정"
 }

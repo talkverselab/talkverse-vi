@@ -12,7 +12,7 @@
  ],
  "title": "엄마, 저 잊으셨어요?",
  "emoji": "📱",
- "scene": "홈스테이 집. 학습자가 한국의 엄마와 영상통화를 하는데 할머니와 엄마가 손짓으로 신나서 학습자는 뒷전이 된다",
+ "scene": "홈스테이 집. 학습자가 고향의 엄마와 영상통화를 하는데 할머니와 엄마가 손짓으로 신나서 학습자는 뒷전이 된다",
  "speakers": {
   "A": "{name}",
   "B": "bà(집주인 할머니)"
@@ -29,9 +29,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Bà ơi, con gọi video cho má ở Hàn nha.",
-   "rd": "바 어이, 꼰 고이 비데오 쪼 마 어 한 냐.",
-   "ko": "할머니, 한국에 있는 엄마한테 영상통화할게요.",
+   "tl": "Bà ơi, con gọi video cho má ở bên nhà nha.",
+   "rd": "바 어이, 꼰 고이 비데오 쪼 마 어 벤 냐 냐.",
+   "ko": "할머니, 고향에 있는 엄마한테 영상통화할게요.",
    "note": "mẹ = 엄마",
    "tags": [],
    "twist": false,
@@ -57,8 +57,8 @@
      "한"
     ]
    ],
-   "emotion": "polite",
-   "emoji": "😊"
+   "emoji": "😊",
+   "emotion": "polite"
   },
   {
    "num": 2,
@@ -76,8 +76,8 @@
      "짜오 마"
     ]
    ],
-   "emotion": "cheerful",
-   "emoji": "😄"
+   "emoji": "😄",
+   "emotion": "cheerful"
   },
   {
    "num": 3,
@@ -199,8 +199,8 @@
      "코아이"
     ]
    ],
-   "emotion": "excited",
-   "emoji": "🤩"
+   "emoji": "🤩",
+   "emotion": "excited"
   },
   {
    "num": 7,
@@ -233,8 +233,8 @@
      "꾸엔"
     ]
    ],
-   "emotion": "tsukkomi",
-   "emoji": "😅"
+   "emoji": "😅",
+   "emotion": "tsukkomi"
   },
   {
    "num": 8,
@@ -272,5 +272,7 @@
  ],
  "b_gender": "female",
  "f_written": true,
- "cliff": "L4"
+ "cliff": "L4",
+ "written_by": "x",
+ "review": "2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정"
 }

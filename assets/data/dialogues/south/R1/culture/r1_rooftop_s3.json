@@ -11,9 +11,9 @@
   "culture",
   "friends"
  ],
- "title": "한국 가수인 줄",
+ "title": "외국 가수인 줄",
  "emoji": "🎤",
- "scene": "노래방. 노래 못한다던 학습자가 한국 노래를 부르자 옆방 사람들이 한국 가수인 줄 알고 몰려온다",
+ "scene": "노래방. 노래 못한다던 학습자가 영어 노래를 부르자 옆방 사람들이 외국 가수인 줄 알고 몰려온다",
  "speakers": {
   "A": "{name}",
   "B": "bạn(학교 친구)"
@@ -77,8 +77,8 @@
      "여"
     ]
    ],
-   "emotion": "shy",
-   "emoji": "☺️"
+   "emoji": "☺️",
+   "emotion": "shy"
   },
   {
    "num": 3,
@@ -106,9 +106,9 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Vậy tui hát bài tiếng Hàn nha.",
-   "rd": "버이 뚜이 핫 바이 띠엥 한 냐.",
-   "ko": "그럼 한국 노래 부를게.",
+   "tl": "Vậy tui hát bài tiếng Anh nha.",
+   "rd": "버이 뚜이 핫 바이 띠엥 안 냐.",
+   "ko": "그럼 영어 노래 부를게.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -134,8 +134,8 @@
      "한"
     ]
    ],
-   "emotion": "cheerful",
-   "emoji": "😄"
+   "emoji": "😄",
+   "emotion": "cheerful"
   },
   {
    "num": 5,
@@ -168,8 +168,8 @@
      "더이"
     ]
    ],
-   "emotion": "surprised",
-   "emoji": "😮"
+   "emoji": "😮",
+   "emotion": "surprised"
   },
   {
    "num": 6,
@@ -202,15 +202,15 @@
      "힌"
     ]
    ],
-   "emotion": "surprised",
-   "emoji": "😮"
+   "emoji": "😮",
+   "emotion": "surprised"
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Người ta tưởng ông là ca sĩ Hàn đó! Giọng hay ghê…",
-   "rd": "응어이 따 뜨엉 옹 라 까 씨 한 도! 영 하이 게…",
-   "ko": "너를 한국 가수인 줄 알아! 목소리 진짜 좋다…",
+   "tl": "Người ta tưởng ông là ca sĩ nước ngoài đó! Giọng hay ghê…",
+   "rd": "응어이 따 뜨엉 옹 라 까 씨 느억 응오아이 도! 영 하이 게…",
+   "ko": "너를 외국 가수인 줄 알아! 목소리 진짜 좋다…",
    "note": "tưởng = ~인 줄 알다 · ca sĩ = 가수 · giọng = 목소리",
    "tags": [],
    "twist": false,
@@ -241,10 +241,10 @@
      "영"
     ]
    ],
+   "emoji": "😆",
    "emotion": "excited",
-   "tl_f": "Người ta tưởng bà là ca sĩ Hàn đó! Giọng hay ghê…",
-   "rd_f": "응어이 따 뜨엉 바 라 까 씨 한 도! 영 하이 게…",
-   "emoji": "😆"
+   "tl_f": "Người ta tưởng bà là ca sĩ nước ngoài đó! Giọng hay ghê…",
+   "rd_f": "응어이 따 뜨엉 바 라 까 씨 느억 응오아이 도! 영 하이 게…"
   },
   {
    "num": 8,
@@ -277,5 +277,7 @@
  ],
  "b_gender": "female",
  "f_written": true,
- "cliff": "L4"
+ "cliff": "L4",
+ "written_by": "x",
+ "review": "2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정"
 }

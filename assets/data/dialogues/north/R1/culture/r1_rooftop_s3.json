@@ -11,9 +11,9 @@
   "culture",
   "friends"
  ],
- "title": "한국 가수인 줄",
+ "title": "외국 가수인 줄",
  "emoji": "🎤",
- "scene": "노래방. 노래 못한다던 학습자가 한국 노래를 부르자 옆방 사람들이 한국 가수인 줄 알고 몰려온다",
+ "scene": "노래방. 노래 못한다던 학습자가 영어 노래를 부르자 옆방 사람들이 외국 가수인 줄 알고 몰려온다",
  "speakers": {
   "A": "{name}",
   "B": "bạn(학교 친구)"
@@ -113,9 +113,9 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Thôi mà, hát một bài Hàn đi nhé.",
-   "rd": "토이 마, 핫 못 바이 한 디 녜.",
-   "ko": "에이, 한국 노래 한 곡만 해 봐.",
+   "tl": "Thôi mà, hát một bài tiếng Anh đi nhé.",
+   "rd": "토이 마, 핫 못 바이 띠엥 안 디 녜.",
+   "ko": "에이, 영어 노래 한 곡만 해 봐.",
    "tags": [
     "expr:nhé"
    ],
@@ -137,8 +137,8 @@
      "한"
     ]
    ],
-   "emotion": "teasing",
-   "emoji": "😏"
+   "emoji": "😏",
+   "emotion": "teasing"
   },
   {
    "num": 4,
@@ -163,15 +163,15 @@
     ]
    ],
    "note": "nhé = ~할게(북부 말끝)",
-   "emotion": "flustered",
-   "emoji": "😳"
+   "emoji": "😳",
+   "emotion": "flustered"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Ơ, người phòng bên chạy sang! Tưởng cậu là ca sĩ Hàn!",
-   "rd": "어, 응어이 퐁 벤 짜이 상! 뜨엉 꺼우 라 까 씨 한!",
-   "ko": "어, 옆방 사람들이 달려와! 네가 한국 가수인 줄 아나 봐!",
+   "tl": "Ơ, người phòng bên chạy sang! Tưởng cậu là ca sĩ nước ngoài!",
+   "rd": "어, 응어이 퐁 벤 짜이 상! 뜨엉 꺼우 라 까 씨 느억 응오아이!",
+   "ko": "어, 옆방 사람들이 달려와! 네가 외국 가수인 줄 아나 봐!",
    "tags": [],
    "twist": true,
    "lemmas": [
@@ -252,8 +252,8 @@
      "년"
     ]
    ],
-   "emotion": "flustered",
-   "emoji": "😳"
+   "emoji": "😳",
+   "emotion": "flustered"
   },
   {
    "num": 7,
@@ -338,5 +338,7 @@
  ],
  "b_gender": "female",
  "f_written": true,
- "cliff": "L4"
+ "cliff": "L4",
+ "written_by": "x",
+ "review": "2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정"
 }

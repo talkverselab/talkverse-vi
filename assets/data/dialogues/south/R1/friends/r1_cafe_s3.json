@@ -59,29 +59,7 @@
    ],
    "emotion": "polite",
    "tl_f": "Xin lỗi, bàn này còn trống hông em?",
-   "rd_f": "씬 로이, 반 나이 꼰 쫑 홍 엠?",
-   "lemmas_f": [
-    [
-     "Xin lỗi",
-     "xin lỗi",
-     "씬 로이"
-    ],
-    [
-     "bàn",
-     "bàn",
-     "반"
-    ],
-    [
-     "còn",
-     "còn",
-     "꼰"
-    ],
-    [
-     "trống",
-     "trống",
-     "쫑"
-    ]
-   ]
+   "rd_f": "씬 로이, 반 나이 꼰 쫑 홍 엠?"
   },
   {
    "num": 2,
@@ -114,35 +92,18 @@
      "응오이"
     ]
    ],
+   "emoji": "😌",
    "emotion": "gentle",
    "tl_f": "Dạ còn. Mời anh ngồi nha.",
    "rd_f": "야 꼰. 머이 안 응오이 냐.",
-   "emotion_f": "polite",
-   "lemmas_f": [
-    [
-     "còn",
-     "còn",
-     "꼰"
-    ],
-    [
-     "Mời",
-     "mời",
-     "머이"
-    ],
-    [
-     "ngồi",
-     "ngồi",
-     "응오이"
-    ]
-   ],
-   "emoji": "😌"
+   "emotion_f": "polite"
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Anh là người Hàn đúng hông?",
-   "rd": "안 라 응어이 한 둥 홍?",
-   "ko": "한국 분 맞죠?",
+   "tl": "Anh là người nước ngoài đúng hông?",
+   "rd": "안 라 응어이 느억 응오아이 둥 홍?",
+   "ko": "외국 분 맞죠?",
    "note": "đúng hông = 맞죠?(남부)",
    "tags": [],
    "twist": false,
@@ -163,10 +124,10 @@
      "둥"
     ]
    ],
+   "emoji": "😊",
    "emotion": "cheerful",
-   "tl_f": "Em là người Hàn đúng hông?",
-   "rd_f": "엠 라 응어이 한 둥 홍?",
-   "emoji": "😊"
+   "tl_f": "Em là người nước ngoài đúng hông?",
+   "rd_f": "엠 라 응어이 느억 응오아이 둥 홍?"
   },
   {
    "num": 4,
@@ -189,22 +150,10 @@
      "비엣"
     ]
    ],
+   "emoji": "😮",
    "emotion": "surprised",
    "tl_f": "Dạ đúng. Sao anh biết hay vậy?",
-   "rd_f": "야 둥. 싸오 안 비엣 하이 버이?",
-   "lemmas_f": [
-    [
-     "đúng",
-     "đúng",
-     "둥"
-    ],
-    [
-     "biết",
-     "biết",
-     "비엣"
-    ]
-   ],
-   "emoji": "😮"
+   "rd_f": "야 둥. 싸오 안 비엣 하이 버이?"
   },
   {
    "num": 5,
@@ -327,10 +276,10 @@
      "예 트엉"
     ]
    ],
+   "emoji": "🥰",
    "emotion": "gentle",
    "tl_f": "Anh biết. Nhưng mà em khóc nhìn dễ thương ghê.",
-   "rd_f": "안 비엣. 니응 마 엠 콕 년 예 트엉 게.",
-   "emoji": "🥰"
+   "rd_f": "안 비엣. 니응 마 엠 콕 년 예 트엉 게."
   },
   {
    "num": 8,
@@ -353,8 +302,8 @@
      "반 미"
     ]
    ],
-   "emotion": "shy",
-   "emoji": "😳"
+   "emoji": "😳",
+   "emotion": "shy"
   }
  ],
  "b_gender": "female",
@@ -365,5 +314,7 @@
  "scene_f": "저녁 카페. 그가 먼저 합석을 청하더니, 어제 반미 수레 앞에서 고추 때문에 울던 학습자를 봤다고 한다(r1_market_s2 콜백)",
  "b_gender_f": "male",
  "f_written": true,
- "cliff": "L4"
+ "cliff": "L4",
+ "written_by": "x",
+ "review": "2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정"
 }

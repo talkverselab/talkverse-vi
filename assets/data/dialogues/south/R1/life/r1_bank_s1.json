@@ -56,29 +56,7 @@
    "emotion": "worried",
    "tl_f": "Cô ơi, thẻ con bị kẹt trong máy hông ra.",
    "rd_f": "꼬 어이, 테 꼰 비 깻 쫑 마이 홍 라.",
-   "ko_f": "아주머니, 제 카드가 기계에 걸려서 안 나와요.",
-   "lemmas_f": [
-    [
-     "thẻ",
-     "thẻ",
-     "테"
-    ],
-    [
-     "bị",
-     "bị",
-     "비"
-    ],
-    [
-     "kẹt",
-     "kẹt",
-     "깻"
-    ],
-    [
-     "máy",
-     "máy",
-     "마이"
-    ]
-   ]
+   "ko_f": "아주머니, 제 카드가 기계에 걸려서 안 나와요."
   },
   {
    "num": 2,
@@ -106,10 +84,10 @@
      "쯔어"
     ]
    ],
+   "emoji": "😊",
    "emotion": "cheerful",
    "tl_f": "Con bấm nút xanh chưa vậy?",
-   "rd_f": "꼰 밤 눗 싼 쯔어 버이?",
-   "emoji": "😊"
+   "rd_f": "꼰 밤 눗 싼 쯔어 버이?"
   },
   {
    "num": 3,
@@ -154,9 +132,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Để cô coi cho nè. Ủa máy để tiếng Hàn hả?",
-   "rd": "데 꼬 꼬이 쪼 네. 우어 마이 데 띠엥 한 하?",
-   "ko": "내가 좀 볼게. 어, 기계가 한국어로 돼 있네?",
+   "tl": "Để cô coi cho nè. Ủa máy để tiếng Anh hả?",
+   "rd": "데 꼬 꼬이 쪼 네. 우어 마이 데 띠엥 안 하?",
+   "ko": "내가 좀 볼게. 어, 기계가 영어로 돼 있네?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -187,17 +165,17 @@
      "한"
     ]
    ],
+   "emoji": "😲",
    "emotion": "surprised",
-   "tl_f": "Để cô coi nè. Ủa máy để tiếng Hàn hả?",
-   "rd_f": "데 꼬 꼬이 네. 우어 마이 데 띠엥 한 하?",
-   "emoji": "😲"
+   "tl_f": "Để cô coi nè. Ủa máy để tiếng Anh hả?",
+   "rd_f": "데 꼬 꼬이 네. 우어 마이 데 띠엥 안 하?"
   },
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Dạ con chọn tiếng Hàn đó cô.",
-   "rd": "야 꼰 쫀 띠엥 한 도 꼬.",
-   "ko": "네 제가 한국어로 선택했어요.",
+   "tl": "Dạ con chọn tiếng Anh đó cô.",
+   "rd": "야 꼰 쫀 띠엥 안 도 꼬.",
+   "ko": "네 제가 영어로 선택했어요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -219,14 +197,14 @@
     ]
    ],
    "emotion": "flustered",
-   "ko_f": "네 제가 한국어를 선택했어요."
+   "ko_f": "네 제가 영어를 선택했어요."
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Mọi người ơi! Ai biết tiếng Hàn hông?",
-   "rd": "모이 응어이 어이! 아이 비엣 띠엥 한 홍?",
-   "ko": "여러분! 한국어 아는 분 계세요?",
+   "tl": "Mọi người ơi! Ai biết tiếng Anh hông?",
+   "rd": "모이 응어이 어이! 아이 비엣 띠엥 안 홍?",
+   "ko": "여러분! 영어 아는 분 계세요?",
    "note": "",
    "tags": [],
    "twist": true,
@@ -257,8 +235,8 @@
      "한"
     ]
    ],
-   "emotion": "shout",
-   "emoji": "😱"
+   "emoji": "😱",
+   "emotion": "shout"
   },
   {
    "num": 7,
@@ -319,5 +297,7 @@
  ],
  "b_gender": "female",
  "f_written": true,
- "cliff": "L4"
+ "cliff": "L4",
+ "written_by": "x",
+ "review": "2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정"
 }

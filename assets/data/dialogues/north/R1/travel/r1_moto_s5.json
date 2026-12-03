@@ -56,8 +56,8 @@
      "쏘"
     ]
    ],
-   "emotion": "polite",
-   "emoji": "😊"
+   "emoji": "😊",
+   "emotion": "polite"
   },
   {
    "num": 2,
@@ -107,8 +107,8 @@
     ]
    ],
    "note": "xe đạp = 자전거",
-   "emotion": "stiff",
-   "emoji": "😬"
+   "emoji": "😬",
+   "emotion": "stiff"
   },
   {
    "num": 4,
@@ -132,8 +132,8 @@
      "낭"
     ]
    ],
-   "emotion": "worried",
-   "emoji": "😟"
+   "emoji": "😟",
+   "emotion": "worried"
   },
   {
    "num": 5,
@@ -156,8 +156,8 @@
     ]
    ],
    "note": "một vòng = 한 바퀴",
-   "emotion": "excited",
-   "emoji": "😆"
+   "emoji": "😆",
+   "emotion": "excited"
   },
   {
    "num": 6,
@@ -221,8 +221,8 @@
      "낍"
     ]
    ],
-   "emotion": "flustered",
-   "emoji": "😅"
+   "emoji": "😅",
+   "emotion": "flustered"
   },
   {
    "num": 8,
@@ -257,11 +257,13 @@
     ]
    ],
    "note": "đèo = 뒤에 태우다(북부)",
-   "emotion": "amused",
-   "emoji": "😆"
+   "emoji": "😆",
+   "emotion": "amused"
   }
  ],
  "b_gender": "male",
  "f_written": true,
- "cliff": "L4"
+ "cliff": "L4",
+ "written_by": "x",
+ "review": "2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정"
 }

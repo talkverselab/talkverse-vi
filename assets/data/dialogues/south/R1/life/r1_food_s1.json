@@ -84,9 +84,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Người Hàn mà ăn cay hông được hả con?",
-   "rd": "응어이 한 마 안 까이 홍 득 하 꼰?",
-   "ko": "한국 사람이 매운 걸 못 먹어?",
+   "tl": "Thanh niên mà ăn cay hông được hả con?",
+   "rd": "탄 니엔 마 안 까이 홍 득 하 꼰?",
+   "ko": "젊은 사람이 매운 걸 못 먹어?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -163,8 +163,8 @@
      "미엔 피"
     ]
    ],
-   "emotion": "excited",
-   "emoji": "😆"
+   "emoji": "😆",
+   "emotion": "excited"
   },
   {
    "num": 7,
@@ -225,11 +225,13 @@
      "콕"
     ]
    ],
-   "emotion": "amused",
-   "emoji": "😂"
+   "emoji": "😂",
+   "emotion": "amused"
   }
  ],
  "b_gender": "male",
  "f_written": true,
- "cliff": "L4"
+ "cliff": "L4",
+ "written_by": "x",
+ "review": "2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정"
 }

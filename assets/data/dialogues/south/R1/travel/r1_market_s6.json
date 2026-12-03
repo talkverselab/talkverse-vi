@@ -12,7 +12,7 @@
  ],
  "title": "옷 사이즈",
  "emoji": "👕",
- "scene": "옷가게. 한국에서 M을 입는 학습자에게 베트남 점원이 XXL을 권하고, 입어 보니 숨을 못 쉰다",
+ "scene": "옷가게. 고향에서 M을 입는 학습자에게 베트남 점원이 XXL을 권하고, 입어 보니 숨을 못 쉰다",
  "speakers": {
   "A": "{name}",
   "B": "chị(옷가게 점원)"
@@ -78,15 +78,15 @@
      "나오"
     ]
    ],
-   "emotion": "cheerful",
-   "emoji": "😊"
+   "emoji": "😊",
+   "emotion": "cheerful"
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Dạ bên Hàn em mặc size M thôi à chị.",
-   "rd": "야 벤 한 엠 막 싸이 엠 토이 아 찌.",
-   "ko": "한국에선 M밖에 안 입어요.",
+   "tl": "Dạ bên nhà em mặc size M thôi à chị.",
+   "rd": "야 벤 냐 엠 막 싸이 엠 토이 아 찌.",
+   "ko": "고향에선 M밖에 안 입어요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -160,8 +160,8 @@
      "엑스엑스엘 아"
     ]
    ],
-   "emotion": "surprised",
-   "emoji": "😮"
+   "emoji": "😮",
+   "emotion": "surprised"
   },
   {
    "num": 5,
@@ -282,5 +282,7 @@
   }
  ],
  "f_written": true,
- "cliff": "L4"
+ "cliff": "L4",
+ "written_by": "x",
+ "review": "2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정"
 }

@@ -58,9 +58,9 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Dạ, em là người Hàn Quốc, hai mươi lăm tuổi.",
-   "rd": "자, 엠 라 응어이 한 꾸옥, 하이 므어이 람 뚜오이.",
-   "ko": "네, 저는 한국 사람이고 스물다섯 살입니다.",
+   "tl": "Dạ, em là người nước ngoài, hai mươi lăm tuổi.",
+   "rd": "자, 엠 라 응어이 느억 응오아이, 하이 므어이 람 뚜오이.",
+   "ko": "네, 저는 외국인이고 스물다섯 살입니다.",
    "tags": [],
    "twist": false,
    "lemmas": [
@@ -240,11 +240,13 @@
      "둥"
     ]
    ],
-   "emotion": "flustered",
-   "emoji": "😅"
+   "emoji": "😅",
+   "emotion": "flustered"
   }
  ],
  "f_written": true,
  "cliff": "L3",
- "free": true
+ "free": true,
+ "written_by": "x",
+ "review": "2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정"
 }

@@ -60,10 +60,10 @@
      "비엣"
     ]
    ],
+   "emoji": "😄",
    "emotion": "cheerful",
    "tl_f": "Hôm nay bà vô lớp tiếng Việt với tui nha?",
-   "rd_f": "홈 나이 바 보 럽 띠엥 비엣 버이 뚜이 냐?",
-   "emoji": "😄"
+   "rd_f": "홈 나이 바 보 럽 띠엥 비엣 버이 뚜이 냐?"
   },
   {
    "num": 2,
@@ -91,8 +91,8 @@
      "임 당"
     ]
    ],
-   "emotion": "polite",
-   "emoji": "😊"
+   "emoji": "😊",
+   "emotion": "polite"
   },
   {
    "num": 3,
@@ -153,8 +153,8 @@
      "년"
     ]
    ],
-   "emotion": "surprised",
-   "emoji": "😮"
+   "emoji": "😮",
+   "emotion": "surprised"
   },
   {
    "num": 5,
@@ -272,9 +272,9 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Vậy… tui dạy cả lớp tiếng Hàn luôn nha!",
-   "rd": "버이… 뚜이 야이 까 럽 띠엥 한 루온 냐!",
-   "ko": "그럼… 반 전체에 한국어 가르쳐 줄게!",
+   "tl": "Vậy… tui dạy cả lớp tiếng Anh luôn nha!",
+   "rd": "버이… 뚜이 야이 까 럽 띠엥 안 루온 냐!",
+   "ko": "그럼… 반 전체에 영어 가르쳐 줄게!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -305,11 +305,13 @@
      "한"
     ]
    ],
-   "emotion": "amused",
-   "emoji": "😆"
+   "emoji": "😆",
+   "emotion": "amused"
   }
  ],
  "b_gender": "female",
  "f_written": true,
- "cliff": "L4"
+ "cliff": "L4",
+ "written_by": "x",
+ "review": "2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정"
 }

@@ -62,8 +62,8 @@
      "코에"
     ]
    ],
-   "emotion": "polite",
-   "emoji": "😊"
+   "emoji": "😊",
+   "emotion": "polite"
   },
   {
    "num": 2,
@@ -160,7 +160,7 @@
    "num": 5,
    "speaker": "A",
    "tl": "Ơ cô, sao mấy đứa kia chạy sang thế?",
-   "rd": "어 꼬, 싸오 머이 드어 끼어 짜이 쌍 테?",
+   "rd": "어 꼬, 싸오 머이 드어 끼어 짜이 상 테?",
    "ko": "어, 저 애들은 왜 이리로 달려와요?",
    "tags": [],
    "twist": false,
@@ -176,15 +176,15 @@
      "짜이"
     ]
    ],
-   "emotion": "surprised",
-   "emoji": "😮"
+   "emoji": "😮",
+   "emotion": "surprised"
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Cả ngõ biết có chú Hàn lì xì rồi!",
-   "rd": "까 응오 비엣 꼬 쭈 한 리 씨 조이!",
-   "ko": "한국 삼촌이 세뱃돈 준다고 골목에 다 났어!",
+   "tl": "Cả ngõ biết có chú người nước ngoài lì xì rồi!",
+   "rd": "까 응오 비엣 꼬 쭈 응어이 느억 응오아이 리 씨 조이!",
+   "ko": "외국인 삼촌이 세뱃돈 준다고 골목에 다 났어!",
    "tags": [
     "expr:lì xì"
    ],
@@ -217,9 +217,9 @@
     ]
    ],
    "emotion": "teasing",
-   "tl_f": "Cả ngõ biết có cô Hàn lì xì rồi!",
-   "rd_f": "까 응오 비엣 꼬 꼬 한 리 씨 조이!",
-   "ko_f": "한국 이모가 세뱃돈 준다고 골목에 다 났어!"
+   "tl_f": "Cả ngõ biết có cô người nước ngoài lì xì rồi!",
+   "rd_f": "까 응오 비엣 꼬 꼬 응어이 느억 응오아이 리 씨 조이!",
+   "ko_f": "외국인 이모가 세뱃돈 준다고 골목에 다 났어!"
   },
   {
    "num": 7,
@@ -241,8 +241,8 @@
      "둥"
     ]
    ],
-   "emotion": "flustered",
-   "emoji": "😅"
+   "emoji": "😅",
+   "emotion": "flustered"
   },
   {
    "num": 8,
@@ -286,10 +286,12 @@
      "쎕 항"
     ]
    ],
-   "emotion": "cheerful",
-   "emoji": "😄"
+   "emoji": "😄",
+   "emotion": "cheerful"
   }
  ],
  "f_written": true,
- "cliff": "L4"
+ "cliff": "L4",
+ "written_by": "x",
+ "review": "2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정"
 }

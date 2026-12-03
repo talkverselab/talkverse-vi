@@ -33,9 +33,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Cậu người Hàn đúng không? Tớ muốn trao đổi ngôn ngữ.",
-   "rd": "꺼우 응어이 한 둥 콩? 떠 무온 짜오 도이 응온 응으.",
-   "ko": "너 한국 사람 맞지? 나 언어 교환하고 싶어.",
+   "tl": "Cậu người nước ngoài đúng không? Tớ muốn trao đổi ngôn ngữ.",
+   "rd": "꺼우 응어이 느억 응오아이 둥 콩? 떠 무온 짜오 도이 응온 응으.",
+   "ko": "너 외국 사람 맞지? 나 언어 교환하고 싶어.",
    "tags": [
     "expr:cậu",
     "expr:tớ",
@@ -80,9 +80,9 @@
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Ừ, được chứ. Cậu nói tiếng Hàn được à?",
-   "rd": "으, 득 쯔. 꺼우 노이 띠엥 한 득 아?",
-   "ko": "응, 좋아. 너 한국말 할 줄 알아?",
+   "tl": "Ừ, được chứ. Cậu nói tiếng Anh được à?",
+   "rd": "으, 득 쯔. 꺼우 노이 띠엥 안 득 아?",
+   "ko": "응, 좋아. 너 영어 할 줄 알아?",
    "tags": [
     "expr:cậu",
     "expr:à"
@@ -105,8 +105,8 @@
      "한"
     ]
    ],
-   "emotion": "surprised",
-   "emoji": "😲"
+   "emoji": "😲",
+   "emotion": "surprised"
   },
   {
    "num": 3,
@@ -146,8 +146,8 @@
      "더우 띠엔"
     ]
    ],
-   "emotion": "shy",
-   "emoji": "☺️"
+   "emoji": "☺️",
+   "emotion": "shy"
   },
   {
    "num": 4,
@@ -258,8 +258,8 @@
     ]
    ],
    "note": "thật á = 진짜?(북부)",
-   "emotion": "flustered",
-   "emoji": "😳"
+   "emoji": "😳",
+   "emotion": "flustered"
   },
   {
    "num": 7,
@@ -339,11 +339,13 @@
      "쯔억"
     ]
    ],
-   "emotion": "shy",
-   "emoji": "☺️"
+   "emoji": "☺️",
+   "emotion": "shy"
   }
  ],
  "b_gender": "female",
  "f_written": true,
- "cliff": "L3"
+ "cliff": "L3",
+ "written_by": "x",
+ "review": "2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정"
 }

@@ -9,9 +9,9 @@
  "domain": [
   "life"
  ],
- "title": "한국 배우",
+ "title": "외국 배우",
  "emoji": "🎬",
- "scene": "홈스테이. 한국 드라마를 좋아하는 할머니가 학습자를 배우로 믿고 온 동네에 알린다",
+ "scene": "홈스테이. 외국 드라마를 좋아하는 할머니가 학습자를 배우로 믿고 온 동네에 알린다",
  "speakers": {
   "A": "{name}",
   "B": "bà(집주인 할머니)"
@@ -31,9 +31,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Con ơi, con giống diễn viên Hàn ghê nha.",
-   "rd": "꼰 어이, 꼰 용 옌 비엔 한 게 냐.",
-   "ko": "얘야, 너 한국 배우 닮았다.",
+   "tl": "Con ơi, con giống diễn viên nước ngoài ghê nha.",
+   "rd": "꼰 어이, 꼰 용 옌 비엔 느억 응오아이 게 냐.",
+   "ko": "얘야, 너 외국 배우 닮았다.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -54,8 +54,8 @@
      "한"
     ]
    ],
-   "emotion": "excited",
-   "emoji": "🤩"
+   "emoji": "🤩",
+   "emotion": "excited"
   },
   {
    "num": 2,
@@ -83,15 +83,15 @@
      "빈 트엉"
     ]
    ],
-   "emotion": "flustered",
-   "emoji": "😳"
+   "emoji": "😳",
+   "emotion": "flustered"
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Bà mê phim Hàn lắm. Con đóng phim hả con?",
-   "rd": "바 메 핌 한 람. 꼰 동 핌 하 꼰?",
-   "ko": "할머니가 한국 드라마 좋아해. 너 배우지?",
+   "tl": "Bà mê phim nước ngoài lắm. Con đóng phim hả con?",
+   "rd": "바 메 핌 느억 응오아이 람. 꼰 동 핌 하 꼰?",
+   "ko": "할머니가 외국 드라마 좋아해. 너 배우지?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -168,8 +168,8 @@
      "쯔 끼"
     ]
    ],
-   "emotion": "teasing",
-   "emoji": "😜"
+   "emoji": "😜",
+   "emotion": "teasing"
   },
   {
    "num": 6,
@@ -197,9 +197,9 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Bà con ơi! Diễn viên Hàn ở nhà tui nè!",
-   "rd": "바 꼰 어이! 옌 비엔 한 어 냐 뚜이 네!",
-   "ko": "여러분! 우리 집에 한국 배우 있어요!",
+   "tl": "Bà con ơi! Diễn viên nước ngoài ở nhà tui nè!",
+   "rd": "바 꼰 어이! 옌 비엔 느억 응오아이 어 냐 뚜이 네!",
+   "ko": "여러분! 우리 집에 외국 배우 있어요!",
    "note": "",
    "tags": [],
    "twist": true,
@@ -225,8 +225,8 @@
      "냐"
     ]
    ],
-   "emotion": "shout",
-   "emoji": "😱"
+   "emoji": "😱",
+   "emotion": "shout"
   },
   {
    "num": 8,
@@ -258,5 +258,7 @@
   }
  ],
  "f_written": true,
- "cliff": "L4"
+ "cliff": "L4",
+ "written_by": "x",
+ "review": "2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정"
 }

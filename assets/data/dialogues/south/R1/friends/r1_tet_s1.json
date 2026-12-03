@@ -56,8 +56,8 @@
      "코에"
     ]
    ],
-   "emotion": "polite",
-   "emoji": "😊"
+   "emoji": "😊",
+   "emotion": "polite"
   },
   {
    "num": 2,
@@ -167,15 +167,15 @@
      "짜이"
     ]
    ],
-   "emotion": "surprised",
-   "emoji": "😮"
+   "emoji": "😮",
+   "emotion": "surprised"
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Tại cả xóm biết có chú người Hàn lì xì!",
-   "rd": "따이 까 쏨 비엣 꼬 쭈 응어이 한 리 씨!",
-   "ko": "한국 삼촌이 세뱃돈 준다고 동네에 소문났어!",
+   "tl": "Tại cả xóm biết có chú người nước ngoài lì xì!",
+   "rd": "따이 까 쏨 비엣 꼬 쭈 응어이 느억 응오아이 리 씨!",
+   "ko": "외국인 삼촌이 세뱃돈 준다고 동네에 소문났어!",
    "note": "",
    "tags": [],
    "twist": true,
@@ -217,9 +217,9 @@
     ]
    ],
    "emotion": "teasing",
-   "tl_f": "Tại cả xóm biết có cô người Hàn lì xì!",
-   "rd_f": "따이 까 쏨 비엣 꼬 꼬 응어이 한 리 씨!",
-   "ko_f": "한국 이모가 세뱃돈 준다고 동네에 소문났어!"
+   "tl_f": "Tại cả xóm biết có cô người nước ngoài lì xì!",
+   "rd_f": "따이 까 쏨 비엣 꼬 꼬 응어이 느억 응오아이 리 씨!",
+   "ko_f": "외국인 이모가 세뱃돈 준다고 동네에 소문났어!"
   },
   {
    "num": 7,
@@ -285,10 +285,12 @@
      "쎕 항"
     ]
    ],
-   "emotion": "cheerful",
-   "emoji": "😄"
+   "emoji": "😄",
+   "emotion": "cheerful"
   }
  ],
  "f_written": true,
- "cliff": "L4"
+ "cliff": "L4",
+ "written_by": "x",
+ "review": "2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정"
 }

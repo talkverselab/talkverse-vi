@@ -77,15 +77,15 @@
      "쏘"
     ]
    ],
-   "emotion": "cheerful",
-   "emoji": "😊"
+   "emoji": "😊",
+   "emotion": "cheerful"
   },
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Dạ biết! Ở bên Hàn con chạy xe đạp hoài à.",
-   "rd": "야 비엣! 어 벤 한 꼰 짜이 쎄 답 호아이 아.",
-   "ko": "네! 한국에서 자전거 맨날 타거든요.",
+   "tl": "Dạ biết! Ở bên nhà con chạy xe đạp hoài à.",
+   "rd": "야 비엣! 어 벤 냐 꼰 짜이 쎄 답 호아이 아.",
+   "ko": "네! 고향에서 자전거 맨날 타거든요.",
    "note": "xe đạp = 자전거 — 오토바이가 아님",
    "tags": [],
    "twist": false,
@@ -126,8 +126,8 @@
      "호아이"
     ]
    ],
-   "emotion": "cheerful",
-   "emoji": "😊"
+   "emoji": "😊",
+   "emotion": "cheerful"
   },
   {
    "num": 4,
@@ -312,5 +312,7 @@
  ],
  "b_gender": "male",
  "f_written": true,
- "cliff": "L4"
+ "cliff": "L4",
+ "written_by": "x",
+ "review": "2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정"
 }

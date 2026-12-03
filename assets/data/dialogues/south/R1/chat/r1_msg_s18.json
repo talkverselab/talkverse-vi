@@ -271,5 +271,6 @@
   "A": "{name}",
   "B": "채팅 상대(남자)"
  },
- "b_gender_f": "male"
+ "b_gender_f": "male",
+ "written_by": "x"
 }

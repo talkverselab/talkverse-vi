@@ -31,9 +31,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Dạ bà ơi, mai con về Hàn Quốc rồi.",
-   "rd": "자 바 어이, 마이 꼰 베 한 꾸옥 조이.",
-   "ko": "할머니, 내일 한국 가요.",
+   "tl": "Dạ bà ơi, mai con về nước rồi.",
+   "rd": "자 바 어이, 마이 꼰 베 느억 조이.",
+   "ko": "할머니, 내일 우리나라로 돌아가요.",
    "tags": [],
    "twist": false,
    "lemmas": [
@@ -121,8 +121,8 @@
      "도 안"
     ]
    ],
-   "emotion": "cheerful",
-   "emoji": "😊"
+   "emoji": "😊",
+   "emotion": "cheerful"
   },
   {
    "num": 5,
@@ -178,8 +178,8 @@
      "녀"
     ]
    ],
-   "emotion": "gentle",
-   "emoji": "🥰"
+   "emoji": "🥰",
+   "emotion": "gentle"
   },
   {
    "num": 7,
@@ -203,8 +203,8 @@
      "탐"
     ]
    ],
-   "emotion": "shy",
-   "emoji": "☺️"
+   "emoji": "☺️",
+   "emotion": "shy"
   },
   {
    "num": 8,
@@ -233,10 +233,12 @@
      "더우"
     ]
    ],
-   "emotion": "gentle",
-   "emoji": "🥰"
+   "emoji": "🥰",
+   "emotion": "gentle"
   }
  ],
  "f_written": true,
- "cliff": "L2"
+ "cliff": "L2",
+ "written_by": "x",
+ "review": "2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정"
 }

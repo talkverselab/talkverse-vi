@@ -270,5 +270,6 @@
  "scene_temp": {
   "m": "r1_chat_s8",
   "f": "r1_chat_s8_f"
- }
+ },
+ "written_by": "x"
 }

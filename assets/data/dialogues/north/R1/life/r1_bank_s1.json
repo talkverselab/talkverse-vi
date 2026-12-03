@@ -57,29 +57,7 @@
    "emotion": "worried",
    "tl_f": "Cô ơi, thẻ con bị kẹt trong máy không ra.",
    "rd_f": "꼬 어이, 테 꼰 비 깻 쫑 마이 콩 자.",
-   "ko_f": "아주머니, 제 카드가 기계에 걸려서 안 나와요.",
-   "lemmas_f": [
-    [
-     "thẻ",
-     "thẻ",
-     "테"
-    ],
-    [
-     "bị",
-     "bị",
-     "비"
-    ],
-    [
-     "kẹt",
-     "kẹt",
-     "깻"
-    ],
-    [
-     "máy",
-     "máy",
-     "마이"
-    ]
-   ]
+   "ko_f": "아주머니, 제 카드가 기계에 걸려서 안 나와요."
   },
   {
    "num": 2,
@@ -108,10 +86,10 @@
      "쯔어"
     ]
    ],
+   "emoji": "😊",
    "emotion": "cheerful",
    "tl_f": "Con bấm nút xanh chưa thế?",
-   "rd_f": "꼰 밤 눗 싼 쯔어 테?",
-   "emoji": "😊"
+   "rd_f": "꼰 밤 눗 싼 쯔어 테?"
   },
   {
    "num": 3,
@@ -157,9 +135,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Để cô xem cho này. Ơ máy để tiếng Hàn à?",
-   "rd": "데 꼬 쌤 쪼 나이. 어 마이 데 띠엥 한 아?",
-   "ko": "내가 좀 볼게. 어, 기계가 한국어로 돼 있네?",
+   "tl": "Để cô xem cho này. Ơ máy để tiếng Anh à?",
+   "rd": "데 꼬 쌤 쪼 나이. 어 마이 데 띠엥 안 아?",
+   "ko": "내가 좀 볼게. 어, 기계가 영어로 돼 있네?",
    "tags": [],
    "twist": false,
    "lemmas": [
@@ -189,17 +167,17 @@
      "한"
     ]
    ],
+   "emoji": "😲",
    "emotion": "surprised",
-   "tl_f": "Để cô xem này. Ơ máy để tiếng Hàn à?",
-   "rd_f": "데 꼬 쌤 나이. 어 마이 데 띠엥 한 아?",
-   "emoji": "😲"
+   "tl_f": "Để cô xem này. Ơ máy để tiếng Anh à?",
+   "rd_f": "데 꼬 쌤 나이. 어 마이 데 띠엥 안 아?"
   },
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Dạ con chọn tiếng Hàn đấy cô.",
-   "rd": "자 꼰 쫀 띠엥 한 더이 꼬.",
-   "ko": "네 제가 한국어로 선택했어요.",
+   "tl": "Dạ con chọn tiếng Anh đấy cô.",
+   "rd": "자 꼰 쫀 띠엥 안 더이 꼬.",
+   "ko": "네 제가 영어로 선택했어요.",
    "tags": [],
    "twist": false,
    "lemmas": [
@@ -220,14 +198,14 @@
     ]
    ],
    "emotion": "flustered",
-   "ko_f": "네 제가 한국어를 선택했어요."
+   "ko_f": "네 제가 영어를 선택했어요."
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Mọi người ơi! Ai biết tiếng Hàn không?",
-   "rd": "모이 응어이 어이! 아이 비엣 띠엥 한 콩?",
-   "ko": "여러분! 한국어 아는 분 계세요?",
+   "tl": "Mọi người ơi! Ai biết tiếng Anh không?",
+   "rd": "모이 응어이 어이! 아이 비엣 띠엥 안 콩?",
+   "ko": "여러분! 영어 아는 분 계세요?",
    "tags": [
     "expr:mọi người ơi"
    ],
@@ -318,5 +296,7 @@
  ],
  "b_gender": "female",
  "f_written": true,
- "cliff": "L4"
+ "cliff": "L4",
+ "written_by": "x",
+ "review": "2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정"
 }

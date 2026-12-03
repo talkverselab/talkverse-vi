@@ -11,7 +11,7 @@
  ],
  "title": "엽서",
  "emoji": "📮",
- "scene": "중앙우체국. 학습자가 한국의 자기 자신에게 엽서를 보낸다. 직원 아주머니가 예쁜 우표를 하나 더 붙여 준다",
+ "scene": "중앙우체국. 학습자가 고향의 자기 자신에게 엽서를 보낸다. 직원 아주머니가 예쁜 우표를 하나 더 붙여 준다",
  "speakers": {
   "A": "{name}",
   "B": "cô(우체국 직원)"
@@ -53,8 +53,8 @@
      "브우 티엡"
     ]
    ],
-   "emotion": "polite",
-   "emoji": "🙏"
+   "emoji": "🙏",
+   "emotion": "polite"
   },
   {
    "num": 2,
@@ -82,9 +82,9 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Dạ về Hàn Quốc đấy cô.",
-   "rd": "자 베 한 꾸옥 더이 꼬.",
-   "ko": "한국으로요.",
+   "tl": "Dạ về nước đấy cô.",
+   "rd": "자 베 느억 더이 꼬.",
+   "ko": "우리나라로요.",
    "tags": [],
    "twist": false,
    "lemmas": [
@@ -132,33 +132,11 @@
      "뗀"
     ]
    ],
+   "emoji": "😲",
    "emotion": "surprised",
    "tl_f": "Ơ, người nhận trùng tên con này.",
    "rd_f": "어, 응어이 년 쭝 뗀 꼰 나이.",
-   "ko_f": "어, 받는 사람이 네 이름이랑 같네.",
-   "lemmas_f": [
-    [
-     "người",
-     "người",
-     "응어이"
-    ],
-    [
-     "nhận",
-     "nhận",
-     "년"
-    ],
-    [
-     "trùng",
-     "trùng",
-     "쭝"
-    ],
-    [
-     "tên",
-     "tên",
-     "뗀"
-    ]
-   ],
-   "emoji": "😲"
+   "ko_f": "어, 받는 사람이 네 이름이랑 같네."
   },
   {
    "num": 5,
@@ -199,14 +177,7 @@
    ],
    "emotion": "amused",
    "tl_f": "Gửi cho mình chi thế con?",
-   "rd_f": "그이 쪼 민 찌 테 꼰?",
-   "lemmas_f": [
-    [
-     "Gửi",
-     "gửi",
-     "그이"
-    ]
-   ]
+   "rd_f": "그이 쪼 민 찌 테 꼰?"
   },
   {
    "num": 7,
@@ -263,11 +234,13 @@
      "뎁"
     ]
    ],
+   "emoji": "😄",
    "emotion": "cheerful",
-   "emotion_f": "gentle",
-   "emoji": "😄"
+   "emotion_f": "gentle"
   }
  ],
  "f_written": true,
- "cliff": "L2"
+ "cliff": "L2",
+ "written_by": "x",
+ "review": "2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정"
 }

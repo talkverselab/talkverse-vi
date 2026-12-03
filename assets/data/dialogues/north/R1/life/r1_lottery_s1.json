@@ -56,8 +56,8 @@
      "줍"
     ]
    ],
-   "emotion": "cheerful",
-   "emoji": "😊"
+   "emoji": "😊",
+   "emotion": "cheerful"
   },
   {
    "num": 2,
@@ -186,9 +186,9 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Bà con ơi, thằng bé Hàn Quốc này trúng rồi!",
-   "rd": "바 꼰 어이, 탕 배 한 꾸옥 나이 쭝 조이!",
-   "ko": "동네 사람들! 이 한국 총각이 당첨됐대요!",
+   "tl": "Bà con ơi, thằng bé nước ngoài này trúng rồi!",
+   "rd": "바 꼰 어이, 탕 배 느억 응오아이 나이 쭝 조이!",
+   "ko": "동네 사람들! 이 외국 총각이 당첨됐대요!",
    "tags": [
     "expr:trúng"
    ],
@@ -216,26 +216,9 @@
     ]
    ],
    "emotion": "shout",
-   "tl_f": "Bà con ơi, con nhỏ Hàn Quốc này trúng rồi!",
-   "rd_f": "바 꼰 어이, 꼰 뇨 한 꾸옥 나이 쭝 조이!",
-   "ko_f": "동네 사람들! 이 한국 아가씨가 당첨됐대요!",
-   "lemmas_f": [
-    [
-     "con nhỏ",
-     "con nhỏ",
-     "꼰 뇨"
-    ],
-    [
-     "Hàn Quốc",
-     "hàn quốc",
-     "한 꾸옥"
-    ],
-    [
-     "trúng",
-     "trúng",
-     "쭝"
-    ]
-   ]
+   "tl_f": "Bà con ơi, con nhỏ nước ngoài này trúng rồi!",
+   "rd_f": "바 꼰 어이, 꼰 뇨 느억 응오아이 나이 쭝 조이!",
+   "ko_f": "동네 사람들! 이 외국 아가씨가 당첨됐대요!"
   },
   {
    "num": 8,
@@ -254,10 +237,12 @@
      "고이"
     ]
    ],
-   "emotion": "flustered",
-   "emoji": "😅"
+   "emoji": "😅",
+   "emotion": "flustered"
   }
  ],
  "f_written": true,
- "cliff": "L4"
+ "cliff": "L4",
+ "written_by": "x",
+ "review": "2026-11-10 Gemini 재작성(북부, 남녀 두 벌·감정) 확정"
 }

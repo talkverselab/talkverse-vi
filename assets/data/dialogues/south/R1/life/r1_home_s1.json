@@ -57,8 +57,8 @@
      "쯔어"
     ]
    ],
-   "emotion": "cheerful",
-   "emoji": "😊"
+   "emoji": "😊",
+   "emotion": "cheerful"
   },
   {
    "num": 2,
@@ -130,8 +130,8 @@
      "농"
     ]
    ],
-   "emotion": "gentle",
-   "emoji": "🥰"
+   "emoji": "🥰",
+   "emotion": "gentle"
   },
   {
    "num": 4,
@@ -188,8 +188,8 @@
      "트엉"
     ]
    ],
-   "emotion": "worried",
-   "emoji": "😟"
+   "emoji": "😟",
+   "emotion": "worried"
   },
   {
    "num": 6,
@@ -269,9 +269,9 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Cả xóm?! Bà ơi, con mập ú về Hàn Quốc luôn á!",
-   "rd": "까 쏨?! 바 어이, 꼰 멉 우 베 한 꾸옥 루온 아!",
-   "ko": "온 동네요?! 할머니, 저 뚱보 돼서 한국 가겠어요!",
+   "tl": "Cả xóm?! Bà ơi, con mập ú về nước luôn á!",
+   "rd": "까 쏨?! 바 어이, 꼰 멉 우 베 느억 루온 아!",
+   "ko": "온 동네요?! 할머니, 저 뚱보 돼서 우리나라로 가겠어요!",
    "note": "mập ú = 뚱뚱보(남부) · chắc = 아마",
    "tags": [
     "expr:luôn"
@@ -304,12 +304,14 @@
      "아"
     ]
    ],
-   "emotion": "surprised",
-   "emoji": "😮"
+   "emoji": "😮",
+   "emotion": "surprised"
   }
  ],
  "twist_type": "chaos",
  "b_gender": "female",
  "f_written": true,
- "cliff": "L4"
+ "cliff": "L4",
+ "written_by": "x",
+ "review": "2026-11-09 Grok 재작성(남녀 두 벌·감정) 확정"
 }

@@ -256,5 +256,6 @@
  "free": true,
  "scene_temp": {
   "f": "r1_chat_s2_f"
- }
+ },
+ "written_by": "x"
 }

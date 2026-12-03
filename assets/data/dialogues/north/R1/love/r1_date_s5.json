@@ -254,5 +254,6 @@
   "A": "{name}",
   "B": "em(베트남 여자)(남자)"
  },
- "b_gender_f": "male"
+ "b_gender_f": "male",
+ "written_by": "x"
 }
