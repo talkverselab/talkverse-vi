@@ -19,6 +19,11 @@ HAN = re.compile('[가-힣ㄱ-ㅎㅏ-ㅣ]')
 PH = re.compile(r'\{[^{}]*\}')
 
 
+def ph_key(x):
+    # {낱말|번호} 색칠 표시는 안의 낱말이 번역되므로 번호만 견준다
+    return '|' + x.rsplit('|', 1)[1] if '|' in x else x
+
+
 def main():
     ui = set(json.loads((ROOT / 'data/i18n/ui_src.json').read_text(encoding='utf-8'))['s'])
     out_dir = ROOT / 'build/i18n_content'
@@ -30,8 +35,8 @@ def main():
             for ko, tr in json.loads(p.read_text(encoding='utf-8')).items():
                 if ko in ui: continue
                 if not tr: empty += 1; continue
-                if HAN.search(tr): han += 1; continue
-                if sorted(PH.findall(ko)) != sorted(PH.findall(tr)): ph += 1; continue
+                if HAN.search(PH.sub('', tr)): han += 1; continue
+                if sorted(map(ph_key, PH.findall(ko))) != sorted(map(ph_key, PH.findall(tr))): ph += 1; continue
                 if '{name}' in ko:
                     t.append([ko.replace('{name}', '{0}'), tr.replace('{name}', '{0}')])
                 else:
