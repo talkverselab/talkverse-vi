@@ -1,0 +1,334 @@
+{
+ "id": "r1_l2_love_02",
+ "region": "R1",
+ "variant": "south",
+ "place": "연애",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "첫 데이트 장소 정하기",
+ "emoji": "💕",
+ "scene": "첫 데이트 장소 정하기. 함께 나오는 사람은 처음 데이트하기로 한 사람.",
+ "speakers": {
+  "A": "{name}",
+  "B": "처음 데이트하기로 한 사람"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "sao cũng được",
+  "bữa nào cũng",
+  "miễn là",
+  "chịu thua",
+  "tính sẵn"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Chủ nhật này mình đi đâu đây em?",
+   "rd": "쭈 녓 나이 민 디 더우 더이 엠?",
+   "ko": "이번 일요일에 우리 어디 갈까요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chủ nhật",
+     "chủ nhật",
+     "쭈 녓"
+    ],
+    [
+     "đâu đây",
+     "đâu đây",
+     "더우 더이"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Chủ nhật này mình đi đâu đây anh?",
+   "rd_f": "쭈 녓 나이 민 디 더우 더이 안?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Em sao cũng được. Anh chọn đi.",
+   "rd": "엠 싸오 꿍 득. 안 쫀 디.",
+   "ko": "나는 아무 데나 좋아요. 골라 봐요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chọn",
+     "chọn",
+     "쫀"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Anh sao cũng được. Em chọn đi.",
+   "rd_f": "안 싸오 꿍 득. 엠 쫀 디."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Đi coi phim nha?",
+   "rd": "디 꼬이 핌 냐?",
+   "ko": "영화 보러 갈까요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Coi phim thì đâu có nói chuyện được.",
+   "rd": "꼬이 핌 티 더우 꼬 노이 쭈옌 득.",
+   "ko": "영화를 보면 얘기를 못 하잖아요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "nói chuyện",
+     "nói chuyện",
+     "노이 쭈옌"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Vậy đi cà phê?",
+   "rd": "버이 디 까 페?",
+   "ko": "그럼 카페에 갈까요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "cà phê",
+     "cà phê",
+     "까 페"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Cà phê thì bữa nào cũng đi rồi.",
+   "rd": "까 페 티 브어 나오 꿍 디 로이.",
+   "ko": "카페는 맨날 가잖아요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Cà phê",
+     "cà phê",
+     "까 페"
+    ],
+    [
+     "bữa",
+     "bữa",
+     "브어"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Vậy đi sở thú?",
+   "rd": "버이 디 써 투?",
+   "ko": "그럼 동물원은요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "sở thú",
+     "sở thú",
+     "써 투"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Trời nắng lắm, em sợ đen.",
+   "rd": "쩌이 낭 람, 엠 써 댄.",
+   "ko": "햇볕이 너무 세서 탈까 봐요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nắng",
+     "nắng",
+     "낭"
+    ],
+    [
+     "sợ",
+     "sợ",
+     "써"
+    ],
+    [
+     "đen",
+     "đen",
+     "댄"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Trời nắng lắm, anh sợ đen.",
+   "rd_f": "쩌이 낭 람, 안 써 댄."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Ủa, vậy mà nói sao cũng được hả?",
+   "rd": "우어, 버이 마 노이 싸오 꿍 득 하?",
+   "ko": "어, 그러면서 아무 데나 좋다고 했어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😲"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Thì sao cũng được, miễn là hổng phải ba chỗ đó.",
+   "rd": "티 싸오 꿍 득, 미엔 라 홍 파이 바 쪼 도.",
+   "ko": "아무 데나 좋아요, 그 세 군데만 아니면요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "miễn",
+     "miễn",
+     "미엔"
+    ],
+    [
+     "hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "chỗ",
+     "chỗ",
+     "쪼"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Thôi, anh chịu thua. Em chọn đi.",
+   "rd": "토이, 안 찌우 투어. 엠 쫀 디.",
+   "ko": "됐어요, 내가 졌어요. 그쪽이 골라요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chịu thua",
+     "chịu thua",
+     "찌우 투어"
+    ],
+    [
+     "chọn",
+     "chọn",
+     "쫀"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Thôi, em chịu thua. Anh chọn đi.",
+   "rd_f": "토이, 엠 찌우 투어. 안 쫀 디."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Vậy đi ăn kem nha. Em tính sẵn từ hôm qua rồi.",
+   "rd": "버이 디 안 껨 냐. 엠 띤 산 뜨 홈 꽈 로이.",
+   "ko": "그럼 아이스크림 먹으러 가요. 사실 어제부터 정해 놨어요.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "tính",
+     "tính",
+     "띤"
+    ],
+    [
+     "sẵn",
+     "sẵn",
+     "산"
+    ],
+    [
+     "từ",
+     "từ",
+     "뜨"
+    ],
+    [
+     "hôm qua",
+     "hôm qua",
+     "홈 꽈"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Vậy đi ăn kem nha. Anh tính sẵn từ hôm qua rồi.",
+   "rd_f": "버이 디 안 껨 냐. 안 띤 산 뜨 홈 꽈 로이."
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "처음 데이트하기로 한 사람(남자)"
+ },
+ "b_gender_f": "male"
+}

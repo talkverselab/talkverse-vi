@@ -1,0 +1,646 @@
+{
+ "id": "r1_l3_work_08",
+ "region": "R1",
+ "variant": "south",
+ "place": "학교",
+ "purpose": [
+  "study"
+ ],
+ "domain": [
+  "study"
+ ],
+ "title": "시험이 끝난 날",
+ "emoji": "📚",
+ "scene": "시험이 끝난 날. 함께 나오는 사람은 같은 반 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "같은 반 친구"
+ },
+ "register": "casual",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "kết thúc",
+  "áp lực",
+  "xứng đáng",
+  "tự do",
+  "ước mơ",
+  "sướng",
+  "tổ chức",
+  "biết đâu"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Thi xong rồi! Cuối cùng cũng kết thúc. Tui muốn la lên một cái quá.",
+   "rd": "티 쏭 로이! 꾸오이 꿍 꿍 껫 툭. 뚜이 무온 라 렌 못 까이 꽈.",
+   "ko": "시험 끝났다! 드디어 끝났어. 소리를 한번 지르고 싶어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Cuối cùng",
+     "cuối cùng",
+     "꾸오이 꿍"
+    ],
+    [
+     "kết thúc",
+     "kết thúc",
+     "껫 툭"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "La đi, ai cấm đâu. Mấy tuần nay áp lực ghê, tui toàn ngủ có bốn tiếng.",
+   "rd": "라 디, 아이 껌 더우. 머이 뚜언 나이 압 륵 게, 뚜이 또안 응우 꼬 본 띠엥.",
+   "ko": "질러, 누가 말려. 요 몇 주는 부담이 엄청났어. 나는 계속 네 시간만 잤어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "cấm",
+     "cấm",
+     "껌"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "tuần",
+     "tuần",
+     "뚜언"
+    ],
+    [
+     "áp lực",
+     "áp lực",
+     "압 륵"
+    ],
+    [
+     "toàn",
+     "toàn",
+     "또안"
+    ],
+    [
+     "ngủ",
+     "ngủ",
+     "응우"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Bạn làm bài được hông?",
+   "rd": "반 람 바이 득 홍?",
+   "ko": "너는 시험 잘 봤어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "bài",
+     "bài",
+     "바이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Phần nghe thì tạm được. Phần viết thì tui viết lộn dấu hỏi với dấu ngã hoài.",
+   "rd": "펀 응에 티 땀 득. 펀 비엣 티 뚜이 비엣 롱 여우 호이 버이 여우 응아 호아이.",
+   "ko": "듣기는 그럭저럭 봤어. 쓰기는 물음표 성조랑 물결 성조를 계속 헷갈려서 썼어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Phần",
+     "phần",
+     "펀"
+    ],
+    [
+     "tạm",
+     "tạm",
+     "땀"
+    ],
+    [
+     "Phần",
+     "phần",
+     "펀"
+    ],
+    [
+     "viết",
+     "viết",
+     "비엣"
+    ],
+    [
+     "viết lộn",
+     "viết lộn",
+     "비엣 롱"
+    ],
+    [
+     "dấu hỏi",
+     "dấu hỏi",
+     "여우 호이"
+    ],
+    [
+     "dấu",
+     "dấu",
+     "여우"
+    ],
+    [
+     "ngã",
+     "ngã",
+     "응아"
+    ],
+    [
+     "hoài",
+     "hoài",
+     "호아이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Cái đó người Việt còn lộn mà. Bạn học có mấy tháng mà vậy là giỏi rồi.",
+   "rd": "까이 도 응어이 비엣 꼰 롱 마. 반 혹 꼬 머이 탕 마 버이 라 요이 로이.",
+   "ko": "그건 베트남 사람도 헷갈려. 너는 몇 달밖에 안 배웠는데 그 정도면 잘하는 거야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "Việt",
+     "việt",
+     "비엣"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "lộn",
+     "lộn",
+     "롱"
+    ],
+    [
+     "học",
+     "học",
+     "혹"
+    ],
+    [
+     "tháng",
+     "tháng",
+     "탕"
+    ],
+    [
+     "giỏi",
+     "giỏi",
+     "요이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Cảm ơn bạn. Giờ thì tự do rồi, mình xứng đáng được đi chơi một bữa.",
+   "rd": "깜 언 반. 여 티 뜨 요 로이, 민 씅 당 득 디 쩌이 못 브어.",
+   "ko": "고마워. 이제 자유니까 우리는 하루쯤 놀러 갈 자격이 있어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Cảm ơn",
+     "cảm ơn",
+     "깜 언"
+    ],
+    [
+     "Giờ",
+     "giờ",
+     "여"
+    ],
+    [
+     "tự do",
+     "tự do",
+     "뜨 요"
+    ],
+    [
+     "xứng đáng",
+     "xứng đáng",
+     "씅 당"
+    ],
+    [
+     "chơi",
+     "chơi",
+     "쩌이"
+    ],
+    [
+     "bữa",
+     "bữa",
+     "브어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Chứ sao. Lớp mình tính tổ chức đi ăn tối nay đó, bạn đi hông?",
+   "rd": "쯔 싸오. 럽 민 띤 또 쯕 디 안 또이 나이 도, 반 디 홍?",
+   "ko": "당연하지. 우리 반이 오늘 저녁에 밥 먹는 자리를 마련한다는데, 갈래?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chứ sao",
+     "chứ sao",
+     "쯔 싸오"
+    ],
+    [
+     "Lớp",
+     "lớp",
+     "럽"
+    ],
+    [
+     "tính",
+     "tính",
+     "띤"
+    ],
+    [
+     "tổ chức",
+     "tổ chức",
+     "또 쯕"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "tối",
+     "tối",
+     "또이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Đi chứ. Ăn ở đâu?",
+   "rd": "디 쯔. 안 어 더우?",
+   "ko": "가야지. 어디서 먹어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ăn ở",
+     "ăn ở",
+     "안 어"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Quán lẩu gần trường. Thầy cũng tới nữa.",
+   "rd": "꽌 러우 건 쯔엉. 터이 꿍 떠이 느어.",
+   "ko": "학교 근처 전골집에서. 선생님도 오신대.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Quán",
+     "quán",
+     "꽌"
+    ],
+    [
+     "lẩu",
+     "lẩu",
+     "러우"
+    ],
+    [
+     "gần",
+     "gần",
+     "건"
+    ],
+    [
+     "trường",
+     "trường",
+     "쯔엉"
+    ],
+    [
+     "Thầy",
+     "thầy",
+     "터이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Thầy tới hả? Vậy tui có phải nói tiếng Việt suốt hông?",
+   "rd": "터이 떠이 하? 버이 뚜이 꼬 파이 노이 띠엥 비엣 쑤옷 홍?",
+   "ko": "선생님이 오셔? 그럼 나는 계속 베트남어로 말해야 해?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thầy",
+     "thầy",
+     "터이"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "Việt",
+     "việt",
+     "비엣"
+    ],
+    [
+     "suốt",
+     "suốt",
+     "쑤옷"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Thi xong rồi thì nói sai cũng hổng bị trừ điểm đâu.",
+   "rd": "티 쏭 로이 티 노이 싸이 꿍 홍 비 쯔 디엠 더우.",
+   "ko": "시험이 끝났으니까 틀리게 말해도 점수가 깎이지 않아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "bị",
+     "bị",
+     "비"
+    ],
+    [
+     "trừ",
+     "trừ",
+     "쯔"
+    ],
+    [
+     "điểm",
+     "điểm",
+     "디엠"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Nghe sướng ghê. Mà thi xong rồi bạn tính làm gì?",
+   "rd": "응에 쓰엉 게. 마 티 쏭 로이 반 띤 람 이?",
+   "ko": "그 말 들으니 정말 좋다. 그런데 시험이 끝났으니 너는 뭘 할 생각이야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "sướng",
+     "sướng",
+     "쓰엉"
+    ],
+    [
+     "tính",
+     "tính",
+     "띤"
+    ],
+    [
+     "làm gì",
+     "làm gì",
+     "람 이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Tui có ước mơ đi du học. Biết đâu sang năm tui qua nước bạn.",
+   "rd": "뚜이 꼬 으억 머 디 유 혹. 비엣 더우 쌍 남 뚜이 꽈 느억 반.",
+   "ko": "나는 유학을 가는 게 꿈이야. 어쩌면 내년에 너희 나라에 갈지도 몰라.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ước mơ",
+     "ước mơ",
+     "으억 머"
+    ],
+    [
+     "du học",
+     "du học",
+     "유 혹"
+    ],
+    [
+     "Biết đâu",
+     "biết đâu",
+     "비엣 더우"
+    ],
+    [
+     "nước",
+     "nước",
+     "느억"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Thiệt hả? Vậy lúc đó tới lượt tui dẫn bạn đi chơi.",
+   "rd": "티엣 하? 버이 룩 도 떠이 르엇 뚜이 연 반 디 쩌이.",
+   "ko": "정말? 그럼 그때는 내가 너를 데리고 놀러 다닐 차례네.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thiệt",
+     "thiệt",
+     "티엣"
+    ],
+    [
+     "lúc",
+     "lúc",
+     "룩"
+    ],
+    [
+     "lượt",
+     "lượt",
+     "르엇"
+    ],
+    [
+     "dẫn",
+     "dẫn",
+     "연"
+    ],
+    [
+     "chơi",
+     "chơi",
+     "쩌이"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Nhớ nha. Mà bạn phải dạy tui tiếng của bạn trước đó.",
+   "rd": "녀 냐. 마 반 파이 야이 뚜이 띠엥 꾸어 반 쯔억 도.",
+   "ko": "꼭이야. 그런데 그 전에 네 나라 말을 나한테 가르쳐 줘야 해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Nhớ",
+     "nhớ",
+     "녀"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "dạy",
+     "dạy",
+     "야이"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Được. Bài đầu tiên: “thi xong rồi, đi ăn thôi”!",
+   "rd": "득. 바이 더우 띠엔: “티 쏭 로이, 디 안 토이”!",
+   "ko": "좋아. 첫 수업은 “시험 끝났다, 밥 먹으러 가자”야!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Bài",
+     "bài",
+     "바이"
+    ],
+    [
+     "đầu tiên",
+     "đầu tiên",
+     "더우 띠엔"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ]
+   ],
+   "emotion": "cheerful"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c"
+}

@@ -1,0 +1,448 @@
+{
+ "id": "r1_l2_friend_05",
+ "region": "R1",
+ "variant": "south",
+ "place": "친구",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "고민 들어 주기",
+ "emoji": "🧑‍🤝‍🧑",
+ "scene": "고민 들어 주기. 함께 나오는 사람은 고민이 있는 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "고민이 있는 친구"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "buồn hiu",
+  "có chuyện gì",
+  "kệ đi",
+  "nói ra cho nhẹ",
+  "có tui đây"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Sao bữa nay mặt buồn hiu vậy?",
+   "rd": "싸오 브어 나이 맛 부온 히우 버이?",
+   "ko": "오늘 왜 그렇게 시무룩해?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bữa nay",
+     "bữa nay",
+     "브어 나이"
+    ],
+    [
+     "mặt",
+     "mặt",
+     "맛"
+    ],
+    [
+     "buồn hiu",
+     "buồn hiu",
+     "부온 히우"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Đâu có gì đâu.",
+   "rd": "더우 꼬 이 더우.",
+   "ko": "아무것도 아니야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Thôi, nhìn là biết. Có chuyện gì nói tui nghe.",
+   "rd": "토이, 년 라 비엣. 꼬 쭈옌 이 노이 뚜이 응에.",
+   "ko": "에이, 보면 알아. 무슨 일인지 말해 봐.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nhìn",
+     "nhìn",
+     "년"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "chuyện",
+     "chuyện",
+     "쭈옌"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Tui thi rớt bằng lái xe lần thứ ba rồi.",
+   "rd": "뚜이 티 럿 방 라이 쎄 런 트 바 로이.",
+   "ko": "운전면허 시험에 세 번째로 떨어졌어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "rớt",
+     "rớt",
+     "럿"
+    ],
+    [
+     "bằng",
+     "bằng",
+     "방"
+    ],
+    [
+     "lái xe",
+     "lái xe",
+     "라이 쎄"
+    ],
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "thứ",
+     "thứ",
+     "트"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Lần thứ ba hả? Rớt chỗ nào?",
+   "rd": "런 트 바 하? 럿 쪼 나오?",
+   "ko": "세 번째? 어디서 떨어졌어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Lần",
+     "lần",
+     "런"
+    ],
+    [
+     "thứ",
+     "thứ",
+     "트"
+    ],
+    [
+     "Rớt",
+     "rớt",
+     "럿"
+    ],
+    [
+     "chỗ",
+     "chỗ",
+     "쪼"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Chạy số tám. Tui chạy thành số sáu.",
+   "rd": "짜이 쏘 땀. 뚜이 짜이 탄 쏘 싸우.",
+   "ko": "8자 코스. 내가 6자로 돌았어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chạy",
+     "chạy",
+     "짜이"
+    ],
+    [
+     "số",
+     "số",
+     "쏘"
+    ],
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ],
+    [
+     "thành",
+     "thành",
+     "탄"
+    ],
+    [
+     "số",
+     "số",
+     "쏘"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Phụt… xin lỗi, tui hổng cố ý cười.",
+   "rd": "풋… 씬 로이, 뚜이 홍 꼬 이 끄어이.",
+   "ko": "풉… 미안, 일부러 웃은 건 아니야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Phụt",
+     "phụt",
+     "풋"
+    ],
+    [
+     "xin lỗi",
+     "xin lỗi",
+     "씬 로이"
+    ],
+    [
+     "hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "cố ý",
+     "cố ý",
+     "꼬 이"
+    ],
+    [
+     "cười",
+     "cười",
+     "끄어이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Thấy chưa, biết vậy tui hổng kể.",
+   "rd": "터이 쯔어, 비엣 버이 뚜이 홍 께.",
+   "ko": "거봐, 이럴 줄 알았으면 말 안 했지.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "kể",
+     "kể",
+     "께"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Thôi kệ đi, nói ra cho nhẹ. Lần sau tui tập với bạn.",
+   "rd": "토이 께 디, 노이 라 쪼 녜. 런 싸우 뚜이 떱 버이 반.",
+   "ko": "에이 괜찮아, 말하니까 속은 시원하잖아. 다음에는 내가 같이 연습해 줄게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "kệ",
+     "kệ",
+     "께"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "nhẹ",
+     "nhẹ",
+     "녜"
+    ],
+    [
+     "Lần",
+     "lần",
+     "런"
+    ],
+    [
+     "tập",
+     "tập",
+     "떱"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Bạn có biết chạy xe đâu.",
+   "rd": "반 꼬 비엣 짜이 쎄 더우.",
+   "ko": "너는 오토바이도 못 타잖아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Thì tui đứng đếm số tám cho.",
+   "rd": "티 뚜이 등 뎀 쏘 땀 쪼.",
+   "ko": "그럼 내가 서서 8자를 세어 줄게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đứng",
+     "đứng",
+     "등"
+    ],
+    [
+     "đếm",
+     "đếm",
+     "뎀"
+    ],
+    [
+     "số",
+     "số",
+     "쏘"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Ừ… cũng được. Có tui đây, có bạn đó, chắc lần bốn đậu.",
+   "rd": "으… 꿍 득. 꼬 뚜이 더이, 꼬 반 도, 짝 런 본 더우.",
+   "ko": "응… 그것도 괜찮네. 나도 있고 너도 있으니까 네 번째에는 붙겠지.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "chắc",
+     "chắc",
+     "짝"
+    ],
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "đậu",
+     "đậu",
+     "더우"
+    ]
+   ],
+   "emotion": "gentle"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

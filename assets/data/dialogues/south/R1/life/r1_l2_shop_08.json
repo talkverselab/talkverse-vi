@@ -1,0 +1,383 @@
+{
+ "id": "r1_l2_shop_08",
+ "region": "R1",
+ "variant": "south",
+ "place": "쇼핑·맛집",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "편의점 계산대",
+ "emoji": "🛍️",
+ "scene": "편의점 계산대. 함께 나오는 사람은 편의점 점원.",
+ "speakers": {
+  "A": "{name}",
+  "B": "편의점 점원"
+ },
+ "register": "polite",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "tính tiền",
+  "tiền thối",
+  "quẹt thẻ",
+  "khỏi"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Em ơi, tính tiền giùm anh.",
+   "rd": "엠 어이, 띤 띠엔 윰 안.",
+   "ko": "저기요, 계산해 주세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tính",
+     "tính",
+     "띤"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "띠엔"
+    ],
+    [
+     "giùm",
+     "giùm",
+     "윰"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Em ơi, tính tiền giùm chị.",
+   "rd_f": "엠 어이, 띤 띠엔 윰 찌."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Dạ, của anh hết bốn mươi lăm ngàn.",
+   "rd": "야, 꾸어 안 헷 본 므어이 람 응안.",
+   "ko": "네, 전부 4만 5천 동입니다.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bốn mươi",
+     "bốn mươi",
+     "본 므어이"
+    ],
+    [
+     "lăm ngàn",
+     "lăm ngàn",
+     "람 응안"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Dạ, của chị hết bốn mươi lăm ngàn.",
+   "rd_f": "야, 꾸어 찌 헷 본 므어이 람 응안."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Anh quẹt thẻ được hông?",
+   "rd": "안 꾸엣 테 득 홍?",
+   "ko": "카드로 돼요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "quẹt",
+     "quẹt",
+     "꾸엣"
+    ],
+    [
+     "thẻ",
+     "thẻ",
+     "테"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Chị quẹt thẻ được hông?",
+   "rd_f": "찌 꾸엣 테 득 홍?",
+   "emoji": "🥰"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Dạ được. Anh có lấy bịch hông?",
+   "rd": "야 득. 안 꼬 러이 빅 홍?",
+   "ko": "네, 됩니다. 봉투 드릴까요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "lấy",
+     "lấy",
+     "러이"
+    ],
+    [
+     "bịch",
+     "bịch",
+     "빅"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Dạ được. Chị có lấy bịch hông?",
+   "rd_f": "야 득. 찌 꼬 러이 빅 홍?",
+   "emoji": "😌"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Khỏi em, anh có túi rồi.",
+   "rd": "코이 엠, 안 꼬 뚜이 로이.",
+   "ko": "괜찮아요, 가방이 있어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Khỏi",
+     "khỏi",
+     "코이"
+    ],
+    [
+     "túi",
+     "túi",
+     "뚜이"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Khỏi em, chị có túi rồi.",
+   "rd_f": "코이 엠, 찌 꼬 뚜이 로이."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Dạ. Ủa, thẻ này hổng quẹt được anh ơi.",
+   "rd": "야. 우어, 테 나이 홍 꾸엣 득 안 어이.",
+   "ko": "네. 어, 이 카드는 결제가 안 되는데요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thẻ",
+     "thẻ",
+     "테"
+    ],
+    [
+     "hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "quẹt",
+     "quẹt",
+     "꾸엣"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Dạ. Ủa, thẻ này hổng quẹt được chị ơi.",
+   "rd_f": "야. 우어, 테 나이 홍 꾸엣 득 찌 어이."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Vậy hả? Vậy anh trả tiền mặt.",
+   "rd": "버이 하? 버이 안 짜 띠엔 맛.",
+   "ko": "그래요? 그럼 현금으로 낼게요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "trả",
+     "trả",
+     "짜"
+    ],
+    [
+     "tiền mặt",
+     "tiền mặt",
+     "띠엔 맛"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Vậy hả? Vậy chị trả tiền mặt.",
+   "rd_f": "버이 하? 버이 찌 짜 띠엔 맛."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Dạ. Anh đưa năm trăm ngàn hả? Em hổng đủ tiền thối.",
+   "rd": "야. 안 드어 남 짬 응안 하? 엠 홍 두 띠엔 토이.",
+   "ko": "네. 50만 동짜리를 주시는 거예요? 거스름돈이 모자라요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đưa",
+     "đưa",
+     "드어"
+    ],
+    [
+     "trăm ngàn",
+     "trăm ngàn",
+     "짬 응안"
+    ],
+    [
+     "hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "đủ",
+     "đủ",
+     "두"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "띠엔"
+    ],
+    [
+     "thối",
+     "thối",
+     "토이"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Dạ. Chị đưa năm trăm ngàn hả? Em hổng đủ tiền thối.",
+   "rd_f": "야. 찌 드어 남 짬 응안 하? 엠 홍 두 띠엔 토이."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Anh hổng có tiền nhỏ hơn.",
+   "rd": "안 홍 꼬 띠엔 뇨 헌.",
+   "ko": "더 작은 돈이 없어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "띠엔"
+    ],
+    [
+     "nhỏ",
+     "nhỏ",
+     "뇨"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Chị hổng có tiền nhỏ hơn.",
+   "rd_f": "찌 홍 꼬 띠엔 뇨 헌."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Dạ, vậy anh mua thêm gì đi cho đủ.",
+   "rd": "야, 버이 안 무어 템 이 디 쪼 두.",
+   "ko": "네, 그럼 뭘 더 사서 맞춰 주세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thêm",
+     "thêm",
+     "템"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ],
+    [
+     "đủ",
+     "đủ",
+     "두"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Dạ, vậy chị mua thêm gì đi cho đủ.",
+   "rd_f": "야, 버이 찌 무어 템 이 디 쪼 두."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Thêm bao nhiêu thì đủ?",
+   "rd": "템 바오 니에우 티 두?",
+   "ko": "얼마나 더 사면 돼요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thêm",
+     "thêm",
+     "템"
+    ],
+    [
+     "bao nhiêu",
+     "bao nhiêu",
+     "바오 니에우"
+    ],
+    [
+     "đủ",
+     "đủ",
+     "두"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Dạ, chừng bốn trăm ngàn nữa.",
+   "rd": "야, 쯩 본 짬 응안 느어.",
+   "ko": "네, 한 40만 동어치요.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "chừng",
+     "chừng",
+     "쯩"
+    ],
+    [
+     "trăm ngàn",
+     "trăm ngàn",
+     "짬 응안"
+    ]
+   ],
+   "emotion": "gentle"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

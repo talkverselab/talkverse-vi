@@ -1,0 +1,182 @@
+{
+ "id": "friend_07",
+ "level": "L3",
+ "part": "친구",
+ "title": "사진 보며 수다",
+ "b": "여행을 같이 다녀온 친구",
+ "writer": "claude",
+ "expressions": [
+  "hình ảnh",
+  "ánh sáng",
+  "tưởng tượng",
+  "lâu lâu",
+  "quá khứ",
+  "tính cách",
+  "để ý",
+  "câu chuyện"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Coi nè, hình hồi tụi mình đi biển tháng trước. Tui mới rửa ra đó.",
+   "ko": "이것 봐, 지난달에 우리가 바다에 갔을 때 사진이야. 방금 뽑아 왔어."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Trời, thời này mà bạn còn rửa hình ra giấy hả?",
+   "ko": "세상에, 요즘 같은 때에 아직도 사진을 종이로 뽑아?"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Tại hình ảnh trong điện thoại lâu lâu mới mở ra coi. Cầm trên tay thấy khác lắm.",
+   "ko": "휴대폰 속 사진은 어쩌다 한 번 열어 보니까. 손에 들고 보면 느낌이 아주 달라."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Công nhận. Tấm này ánh sáng đẹp ghê, nhìn như trong phim.",
+   "ko": "인정해. 이 사진은 빛이 정말 예쁘다. 영화 속 같아."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Tấm đó chụp lúc mặt trời lặn đó. Còn tấm này thì bạn nhắm mắt.",
+   "ko": "그건 해가 질 때 찍은 거야. 그리고 이 사진에서는 네가 눈을 감았어."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Xóa giùm tui đi! À quên, hình giấy thì xóa sao được.",
+   "ko": "그것 좀 지워 줘! 아 참, 종이 사진은 지울 수가 없지."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Bởi vậy tui mới rửa ra đó. Tấm này tui sẽ dán lên tường.",
+   "ko": "그래서 뽑은 거야. 이 사진은 벽에 붙일 거야."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Bạn ác quá. Mà tấm kia ai chụp vậy? Có cả hai đứa mình luôn.",
+   "ko": "너 너무 못됐다. 그런데 저 사진은 누가 찍었어? 우리 둘이 다 나왔네."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Một chú bán nước dừa chụp giùm. Chú đó để ý thấy tụi mình loay hoay hoài.",
+   "ko": "코코넛 주스를 파는 아저씨가 찍어 주셨어. 우리가 계속 쩔쩔매는 걸 눈여겨보셨대."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "À, tui nhớ rồi. Chú còn kể câu chuyện hồi trẻ chú đi biển nữa.",
+   "ko": "아, 기억난다. 아저씨가 젊을 때 배를 타던 이야기도 해 주셨지."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Ừ. Nghe chú kể mà tui tưởng tượng ra cả một bộ phim.",
+   "ko": "응. 아저씨 이야기를 듣는데 영화 한 편이 통째로 떠오르더라."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Tính cách của chú vui ghê. Lần sau mình ghé lại thăm chú nha.",
+   "ko": "아저씨 성격이 정말 유쾌하셔. 다음에 또 들러서 뵙자."
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Được. Mà nhìn hình mới thấy, một tháng thôi mà bạn đen hơn nhiều.",
+   "ko": "좋아. 그런데 사진을 보니까 알겠다. 한 달 만에 네가 훨씬 탔네."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Thì quá khứ trắng, hiện tại đen, có sao đâu.",
+   "ko": "과거에는 하얬고 지금은 까맣고, 그게 뭐 어때."
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Vậy tấm nhắm mắt này tui ghi là «quá khứ đáng nhớ» nha.",
+   "ko": "그럼 눈 감은 이 사진에는 «기억할 만한 과거»라고 적을게."
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Ghi vậy thì tui cũng dán một tấm xấu của bạn lên tường nhà tui!",
+   "ko": "그렇게 적으면 나도 네 못 나온 사진을 우리 집 벽에 붙일 거야!"
+  }
+ ],
+ "para_raw": {
+  "1": [
+   "Nhìn nè, hình đợt mình đi biển tháng trước. Tui mới đi rửa nè.",
+   "Xem nè, mấy tấm hình đi biển tháng trước của tụi mình. Tui mới rửa ra đó."
+  ],
+  "2": [
+   "Trời, giờ này mà bạn vẫn còn rửa hình ra giấy hả?",
+   "Hết hồn, thời buổi này rồi mà bạn còn rửa hình ra giấy sao?"
+  ],
+  "3": [
+   "Vì hình trong máy lâu lâu mới sờ tới. Cầm trên tay cảm giác khác hẳn.",
+   "Tại hình trong điện thoại ít khi mở ra coi. Cầm trực tiếp thấy thích hơn nhiều."
+  ],
+  "4": [
+   "Đúng thiệt. Tấm này ánh sáng xịn ghê, nhìn y hệt trong phim.",
+   "Công nhận. Tấm này sáng đẹp quá, nhìn cứ như phim vậy."
+  ],
+  "5": [
+   "Hình đó chụp lúc hoàng hôn đó. Còn tấm này thì bạn nhắm mắt nè.",
+   "Tấm đó chụp lúc mặt trời lặn đó. Còn tấm này nhìn coi, bạn nhắm mắt chà bá."
+  ],
+  "6": [
+   "Xóa dùm tui đi! À quên, hình giấy thì làm sao xóa được.",
+   "Xóa gấp dùm tui đi! Mà quên mất, hình rửa ra rồi sao xóa được."
+  ],
+  "7": [
+   "Thế nên tui mới rửa ra đó. Tấm này tui tính dán lên tường.",
+   "Bởi vậy tui mới rửa ra. Tấm này tui sẽ đem dán lên tường."
+  ],
+  "8": [
+   "Bạn ác thiệt chớ. Mà tấm kia ai chụp vậy? Có cả hai đứa mình luôn nè.",
+   "Bạn độc ác quá. Mà tấm kia ai chụp thế? Có đủ hai đứa mình luôn."
+  ],
+  "9": [
+   "Một chú bán dừa chụp giúp đó. Chú thấy tụi mình cứ loay hoay mãi.",
+   "Chú bán nước dừa chụp giùm cho. Chú để ý thấy hai đứa mình cứ lúng túng hoài."
+  ],
+  "10": [
+   "À, tui nhớ rồi. Chú còn kể mấy chuyện hồi trẻ chú đi biển nữa.",
+   "Ừ, tui nhớ rồi. Chú còn kể cho nghe mấy chuyện hồi xưa chú đi biển."
+  ],
+  "11": [
+   "Ừ. Nghe chú kể mà tui cứ như đang coi phim vậy.",
+   "Đúng rồi. Nghe chú kể mà tui tưởng tượng ra nguyên một bộ phim luôn."
+  ],
+  "12": [
+   "Chú đó tính tình vui ghê. Bữa nào mình ghé thăm chú lại nha.",
+   "Tính cách chú hài hước thiệt. Lần sau tụi mình ghé lại thăm chú nhé."
+  ],
+  "13": [
+   "Được. Mà coi hình mới thấy, có một tháng mà bạn đen đi nhiều vậy.",
+   "Ok. Mà nhìn hình mới nhận ra, mới một tháng mà bạn đen hơn hồi trước nhiều."
+  ],
+  "14": [
+   "Thì hồi đó trắng, giờ đen, có sao đâu mà lo.",
+   "Thì xưa trắng, nay đen, có vấn đề gì đâu."
+  ],
+  "15": [
+   "Vậy tấm nhắm mắt này tui ghi là «kỷ niệm đáng nhớ» nha.",
+   "Vậy hình nhắm mắt này tui đề là «quá khứ đáng nhớ» nhen."
+  ],
+  "16": [
+   "Ghi vậy thì tui cũng dán một tấm dìm hàng bạn lên tường nhà tui!",
+   "Ghi thế thì tui cũng dán tấm hình xấu hoắc của bạn lên tường nhà tui cho coi!"
+  ]
+ }
+}

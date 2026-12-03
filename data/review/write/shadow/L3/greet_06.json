@@ -1,0 +1,116 @@
+{
+ "id": "greet_06",
+ "level": "L3",
+ "part": "인사·만남",
+ "title": "공원에서 아침 운동",
+ "b": "매일 공원에서 운동하는 아저씨",
+ "writer": "claude",
+ "expressions": [
+  "năng lượng",
+  "tinh thần",
+  "tác dụng",
+  "ho",
+  "khám",
+  "điều trị",
+  "lâu lâu",
+  "đàng hoàng"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Chào con. Sáng nào chú cũng thấy con chạy ngang đây.",
+   "ko": "안녕. 아침마다 네가 여기를 뛰어서 지나가는 걸 봐."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Dạ con chào chú. Sáng nào con cũng thấy chú tập, mà hổng dám làm phiền.",
+   "ko": "안녕하세요. 저도 아침마다 운동하시는 걸 봤는데 방해가 될까 봐 말을 못 걸었어요."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Phiền gì đâu. Chú tập dưỡng sinh ba chục năm rồi, có người hỏi là chú vui.",
+   "ko": "방해는 무슨. 나는 기 체조를 30년째 하고 있어서 누가 물어봐 주면 기뻐."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Ba chục năm lận hả chú? Hèn chi chú nhiều năng lượng ghê.",
+   "ko": "30년이나요? 어쩐지 기운이 넘치시더라고요."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Hồi trẻ chú yếu lắm, ho hoài, đi khám hoài mà hổng hết.",
+   "ko": "젊을 때는 몸이 아주 약했어. 계속 기침을 하고 계속 진찰을 받아도 낫지 않았어."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Rồi sao chú hết vậy?",
+   "ko": "그런데 어떻게 나으셨어요?"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Bác sĩ nói điều trị là một chuyện, mình phải tự tập nữa. Chú tập từ đó tới giờ.",
+   "ko": "의사가 치료는 치료고 스스로 운동도 해야 한다고 했어. 그때부터 지금까지 하고 있어."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Tập vầy có tác dụng gì nhiều nhất hả chú?",
+   "ko": "이렇게 운동하면 뭐가 제일 좋아져요?"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Ngủ ngon, ăn ngon, tinh thần nhẹ. Già rồi mà chú ít khi bệnh lắm.",
+   "ko": "잘 자고 잘 먹고 마음이 가벼워져. 나이가 들었는데도 나는 좀처럼 아프지 않아."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Con thì chạy được mười phút là thở hổng nổi.",
+   "ko": "저는 10분만 뛰어도 숨을 못 쉬겠어요."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Tại con chạy lẹ quá. Con thử tập với chú, chậm mà chắc.",
+   "ko": "네가 너무 빨리 뛰어서 그래. 나랑 같이 해 봐, 느려도 확실해."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Dạ được hả chú? Con hổng biết động tác nào hết.",
+   "ko": "그래도 돼요? 저는 동작을 하나도 몰라요."
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Cứ nhìn chú rồi làm theo. Đứng cho đàng hoàng, thở chậm thôi.",
+   "ko": "나를 보고 따라 하면 돼. 똑바로 서서 천천히 숨을 쉬어."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Vầy hả chú? Ủa, sao mới giơ tay mà con mỏi rồi?",
+   "ko": "이렇게요? 어, 왜 팔만 들었는데 벌써 힘들죠?"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Ha ha, lâu lâu mới tập thì vậy đó. Mai con ra sớm, chú chỉ từ đầu.",
+   "ko": "하하, 어쩌다 한 번 하면 그래. 내일 일찍 나와, 처음부터 가르쳐 줄게."
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Dạ. Con chạy được năm cây mà thua chú cái giơ tay, mai con phải tới thiệt!",
+   "ko": "네. 5킬로미터를 뛰는 제가 팔 드는 것 하나로 졌으니 내일은 꼭 와야겠어요!"
+  }
+ ]
+}

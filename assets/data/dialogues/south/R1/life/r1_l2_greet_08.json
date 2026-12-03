@@ -1,0 +1,428 @@
+{
+ "id": "r1_l2_greet_08",
+ "region": "R1",
+ "variant": "south",
+ "place": "인사·만남",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "요리 수업 짝꿍",
+ "emoji": "👋",
+ "scene": "요리 수업 짝꿍. 함께 나오는 사람은 요리 수업에서 짝이 된 사람.",
+ "speakers": {
+  "A": "{name}",
+  "B": "요리 수업에서 짝이 된 사람"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "mì gói",
+  "khôn quá ha",
+  "bự chảng",
+  "tùm lum",
+  "hổng sao"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Bạn với mình chung nhóm nha. Bạn biết nấu ăn hông?",
+   "rd": "반 버이 민 쭝 뇸 냐. 반 비엣 너우 안 홍?",
+   "ko": "우리 같은 조예요. 요리할 줄 알아요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nhóm",
+     "nhóm",
+     "뇸"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "nấu ăn",
+     "nấu ăn",
+     "너우 안"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Mình biết nấu mì gói thôi.",
+   "rd": "민 비엣 너우 미 고이 토이.",
+   "ko": "라면만 끓일 줄 알아요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "nấu",
+     "nấu",
+     "너우"
+    ],
+    [
+     "mì",
+     "mì",
+     "미"
+    ],
+    [
+     "gói",
+     "gói",
+     "고이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Vậy là hơn mình rồi. Mình nấu mì còn khét.",
+   "rd": "버이 라 헌 민 로이. 민 너우 미 꼰 캣.",
+   "ko": "그럼 나보다 낫네요. 나는 라면도 태워요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ],
+    [
+     "nấu",
+     "nấu",
+     "너우"
+    ],
+    [
+     "mì",
+     "mì",
+     "미"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "khét",
+     "khét",
+     "캣"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Ủa, vậy sao bạn đi học lớp này?",
+   "rd": "우어, 버이 싸오 반 디 혹 럽 나이?",
+   "ko": "어, 그런데 왜 이 수업을 들어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "học",
+     "học",
+     "혹"
+    ],
+    [
+     "lớp",
+     "lớp",
+     "럽"
+    ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😲"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Tại má mình bắt đi đó.",
+   "rd": "따이 마 민 밧 디 도.",
+   "ko": "엄마가 가라고 해서요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "má",
+     "má",
+     "마"
+    ],
+    [
+     "bắt",
+     "bắt",
+     "밧"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Rồi, bữa nay mình làm gỏi cuốn hả?",
+   "rd": "로이, 브어 나이 민 람 고이 꾸온 하?",
+   "ko": "자, 오늘은 고이꾸온을 만드는 거죠?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bữa nay",
+     "bữa nay",
+     "브어 나이"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "gỏi",
+     "gỏi",
+     "고이"
+    ],
+    [
+     "cuốn",
+     "cuốn",
+     "꾸온"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ừ. Bạn cuốn đi, mình ngồi coi cho.",
+   "rd": "으. 반 꾸온 디, 민 응오이 꼬이 쪼.",
+   "ko": "네. 그쪽이 말아요, 나는 앉아서 봐 줄게요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "cuốn",
+     "cuốn",
+     "꾸온"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Khôn quá ha! Thôi, mỗi người cuốn một nửa.",
+   "rd": "콘 꽈 하! 토이, 모이 응어이 꾸온 못 느어.",
+   "ko": "머리 잘 쓰네요! 됐고, 반씩 말아요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Khôn",
+     "khôn",
+     "콘"
+    ],
+    [
+     "mỗi",
+     "mỗi",
+     "모이"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "cuốn",
+     "cuốn",
+     "꾸온"
+    ],
+    [
+     "một nửa",
+     "một nửa",
+     "못 느어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Rồi rồi. Ủa, sao cuốn của bạn bự chảng vậy?",
+   "rd": "로이 로이. 우어, 싸오 꾸온 꾸어 반 브 짱 버이?",
+   "ko": "알았어요. 어, 그쪽 건 왜 그렇게 커요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "cuốn",
+     "cuốn",
+     "꾸온"
+    ],
+    [
+     "bự",
+     "bự",
+     "브"
+    ],
+    [
+     "chảng",
+     "chảng",
+     "짱"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Tại mình bỏ tôm nhiều quá.",
+   "rd": "따이 민 보 똠 니에우 꽈.",
+   "ko": "새우를 너무 많이 넣어서요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "bỏ",
+     "bỏ",
+     "보"
+    ],
+    [
+     "tôm",
+     "tôm",
+     "똠"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Còn của mình bị rách tùm lum rồi nè.",
+   "rd": "꼰 꾸어 민 비 락 뚬 룸 로이 네.",
+   "ko": "내 건 여기저기 다 찢어졌어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "bị",
+     "bị",
+     "비"
+    ],
+    [
+     "rách",
+     "rách",
+     "락"
+    ],
+    [
+     "tùm lum",
+     "tùm lum",
+     "뚬 룸"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Hổng sao, gỏi cuốn rách thì mình kêu là gỏi trộn.",
+   "rd": "홍 싸오, 고이 꾸온 락 티 민 께우 라 고이 쫀.",
+   "ko": "괜찮아요, 찢어진 고이꾸온은 비빔 샐러드라고 부르면 돼요.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "gỏi",
+     "gỏi",
+     "고이"
+    ],
+    [
+     "cuốn",
+     "cuốn",
+     "꾸온"
+    ],
+    [
+     "rách",
+     "rách",
+     "락"
+    ],
+    [
+     "kêu",
+     "kêu",
+     "께우"
+    ],
+    [
+     "gỏi",
+     "gỏi",
+     "고이"
+    ],
+    [
+     "trộn",
+     "trộn",
+     "쫀"
+    ]
+   ],
+   "emotion": "gentle"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

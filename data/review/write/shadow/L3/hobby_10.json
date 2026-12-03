@@ -1,0 +1,116 @@
+{
+ "id": "hobby_10",
+ "level": "L3",
+ "part": "흥미·취미",
+ "title": "다녀온 여행 이야기",
+ "b": "여행을 좋아하는 친구",
+ "writer": "claude",
+ "expressions": [
+  "phiêu lưu",
+  "hang",
+  "thuyền",
+  "đảo",
+  "trèo",
+  "khắp nơi",
+  "tưởng tượng",
+  "tự do"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Nghe nói bạn mới đi Quảng Bình về hả? Kể tui nghe với.",
+   "ko": "꽝빈에 막 다녀왔다면서? 나한테도 이야기해 줘."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Ừ, một chuyến phiêu lưu thiệt sự luôn. Tui đi thuyền vô một cái hang lớn lắm.",
+   "ko": "응, 정말 제대로 된 모험이었어. 배를 타고 엄청나게 큰 동굴에 들어갔어."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Hang đó tối hông? Tui sợ chỗ tối lắm.",
+   "ko": "그 동굴은 어두워? 나는 어두운 데가 정말 무서워."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Tối thui. Chỉ có ánh đèn trên nón thôi, mà nhờ vậy mới thấy đá đẹp.",
+   "ko": "깜깜해. 모자에 달린 불빛밖에 없어. 그런데 그 덕분에 바위가 예쁘게 보여."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Rồi bạn có phải trèo gì hông?",
+   "ko": "그래서 어디를 기어오르기도 했어?"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Có. Trèo qua mấy tảng đá trơn lắm, tui trượt hai lần.",
+   "ko": "응. 아주 미끄러운 바위 몇 개를 기어올랐는데 두 번이나 미끄러졌어."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Trời, có đau hông?",
+   "ko": "세상에, 아프지 않았어?"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Hổng đau, chỉ mắc cỡ thôi, tại cả đoàn quay lại nhìn.",
+   "ko": "아프지는 않고 창피하기만 했어. 일행이 다 돌아봤거든."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Ha ha. Vậy trong hang có gì đặc biệt?",
+   "ko": "하하. 그럼 동굴 안에는 뭐가 특별했어?"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Có một cái hồ nhỏ, nước trong tới mức tưởng tượng hổng nổi.",
+   "ko": "작은 호수가 하나 있는데 물이 상상도 못 할 만큼 맑아."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Bạn có bơi hông?",
+   "ko": "수영도 했어?"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Có chứ. Nước lạnh mà bơi xong thấy tự do ghê.",
+   "ko": "당연하지. 물은 차가운데 수영하고 나니까 정말 자유로운 느낌이었어."
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Nghe mà thèm. Tui đi khắp nơi rồi mà chưa tới đó lần nào.",
+   "ko": "듣기만 해도 부럽다. 나는 여기저기 다 다녔는데 거기는 한 번도 못 가 봤어."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Vậy lần sau mình đi chung. Tui còn muốn ra mấy cái đảo gần đó nữa.",
+   "ko": "그럼 다음에는 같이 가자. 나는 그 근처 섬들에도 가 보고 싶어."
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Được. Mà bạn là khách du lịch, sao rành hơn tui vậy?",
+   "ko": "좋아. 그런데 너는 여행자인데 왜 나보다 더 잘 알아?"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Tại tui hỏi đường nhiều quá. Giờ cả xóm ở đó ai cũng biết tên tui!",
+   "ko": "길을 너무 많이 물어봤거든. 이제 그 동네 사람들은 모두 내 이름을 알아!"
+  }
+ ]
+}

@@ -1,0 +1,363 @@
+{
+ "id": "r1_l2_greet_09",
+ "region": "R1",
+ "variant": "south",
+ "place": "인사·만남",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "호스텔 공용 주방",
+ "emoji": "👋",
+ "scene": "호스텔 공용 주방. 함께 나오는 사람은 같은 호스텔에 묵는 사람.",
+ "speakers": {
+  "A": "{name}",
+  "B": "같은 호스텔에 묵는 사람"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "của chung",
+  "xài",
+  "ghiền",
+  "ăn chung",
+  "coi như"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Bạn ơi, cái nồi này của ai vậy?",
+   "rd": "반 어이, 까이 노이 나이 꾸어 아이 버이?",
+   "ko": "저기요, 이 냄비는 누구 거예요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nồi",
+     "nồi",
+     "노이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Của chung đó, bạn xài đi.",
+   "rd": "꾸어 쭝 도, 반 싸이 디.",
+   "ko": "같이 쓰는 거예요, 써요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "xài",
+     "xài",
+     "싸이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Cảm ơn nha. Bạn nấu gì mà thơm dữ vậy?",
+   "rd": "깜 언 냐. 반 너우 이 마 텀 여 버이?",
+   "ko": "고마워요. 뭘 만드는데 이렇게 냄새가 좋아요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Cảm ơn",
+     "cảm ơn",
+     "깜 언"
+    ],
+    [
+     "nấu",
+     "nấu",
+     "너우"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ],
+    [
+     "thơm",
+     "thơm",
+     "텀"
+    ],
+    [
+     "dữ",
+     "dữ",
+     "여"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Mình kho cá. Bạn ăn được nước mắm hông?",
+   "rd": "민 코 까. 반 안 득 느억 맘 홍?",
+   "ko": "생선 조림이요. 느억맘을 먹을 수 있어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "cá",
+     "cá",
+     "까"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "nước mắm",
+     "nước mắm",
+     "느억 맘"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Được chứ. Mình ghiền nước mắm luôn.",
+   "rd": "득 쯔. 민 기엔 느억 맘 루온.",
+   "ko": "그럼요. 느억맘에 푹 빠졌어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ghiền",
+     "ghiền",
+     "기엔"
+    ],
+    [
+     "nước mắm",
+     "nước mắm",
+     "느억 맘"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ghê vậy. Vậy lát ăn chung nha.",
+   "rd": "게 버이. 버이 랏 안 쭝 냐.",
+   "ko": "대단하네요. 그럼 이따 같이 먹어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "lát",
+     "lát",
+     "랏"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Thiệt hả? Vậy mình góp trứng chiên.",
+   "rd": "티엣 하? 버이 민 곱 쯩 찌엔.",
+   "ko": "정말요? 그럼 나는 계란부침을 낼게요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thiệt",
+     "thiệt",
+     "티엣"
+    ],
+    [
+     "góp",
+     "góp",
+     "곱"
+    ],
+    [
+     "trứng",
+     "trứng",
+     "쯩"
+    ],
+    [
+     "chiên",
+     "chiên",
+     "찌엔"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Hay đó. Mà bạn ở phòng mấy?",
+   "rd": "하이 도. 마 반 어 퐁 머이?",
+   "ko": "좋네요. 그런데 몇 호실이에요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "phòng",
+     "phòng",
+     "퐁"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Phòng sáu người, giường trên.",
+   "rd": "퐁 싸우 응어이, 이으엉 쩬.",
+   "ko": "6인실, 위층 침대요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Phòng",
+     "phòng",
+     "퐁"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "giường",
+     "giường",
+     "이으엉"
+    ],
+    [
+     "trên",
+     "trên",
+     "쩬"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Ủa, vậy bạn là người ngáy tối qua hả?",
+   "rd": "우어, 버이 반 라 응어이 응아이 또이 꽈 하?",
+   "ko": "어, 그럼 어젯밤에 코를 곤 사람이 그쪽이에요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "ngáy",
+     "ngáy",
+     "응아이"
+    ],
+    [
+     "tối qua",
+     "tối qua",
+     "또이 꽈"
+    ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😮"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Đâu có! Mình tưởng bạn ngáy chứ.",
+   "rd": "더우 꼬! 민 뜨엉 반 응아이 쯔.",
+   "ko": "아니에요! 나는 그쪽이 고는 줄 알았는데요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "tưởng",
+     "tưởng",
+     "뜨엉"
+    ],
+    [
+     "ngáy",
+     "ngáy",
+     "응아이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Thôi, coi như cái quạt nó ngáy đi.",
+   "rd": "토이, 꼬이 느 까이 꽛 노 응아이 디.",
+   "ko": "됐어요, 선풍기가 곤 걸로 해요.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "như",
+     "như",
+     "느"
+    ],
+    [
+     "quạt",
+     "quạt",
+     "꽛"
+    ],
+    [
+     "ngáy",
+     "ngáy",
+     "응아이"
+    ]
+   ],
+   "emotion": "gentle"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

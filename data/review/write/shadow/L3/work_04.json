@@ -1,0 +1,116 @@
+{
+ "id": "work_04",
+ "level": "L3",
+ "part": "학교·직장",
+ "title": "화상 회의 연결",
+ "b": "같은 팀 동료",
+ "writer": "claude",
+ "expressions": [
+  "hợp tác",
+  "phụ trách",
+  "thông báo",
+  "hình ảnh",
+  "giải quyết",
+  "kế hoạch",
+  "có mặt",
+  "im lặng"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Alo, bạn nghe tui rõ hông? Hình ảnh bên bạn đứng im rồi.",
+   "ko": "여보세요, 내 말 잘 들려? 네 쪽 화면이 멈췄어."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Nghe được mà hơi rè. Chờ tui chút, tui đổi qua mạng khác.",
+   "ko": "들리긴 하는데 좀 지지직거려. 잠깐만 기다려, 다른 인터넷으로 바꿀게."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Lẹ nha. Năm phút nữa là sếp có mặt rồi đó.",
+   "ko": "빨리 해. 5분 뒤면 팀장님이 들어오셔."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Được rồi nè. Giờ bạn thấy tui chưa?",
+   "ko": "이제 됐어. 이제 내가 보여?"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Thấy rồi. Mà sao sau lưng bạn có cái quần đang phơi vậy?",
+   "ko": "보여. 그런데 네 뒤에 왜 바지가 널려 있어?"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Chết! Tui quên dẹp. Chờ tui xoay máy qua hướng khác.",
+   "ko": "이런! 치우는 걸 깜빡했어. 기다려 봐, 컴퓨터를 다른 쪽으로 돌릴게."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ha ha. Mà bữa nay ai phụ trách ghi lại nội dung họp?",
+   "ko": "하하. 그런데 오늘 회의 내용은 누가 맡아서 적어?"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Hôm qua có thông báo là tới lượt tui. Tui chuẩn bị giấy rồi.",
+   "ko": "어제 내 차례라고 공지가 왔어. 종이는 준비해 놨어."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Tốt. Bữa nay họp về kế hoạch hợp tác với bên Đà Nẵng đó.",
+   "ko": "좋아. 오늘은 다낭 쪽과 협력하는 계획에 대한 회의야."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Tui biết. Mà lỡ sếp hỏi tui bằng tiếng Việt lẹ quá thì sao?",
+   "ko": "알아. 그런데 팀장님이 베트남어로 너무 빨리 물어보시면 어떡하지?"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Thì bạn cứ im lặng ba giây, tui sẽ nhắn câu trả lời cho bạn.",
+   "ko": "그러면 3초만 가만히 있어. 내가 문자로 답을 보내 줄게."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Cách giải quyết này nghe hơi gian nha.",
+   "ko": "이 해결 방법은 좀 치사하게 들리는데."
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Gian gì đâu, làm chung nhóm thì giúp nhau thôi.",
+   "ko": "치사하긴, 같은 팀이면 서로 돕는 거지."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Vậy cảm ơn bạn trước. Ủa, sếp vô rồi kìa. Sao sếp nói mà hổng có tiếng?",
+   "ko": "그럼 미리 고마워. 어, 팀장님 들어오셨다. 왜 말씀하시는데 소리가 안 나지?"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Sếp quên mở tiếng. Ai nói với sếp bây giờ?",
+   "ko": "소리 켜는 걸 잊으셨어. 누가 팀장님한테 말씀드리지?"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Để tui. Tui là người nước ngoài, nói gì sếp cũng cười thôi!",
+   "ko": "내가 할게. 나는 외국 사람이라서 무슨 말을 해도 팀장님이 웃으실 거야!"
+  }
+ ]
+}

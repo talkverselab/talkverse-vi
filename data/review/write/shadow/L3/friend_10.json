@@ -1,0 +1,182 @@
+{
+ "id": "friend_10",
+ "level": "L3",
+ "part": "친구",
+ "title": "약속을 깜빡한 친구",
+ "b": "약속을 잊은 친구",
+ "writer": "claude",
+ "expressions": [
+  "thề",
+  "tệ",
+  "tức",
+  "xứng đáng",
+  "phạt",
+  "làm ơn",
+  "tào lao",
+  "chính xác"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Bạn đang ở đâu vậy? Tui chờ ở quán nãy giờ gần một tiếng rồi.",
+   "ko": "너 지금 어디야? 내가 가게에서 아까부터 한 시간 가까이 기다렸어."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Chết rồi! Hôm nay là thứ năm hả? Tui tưởng mai mới là thứ năm.",
+   "ko": "큰일 났다! 오늘이 목요일이야? 나는 내일이 목요일인 줄 알았어."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Chính xác là thứ năm, bảy giờ tối, đúng như bạn hẹn.",
+   "ko": "정확히 목요일 저녁 7시야. 네가 약속한 그대로."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Tui tệ quá. Bạn đừng tức nha, tui chạy qua liền.",
+   "ko": "내가 정말 못됐다. 화내지 마, 지금 바로 달려갈게."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Tui hổng tức, chỉ đói thôi. Tui uống hết ba ly trà đá rồi đó.",
+   "ko": "화난 건 아니고 배가 고플 뿐이야. 아이스티를 벌써 세 잔이나 마셨어."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Tui thề là lần này tui quên thiệt chứ hổng phải cố ý.",
+   "ko": "맹세하는데 이번에는 정말 잊어버린 거지 일부러 그런 게 아니야."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Lần trước bạn cũng nói y như vậy.",
+   "ko": "지난번에도 너는 똑같이 말했어."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Lần trước là tại kẹt xe. Lần này mới là quên.",
+   "ko": "지난번은 길이 막혀서였고, 잊어버린 건 이번이 처음이야."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Nghe tào lao quá. Vậy theo bạn thì tui nên phạt bạn sao đây?",
+   "ko": "말도 안 되는 소리야. 그럼 네 생각에는 내가 너한테 어떤 벌을 줘야 할까?"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Bữa nay tui bao hết. Bạn muốn ăn gì cũng được, bạn xứng đáng mà.",
+   "ko": "오늘은 내가 다 살게. 먹고 싶은 건 뭐든 먹어. 너는 그럴 자격이 있어."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Gì cũng được hả? Vậy tui kêu món mắc nhất trong quán.",
+   "ko": "뭐든지? 그럼 이 가게에서 제일 비싼 걸 시킬게."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Làm ơn chừa cho tui tiền đi xe về nha.",
+   "ko": "제발 내가 집에 갈 차비는 남겨 줘."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Còn tùy bạn tới sớm hay muộn. Mỗi phút là thêm một món.",
+   "ko": "그건 네가 일찍 오느냐 늦게 오느냐에 달렸어. 1분마다 메뉴가 하나씩 늘어나."
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Trời ơi, tui đang chạy nè! Năm phút nữa tới!",
+   "ko": "아이고, 지금 달리고 있어! 5분 뒤에 도착해!"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "Vậy là thêm năm món. Tui ghi vô điện thoại rồi đó.",
+   "ko": "그럼 다섯 가지 추가네. 벌써 휴대폰에 적어 놨어."
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "tl": "Lần sau tui sẽ để ba cái báo thức, một cái ghi «bạn tui đang đói»!",
+   "ko": "다음에는 알람을 세 개 맞춰 놓을게. 하나에는 «내 친구가 배고파하고 있다»라고 적어서!"
+  }
+ ],
+ "para_raw": {
+  "1": [
+   "Ông đang ở đâu vậy? Tui đợi ở quán nãy giờ gần tiếng đồng hồ rồi.",
+   "Bạn đang ở chỗ nào vậy? Tui ngồi chờ ở quán nãy giờ gần tiếng rồi."
+  ],
+  "2": [
+   "Thôi chết! Hôm nay là thứ năm hả? Tui cứ tưởng mai mới tới thứ năm.",
+   "Chết tiệt! Nay là thứ năm rồi hả? Tui tưởng mai mới là thứ năm chớ."
+  ],
+  "3": [
+   "Đúng chóc là thứ năm, bảy giờ tối, y chang như bạn hẹn.",
+   "Chuẩn luôn là thứ năm, bảy giờ tối, đúng hệt như bạn hẹn."
+  ],
+  "4": [
+   "Tui tệ thiệt. Bạn đừng giận nha, tui chạy qua liền đây.",
+   "Tui dở quá. Đừng có tức tui nha, tui chạy qua liền nè."
+  ],
+  "5": [
+   "Tui hổng giận, chỉ là đói quá thôi. Tui nốc hết ba ly trà đá rồi.",
+   "Tui hổng có tức, mà tui đói quá. Tui uống sạch ba ly trà đá rồi đó."
+  ],
+  "6": [
+   "Tui thề là lần này tui quên thiệt, hổng có cố ý đâu.",
+   "Tui thề là lần này quên thiệt chớ hổng phải tui muốn vậy."
+  ],
+  "7": [
+   "Lần trước bạn cũng nói y hệt vậy luôn.",
+   "Hồi trước bạn cũng nói y chang như vậy đó."
+  ],
+  "8": [
+   "Lần trước là do kẹt xe. Lần này mới thiệt là quên.",
+   "Hồi trước tại kẹt xe thôi. Lần này mới là quên thiệt."
+  ],
+  "9": [
+   "Nghe xạo quá. Vậy theo bạn tui nên phạt bạn sao bây giờ?",
+   "Nghe vô lý vậy. Vậy giờ bạn muốn tui phạt bạn sao đây?"
+  ],
+  "10": [
+   "Nay tui bao hết. Bạn muốn ăn món gì cũng được, bạn xứng đáng mà.",
+   "Bữa nay tui bao tất. Bạn thích ăn gì cũng được, tại bạn xứng đáng."
+  ],
+  "11": [
+   "Món gì cũng được hả? Vậy tui gọi món đắt nhất quán luôn.",
+   "Gì cũng được thiệt hả? Vậy tui kêu món mắc nhất trong menu."
+  ],
+  "12": [
+   "Làm ơn chừa cho tui ít tiền đi xe về nha.",
+   "Xin bạn chừa cho tui tiền xăng xe chạy về nhà nha."
+  ],
+  "13": [
+   "Còn coi bạn tới sớm hay trễ. Cứ mỗi phút là thêm một món.",
+   "Tùy bạn tới sớm hay muộn. Mỗi phút trễ là tui gọi thêm một món."
+  ],
+  "14": [
+   "Trời đất, tui đang chạy nè! Năm phút nữa là tới!",
+   "Trời ơi, tui đang tới nè! Tầm năm phút nữa tui có mặt!"
+  ],
+  "15": [
+   "Vậy là cộng thêm năm món. Tui note vô điện thoại rồi đó.",
+   "Thế là thêm năm món nữa. Tui ghi vô máy hết rồi nha."
+  ],
+  "16": [
+   "Lần sau tui sẽ đặt ba cái báo thức, một cái ghi là «bạn tui đang đói»!",
+   "Lần tới tui cài ba cái báo thức luôn, một cái ghi «bạn tui đang đói» cho nhớ!"
+  ]
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "id": "greet_03",
+ "level": "L3",
+ "part": "인사·만남",
+ "title": "언어 교환 모임 첫날",
+ "b": "모임에서 처음 만난 대학생",
+ "writer": "claude",
+ "expressions": [
+  "thành viên",
+  "hoạt động",
+  "tổ chức",
+  "tự do",
+  "thể hiện",
+  "tính cách",
+  "bạn bè",
+  "khả năng"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Chào bạn! Bạn tới nhóm trao đổi ngôn ngữ lần đầu hả?",
+   "ko": "안녕! 언어 교환 모임에는 처음 왔어?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Ừ, lần đầu. Tui hơi hồi hộp, hổng biết ở đây hoạt động sao.",
+   "ko": "응, 처음이야. 좀 떨려. 여기서는 어떻게 하는지 모르겠어."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Dễ lắm. Nửa tiếng đầu nói tiếng Việt, nửa tiếng sau nói tiếng Anh.",
+   "ko": "아주 쉬워. 처음 30분은 베트남어로 말하고 나중 30분은 영어로 말해."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Vậy nửa tiếng đầu chắc tui chỉ ngồi cười thôi.",
+   "ko": "그럼 처음 30분 동안 나는 앉아서 웃기만 하겠네."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Đâu có, bạn nói nãy giờ rõ lắm mà. Bạn học lâu chưa?",
+   "ko": "아니야, 아까부터 아주 또렷하게 말하던데. 배운 지 오래됐어?"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Mới ba tháng. Tui nghe thì được, mà nói thì chưa thể hiện được hết ý.",
+   "ko": "이제 석 달 됐어. 듣는 건 되는데 말할 때는 생각을 다 나타내지 못해."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ba tháng mà vầy là có khả năng lắm đó. Tui học tiếng Anh ba năm rồi vẫn run.",
+   "ko": "석 달에 이 정도면 소질이 대단한 거야. 나는 영어를 3년 배웠는데도 아직 떨려."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Vậy mình giúp nhau nha. Nhóm này có bao nhiêu thành viên?",
+   "ko": "그럼 우리 서로 돕자. 이 모임에는 회원이 몇 명이야?"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Chừng ba chục. Mỗi tuần tới một nửa, tại ai cũng bận.",
+   "ko": "서른 명쯤. 다들 바빠서 주마다 반쯤 와."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Ai tổ chức nhóm vậy?",
+   "ko": "모임은 누가 꾸려?"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Một chị làm hướng dẫn viên. Chị đó vui tính lắm, tính cách giống bà chủ quán.",
+   "ko": "관광 안내원으로 일하는 언니야. 정말 유쾌한 사람인데 성격이 꼭 가게 여주인 같아."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Giống bà chủ quán là sao?",
+   "ko": "가게 여주인 같다는 게 무슨 뜻이야?"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Là gặp ai cũng hỏi «ăn cơm chưa». Lát nữa chị ấy hỏi bạn cho coi.",
+   "ko": "누구를 만나든 «밥 먹었어?» 하고 묻는다는 뜻이야. 조금 있으면 너한테도 물을 거야."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Ha ha. Ở đây nói chuyện tự do hả, hay có chủ đề?",
+   "ko": "하하. 여기서는 자유롭게 이야기해, 아니면 주제가 있어?"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Có chủ đề. Tuần này là «bạn bè». Bạn kể về một người bạn của bạn là được.",
+   "ko": "주제가 있어. 이번 주는 «친구»야. 네 친구 한 명에 대해 이야기하면 돼."
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Vậy dễ rồi. Tui sẽ kể về người bạn Việt Nam đầu tiên của tui — là bạn đó!",
+   "ko": "그럼 쉽네. 내 첫 베트남 친구에 대해 이야기할게. 바로 너야!"
+  }
+ ]
+}

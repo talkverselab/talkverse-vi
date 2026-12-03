@@ -1,0 +1,381 @@
+{
+ "id": "r1_l2_love_10",
+ "region": "R1",
+ "variant": "south",
+ "place": "연애",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "떠나기 전날 인사",
+ "emoji": "💕",
+ "scene": "떠나기 전날 인사. 함께 나오는 사람은 정이 든 사람.",
+ "speakers": {
+  "A": "{name}",
+  "B": "정이 든 사람"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "lẹ ghê",
+  "mới đó mà",
+  "chút nào",
+  "giỡn thôi",
+  "chừng nào"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Mai anh bay rồi hả?",
+   "rd": "마이 안 바이 로이 하?",
+   "ko": "내일 비행기를 타요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [],
+   "emotion": "gentle",
+   "tl_f": "Mai em bay rồi hả?",
+   "rd_f": "마이 엠 바이 로이 하?",
+   "emoji": "😌"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Ừ, tám giờ sáng.",
+   "rd": "으, 땀 여 쌍.",
+   "ko": "네, 아침 8시요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "giờ",
+     "giờ",
+     "여"
+    ],
+    [
+     "sáng",
+     "sáng",
+     "쌍"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Lẹ ghê. Mới đó mà hết một tháng rồi.",
+   "rd": "레 게. 머이 도 마 헷 못 탕 로이.",
+   "ko": "진짜 빠르네요. 어느새 한 달이 다 갔어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Lẹ",
+     "lẹ",
+     "레"
+    ],
+    [
+     "Mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "tháng",
+     "tháng",
+     "탕"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Anh cũng hổng muốn đi chút nào.",
+   "rd": "안 꿍 홍 무온 디 쭛 나오.",
+   "ko": "나도 정말 가기 싫어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "chút",
+     "chút",
+     "쭛"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Em cũng hổng muốn đi chút nào.",
+   "rd_f": "엠 꿍 홍 무온 디 쭛 나오."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Vậy thì ở lại đi.",
+   "rd": "버이 티 어 라이 디.",
+   "ko": "그럼 가지 마요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ở",
+     "ở",
+     "어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Ở lại rồi ai nuôi anh?",
+   "rd": "어 라이 로이 아이 누오이 안?",
+   "ko": "여기 남으면 누가 나를 먹여 살려요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ở",
+     "ở",
+     "어"
+    ],
+    [
+     "nuôi",
+     "nuôi",
+     "누오이"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Ở lại rồi ai nuôi em?",
+   "rd_f": "어 라이 로이 아이 누오이 엠?"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Em nuôi. Ngày ba bữa cơm tấm.",
+   "rd": "엠 누오이. 응아이 바 브어 껌 떰.",
+   "ko": "내가요. 하루 세 끼를 껌땀으로요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nuôi",
+     "nuôi",
+     "누오이"
+    ],
+    [
+     "Ngày",
+     "ngày",
+     "응아이"
+    ],
+    [
+     "bữa",
+     "bữa",
+     "브어"
+    ],
+    [
+     "cơm",
+     "cơm",
+     "껌"
+    ],
+    [
+     "tấm",
+     "tấm",
+     "떰"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Anh nuôi. Ngày ba bữa cơm tấm.",
+   "rd_f": "안 누오이. 응아이 바 브어 껌 떰."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Nghe hấp dẫn dữ ha.",
+   "rd": "응에 헙 연 여 하.",
+   "ko": "그거 꽤 끌리는데요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hấp dẫn",
+     "hấp dẫn",
+     "헙 연"
+    ],
+    [
+     "dữ",
+     "dữ",
+     "여"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Giỡn thôi. Mà nhớ nhắn tin cho em nha.",
+   "rd": "연 토이. 마 녀 냑 띤 쪼 엠 냐.",
+   "ko": "농담이에요. 그런데 문자는 꼭 해요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Giỡn",
+     "giỡn",
+     "연"
+    ],
+    [
+     "nhớ",
+     "nhớ",
+     "녀"
+    ],
+    [
+     "nhắn tin",
+     "nhắn tin",
+     "냑 띤"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Giỡn thôi. Mà nhớ nhắn tin cho anh nha.",
+   "rd_f": "연 토이. 마 녀 냑 띤 쪼 안 냐.",
+   "emoji": "😊"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Nhớ chứ. Ngày nào anh cũng nhắn.",
+   "rd": "녀 쯔. 응아이 나오 안 꿍 냑.",
+   "ko": "당연하죠. 매일 할게요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Nhớ",
+     "nhớ",
+     "녀"
+    ],
+    [
+     "Ngày",
+     "ngày",
+     "응아이"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "nhắn",
+     "nhắn",
+     "냑"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Nhớ chứ. Ngày nào em cũng nhắn.",
+   "rd_f": "녀 쯔. 응아이 나오 엠 꿍 냑."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Nói thì hay lắm. Rồi chừng nào anh quay lại?",
+   "rd": "노이 티 하이 람. 로이 쯩 나오 안 꽈이 라이?",
+   "ko": "말은 잘해요. 그래서 언제 다시 와요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "chừng",
+     "chừng",
+     "쯩"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Nói thì hay lắm. Rồi chừng nào em quay lại?",
+   "rd_f": "노이 티 하이 람. 로이 쯩 나오 엠 꽈이 라이?"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Anh đặt vé rồi. Ba tháng nữa gặp lại nha.",
+   "rd": "안 닷 배 로이. 바 탕 느어 갑 라이 냐.",
+   "ko": "벌써 표를 끊었어요. 석 달 뒤에 다시 만나요.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "đặt",
+     "đặt",
+     "닷"
+    ],
+    [
+     "vé",
+     "vé",
+     "배"
+    ],
+    [
+     "tháng",
+     "tháng",
+     "탕"
+    ],
+    [
+     "gặp",
+     "gặp",
+     "갑"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Em đặt vé rồi. Ba tháng nữa gặp lại nha.",
+   "rd_f": "엠 닷 배 로이. 바 탕 느어 갑 라이 냐.",
+   "emoji": "😄"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "정이 든 사람(남자)"
+ },
+ "b_gender_f": "male"
+}

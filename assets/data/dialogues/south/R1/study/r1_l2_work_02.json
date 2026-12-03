@@ -1,0 +1,415 @@
+{
+ "id": "r1_l2_work_02",
+ "region": "R1",
+ "variant": "south",
+ "place": "학교",
+ "purpose": [
+  "study"
+ ],
+ "domain": [
+  "study"
+ ],
+ "title": "숙제 도와주기",
+ "emoji": "📚",
+ "scene": "숙제 도와주기. 함께 나오는 사람은 같이 공부하는 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "같이 공부하는 친구"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "kiểm tra",
+  "hoàn thành",
+  "làm sao",
+  "chép",
+  "tự làm"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Bạn làm bài tập xong chưa? Mai cô kiểm tra đó.",
+   "rd": "반 람 바이 떱 쏭 쯔어? 마이 꼬 끼엠 짜 도.",
+   "ko": "숙제 다 했어? 내일 선생님이 검사하셔.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "bài tập",
+     "bài tập",
+     "바이 떱"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "kiểm tra",
+     "kiểm tra",
+     "끼엠 짜"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Chưa. Tui mới hoàn thành được một nửa.",
+   "rd": "쯔어. 뚜이 머이 환 탄 득 못 느어.",
+   "ko": "아직. 이제 절반을 끝냈어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "hoàn thành",
+     "hoàn thành",
+     "환 탄"
+    ],
+    [
+     "một nửa",
+     "một nửa",
+     "못 느어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Câu ba bạn làm sao?",
+   "rd": "꺼우 바 반 람 싸오?",
+   "ko": "3번은 어떻게 했어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Câu",
+     "câu",
+     "꺼우"
+    ],
+    [
+     "làm sao",
+     "làm sao",
+     "람 싸오"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Câu ba tui hổng hiểu gì hết.",
+   "rd": "꺼우 바 뚜이 홍 히에우 이 헷.",
+   "ko": "3번은 하나도 모르겠어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Câu",
+     "câu",
+     "꺼우"
+    ],
+    [
+     "hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "hiểu",
+     "hiểu",
+     "히에우"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Tui cũng vậy. Còn câu bốn?",
+   "rd": "뚜이 꿍 버이. 꼰 꺼우 본?",
+   "ko": "나도 그래. 4번은?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "câu",
+     "câu",
+     "꺼우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Câu bốn tui tính hỏi bạn đó.",
+   "rd": "꺼우 본 뚜이 띤 호이 반 도.",
+   "ko": "4번은 너한테 물어보려고 했는데.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Câu",
+     "câu",
+     "꺼우"
+    ],
+    [
+     "tính",
+     "tính",
+     "띤"
+    ],
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ủa, vậy bạn làm được câu nào?",
+   "rd": "우어, 버이 반 람 득 꺼우 나오?",
+   "ko": "어, 그럼 너는 몇 번을 풀었어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "câu",
+     "câu",
+     "꺼우"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Câu một, viết tên với ngày tháng.",
+   "rd": "꺼우 못, 비엣 뗀 버이 응아이 탕.",
+   "ko": "1번, 이름이랑 날짜 쓰기.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Câu",
+     "câu",
+     "꺼우"
+    ],
+    [
+     "viết",
+     "viết",
+     "비엣"
+    ],
+    [
+     "tên",
+     "tên",
+     "뗀"
+    ],
+    [
+     "ngày tháng",
+     "ngày tháng",
+     "응아이 탕"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Trời đất. Thôi, cho tui chép câu một đi.",
+   "rd": "쩌이 덧. 토이, 쪼 뚜이 쩹 꺼우 못 디.",
+   "ko": "세상에. 됐어, 1번을 베끼게 해 줘.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Trời đất",
+     "trời đất",
+     "쩌이 덧"
+    ],
+    [
+     "chép",
+     "chép",
+     "쩹"
+    ],
+    [
+     "câu",
+     "câu",
+     "꺼우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Câu đó bạn phải tự làm chứ, tên bạn mà.",
+   "rd": "꺼우 도 반 파이 뜨 람 쯔, 뗀 반 마.",
+   "ko": "그건 네가 직접 써야지, 네 이름이잖아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Câu",
+     "câu",
+     "꺼우"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "tự",
+     "tự",
+     "뜨"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "tên",
+     "tên",
+     "뗀"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Ờ ha. Vậy mình ngồi làm chung, hai cái đầu chắc hơn một.",
+   "rd": "어 하. 버이 민 응오이 람 쭝, 하이 까이 더우 짝 헌 못.",
+   "ko": "아 참. 그럼 같이 앉아서 하자, 머리 둘이 하나보다 낫겠지.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "đầu",
+     "đầu",
+     "더우"
+    ],
+    [
+     "chắc",
+     "chắc",
+     "짝"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Hai cái đầu của mình cộng lại chắc mới bằng một.",
+   "rd": "하이 까이 더우 꾸어 민 꽁 라이 짝 머이 방 못.",
+   "ko": "우리 머리 둘을 합쳐야 겨우 하나일걸.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "đầu",
+     "đầu",
+     "더우"
+    ],
+    [
+     "cộng",
+     "cộng",
+     "꽁"
+    ],
+    [
+     "chắc",
+     "chắc",
+     "짝"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "bằng",
+     "bằng",
+     "방"
+    ]
+   ],
+   "emotion": "gentle"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

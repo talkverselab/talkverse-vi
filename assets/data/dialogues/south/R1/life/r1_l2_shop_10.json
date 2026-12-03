@@ -1,0 +1,376 @@
+{
+ "id": "r1_l2_shop_10",
+ "region": "R1",
+ "variant": "south",
+ "place": "쇼핑·맛집",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "밥값 나눠 내기",
+ "emoji": "🛍️",
+ "scene": "밥값 나눠 내기. 함께 나오는 사람은 같이 밥 먹은 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "같이 밥 먹은 친구"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "chia tiền",
+  "ai kêu gì",
+  "mời",
+  "lần sau",
+  "huề"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Ăn xong rồi. Giờ chia tiền sao đây?",
+   "rd": "안 쏭 로이. 여 찌어 띠엔 싸오 더이?",
+   "ko": "다 먹었다. 이제 돈은 어떻게 나눠?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "Giờ",
+     "giờ",
+     "여"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "띠엔"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Chia đôi cho lẹ.",
+   "rd": "찌어 도이 쪼 레.",
+   "ko": "빨리 반으로 나누자.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đôi",
+     "đôi",
+     "도이"
+    ],
+    [
+     "lẹ",
+     "lẹ",
+     "레"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Khoan. Bạn kêu ba món, tui kêu có một.",
+   "rd": "코안. 반 께우 바 먼, 뚜이 께우 꼬 못.",
+   "ko": "잠깐. 너는 세 가지를 시켰고 나는 하나만 시켰어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "kêu",
+     "kêu",
+     "께우"
+    ],
+    [
+     "món",
+     "món",
+     "먼"
+    ],
+    [
+     "kêu",
+     "kêu",
+     "께우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Mà bạn ăn món của tui nữa mà.",
+   "rd": "마 반 안 먼 꾸어 뚜이 느어 마.",
+   "ko": "근데 너는 내 것도 먹었잖아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ăn món",
+     "ăn món",
+     "안 먼"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Tui ăn thử có một miếng.",
+   "rd": "뚜이 안 트 꼬 못 미엥.",
+   "ko": "한 입 맛만 봤지.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "thử",
+     "thử",
+     "트"
+    ],
+    [
+     "miếng",
+     "miếng",
+     "미엥"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Một miếng mà hết nửa dĩa.",
+   "rd": "못 미엥 마 헷 느어 이어.",
+   "ko": "한 입에 접시 절반이 없어졌는데.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "miếng",
+     "miếng",
+     "미엥"
+    ],
+    [
+     "nửa dĩa",
+     "nửa dĩa",
+     "느어 이어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Thôi được, vậy ai kêu gì thì trả cái đó.",
+   "rd": "토이 득, 버이 아이 께우 이 티 짜 까이 도.",
+   "ko": "알았어, 그럼 각자 시킨 것만 내자.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "kêu",
+     "kêu",
+     "께우"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ],
+    [
+     "trả",
+     "trả",
+     "짜"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Vậy ly nước bạn uống của tui tính sao?",
+   "rd": "버이 리 느억 반 우옹 꾸어 뚜이 띤 싸오?",
+   "ko": "그럼 네가 마신 내 음료수는 어떻게 계산해?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nước",
+     "nước",
+     "느억"
+    ],
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "tính",
+     "tính",
+     "띤"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Trời, tính kỹ dữ vậy.",
+   "rd": "쩌이, 띤 끼 여 버이.",
+   "ko": "아이고, 계산을 참 꼼꼼하게도 한다.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tính",
+     "tính",
+     "띤"
+    ],
+    [
+     "kỹ dữ",
+     "kỹ dữ",
+     "끼 여"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Giỡn thôi. Bữa nay tui mời.",
+   "rd": "연 토이. 브어 나이 뚜이 머이.",
+   "ko": "농담이야. 오늘은 내가 살게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Giỡn",
+     "giỡn",
+     "연"
+    ],
+    [
+     "Bữa nay",
+     "bữa nay",
+     "브어 나이"
+    ],
+    [
+     "mời",
+     "mời",
+     "머이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Thiệt hả? Vậy lần sau tui mời lại, coi như huề.",
+   "rd": "티엣 하? 버이 런 싸우 뚜이 머이 라이, 꼬이 느 후에.",
+   "ko": "진짜? 그럼 다음에는 내가 살게, 그걸로 퉁치자.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thiệt",
+     "thiệt",
+     "티엣"
+    ],
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "mời",
+     "mời",
+     "머이"
+    ],
+    [
+     "như",
+     "như",
+     "느"
+    ],
+    [
+     "huề",
+     "huề",
+     "후에"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Được. Mà lần sau mình đi ăn chỗ mắc hơn nha.",
+   "rd": "득. 마 런 싸우 민 디 안 쪼 막 헌 냐.",
+   "ko": "좋아. 근데 다음에는 더 비싼 데로 가자.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "chỗ",
+     "chỗ",
+     "쪼"
+    ],
+    [
+     "mắc",
+     "mắc",
+     "막"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

@@ -1,0 +1,384 @@
+{
+ "id": "r1_l2_friend_08",
+ "region": "R1",
+ "variant": "south",
+ "place": "친구",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "비가 와서 바뀐 계획",
+ "emoji": "🧑‍🤝‍🧑",
+ "scene": "비가 와서 바뀐 계획. 함께 나오는 사람은 약속한 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "약속한 친구"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "mưa bự",
+  "hủy",
+  "tiếc ghê",
+  "hay là",
+  "vậy cũng vui"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Alô, bạn ra khỏi nhà chưa?",
+   "rd": "알로, 반 라 코이 냐 쯔어?",
+   "ko": "여보세요, 집에서 나왔어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Alô",
+     "alô",
+     "알로"
+    ],
+    [
+     "khỏi",
+     "khỏi",
+     "코이"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Chưa, ngoài này mưa bự quá.",
+   "rd": "쯔어, 응오아이 나이 므어 브 꽈.",
+   "ko": "아직, 여기 비가 엄청 와.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "ngoài",
+     "ngoài",
+     "응오아이"
+    ],
+    [
+     "mưa",
+     "mưa",
+     "므어"
+    ],
+    [
+     "bự",
+     "bự",
+     "브"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Bên tui cũng vậy. Chắc phải hủy đi công viên rồi.",
+   "rd": "벤 뚜이 꿍 버이. 짝 파이 휘 디 꽁 비엔 로이.",
+   "ko": "여기도 그래. 공원 가는 건 취소해야겠다.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Bên",
+     "bên",
+     "벤"
+    ],
+    [
+     "Chắc",
+     "chắc",
+     "짝"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "hủy",
+     "hủy",
+     "휘"
+    ],
+    [
+     "công viên",
+     "công viên",
+     "꽁 비엔"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Tiếc ghê. Tui chuẩn bị đồ ăn hết rồi.",
+   "rd": "띠엑 게. 뚜이 쭈언 비 도 안 헷 로이.",
+   "ko": "진짜 아쉽다. 먹을 것도 다 준비했는데.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tiếc",
+     "tiếc",
+     "띠엑"
+    ],
+    [
+     "chuẩn bị",
+     "chuẩn bị",
+     "쭈언 비"
+    ],
+    [
+     "đồ ăn",
+     "đồ ăn",
+     "도 안"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Bạn làm gì vậy?",
+   "rd": "반 람 이 버이?",
+   "ko": "뭘 만들었어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Bánh mì kẹp với trứng luộc.",
+   "rd": "반 미 껩 버이 쯩 루옥.",
+   "ko": "샌드위치랑 삶은 계란.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Bánh mì",
+     "bánh mì",
+     "반 미"
+    ],
+    [
+     "kẹp",
+     "kẹp",
+     "껩"
+    ],
+    [
+     "trứng",
+     "trứng",
+     "쯩"
+    ],
+    [
+     "luộc",
+     "luộc",
+     "루옥"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Trời, nghe là thấy đói.",
+   "rd": "쩌이, 응에 라 터이 도이.",
+   "ko": "아, 듣기만 해도 배고프다.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "đói",
+     "đói",
+     "도이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Hay là bạn qua nhà tui ăn?",
+   "rd": "하이 라 반 꽈 냐 뚜이 안?",
+   "ko": "아니면 네가 우리 집에 와서 먹을래?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Mưa vầy sao qua được.",
+   "rd": "므어 버이 싸오 꽈 득.",
+   "ko": "비가 이렇게 오는데 어떻게 가.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Mưa",
+     "mưa",
+     "므어"
+    ],
+    [
+     "vầy",
+     "vầy",
+     "버이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Vậy mở điện thoại lên, mình vừa ăn vừa nói chuyện.",
+   "rd": "버이 머 디엔 토아이 렌, 민 브어 안 브어 노이 쭈옌.",
+   "ko": "그럼 영상 통화를 켜고, 먹으면서 얘기하자.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mở",
+     "mở",
+     "머"
+    ],
+    [
+     "điện thoại",
+     "điện thoại",
+     "디엔 토아이"
+    ],
+    [
+     "vừa",
+     "vừa",
+     "브어"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "vừa",
+     "vừa",
+     "브어"
+    ],
+    [
+     "nói chuyện",
+     "nói chuyện",
+     "노이 쭈옌"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Mà tui đâu có gì ăn.",
+   "rd": "마 뚜이 더우 꼬 이 안.",
+   "ko": "근데 나는 먹을 게 없는데.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Thì bạn coi tui ăn. Vậy cũng vui mà.",
+   "rd": "티 반 꼬이 뚜이 안. 버이 꿍 부이 마.",
+   "ko": "그럼 너는 내가 먹는 걸 봐. 그것도 재미있잖아.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

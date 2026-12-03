@@ -1,0 +1,395 @@
+{
+ "id": "r1_l2_friend_06",
+ "region": "R1",
+ "variant": "south",
+ "place": "친구",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "같이 장 보기",
+ "emoji": "🧑‍🤝‍🧑",
+ "scene": "같이 장 보기. 함께 나오는 사람은 함께 장을 보는 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "함께 장을 보는 친구"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "ghi ra giấy",
+  "đang giảm giá",
+  "mua dư",
+  "lố tiền",
+  "để dành"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Bạn ghi ra giấy chưa? Mua gì?",
+   "rd": "반 기 라 여이 쯔어? 무어 이?",
+   "ko": "종이에 적었어? 뭘 사?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "giấy",
+     "giấy",
+     "여이"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Rồi. Trứng, sữa, mì gói, vậy thôi.",
+   "rd": "로이. 쯩, 스어, 미 고이, 버이 토이.",
+   "ko": "응. 계란, 우유, 라면, 그게 다야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Trứng",
+     "trứng",
+     "쯩"
+    ],
+    [
+     "sữa",
+     "sữa",
+     "스어"
+    ],
+    [
+     "mì",
+     "mì",
+     "미"
+    ],
+    [
+     "gói",
+     "gói",
+     "고이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Ủa, bánh này đang giảm giá nè.",
+   "rd": "우어, 반 나이 당 얌 야 네.",
+   "ko": "어, 이 과자 지금 할인 중이네.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bánh",
+     "bánh",
+     "반"
+    ],
+    [
+     "giảm giá",
+     "giảm giá",
+     "얌 야"
+    ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😮"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Đâu có trong giấy.",
+   "rd": "더우 꼬 쫑 여이.",
+   "ko": "종이에 없잖아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "giấy",
+     "giấy",
+     "여이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Mua một tặng một đó. Hổng mua là lỗ.",
+   "rd": "무어 못 땅 못 도. 홍 무어 라 로.",
+   "ko": "하나 사면 하나 더 줘. 안 사면 손해야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tặng",
+     "tặng",
+     "땅"
+    ],
+    [
+     "Hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "lỗ",
+     "lỗ",
+     "로"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Thôi được, lấy một bịch.",
+   "rd": "토이 득, 러이 못 빅.",
+   "ko": "알았어, 한 봉지만 집어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "lấy",
+     "lấy",
+     "러이"
+    ],
+    [
+     "bịch",
+     "bịch",
+     "빅"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Nước ngọt cũng giảm giá luôn nè.",
+   "rd": "느억 응옷 꿍 얌 야 루온 네.",
+   "ko": "음료수도 할인하네.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Nước ngọt",
+     "nước ngọt",
+     "느억 응옷"
+    ],
+    [
+     "giảm giá",
+     "giảm giá",
+     "얌 야"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Bạn ơi, mình mua dư nhiều lắm rồi đó.",
+   "rd": "반 어이, 민 무어 여 니에우 람 로이 도.",
+   "ko": "야, 우리 벌써 너무 많이 샀어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mua dư",
+     "mua dư",
+     "무어 여"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Thêm chút kem nữa thôi.",
+   "rd": "템 쭛 껨 느어 토이.",
+   "ko": "아이스크림만 조금 더.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thêm",
+     "thêm",
+     "템"
+    ],
+    [
+     "chút",
+     "chút",
+     "쭛"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Rồi xong. Tính tiền chưa… Ủa, trứng với sữa đâu?",
+   "rd": "로이 쏭. 띤 띠엔 쯔어… 우어, 쯩 버이 스어 더우?",
+   "ko": "자, 끝. 계산은… 어, 계란이랑 우유는?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tính",
+     "tính",
+     "띤"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "띠엔"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "trứng",
+     "trứng",
+     "쯩"
+    ],
+    [
+     "sữa",
+     "sữa",
+     "스어"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Chết, quên rồi. Mà lố tiền rồi, hết mua nổi.",
+   "rd": "쩻, 꾸엔 로이. 마 로 띠엔 로이, 헷 무어 노이.",
+   "ko": "아이고, 깜빡했다. 근데 돈이 넘쳐서 더는 못 사.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chết",
+     "chết",
+     "쩻"
+    ],
+    [
+     "quên",
+     "quên",
+     "꾸엔"
+    ],
+    [
+     "lố",
+     "lố",
+     "로"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "띠엔"
+    ],
+    [
+     "nổi",
+     "nổi",
+     "노이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Vậy tối nay ăn bánh uống nước ngọt, trứng để dành mai mua.",
+   "rd": "버이 또이 나이 안 반 우옹 느억 응옷, 쯩 데 얀 마이 무어.",
+   "ko": "그럼 오늘 저녁은 과자에 음료수고, 계란은 내일 사는 걸로 남겨 두자.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "tối",
+     "tối",
+     "또이"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "bánh",
+     "bánh",
+     "반"
+    ],
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "nước ngọt",
+     "nước ngọt",
+     "느억 응옷"
+    ],
+    [
+     "trứng",
+     "trứng",
+     "쯩"
+    ],
+    [
+     "để dành",
+     "để dành",
+     "데 얀"
+    ]
+   ],
+   "emotion": "gentle"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

@@ -1,0 +1,116 @@
+{
+ "id": "hobby_05",
+ "level": "L3",
+ "part": "흥미·취미",
+ "title": "사진 찍기 좋은 곳",
+ "b": "사진이 취미인 친구",
+ "writer": "claude",
+ "expressions": [
+  "ánh sáng",
+  "thời điểm",
+  "mây",
+  "suối",
+  "di chuyển",
+  "tìm kiếm",
+  "xứng đáng",
+  "chạm"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Bạn muốn chụp hình đẹp hả? Vậy phải dậy sớm, thời điểm đẹp nhất là lúc mặt trời mới lên.",
+   "ko": "예쁜 사진을 찍고 싶어? 그럼 일찍 일어나야 해. 가장 좋은 때는 해가 막 뜰 때야."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Mấy giờ lận? Tui dậy sớm dở lắm.",
+   "ko": "도대체 몇 시야? 나는 일찍 일어나는 걸 정말 못해."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Năm giờ. Lúc đó ánh sáng mềm, mây lại có màu hồng.",
+   "ko": "5시. 그때는 빛이 부드럽고 구름도 분홍빛이야."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Nghe hấp dẫn đó. Mà chụp ở đâu?",
+   "ko": "솔깃하네. 그런데 어디서 찍어?"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Ngoài thành phố có một con suối nhỏ, ít người biết lắm.",
+   "ko": "도시 밖에 작은 개울이 하나 있는데 아는 사람이 거의 없어."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Xa hông? Di chuyển bằng gì?",
+   "ko": "멀어? 뭘 타고 가?"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Chạy xe máy chừng một tiếng. Đường hơi xấu nhưng tới nơi là thấy xứng đáng liền.",
+   "ko": "오토바이로 한 시간쯤 걸려. 길은 좀 나쁘지만 도착하면 바로 올 만했다는 생각이 들어."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Bạn tìm kiếm mấy chỗ này ở đâu vậy?",
+   "ko": "이런 곳은 어디서 찾아?"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Tui hỏi mấy chú xe ôm. Mấy chú biết hết, còn rành hơn trên mạng nữa.",
+   "ko": "오토바이 택시 아저씨들한테 물어봐. 아저씨들은 다 아셔. 인터넷보다 더 잘 아셔."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Hay ghê. Tới đó rồi tui nên chụp cái gì trước?",
+   "ko": "대단하다. 거기 가면 뭘 먼저 찍어야 해?"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Chụp nước chảy qua đá. Bạn để máy thiệt thấp, gần chạm mặt nước luôn.",
+   "ko": "바위 위로 흐르는 물을 찍어. 카메라를 아주 낮게, 수면에 거의 닿을 만큼 내려."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Lỡ rớt điện thoại xuống suối thì sao?",
+   "ko": "휴대폰을 개울에 빠뜨리면 어떡해?"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Thì có thêm một câu chuyện để kể. Tui rớt hai cái rồi đó.",
+   "ko": "그러면 들려줄 이야기가 하나 더 생기는 거지. 나는 벌써 두 대를 빠뜨렸어."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Trời, vậy mà bạn còn rủ tui đi.",
+   "ko": "세상에, 그런데도 나한테 가자고 하는 거야?"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Tại hình đẹp lắm, mất hai cái điện thoại cũng đáng.",
+   "ko": "사진이 정말 예쁘거든. 휴대폰 두 대를 잃어도 아깝지 않아."
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Vậy tui đi. Mà tui sẽ cột điện thoại vô tay cho chắc ăn!",
+   "ko": "그럼 갈게. 대신 나는 확실하게 휴대폰을 손에 묶고 갈 거야!"
+  }
+ ]
+}

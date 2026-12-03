@@ -1,0 +1,116 @@
+{
+ "id": "shop_01",
+ "level": "L3",
+ "part": "쇼핑·맛집",
+ "title": "시장에서 값 깎기",
+ "b": "시장 옷 가게 주인",
+ "writer": "claude",
+ "expressions": [
+  "bộ đồ",
+  "trang phục",
+  "giá trị",
+  "gỗ",
+  "rút",
+  "chính xác",
+  "hợp lý",
+  "chấp nhận"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Cô ơi, bộ đồ bà ba này bao nhiêu vậy cô?",
+   "ko": "아주머니, 이 아오바바 한 벌은 얼마예요?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Bốn trăm rưỡi nha con. Vải lụa thiệt đó, mặc mát lắm.",
+   "ko": "45만 동이야. 진짜 비단이라서 입으면 아주 시원해."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Mắc quá cô ơi. Con chỉ mua mặc chụp hình thôi mà.",
+   "ko": "너무 비싸요. 사진 찍을 때만 입으려고 사는 건데요."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Trang phục truyền thống mà con, đồ có giá trị chứ đâu phải đồ chợ.",
+   "ko": "전통 옷이잖아. 시장 물건이 아니라 값진 물건이야."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Mà đây là chợ mà cô.",
+   "ko": "그런데 여기가 시장이잖아요."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ờ ha. Thôi, con nói tiếng Việt giỏi, cô bớt còn bốn trăm.",
+   "ko": "아 그렇네. 그럼 네가 베트남어를 잘하니까 40만 동으로 깎아 줄게."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Ba trăm được hông cô? Con mua thêm cái quạt gỗ này nữa.",
+   "ko": "30만 동은 안 돼요? 이 나무 부채도 하나 더 살게요."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ba trăm thì cô lỗ. Con nói giá hợp lý chút đi.",
+   "ko": "30만 동이면 내가 손해야. 좀 알맞은 값을 불러 봐."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Vậy ba trăm rưỡi, luôn cái quạt. Chính xác là con chỉ còn bấy nhiêu thôi.",
+   "ko": "그럼 부채까지 해서 35만 동이요. 정확히 그만큼밖에 안 남았어요."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Con cho cô coi bóp thử.",
+   "ko": "지갑을 한번 보여 줘 봐."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Dạ nè cô. Con rút hết ra rồi đó, còn ba trăm rưỡi với hai ngàn.",
+   "ko": "여기요. 다 꺼냈어요. 35만 동이랑 2천 동이 남았어요."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Trời, thiệt luôn. Vậy rồi con đi xe về bằng gì?",
+   "ko": "세상에, 정말이네. 그럼 집에는 뭘 타고 가?"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Con đi bộ. Nhà con gần đây thôi.",
+   "ko": "걸어서요. 집이 이 근처예요."
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Thôi được, cô chấp nhận. Coi như mở hàng cho con.",
+   "ko": "알았어, 받아들일게. 네가 개시해 주는 셈 치자."
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "Dạ con cảm ơn cô. Mặc vô đẹp là con quay lại khoe cô liền.",
+   "ko": "감사합니다. 입어 보고 예쁘면 바로 다시 와서 자랑할게요."
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "tl": "Nhớ nha. Mà lần sau con đem nhiều tiền chút, cô còn nón lá đẹp lắm!",
+   "ko": "꼭이야. 그런데 다음에는 돈을 좀 넉넉히 가져와. 예쁜 농라도 있거든!"
+  }
+ ]
+}

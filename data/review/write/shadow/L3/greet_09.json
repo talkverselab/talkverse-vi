@@ -1,0 +1,118 @@
+{
+ "id": "greet_09",
+ "level": "L3",
+ "part": "인사·만남",
+ "title": "호스텔 공용 주방",
+ "b": "같은 호스텔에 묵는 사람",
+ "writer": "claude",
+ "expressions": [
+  "sử dụng",
+  "gừng",
+  "cháo",
+  "bột",
+  "chai",
+  "hợp lý",
+  "giải thích",
+  "tệ"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Chào bạn. Bạn sử dụng bếp xong chưa? Tui chờ được, cứ từ từ.",
+   "ko": "안녕. 가스레인지 다 썼어? 나는 기다릴 수 있으니까 천천히 해."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Sắp xong rồi. Tui đang nấu cháo, mà hổng hiểu sao nó cứ lỏng như nước.",
+   "ko": "거의 다 됐어. 죽을 끓이고 있는데 왜 그런지 계속 물처럼 묽어."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Cho tui coi. À, bạn cho nhiều nước quá. Nấu thêm chút cho nó đặc lại là được.",
+   "ko": "어디 봐. 아, 물을 너무 많이 넣었네. 좀 더 끓여서 걸쭉해지게 하면 돼."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Vậy hả? Tui bị cảm nên muốn ăn cái gì nhẹ nhẹ.",
+   "ko": "그래? 감기에 걸려서 뭔가 가벼운 걸 먹고 싶었거든."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Bị cảm thì phải cho gừng vô. Tui có nè, để tui cắt cho.",
+   "ko": "감기에 걸렸으면 생강을 넣어야지. 나한테 있어, 내가 썰어 줄게."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Cảm ơn bạn nhiều. Bạn rành nấu ăn ghê.",
+   "ko": "정말 고마워. 요리를 아주 잘 아네."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ở nhà tui phụ má nấu hoài. Mà cái chai gì đây? Bạn tính cho vô cháo hả?",
+   "ko": "집에서 늘 엄마를 도와 요리했어. 그런데 이 병은 뭐야? 죽에 넣으려던 거야?"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Nước tương đó. Tui tưởng cho vô là thơm.",
+   "ko": "간장이야. 넣으면 향이 좋아질 줄 알았어."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Cho nước mắm mới hợp lý. Mà một chút thôi nha, đừng đổ cả chai.",
+   "ko": "느억맘을 넣어야 맞지. 그런데 조금만 넣어, 병째로 붓지 말고."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Ha ha, tui nấu ăn tệ lắm. Còn bịch bột này thì sao?",
+   "ko": "하하, 나는 요리를 정말 못해. 그럼 이 가루 봉지는 어때?"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Trời, đó là bột giặt của ai để quên đó! Đừng cho vô!",
+   "ko": "세상에, 그건 누가 두고 간 가루 세제야! 넣지 마!"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Chết, may mà có bạn. Chữ trên bịch tui đọc chưa hiểu.",
+   "ko": "이런, 네가 있어서 다행이다. 봉지에 적힌 글자를 나는 아직 못 읽어."
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Để tui giải thích: bịch có hình cái áo là để giặt, có hình cái chén là để ăn.",
+   "ko": "내가 설명해 줄게. 옷 그림이 있는 봉지는 빨래할 때 쓰고 그릇 그림이 있는 건 먹는 거야."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Dễ hiểu ghê. Cháo đặc rồi nè, bạn ăn chung với tui hông?",
+   "ko": "알기 쉽네. 죽이 걸쭉해졌어. 나랑 같이 먹을래?"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Được hả? Tui cũng đang đói. Mà bạn tên gì vậy?",
+   "ko": "그래도 돼? 나도 배가 고프던 참이야. 그런데 이름이 뭐야?"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Tui tên Alex. Nấu chung nồi cháo xong mới hỏi tên, ở đây vui thiệt!",
+   "ko": "나는 알렉스야. 죽 한 냄비를 같이 끓이고 나서야 이름을 묻다니, 여기 정말 재미있다!",
+   "tl_f": "Tui tên Stella. Nấu chung nồi cháo xong mới hỏi tên, ở đây vui thiệt!",
+   "ko_f": "나는 스텔라야. 죽 한 냄비를 같이 끓이고 나서야 이름을 묻다니, 여기 정말 재미있다!"
+  }
+ ]
+}

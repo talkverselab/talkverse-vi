@@ -1,0 +1,140 @@
+{
+ "id": "love_06",
+ "level": "L3",
+ "part": "연애·남녀 관계",
+ "title": "오토바이 뒤에 처음 탄 날",
+ "b": "오토바이를 태워 주는 사람",
+ "writer": "claude",
+ "expressions": [
+  "coi chừng",
+  "bám",
+  "giật",
+  "tin tưởng",
+  "thoải mái",
+  "vượt",
+  "xung quanh",
+  "vô cùng"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Lên xe đi anh. Lần đầu ngồi xe máy hả? Coi chừng cái ống bô, nóng lắm.",
+   "ko": "타세요. 오토바이는 처음 타 보세요? 배기통을 조심하세요, 아주 뜨거워요.",
+   "tl_f": "Lên xe đi em. Lần đầu ngồi xe máy hả? Coi chừng cái ống bô, nóng lắm.",
+   "ko_f": "타세요. 오토바이는 처음 타 보세요? 배기통을 조심하세요, 아주 뜨거워요."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Lần đầu luôn. Anh nên bám vô đâu cho chắc?",
+   "ko": "완전히 처음이에요. 어디를 꽉 잡아야 안전해요?",
+   "tl_f": "Lần đầu luôn. Em nên bám vô đâu cho chắc?",
+   "ko_f": "완전히 처음이에요. 어디를 꽉 잡아야 안전해요?"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Bám vô cái tay nắm phía sau, hay bám vô vai em cũng được.",
+   "ko": "뒤에 있는 손잡이를 잡으시거나 제 어깨를 잡으셔도 돼요.",
+   "tl_f": "Bám vô cái tay nắm phía sau, hay bám vô vai anh cũng được.",
+   "ko_f": "뒤에 있는 손잡이를 잡으시거나 제 어깨를 잡으셔도 돼요."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Vậy anh bám vai nha. Mà em chạy chậm chậm thôi, anh hơi sợ.",
+   "ko": "그럼 어깨를 잡을게요. 그런데 천천히 가 주세요. 좀 무서워요.",
+   "tl_f": "Vậy em bám vai nha. Mà anh chạy chậm chậm thôi, em hơi sợ.",
+   "ko_f": "그럼 어깨를 잡을게요. 그런데 천천히 가 주세요. 좀 무서워요."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Yên tâm, em chạy xe mười năm rồi. Anh cứ tin tưởng em.",
+   "ko": "걱정 마세요, 저는 오토바이를 10년 탔어요. 저를 믿으세요.",
+   "tl_f": "Yên tâm, anh chạy xe mười năm rồi. Em cứ tin tưởng anh.",
+   "ko_f": "걱정 마세요, 저는 오토바이를 10년 탔어요. 저를 믿으세요."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Ối! Sao xe giật mạnh vậy?",
+   "ko": "으악! 왜 이렇게 오토바이가 확 튀어 나가요?"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Tại anh ngồi cứng quá đó. Anh ngồi thoải mái đi, đừng gồng người.",
+   "ko": "너무 굳어서 앉으셔서 그래요. 편하게 앉으세요, 몸에 힘을 주지 말고요.",
+   "tl_f": "Tại em ngồi cứng quá đó. Em ngồi thoải mái đi, đừng gồng người.",
+   "ko_f": "너무 굳어서 앉으셔서 그래요. 편하게 앉으세요, 몸에 힘을 주지 말고요."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Thoải mái sao được, xung quanh toàn xe là xe!",
+   "ko": "어떻게 편하게 앉아요, 둘레가 온통 오토바이인데!"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Ở Sài Gòn là vậy đó. Một lát là anh quen liền.",
+   "ko": "사이공은 원래 그래요. 조금만 있으면 금방 익숙해지실 거예요.",
+   "tl_f": "Ở Sài Gòn là vậy đó. Một lát là em quen liền.",
+   "ko_f": "사이공은 원래 그래요. 조금만 있으면 금방 익숙해지실 거예요."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Khoan, em định vượt chiếc xe buýt đó hả? Đừng nha!",
+   "ko": "잠깐, 저 버스를 앞지르려는 거예요? 그러지 마세요!",
+   "tl_f": "Khoan, anh định vượt chiếc xe buýt đó hả? Đừng nha!",
+   "ko_f": "잠깐, 저 버스를 앞지르려는 거예요? 그러지 마세요!"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Hổng vượt thì tối mới tới nơi. Anh nhắm mắt lại đi cho đỡ sợ.",
+   "ko": "앞지르지 않으면 밤이 돼야 도착해요. 덜 무섭게 눈을 감고 계세요.",
+   "tl_f": "Hổng vượt thì tối mới tới nơi. Em nhắm mắt lại đi cho đỡ sợ.",
+   "ko_f": "앞지르지 않으면 밤이 돼야 도착해요. 덜 무섭게 눈을 감고 계세요."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Nhắm mắt còn sợ hơn! … Ủa, qua rồi hả?",
+   "ko": "눈을 감으면 더 무서워요! … 어, 벌써 지나갔어요?"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Qua rồi. Thấy chưa, có gì đâu.",
+   "ko": "지나갔어요. 보세요, 별것 아니잖아요."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Công nhận em chạy giỏi thiệt. Mà sao vai em run run vậy?",
+   "ko": "운전을 정말 잘하시는 건 인정해요. 그런데 어깨가 왜 이렇게 떨려요?",
+   "tl_f": "Công nhận anh chạy giỏi thiệt. Mà sao vai anh run run vậy?",
+   "ko_f": "운전을 정말 잘하시는 건 인정해요. 그런데 어깨가 왜 이렇게 떨려요?"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Tại anh bóp vai em đau vô cùng đó!",
+   "ko": "어깨를 너무 세게 쥐셔서 엄청나게 아파서요!",
+   "tl_f": "Tại em bóp vai anh đau vô cùng đó!",
+   "ko_f": "어깨를 너무 세게 쥐셔서 엄청나게 아파서요!"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Chết, xin lỗi em! Vậy lượt về anh bám tay nắm, em khỏi bị đau nữa.",
+   "ko": "이런, 미안해요! 그럼 돌아갈 때는 손잡이를 잡을게요. 이제 안 아프실 거예요.",
+   "tl_f": "Chết, xin lỗi anh! Vậy lượt về em bám tay nắm, anh khỏi bị đau nữa.",
+   "ko_f": "이런, 미안해요! 그럼 돌아갈 때는 손잡이를 잡을게요. 이제 안 아프실 거예요."
+  }
+ ]
+}

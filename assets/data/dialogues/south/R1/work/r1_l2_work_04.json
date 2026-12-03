@@ -1,0 +1,407 @@
+{
+ "id": "r1_l2_work_04",
+ "region": "R1",
+ "variant": "south",
+ "place": "직장",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "화상 회의 연결",
+ "emoji": "💼",
+ "scene": "화상 회의 연결. 함께 나오는 사람은 같은 팀 동료.",
+ "speakers": {
+  "A": "{name}",
+  "B": "같은 팀 동료"
+ },
+ "register": "polite",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "nghe rõ hông",
+  "tắt tiếng",
+  "thông tin",
+  "vấn đề",
+  "mở máy"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Alô, anh nghe rõ hông?",
+   "rd": "알로, 안 응에 로 홍?",
+   "ko": "여보세요, 잘 들리세요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Alô",
+     "alô",
+     "알로"
+    ],
+    [
+     "rõ",
+     "rõ",
+     "로"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Alô, chị nghe rõ hông?",
+   "rd_f": "알로, 찌 응에 로 홍?",
+   "emoji": "😌"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Nghe rõ. Mà sao hổng thấy mặt em?",
+   "rd": "응에 로. 마 싸오 홍 터이 맛 엠?",
+   "ko": "잘 들려. 근데 왜 얼굴이 안 보이지?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "rõ",
+     "rõ",
+     "로"
+    ],
+    [
+     "hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "mặt",
+     "mặt",
+     "맛"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Dạ, máy em có vấn đề. Chờ em chút.",
+   "rd": "야, 마이 엠 꼬 번 데. 쩌 엠 쭛.",
+   "ko": "네, 컴퓨터에 문제가 있어요. 잠깐만요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "máy",
+     "máy",
+     "마이"
+    ],
+    [
+     "vấn đề",
+     "vấn đề",
+     "번 데"
+    ],
+    [
+     "Chờ",
+     "chờ",
+     "쩌"
+    ],
+    [
+     "chút",
+     "chút",
+     "쭛"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Ừ. Em gởi thông tin cho khách chưa?",
+   "rd": "으. 엠 거이 통 띤 쪼 칵 쯔어?",
+   "ko": "응. 손님한테 정보는 보냈어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "gởi",
+     "gởi",
+     "거이"
+    ],
+    [
+     "thông tin",
+     "thông tin",
+     "통 띤"
+    ],
+    [
+     "khách",
+     "khách",
+     "칵"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Dạ… dạ… rồi.",
+   "rd": "야… 야… 로이.",
+   "ko": "네… 네… 보냈어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Sao tiếng em nhỏ vậy?",
+   "rd": "싸오 띠엥 엠 뇨 버이?",
+   "ko": "왜 목소리가 그렇게 작아?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "nhỏ",
+     "nhỏ",
+     "뇨"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Dạ, tại em đang ở quán cà phê.",
+   "rd": "야, 따이 엠 당 어 꽌 까 페.",
+   "ko": "네, 지금 카페에 있어서요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "quán",
+     "quán",
+     "꽌"
+    ],
+    [
+     "cà phê",
+     "cà phê",
+     "까 페"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Ủa, anh nghe có tiếng sóng biển mà.",
+   "rd": "우어, 안 응에 꼬 띠엥 쏭 비엔 마.",
+   "ko": "어, 파도 소리가 들리는데.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "sóng",
+     "sóng",
+     "쏭"
+    ],
+    [
+     "biển",
+     "biển",
+     "비엔"
+    ]
+   ],
+   "emotion": "surprised",
+   "tl_f": "Ủa, chị nghe có tiếng sóng biển mà.",
+   "rd_f": "우어, 찌 응에 꼬 띠엥 쏭 비엔 마.",
+   "emoji": "😮"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Dạ… quán cà phê gần biển đó anh.",
+   "rd": "야… 꽌 까 페 건 비엔 도 안.",
+   "ko": "네… 바다 근처 카페예요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "quán",
+     "quán",
+     "꽌"
+    ],
+    [
+     "cà phê",
+     "cà phê",
+     "까 페"
+    ],
+    [
+     "gần",
+     "gần",
+     "건"
+    ],
+    [
+     "biển",
+     "biển",
+     "비엔"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Dạ… quán cà phê gần biển đó chị.",
+   "rd_f": "야… 꽌 까 페 건 비엔 도 찌."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Em mở máy lên cho anh coi thử.",
+   "rd": "엠 머 마이 렌 쪼 안 꼬이 트.",
+   "ko": "카메라를 켜서 좀 보여 줘 봐.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mở",
+     "mở",
+     "머"
+    ],
+    [
+     "máy",
+     "máy",
+     "마이"
+    ],
+    [
+     "thử",
+     "thử",
+     "트"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Em mở máy lên cho chị coi thử.",
+   "rd_f": "엠 머 마이 렌 쪼 찌 꼬이 트."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Dạ thôi, em tắt tiếng chút nha, sóng… à, quán ồn quá.",
+   "rd": "야 토이, 엠 딱 띠엥 쭛 냐, 쏭… 아, 꽌 온 꽈.",
+   "ko": "아니에요, 잠깐 소리를 끌게요, 파도… 아니, 카페가 너무 시끄러워서요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tắt",
+     "tắt",
+     "딱"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "chút",
+     "chút",
+     "쭛"
+    ],
+    [
+     "sóng",
+     "sóng",
+     "쏭"
+    ],
+    [
+     "quán",
+     "quán",
+     "꽌"
+    ],
+    [
+     "ồn",
+     "ồn",
+     "온"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Thôi được rồi. Nhớ đem hải sản về cho cả nhóm là được.",
+   "rd": "토이 득 로이. 녀 뎀 하이 산 베 쪼 까 뇸 라 득.",
+   "ko": "됐어. 팀 사람들 몫으로 해산물만 사 오면 돼.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Nhớ",
+     "nhớ",
+     "녀"
+    ],
+    [
+     "đem",
+     "đem",
+     "뎀"
+    ],
+    [
+     "hải sản",
+     "hải sản",
+     "하이 산"
+    ],
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "nhóm",
+     "nhóm",
+     "뇸"
+    ]
+   ],
+   "emotion": "gentle"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

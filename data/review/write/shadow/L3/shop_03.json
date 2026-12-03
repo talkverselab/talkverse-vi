@@ -1,0 +1,116 @@
+{
+ "id": "shop_03",
+ "level": "L3",
+ "part": "쇼핑·맛집",
+ "title": "기념품 고르기",
+ "b": "기념품 가게 주인",
+ "writer": "claude",
+ "expressions": [
+  "búp bê",
+  "trang trí",
+  "mẫu",
+  "ngựa",
+  "thuyền",
+  "cặp",
+  "tùy",
+  "nhét"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Con cứ coi thoải mái nha. Mua quà đem về hả?",
+   "ko": "편하게 구경해. 가져갈 선물을 사려고?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Dạ. Con muốn mua quà cho mấy đứa bạn, mà hổng biết chọn cái gì.",
+   "ko": "네. 친구들 선물을 사고 싶은데 뭘 골라야 할지 모르겠어요."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Bạn con là con trai hay con gái?",
+   "ko": "친구들이 남자야, 여자야?"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Dạ có cả hai. Tổng cộng sáu đứa.",
+   "ko": "둘 다 있어요. 모두 여섯 명이에요."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Vậy con coi mấy con búp bê mặc áo dài này. Con gái thích lắm.",
+   "ko": "그럼 아오자이를 입은 이 인형들을 봐. 여자아이들이 아주 좋아해."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Dễ thương ghê. Còn mẫu nào cho con trai hông cô?",
+   "ko": "정말 귀여워요. 남자한테 줄 만한 것도 있어요?"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Có con ngựa gỗ, hay chiếc thuyền nhỏ này. Để trang trí bàn làm việc đẹp lắm.",
+   "ko": "나무 말이 있고 이 작은 배도 있어. 책상을 꾸미기에 아주 예뻐."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Chiếc thuyền đẹp ghê. Cái này làm bằng tay hả cô?",
+   "ko": "배가 정말 예뻐요. 이건 손으로 만든 거예요?"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Bằng tay hết. Chồng cô làm đó, một chiếc mất hai ngày.",
+   "ko": "전부 손으로 만들었어. 우리 남편이 만드는데 하나에 이틀이 걸려."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Vậy con lấy ba chiếc thuyền, ba con búp bê.",
+   "ko": "그럼 배 세 개랑 인형 세 개를 살게요."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Mua vậy thì cô tặng con một cặp đũa. Màu nào tùy con chọn.",
+   "ko": "그렇게 사면 젓가락 한 벌을 덤으로 줄게. 색은 네가 마음대로 골라."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Dạ con cảm ơn cô. Mà cô gói kỹ giùm con nha, con sợ gãy.",
+   "ko": "감사합니다. 그런데 꼼꼼하게 싸 주세요. 부러질까 봐 걱정돼요."
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Yên tâm. Cô bọc giấy rồi con nhét vô giữa đống quần áo là an toàn.",
+   "ko": "걱정 마. 내가 종이로 쌀 테니까 옷 더미 한가운데에 끼워 넣으면 안전해."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Dạ. Mà vali của con nhỏ lắm, hổng biết có nhét hết hông.",
+   "ko": "네. 그런데 제 여행 가방이 아주 작아서 다 들어갈지 모르겠어요."
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Vậy cô bán luôn cho con cái túi vải này, đẹp mà rẻ.",
+   "ko": "그럼 이 천 가방도 팔게. 예쁘고 싸."
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Trời, cô bán hàng giỏi quá. Con vô mua quà cho bạn mà giờ thành mua cho con luôn rồi!",
+   "ko": "세상에, 장사를 정말 잘하시네요. 친구 선물을 사러 들어왔는데 이제는 제 것까지 사게 됐어요!"
+  }
+ ]
+}

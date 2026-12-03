@@ -1,0 +1,182 @@
+{
+ "id": "friend_03",
+ "level": "L3",
+ "part": "친구",
+ "title": "생일 깜짝 준비",
+ "b": "같이 준비하는 친구",
+ "writer": "claude",
+ "expressions": [
+  "tổ chức",
+  "nói dối",
+  "phát hiện",
+  "giải thích",
+  "nghi ngờ",
+  "sự thật",
+  "xuất hiện",
+  "hoàn toàn"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Nè, thứ bảy này mình tổ chức sinh nhật bất ngờ cho Lan nha.",
+   "ko": "있잖아, 이번 토요일에 란한테 깜짝 생일 파티를 열어 주자."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Hay đó. Nhưng Lan tinh lắm, chỉ cần mình lỡ miệng là phát hiện liền.",
+   "ko": "좋은 생각이야. 그런데 란은 눈치가 빨라서 우리가 말실수만 해도 바로 알아챌 거야."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Bởi vậy tui mới cần bạn. Bạn rủ Lan đi cà phê, tui ở nhà chuẩn bị.",
+   "ko": "그래서 네가 필요한 거야. 네가 란을 카페에 데려가면 나는 집에서 준비할게."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Vậy là tui phải nói dối hả? Tui nói dối dở lắm, mặt tui đỏ liền.",
+   "ko": "그럼 내가 거짓말을 해야 하는 거야? 나는 거짓말을 정말 못해. 얼굴이 금방 빨개져."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Đâu phải nói dối, chỉ là chưa nói sự thật thôi.",
+   "ko": "거짓말이 아니라 아직 사실을 말하지 않는 것뿐이야."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Nghe cũng có lý. Mà nếu Lan hỏi sao tự nhiên rủ đi cà phê thì sao?",
+   "ko": "듣고 보니 그럴듯하네. 그런데 란이 왜 갑자기 카페에 가자고 하느냐고 물으면 어떡해?"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Thì bạn giải thích là bạn muốn tập nói tiếng Việt. Hoàn toàn hợp lý mà.",
+   "ko": "그러면 베트남어 말하기를 연습하고 싶다고 설명해. 완전히 말이 되잖아."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Ừ ha. Vậy mấy giờ tui dẫn Lan về?",
+   "ko": "그렇네. 그럼 몇 시에 란을 데리고 돌아와?"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Sáu giờ. Đừng về sớm nha, tui thổi bong bóng chậm lắm.",
+   "ko": "6시. 일찍 오지 마, 나는 풍선을 아주 느리게 불거든."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Còn bánh kem thì ai mua?",
+   "ko": "케이크는 누가 사?"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Tui đặt rồi. Chỉ sợ Lan nghi ngờ rồi tự nhiên xuất hiện ở nhà thôi.",
+   "ko": "내가 주문했어. 란이 의심해서 갑자기 집에 나타날까 봐 그게 걱정이야."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Vậy tui sẽ kêu thêm một ly nữa để giữ Lan lại.",
+   "ko": "그럼 내가 한 잔을 더 시켜서 란을 붙잡아 둘게."
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Giỏi. Mà khoan, hôm qua bạn có nói gì với Lan chưa?",
+   "ko": "잘한다. 그런데 잠깐, 어제 란한테 무슨 말을 하지는 않았지?"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Chưa… Tui chỉ hỏi Lan thích bánh vị gì thôi.",
+   "ko": "안 했어… 란한테 무슨 맛 케이크를 좋아하느냐고만 물어봤어."
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Trời ơi! Vậy là lộ hết trơn rồi còn gì!",
+   "ko": "아이고! 그럼 다 들킨 거잖아!"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Hèn chi Lan cười hoài rồi nói «thứ bảy gặp nha»…",
+   "ko": "어쩐지 란이 계속 웃으면서 «토요일에 봐»라고 하더라…"
+  }
+ ],
+ "para_raw": {
+  "1": [
+   "Ê, thứ bảy này mình làm sinh nhật bất ngờ cho Lan nha.",
+   "Nè, thứ bảy này mình bày trò tổ chức sinh nhật cho Lan nha."
+  ],
+  "2": [
+   "Được á. Mà Lan nhạy lắm, hở ra một chút là biết liền.",
+   "Hay đó. Có điều Lan tinh vi lắm, mình mà lỡ lời là bị phát hiện ngay."
+  ],
+  "3": [
+   "Thế nên tui mới nhờ bạn. Bạn kéo Lan đi cà phê, để tui ở nhà lo chuẩn bị.",
+   "Cho nên tui mới cần bạn. Bạn rủ Lan ra quán cà phê, tui ở nhà sắp xếp."
+  ],
+  "4": [
+   "Vậy là tui phải nói xạo hả? Tui nói xạo tệ lắm, mặt đỏ bừng lên liền.",
+   "Ủa vậy là tui phải nói dối hả? Tui nói dối dở tệ, nhìn mặt là biết liền."
+  ],
+  "5": [
+   "Có nói dối đâu, chỉ là mình giấu bớt sự thật thôi.",
+   "Đâu có nói dối, chỉ là chưa kể hết sự thật thôi mà."
+  ],
+  "6": [
+   "Nghe cũng đúng. Mà lỡ Lan hỏi sao tự nhiên rủ đi cà phê thì tính sao?",
+   "Nghe cũng hợp lý. Mà nếu Lan thắc mắc sao tự nhiên rủ đi cà phê thì sao ta?"
+  ],
+  "7": [
+   "Thì bạn cứ nói là muốn tập nói tiếng Việt. Quá là hợp lý luôn.",
+   "Thì bạn bảo là muốn luyện nói tiếng Việt. Nghe thuận tai mà."
+  ],
+  "8": [
+   "Ừ ha. Vậy mấy giờ tui đưa Lan về?",
+   "Đúng rồi. Vậy tầm mấy giờ tui dẫn Lan về nhà?"
+  ],
+  "9": [
+   "Sáu giờ nha. Đừng có về sớm đó, tui thổi bong bóng lâu lắm.",
+   "Sáu giờ. Đừng về sớm nha, tui thổi bong bóng chậm rì hà."
+  ],
+  "10": [
+   "Còn bánh kem thì ai lo mua?",
+   "Còn chuyện bánh kem thì ai đặt mua vậy?"
+  ],
+  "11": [
+   "Tui đặt rồi. Chỉ sợ Lan nghi rồi tự nhiên chạy về nhà thôi.",
+   "Tui đặt xong rồi. Chỉ lo Lan nghi ngờ rồi bất ngờ xuất hiện ở nhà."
+  ],
+  "12": [
+   "Vậy tui sẽ gọi thêm ly nữa để kéo dài thời gian với Lan.",
+   "Vậy tui kêu thêm ly nước nữa để giữ chân Lan lại."
+  ],
+  "13": [
+   "Thông minh. Mà khoan, hôm qua bạn có nói gì với Lan chưa vậy?",
+   "Được đó. Mà khoan, hôm qua bạn có lỡ nói gì cho Lan biết chưa?"
+  ],
+  "14": [
+   "Chưa... Tui chỉ hỏi Lan thích ăn bánh vị gì thôi.",
+   "Chưa mà... Tui mới chỉ hỏi Lan thích bánh vị nào thôi."
+  ],
+  "15": [
+   "Trời đất! Vậy là lộ hết sạch sành sanh rồi còn gì!",
+   "Trời ơi! Vậy là bị lộ hết trơn hết trọi rồi!"
+  ],
+  "16": [
+   "Hèn gì Lan cứ cười suốt rồi nói «thứ bảy gặp nha»...",
+   "Hèn chi Lan cứ cười hoài rồi bảo là «thứ bảy gặp nha»..."
+  ]
+ }
+}

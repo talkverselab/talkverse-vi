@@ -1,0 +1,167 @@
+{
+ "id": "friend_02",
+ "level": "L3",
+ "part": "친구",
+ "title": "친구 집에 초대받은 날",
+ "b": "집으로 초대한 친구",
+ "writer": "claude",
+ "expressions": [
+  "thoải mái",
+  "đừng ngại",
+  "xung quanh",
+  "trang trí",
+  "cha mẹ",
+  "ngày xưa",
+  "bạn bè",
+  "hỏi thăm"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Vô nhà đi bạn, cứ thoải mái nha. Nhà tui đông người nên hơi ồn.",
+   "ko": "들어와, 편하게 있어. 우리 집은 식구가 많아서 좀 시끄러워."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Có sao đâu, đông mới vui. Ủa, nhà bạn trang trí đẹp quá vậy?",
+   "ko": "괜찮아, 많아야 재미있지. 어, 집을 왜 이렇게 예쁘게 꾸몄어?"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Tại tuần sau là đám giỗ ông nội, cả nhà dọn dẹp từ hôm qua tới giờ.",
+   "ko": "다음 주가 할아버지 제사라서 온 식구가 어제부터 지금까지 치우고 있어."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Vậy hả? Tui tới lúc này có phiền mọi người hông?",
+   "ko": "그래? 내가 이럴 때 와서 다들 번거롭지 않을까?"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Đừng ngại. Cha mẹ tui thích có khách lắm, nãy giờ cứ hỏi thăm bạn hoài.",
+   "ko": "부담 갖지 마. 우리 부모님은 손님 오는 걸 정말 좋아하셔서 아까부터 계속 네 안부를 물으셨어."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Thiệt hả? Vậy tui phải chào cho đàng hoàng mới được.",
+   "ko": "정말? 그럼 제대로 인사를 드려야겠네."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ba ơi, bạn con tới rồi nè. Bạn ngồi đây đi, ba tui hay kể chuyện ngày xưa lắm.",
+   "ko": "아빠, 내 친구 왔어요. 여기 앉아, 우리 아빠는 옛날이야기를 자주 하셔."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Tui thích nghe lắm. Mà tui nghe chưa giỏi, chắc phải nhờ bạn giải thích thêm.",
+   "ko": "나는 듣는 걸 좋아해. 그런데 아직 잘 못 알아들어서 네가 더 설명해 줘야 할 것 같아."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Yên tâm. Ba tui nói chậm lắm, một câu chuyện mà kể cả tiếng đồng hồ.",
+   "ko": "걱정 마. 우리 아빠는 말이 아주 느려서 이야기 하나를 한 시간 내내 하셔."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Ha ha. Mà xung quanh nhà bạn nhiều cây ghê, mát thiệt.",
+   "ko": "하하. 그런데 너희 집 둘레에는 나무가 정말 많다. 진짜 시원해."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Ông nội tui trồng hết đó. Cây xoài kia còn lớn tuổi hơn tui nữa.",
+   "ko": "우리 할아버지가 다 심으셨어. 저 망고나무는 나보다 나이가 많아."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Vậy chắc trái nhiều lắm ha?",
+   "ko": "그럼 열매도 많이 열리겠네?"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Nhiều lắm, ăn hổng hết nên bạn bè tới chơi là má tui bắt xách về.",
+   "ko": "엄청 많아. 다 못 먹으니까 친구들이 놀러 오면 엄마가 싸 들고 가게 하셔."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Vậy bữa nay tui cũng được xách về hả?",
+   "ko": "그럼 오늘은 나도 들고 가는 거야?"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Chắc chắn rồi. Má tui để sẵn một bịch ngoài cửa kìa.",
+   "ko": "당연하지. 엄마가 벌써 한 봉지를 문 앞에 내놓으셨어."
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Trời, tui chưa kịp chào mà đã có quà rồi!",
+   "ko": "세상에, 인사도 드리기 전에 벌써 선물이 생겼네!"
+  }
+ ],
+ "para_raw": {
+  "1": [
+   "Vô nhà đi bạn, cứ tự nhiên nha. Nhà tui đông người nên hơi nhốn nháo.",
+   "Vào nhà đi bạn, đừng khách sáo. Nhà tui đông nên hơi ồn ào xíu."
+  ],
+  "2": [
+   "Không sao đâu, đông mới xôm. Ủa, nhà bạn bày biện đẹp dữ vậy?"
+  ],
+  "3": [
+   "Tại tuần sau giỗ ông nội tui, nên cả nhà dọn dẹp từ hôm qua tới giờ."
+  ],
+  "4": [
+   "Vậy hả? Tui ghé lúc này có làm phiền mọi người hông?"
+  ],
+  "5": [
+   "Đừng ngại. Ba mẹ tui khoái có khách lắm, nãy giờ cứ nhắc bạn hoài."
+  ],
+  "6": [
+   "Vậy thiệt hả? Để tui ra chào hỏi cho đàng hoàng mới được."
+  ],
+  "7": [
+   "Ba ơi, bạn con tới rồi nè. Bạn ngồi đây đi, ba tui hay kể chuyện hồi xưa lắm."
+  ],
+  "8": [
+   "Tui khoái nghe lắm. Mà tui nghe chưa thạo, chắc nhờ bạn giải thích giùm nha."
+  ],
+  "9": [
+   "Yên tâm đi. Ba tui nói chậm rì, một câu chuyện mà kể cả tiếng đồng hồ."
+  ],
+  "10": [
+   "Ha ha. Mà quanh nhà bạn nhiều cây quá, mát mẻ thiệt."
+  ],
+  "11": [
+   "Ông nội tui trồng hết đó. Cây xoài kia còn già hơn tui nữa."
+  ],
+  "12": [
+   "Vậy chắc ra nhiều trái lắm ha?"
+  ],
+  "13": [
+   "Nhiều lắm, ăn hổng xuể nên bạn bè tới chơi là má tui bắt mang về."
+  ],
+  "14": [
+   "Vậy hôm nay tui cũng được xách về hả?"
+  ],
+  "15": [
+   "Chắc chắn rồi. Má tui chuẩn bị sẵn một bịch ở ngoài cửa kìa."
+  ],
+  "16": [
+   "Trời, tui còn chưa kịp chào mà đã có quà rồi!"
+  ]
+ }
+}

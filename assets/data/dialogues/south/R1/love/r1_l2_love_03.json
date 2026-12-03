@@ -1,0 +1,443 @@
+{
+ "id": "r1_l2_love_03",
+ "region": "R1",
+ "variant": "south",
+ "place": "연애",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "약속에 늦은 날",
+ "emoji": "💕",
+ "scene": "약속에 늦은 날. 함께 나오는 사람은 기다리고 있던 데이트 상대.",
+ "speakers": {
+  "A": "{name}",
+  "B": "기다리고 있던 데이트 상대"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "kẹt xe",
+  "ngủ quên",
+  "biết ngay mà",
+  "muốn chết",
+  "đền"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Anh tới trễ nửa tiếng rồi đó.",
+   "rd": "안 떠이 쩨 느어 띠엥 로이 도.",
+   "ko": "30분이나 늦었어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "trễ",
+     "trễ",
+     "쩨"
+    ],
+    [
+     "nửa",
+     "nửa",
+     "느어"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Em tới trễ nửa tiếng rồi đó.",
+   "rd_f": "엠 떠이 쩨 느어 띠엥 로이 도.",
+   "emoji": "😌"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Xin lỗi em, kẹt xe quá trời luôn.",
+   "rd": "씬 로이 엠, 깻 쎄 꽈 쩌이 루온.",
+   "ko": "미안해요, 길이 엄청 막혔어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Xin lỗi",
+     "xin lỗi",
+     "씬 로이"
+    ],
+    [
+     "kẹt",
+     "kẹt",
+     "깻"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Xin lỗi anh, kẹt xe quá trời luôn.",
+   "rd_f": "씬 로이 안, 깻 쎄 꽈 쩌이 루온."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Kẹt xe hả? Sao tóc anh còn ướt vậy?",
+   "rd": "깻 쎄 하? 싸오 똑 안 꼰 으엇 버이?",
+   "ko": "길이 막혔다고요? 그런데 머리는 왜 젖어 있어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Kẹt",
+     "kẹt",
+     "깻"
+    ],
+    [
+     "Sao tóc",
+     "sao tóc",
+     "싸오 똑"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "ướt",
+     "ướt",
+     "으엇"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Kẹt xe hả? Sao tóc em còn ướt vậy?",
+   "rd_f": "깻 쎄 하? 싸오 똑 엠 꼰 으엇 버이?",
+   "lemmas_f": [
+    [
+     "Kẹt",
+     "kẹt",
+     "깻"
+    ],
+    [
+     "tóc",
+     "tóc",
+     "똑"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "ướt",
+     "ướt",
+     "으엇"
+    ]
+   ],
+   "emoji": "😌"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Ờ… tại anh ngủ quên, mới gội đầu xong.",
+   "rd": "어… 따이 안 응우 꾸엔, 머이 고이 더우 쏭.",
+   "ko": "어… 사실 늦잠을 자서 방금 머리를 감고 나왔어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "ngủ",
+     "ngủ",
+     "응우"
+    ],
+    [
+     "quên",
+     "quên",
+     "꾸엔"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "gội",
+     "gội",
+     "고이"
+    ],
+    [
+     "đầu",
+     "đầu",
+     "더우"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Ờ… tại em ngủ quên, mới gội đầu xong.",
+   "rd_f": "어… 따이 엠 응우 꾸엔, 머이 고이 더우 쏭."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Biết ngay mà.",
+   "rd": "비엣 응아이 마.",
+   "ko": "그럴 줄 알았어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Biết",
+     "biết",
+     "비엣"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Em giận hả?",
+   "rd": "엠 연 하?",
+   "ko": "화났어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "giận",
+     "giận",
+     "연"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Anh giận hả?",
+   "rd_f": "안 연 하?",
+   "emoji": "🥰"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Giận chứ. Đứng chờ mỏi chân muốn chết.",
+   "rd": "연 쯔. 등 쩌 모이 쩐 무온 쩻.",
+   "ko": "화났죠. 서서 기다리느라 다리가 아파 죽겠어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Giận",
+     "giận",
+     "연"
+    ],
+    [
+     "Đứng",
+     "đứng",
+     "등"
+    ],
+    [
+     "chờ",
+     "chờ",
+     "쩌"
+    ],
+    [
+     "mỏi",
+     "mỏi",
+     "모이"
+    ],
+    [
+     "chân",
+     "chân",
+     "쩐"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "chết",
+     "chết",
+     "쩻"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Vậy để anh đền. Em muốn ăn gì cũng được.",
+   "rd": "버이 데 안 덴. 엠 무온 안 이 꿍 득.",
+   "ko": "그럼 내가 갚을게요. 먹고 싶은 건 뭐든 좋아요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "đền",
+     "đền",
+     "덴"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Vậy để em đền. Anh muốn ăn gì cũng được.",
+   "rd_f": "버이 데 엠 덴. 안 무온 안 이 꿍 득."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Gì cũng được hả? Nói rồi đó nha.",
+   "rd": "이 꿍 득 하? 노이 로이 도 냐.",
+   "ko": "뭐든요? 말했어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Gì",
+     "gì",
+     "이"
+    ],
+    [
+     "Nói",
+     "nói",
+     "노이"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Ừ, nói rồi.",
+   "rd": "으, 노이 로이.",
+   "ko": "네, 말했어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Vậy lẩu hải sản, loại mắc nhứt.",
+   "rd": "버이 러우 하이 산, 로아이 막 늣.",
+   "ko": "그럼 해물 전골, 제일 비싼 걸로요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "lẩu",
+     "lẩu",
+     "러우"
+    ],
+    [
+     "hải sản",
+     "hải sản",
+     "하이 산"
+    ],
+    [
+     "loại",
+     "loại",
+     "로아이"
+    ],
+    [
+     "mắc",
+     "mắc",
+     "막"
+    ],
+    [
+     "nhứt",
+     "nhứt",
+     "늣"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Lần sau anh đặt ba cái đồng hồ báo thức luôn.",
+   "rd": "런 싸우 안 닷 바 까이 동 호 바오 특 루온.",
+   "ko": "다음에는 알람을 세 개 맞춰야겠네요.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Lần",
+     "lần",
+     "런"
+    ],
+    [
+     "đặt",
+     "đặt",
+     "닷"
+    ],
+    [
+     "đồng hồ",
+     "đồng hồ",
+     "동 호"
+    ],
+    [
+     "báo thức",
+     "báo thức",
+     "바오 특"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Lần sau em đặt ba cái đồng hồ báo thức luôn.",
+   "rd_f": "런 싸우 엠 닷 바 까이 동 호 바오 특 루온."
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "기다리고 있던 데이트 상대(남자)"
+ },
+ "b_gender_f": "male"
+}

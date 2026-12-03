@@ -1,0 +1,144 @@
+{
+ "id": "love_03",
+ "level": "L3",
+ "part": "연애·남녀 관계",
+ "title": "약속에 늦은 날",
+ "b": "기다리고 있던 데이트 상대",
+ "writer": "claude",
+ "expressions": [
+  "chờ đợi",
+  "giải thích",
+  "tai nạn",
+  "di chuyển",
+  "thông cảm",
+  "tức",
+  "phạt",
+  "xứng đáng"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Anh tới rồi hả? Em chờ đợi ở đây bốn mươi phút rồi đó.",
+   "ko": "이제 오셨어요? 저 여기서 40분을 기다렸어요.",
+   "tl_f": "Em tới rồi hả? Anh chờ đợi ở đây bốn mươi phút rồi đó.",
+   "ko_f": "이제 오셨어요? 저 여기서 40분을 기다렸어요."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Anh xin lỗi em nhiều lắm. Cho anh giải thích một chút nha.",
+   "ko": "정말 미안해요. 잠깐만 설명할게요.",
+   "tl_f": "Em xin lỗi anh nhiều lắm. Cho em giải thích một chút nha.",
+   "ko_f": "정말 미안해요. 잠깐만 설명할게요."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Em nghe nè. Mà đừng nói là tại kẹt xe nha, lý do đó em nghe hoài rồi.",
+   "ko": "들을게요. 그런데 길이 막혀서라고는 하지 마세요. 그 핑계는 너무 많이 들었어요.",
+   "tl_f": "Anh nghe nè. Mà đừng nói là tại kẹt xe nha, lý do đó anh nghe hoài rồi.",
+   "ko_f": "들을게요. 그런데 길이 막혀서라고는 하지 마세요. 그 핑계는 너무 많이 들었어요."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Hổng phải kẹt xe. Trên đường có một vụ tai nạn nhỏ, xe hổng di chuyển được.",
+   "ko": "길이 막힌 게 아니에요. 오는 길에 작은 사고가 나서 차들이 움직이지 못했어요."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Tai nạn hả? Anh có sao hông?",
+   "ko": "사고요? 다친 데는 없어요?",
+   "tl_f": "Tai nạn hả? Em có sao hông?",
+   "ko_f": "사고요? 다친 데는 없어요?"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Anh hổng sao. Có một cô làm đổ nguyên giỏ trái cây ra đường, anh xuống lượm phụ.",
+   "ko": "저는 괜찮아요. 어떤 아주머니가 과일 바구니를 길에 통째로 쏟으셔서 제가 내려서 줍는 걸 도왔어요.",
+   "tl_f": "Em hổng sao. Có một cô làm đổ nguyên giỏ trái cây ra đường, em xuống lượm phụ.",
+   "ko_f": "저는 괜찮아요. 어떤 아주머니가 과일 바구니를 길에 통째로 쏟으셔서 제가 내려서 줍는 걸 도왔어요."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Thiệt hả? Nghe giống trong phim quá.",
+   "ko": "정말요? 꼭 영화 같은 이야기네요."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Thiệt mà. Cô còn cho anh hai trái xoài nè, em coi.",
+   "ko": "진짜예요. 아주머니가 망고 두 개도 주셨어요. 보세요.",
+   "tl_f": "Thiệt mà. Cô còn cho em hai trái xoài nè, anh coi.",
+   "ko_f": "진짜예요. 아주머니가 망고 두 개도 주셨어요. 보세요."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Có xoài thiệt ha. Vậy thì em thông cảm được.",
+   "ko": "정말 망고가 있네요. 그럼 이해할 수 있어요.",
+   "tl_f": "Có xoài thiệt ha. Vậy thì anh thông cảm được.",
+   "ko_f": "정말 망고가 있네요. 그럼 이해할 수 있어요."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Em hết tức chưa?",
+   "ko": "이제 화가 풀렸어요?",
+   "tl_f": "Anh hết tức chưa?",
+   "ko_f": "이제 화가 풀렸어요?"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Hết một nửa. Nửa còn lại là tại anh hổng nhắn cho em một tiếng.",
+   "ko": "반은 풀렸어요. 나머지 반은 저한테 문자 한 통 안 보내셔서예요.",
+   "tl_f": "Hết một nửa. Nửa còn lại là tại em hổng nhắn cho anh một tiếng.",
+   "ko_f": "반은 풀렸어요. 나머지 반은 저한테 문자 한 통 안 보내셔서예요."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Tại tay anh dơ quá, toàn là nước xoài, hổng cầm điện thoại được.",
+   "ko": "손이 너무 더러웠어요. 온통 망고즙이라 휴대폰을 잡을 수가 없었어요.",
+   "tl_f": "Tại tay em dơ quá, toàn là nước xoài, hổng cầm điện thoại được.",
+   "ko_f": "손이 너무 더러웠어요. 온통 망고즙이라 휴대폰을 잡을 수가 없었어요."
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Thôi được. Nhưng anh vẫn bị phạt nha.",
+   "ko": "알았어요. 그래도 벌은 받으셔야 해요.",
+   "tl_f": "Thôi được. Nhưng em vẫn bị phạt nha.",
+   "ko_f": "알았어요. 그래도 벌은 받으셔야 해요."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Phạt gì anh cũng chịu, em xứng đáng được vậy mà.",
+   "ko": "어떤 벌이든 받을게요. 당신은 그럴 자격이 있어요.",
+   "tl_f": "Phạt gì em cũng chịu, anh xứng đáng được vậy mà.",
+   "ko_f": "어떤 벌이든 받을게요. 당신은 그럴 자격이 있어요."
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Vậy anh gọt hai trái xoài này cho em ăn liền đi.",
+   "ko": "그럼 이 망고 두 개를 지금 바로 깎아 주세요.",
+   "tl_f": "Vậy em gọt hai trái xoài này cho anh ăn liền đi.",
+   "ko_f": "그럼 이 망고 두 개를 지금 바로 깎아 주세요."
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Trời, phạt kiểu này thì ngày nào anh cũng muốn trễ!",
+   "ko": "세상에, 이런 벌이라면 날마다 늦고 싶네요!",
+   "tl_f": "Trời, phạt kiểu này thì ngày nào em cũng muốn trễ!",
+   "ko_f": "세상에, 이런 벌이라면 날마다 늦고 싶네요!"
+  }
+ ]
+}

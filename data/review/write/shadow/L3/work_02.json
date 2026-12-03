@@ -1,0 +1,116 @@
+{
+ "id": "work_02",
+ "level": "L3",
+ "part": "학교·직장",
+ "title": "숙제 도와주기",
+ "b": "같이 공부하는 친구",
+ "writer": "claude",
+ "expressions": [
+  "giải thích",
+  "tức là",
+  "sử dụng",
+  "phức tạp",
+  "thông minh",
+  "dễ dàng",
+  "hoàn toàn",
+  "thắc mắc"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Bạn làm bài tập ngữ pháp chưa? Tui có một thắc mắc mà nghĩ hoài hổng ra.",
+   "ko": "문법 숙제 했어? 궁금한 게 하나 있는데 아무리 생각해도 모르겠어."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Tui làm xong rồi. Bạn kẹt chỗ nào, tui giải thích cho.",
+   "ko": "나는 다 했어. 어디서 막혔어? 내가 설명해 줄게."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Câu số ba đó. Sao chỗ này sử dụng «được» mà hổng phải «bị»?",
+   "ko": "3번 문제야. 여기는 왜 «bị»가 아니라 «được»을 쓰는 거야?"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "À, «được» là chuyện tốt, «bị» là chuyện xấu. Tức là được khen, bị la.",
+   "ko": "아, «được»은 좋은 일이고 «bị»는 나쁜 일이야. 그러니까 칭찬은 «được», 꾸중은 «bị»야."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Ủa, bạn là người nước ngoài mà giải thích còn dễ hiểu hơn cô giáo.",
+   "ko": "어, 너는 외국 사람인데 선생님보다 더 알기 쉽게 설명하네."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Tại tui cũng từng sai y như vậy. Sai nhiều thì nhớ lâu.",
+   "ko": "나도 똑같이 틀린 적이 있어서 그래. 많이 틀리면 오래 기억해."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Thông minh ghê. Vậy câu số năm thì sao? Câu này phức tạp quá.",
+   "ko": "똑똑하다. 그럼 5번은? 이 문제는 너무 복잡해."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Câu này dài thôi chứ hổng khó. Bạn chia ra làm hai phần là dễ dàng liền.",
+   "ko": "이건 길기만 하고 어렵지는 않아. 두 부분으로 나누면 금방 쉬워져."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Chia ở đâu?",
+   "ko": "어디서 나눠?"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Ở chữ «nhưng». Phần trước nói lý do, phần sau nói kết quả.",
+   "ko": "«nhưng»에서. 앞부분은 까닭을 말하고 뒷부분은 결과를 말해."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "À, tui hiểu rồi! Hoàn toàn khác với cách tui nghĩ.",
+   "ko": "아, 알았다! 내가 생각한 방식이랑 완전히 다르네."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Giờ tới lượt bạn giúp tui. Tui nghe người ta nói lẹ là hổng hiểu gì hết.",
+   "ko": "이제 네가 나를 도와줄 차례야. 나는 사람들이 빨리 말하면 하나도 못 알아들어."
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Cái đó dễ. Bạn cứ nói «nói chậm lại giùm tui» là xong.",
+   "ko": "그건 쉬워. «천천히 좀 말해 주세요»라고만 하면 끝이야."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Tui nói rồi, mà người ta lại nói lớn hơn chứ hổng chậm hơn.",
+   "ko": "말해 봤는데, 사람들이 더 천천히가 아니라 더 크게 말해."
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Ha ha, ở đây ai cũng vậy đó. Vậy mỗi ngày tui nói chuyện với bạn mười phút nha.",
+   "ko": "하하, 여기 사람들은 다 그래. 그럼 내가 날마다 10분씩 너랑 이야기해 줄게."
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Chốt. Bạn dạy tui nghe, tui dạy bạn ngữ pháp tiếng của bạn!",
+   "ko": "좋아, 정했어. 너는 나한테 듣기를 가르치고 나는 너한테 네 나라 말 문법을 가르칠게!"
+  }
+ ]
+}

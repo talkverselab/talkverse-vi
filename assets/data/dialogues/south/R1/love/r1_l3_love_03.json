@@ -1,0 +1,680 @@
+{
+ "id": "r1_l3_love_03",
+ "region": "R1",
+ "variant": "south",
+ "place": "연애",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "약속에 늦은 날",
+ "emoji": "💕",
+ "scene": "약속에 늦은 날. 함께 나오는 사람은 기다리고 있던 데이트 상대.",
+ "speakers": {
+  "A": "{name}",
+  "B": "기다리고 있던 데이트 상대"
+ },
+ "register": "casual",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "chờ đợi",
+  "giải thích",
+  "tai nạn",
+  "di chuyển",
+  "thông cảm",
+  "tức",
+  "phạt",
+  "xứng đáng"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Anh tới rồi hả? Em chờ đợi ở đây bốn mươi phút rồi đó.",
+   "rd": "안 떠이 로이 하? 엠 쩌 더이 어 더이 본 므어이 풋 로이 도.",
+   "ko": "이제 오셨어요? 저 여기서 40분을 기다렸어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chờ đợi",
+     "chờ đợi",
+     "쩌 더이"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "bốn mươi",
+     "bốn mươi",
+     "본 므어이"
+    ],
+    [
+     "phút",
+     "phút",
+     "풋"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Em tới rồi hả? Anh chờ đợi ở đây bốn mươi phút rồi đó.",
+   "rd_f": "엠 떠이 로이 하? 안 쩌 더이 어 더이 본 므어이 풋 로이 도.",
+   "emoji": "😌"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Anh xin lỗi em nhiều lắm. Cho anh giải thích một chút nha.",
+   "rd": "안 씬 로이 엠 니에우 람. 쪼 안 야이 틱 못 쭛 냐.",
+   "ko": "정말 미안해요. 잠깐만 설명할게요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "xin lỗi",
+     "xin lỗi",
+     "씬 로이"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ],
+    [
+     "giải thích",
+     "giải thích",
+     "야이 틱"
+    ],
+    [
+     "một chút",
+     "một chút",
+     "못 쭛"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Em xin lỗi anh nhiều lắm. Cho em giải thích một chút nha.",
+   "rd_f": "엠 씬 로이 안 니에우 람. 쪼 엠 야이 틱 못 쭛 냐.",
+   "emoji": "😊"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Em nghe nè. Mà đừng nói là tại kẹt xe nha, lý do đó em nghe hoài rồi.",
+   "rd": "엠 응에 네. 마 등 노이 라 따이 깻 쎄 냐, 리 요 도 엠 응에 호아이 로이.",
+   "ko": "들을게요. 그런데 길이 막혀서라고는 하지 마세요. 그 핑계는 너무 많이 들었어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "kẹt",
+     "kẹt",
+     "깻"
+    ],
+    [
+     "lý do",
+     "lý do",
+     "리 요"
+    ],
+    [
+     "hoài",
+     "hoài",
+     "호아이"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Anh nghe nè. Mà đừng nói là tại kẹt xe nha, lý do đó anh nghe hoài rồi.",
+   "rd_f": "안 응에 네. 마 등 노이 라 따이 깻 쎄 냐, 리 요 도 안 응에 호아이 로이."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Hổng phải kẹt xe. Trên đường có một vụ tai nạn nhỏ, xe hổng di chuyển được.",
+   "rd": "홍 파이 깻 쎄. 쩬 드엉 꼬 못 부 따이 난 뇨, 쎄 홍 이 쭈옌 득.",
+   "ko": "길이 막힌 게 아니에요. 오는 길에 작은 사고가 나서 차들이 움직이지 못했어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "kẹt",
+     "kẹt",
+     "깻"
+    ],
+    [
+     "Trên",
+     "trên",
+     "쩬"
+    ],
+    [
+     "đường",
+     "đường",
+     "드엉"
+    ],
+    [
+     "vụ",
+     "vụ",
+     "부"
+    ],
+    [
+     "tai nạn",
+     "tai nạn",
+     "따이 난"
+    ],
+    [
+     "nhỏ",
+     "nhỏ",
+     "뇨"
+    ],
+    [
+     "hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "di chuyển",
+     "di chuyển",
+     "이 쭈옌"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Tai nạn hả? Anh có sao hông?",
+   "rd": "따이 난 하? 안 꼬 싸오 홍?",
+   "ko": "사고요? 다친 데는 없어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tai nạn",
+     "tai nạn",
+     "따이 난"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Tai nạn hả? Em có sao hông?",
+   "rd_f": "따이 난 하? 엠 꼬 싸오 홍?",
+   "emoji": "😌"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Anh hổng sao. Có một cô làm đổ nguyên giỏ trái cây ra đường, anh xuống lượm phụ.",
+   "rd": "안 홍 싸오. 꼬 못 꼬 람 도 응우옌 요 짜이 꺼이 라 드엉, 안 쑤옹 르엄 푸.",
+   "ko": "저는 괜찮아요. 어떤 아주머니가 과일 바구니를 길에 통째로 쏟으셔서 제가 내려서 줍는 걸 도왔어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "đổ",
+     "đổ",
+     "도"
+    ],
+    [
+     "nguyên",
+     "nguyên",
+     "응우옌"
+    ],
+    [
+     "giỏ",
+     "giỏ",
+     "요"
+    ],
+    [
+     "trái cây",
+     "trái cây",
+     "짜이 꺼이"
+    ],
+    [
+     "đường",
+     "đường",
+     "드엉"
+    ],
+    [
+     "lượm",
+     "lượm",
+     "르엄"
+    ],
+    [
+     "phụ",
+     "phụ",
+     "푸"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Em hổng sao. Có một cô làm đổ nguyên giỏ trái cây ra đường, em xuống lượm phụ.",
+   "rd_f": "엠 홍 싸오. 꼬 못 꼬 람 도 응우옌 요 짜이 꺼이 라 드엉, 엠 쑤옹 르엄 푸."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Thiệt hả? Nghe giống trong phim quá.",
+   "rd": "티엣 하? 응에 용 쫑 핌 꽈.",
+   "ko": "정말요? 꼭 영화 같은 이야기네요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thiệt",
+     "thiệt",
+     "티엣"
+    ],
+    [
+     "giống",
+     "giống",
+     "용"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Thiệt mà. Cô còn cho anh hai trái xoài nè, em coi.",
+   "rd": "티엣 마. 꼬 꼰 쪼 안 하이 짜이 쏘아이 네, 엠 꼬이.",
+   "ko": "진짜예요. 아주머니가 망고 두 개도 주셨어요. 보세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thiệt",
+     "thiệt",
+     "티엣"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "trái",
+     "trái",
+     "짜이"
+    ],
+    [
+     "xoài",
+     "xoài",
+     "쏘아이"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Thiệt mà. Cô còn cho em hai trái xoài nè, anh coi.",
+   "rd_f": "티엣 마. 꼬 꼰 쪼 엠 하이 짜이 쏘아이 네, 안 꼬이."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Có xoài thiệt ha. Vậy thì em thông cảm được.",
+   "rd": "꼬 쏘아이 티엣 하. 버이 티 엠 통 깜 득.",
+   "ko": "정말 망고가 있네요. 그럼 이해할 수 있어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "xoài",
+     "xoài",
+     "쏘아이"
+    ],
+    [
+     "thiệt",
+     "thiệt",
+     "티엣"
+    ],
+    [
+     "thông cảm",
+     "thông cảm",
+     "통 깜"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Có xoài thiệt ha. Vậy thì anh thông cảm được.",
+   "rd_f": "꼬 쏘아이 티엣 하. 버이 티 안 통 깜 득."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Em hết tức chưa?",
+   "rd": "엠 헷 뜩 쯔어?",
+   "ko": "이제 화가 풀렸어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tức",
+     "tức",
+     "뜩"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Anh hết tức chưa?",
+   "rd_f": "안 헷 뜩 쯔어?"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Hết một nửa. Nửa còn lại là tại anh hổng nhắn cho em một tiếng.",
+   "rd": "헷 못 느어. 느어 꼰 라이 라 따이 안 홍 냑 쪼 엠 못 띠엥.",
+   "ko": "반은 풀렸어요. 나머지 반은 저한테 문자 한 통 안 보내셔서예요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "một nửa",
+     "một nửa",
+     "못 느어"
+    ],
+    [
+     "Nửa",
+     "nửa",
+     "느어"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "nhắn",
+     "nhắn",
+     "냑"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Hết một nửa. Nửa còn lại là tại em hổng nhắn cho anh một tiếng.",
+   "rd_f": "헷 못 느어. 느어 꼰 라이 라 따이 엠 홍 냑 쪼 안 못 띠엥."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Tại tay anh dơ quá, toàn là nước xoài, hổng cầm điện thoại được.",
+   "rd": "따이 따이 안 여 꽈, 또안 라 느억 쏘아이, 홍 껌 디엔 토아이 득.",
+   "ko": "손이 너무 더러웠어요. 온통 망고즙이라 휴대폰을 잡을 수가 없었어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "dơ",
+     "dơ",
+     "여"
+    ],
+    [
+     "toàn",
+     "toàn",
+     "또안"
+    ],
+    [
+     "nước",
+     "nước",
+     "느억"
+    ],
+    [
+     "xoài",
+     "xoài",
+     "쏘아이"
+    ],
+    [
+     "hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "cầm",
+     "cầm",
+     "껌"
+    ],
+    [
+     "điện thoại",
+     "điện thoại",
+     "디엔 토아이"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Tại tay em dơ quá, toàn là nước xoài, hổng cầm điện thoại được.",
+   "rd_f": "따이 따이 엠 여 꽈, 또안 라 느억 쏘아이, 홍 껌 디엔 토아이 득."
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Thôi được. Nhưng anh vẫn bị phạt nha.",
+   "rd": "토이 득. 니응 안 번 비 팟 냐.",
+   "ko": "알았어요. 그래도 벌은 받으셔야 해요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Nhưng",
+     "nhưng",
+     "니응"
+    ],
+    [
+     "vẫn",
+     "vẫn",
+     "번"
+    ],
+    [
+     "bị",
+     "bị",
+     "비"
+    ],
+    [
+     "phạt",
+     "phạt",
+     "팟"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Thôi được. Nhưng em vẫn bị phạt nha.",
+   "rd_f": "토이 득. 니응 엠 번 비 팟 냐.",
+   "emoji": "😄"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Phạt gì anh cũng chịu, em xứng đáng được vậy mà.",
+   "rd": "팟 이 안 꿍 찌우, 엠 씅 당 득 버이 마.",
+   "ko": "어떤 벌이든 받을게요. 당신은 그럴 자격이 있어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Phạt",
+     "phạt",
+     "팟"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ],
+    [
+     "chịu",
+     "chịu",
+     "찌우"
+    ],
+    [
+     "xứng đáng",
+     "xứng đáng",
+     "씅 당"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Phạt gì em cũng chịu, anh xứng đáng được vậy mà.",
+   "rd_f": "팟 이 엠 꿍 찌우, 안 씅 당 득 버이 마.",
+   "emoji": "🥰"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Vậy anh gọt hai trái xoài này cho em ăn liền đi.",
+   "rd": "버이 안 곳 하이 짜이 쏘아이 나이 쪼 엠 안 리엔 디.",
+   "ko": "그럼 이 망고 두 개를 지금 바로 깎아 주세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "gọt",
+     "gọt",
+     "곳"
+    ],
+    [
+     "trái",
+     "trái",
+     "짜이"
+    ],
+    [
+     "xoài",
+     "xoài",
+     "쏘아이"
+    ],
+    [
+     "ăn liền",
+     "ăn liền",
+     "안 리엔"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Vậy em gọt hai trái xoài này cho anh ăn liền đi.",
+   "rd_f": "버이 엠 곳 하이 짜이 쏘아이 나이 쪼 안 안 리엔 디."
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Trời, phạt kiểu này thì ngày nào anh cũng muốn trễ!",
+   "rd": "쩌이, 팟 끼에우 나이 티 응아이 나오 안 꿍 무온 쩨!",
+   "ko": "세상에, 이런 벌이라면 날마다 늦고 싶네요!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "phạt",
+     "phạt",
+     "팟"
+    ],
+    [
+     "kiểu",
+     "kiểu",
+     "끼에우"
+    ],
+    [
+     "ngày",
+     "ngày",
+     "응아이"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "trễ",
+     "trễ",
+     "쩨"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Trời, phạt kiểu này thì ngày nào em cũng muốn trễ!",
+   "rd_f": "쩌이, 팟 끼에우 나이 티 응아이 나오 엠 꿍 무온 쩨!"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "기다리고 있던 데이트 상대(남자)"
+ },
+ "b_gender_f": "male"
+}

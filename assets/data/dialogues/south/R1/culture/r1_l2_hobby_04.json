@@ -1,0 +1,416 @@
+{
+ "id": "r1_l2_hobby_04",
+ "region": "R1",
+ "variant": "south",
+ "place": "취미",
+ "purpose": [
+  "culture"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "title": "베트남 요리 배우기",
+ "emoji": "🎧",
+ "scene": "베트남 요리 배우기. 함께 나오는 사람은 요리를 잘하는 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "요리를 잘하는 친구"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "vô bếp",
+  "đơn giản",
+  "cẩn thận",
+  "nêm",
+  "thành công"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Bữa nay bạn dạy tui nấu canh chua nha.",
+   "rd": "브어 나이 반 야이 뚜이 너우 깐 쭈어 냐.",
+   "ko": "오늘 나한테 까인쭈어 끓이는 걸 가르쳐 줘.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Bữa nay",
+     "bữa nay",
+     "브어 나이"
+    ],
+    [
+     "dạy",
+     "dạy",
+     "야이"
+    ],
+    [
+     "nấu",
+     "nấu",
+     "너우"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Được. Vô bếp đi. Món này đơn giản lắm.",
+   "rd": "득. 보 벱 디. 먼 나이 던 얀 람.",
+   "ko": "좋아. 부엌으로 와. 이 요리는 아주 간단해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bếp",
+     "bếp",
+     "벱"
+    ],
+    [
+     "Món",
+     "món",
+     "먼"
+    ],
+    [
+     "đơn giản",
+     "đơn giản",
+     "던 얀"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Trước tiên làm gì?",
+   "rd": "쯔억 띠엔 람 이?",
+   "ko": "먼저 뭘 해?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Trước tiên",
+     "trước tiên",
+     "쯔억 띠엔"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Cắt cà chua với thơm. Cẩn thận con dao nha.",
+   "rd": "깟 까 쭈어 버이 텀. 껀 턴 꼰 야오 냐.",
+   "ko": "토마토랑 파인애플을 썰어. 칼 조심해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Cắt",
+     "cắt",
+     "깟"
+    ],
+    [
+     "cà chua",
+     "cà chua",
+     "까 쭈어"
+    ],
+    [
+     "thơm",
+     "thơm",
+     "텀"
+    ],
+    [
+     "Cẩn thận",
+     "cẩn thận",
+     "껀 턴"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Rồi. Giờ bỏ cá vô hả?",
+   "rd": "로이. 여 보 까 보 하?",
+   "ko": "됐어. 이제 생선을 넣어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Giờ",
+     "giờ",
+     "여"
+    ],
+    [
+     "bỏ",
+     "bỏ",
+     "보"
+    ],
+    [
+     "cá",
+     "cá",
+     "까"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Khoan, nước chưa sôi mà.",
+   "rd": "코안, 느억 쯔어 쏘이 마.",
+   "ko": "잠깐, 물이 아직 안 끓었잖아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nước",
+     "nước",
+     "느억"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "sôi",
+     "sôi",
+     "쏘이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Sôi rồi nè. Nêm gì nữa?",
+   "rd": "쏘이 로이 네. 넴 이 느어?",
+   "ko": "이제 끓는다. 간은 뭘로 해?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Sôi",
+     "sôi",
+     "쏘이"
+    ],
+    [
+     "Nêm",
+     "nêm",
+     "넴"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Chút đường, chút nước mắm, chút me.",
+   "rd": "쭛 드엉, 쭛 느억 맘, 쭛 메.",
+   "ko": "설탕 조금, 느억맘 조금, 타마린드 조금.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chút",
+     "chút",
+     "쭛"
+    ],
+    [
+     "đường",
+     "đường",
+     "드엉"
+    ],
+    [
+     "chút",
+     "chút",
+     "쭛"
+    ],
+    [
+     "nước mắm",
+     "nước mắm",
+     "느억 맘"
+    ],
+    [
+     "chút",
+     "chút",
+     "쭛"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "\"Chút\" là bao nhiêu?",
+   "rd": "\"쭛\" 라 바오 니에우?",
+   "ko": "\"조금\"이 얼마큼이야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chút",
+     "chút",
+     "쭛"
+    ],
+    [
+     "bao nhiêu",
+     "bao nhiêu",
+     "바오 니에우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Thì… nêm tới khi nào thấy ngon.",
+   "rd": "티… 넴 떠이 키 나오 터이 응온.",
+   "ko": "그게… 맛있어질 때까지 넣는 거야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nêm",
+     "nêm",
+     "넴"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Trời, vậy mà nói đơn giản. Để tui thử… Ủa, ngon thiệt!",
+   "rd": "쩌이, 버이 마 노이 던 얀. 데 뚜이 트… 우어, 응온 티엣!",
+   "ko": "아이고, 그런데 간단하다고 했어? 한번 먹어 볼게… 어, 진짜 맛있네!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "đơn giản",
+     "đơn giản",
+     "던 얀"
+    ],
+    [
+     "Để",
+     "để",
+     "데"
+    ],
+    [
+     "thử",
+     "thử",
+     "트"
+    ],
+    [
+     "ngon thiệt",
+     "ngon thiệt",
+     "응온 티엣"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Thấy chưa, thành công rồi đó. Lần sau bạn nấu, tui ngồi ăn.",
+   "rd": "터이 쯔어, 탄 꽁 로이 도. 런 싸우 반 너우, 뚜이 응오이 안.",
+   "ko": "거봐, 성공했잖아. 다음에는 네가 끓여, 나는 앉아서 먹을게.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "thành công",
+     "thành công",
+     "탄 꽁"
+    ],
+    [
+     "Lần",
+     "lần",
+     "런"
+    ],
+    [
+     "nấu",
+     "nấu",
+     "너우"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ]
+   ],
+   "emotion": "gentle"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

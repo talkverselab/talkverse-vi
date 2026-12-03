@@ -1,0 +1,736 @@
+{
+ "id": "r1_l3_friend_07",
+ "region": "R1",
+ "variant": "south",
+ "place": "친구",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "사진 보며 수다",
+ "emoji": "🧑‍🤝‍🧑",
+ "scene": "사진 보며 수다. 함께 나오는 사람은 여행을 같이 다녀온 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "여행을 같이 다녀온 친구"
+ },
+ "register": "casual",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "hình ảnh",
+  "ánh sáng",
+  "tưởng tượng",
+  "lâu lâu",
+  "quá khứ",
+  "tính cách",
+  "để ý",
+  "câu chuyện"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Coi nè, hình hồi tụi mình đi biển tháng trước. Tui mới rửa ra đó.",
+   "rd": "꼬이 네, 힌 호이 뚜이 민 디 비엔 탕 쯔억. 뚜이 머이 르어 라 도.",
+   "ko": "이것 봐, 지난달에 우리가 바다에 갔을 때 사진이야. 방금 뽑아 왔어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hình hồi",
+     "hình hồi",
+     "힌 호이"
+    ],
+    [
+     "biển",
+     "biển",
+     "비엔"
+    ],
+    [
+     "tháng",
+     "tháng",
+     "탕"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "rửa",
+     "rửa",
+     "르어"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Trời, thời này mà bạn còn rửa hình ra giấy hả?",
+   "rd": "쩌이, 터이 나이 마 반 꼰 르어 힌 라 여이 하?",
+   "ko": "세상에, 요즘 같은 때에 아직도 사진을 종이로 뽑아?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thời",
+     "thời",
+     "터이"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "rửa",
+     "rửa",
+     "르어"
+    ],
+    [
+     "hình",
+     "hình",
+     "힌"
+    ],
+    [
+     "giấy",
+     "giấy",
+     "여이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Tại hình ảnh trong điện thoại lâu lâu mới mở ra coi. Cầm trên tay thấy khác lắm.",
+   "rd": "따이 힌 안 쫑 디엔 토아이 러우 러우 머이 머 라 꼬이. 껌 쩬 따이 터이 칵 람.",
+   "ko": "휴대폰 속 사진은 어쩌다 한 번 열어 보니까. 손에 들고 보면 느낌이 아주 달라.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "hình ảnh",
+     "hình ảnh",
+     "힌 안"
+    ],
+    [
+     "điện thoại",
+     "điện thoại",
+     "디엔 토아이"
+    ],
+    [
+     "lâu lâu",
+     "lâu lâu",
+     "러우 러우"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "mở",
+     "mở",
+     "머"
+    ],
+    [
+     "Cầm",
+     "cầm",
+     "껌"
+    ],
+    [
+     "trên",
+     "trên",
+     "쩬"
+    ],
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "khác",
+     "khác",
+     "칵"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Công nhận. Tấm này ánh sáng đẹp ghê, nhìn như trong phim.",
+   "rd": "꽁 년. 떰 나이 안 쌍 뎁 게, 년 느 쫑 핌.",
+   "ko": "인정해. 이 사진은 빛이 정말 예쁘다. 영화 속 같아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Công nhận",
+     "công nhận",
+     "꽁 년"
+    ],
+    [
+     "Tấm",
+     "tấm",
+     "떰"
+    ],
+    [
+     "ánh sáng",
+     "ánh sáng",
+     "안 쌍"
+    ],
+    [
+     "đẹp",
+     "đẹp",
+     "뎁"
+    ],
+    [
+     "nhìn",
+     "nhìn",
+     "년"
+    ],
+    [
+     "như",
+     "như",
+     "느"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Tấm đó chụp lúc mặt trời lặn đó. Còn tấm này thì bạn nhắm mắt.",
+   "rd": "떰 도 쭙 룩 맛 쩌이 란 도. 꼰 떰 나이 티 반 냠 맛.",
+   "ko": "그건 해가 질 때 찍은 거야. 그리고 이 사진에서는 네가 눈을 감았어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tấm",
+     "tấm",
+     "떰"
+    ],
+    [
+     "chụp",
+     "chụp",
+     "쭙"
+    ],
+    [
+     "lúc",
+     "lúc",
+     "룩"
+    ],
+    [
+     "mặt",
+     "mặt",
+     "맛"
+    ],
+    [
+     "lặn",
+     "lặn",
+     "란"
+    ],
+    [
+     "Còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "tấm",
+     "tấm",
+     "떰"
+    ],
+    [
+     "nhắm mắt",
+     "nhắm mắt",
+     "냠 맛"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Xóa giùm tui đi! À quên, hình giấy thì xóa sao được.",
+   "rd": "쏘아 윰 뚜이 디! 아 꾸엔, 힌 여이 티 쏘아 싸오 득.",
+   "ko": "그것 좀 지워 줘! 아 참, 종이 사진은 지울 수가 없지.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Xóa",
+     "xóa",
+     "쏘아"
+    ],
+    [
+     "giùm",
+     "giùm",
+     "윰"
+    ],
+    [
+     "À quên",
+     "à quên",
+     "아 꾸엔"
+    ],
+    [
+     "hình giấy",
+     "hình giấy",
+     "힌 여이"
+    ],
+    [
+     "xóa",
+     "xóa",
+     "쏘아"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Bởi vậy tui mới rửa ra đó. Tấm này tui sẽ dán lên tường.",
+   "rd": "버이 버이 뚜이 머이 르어 라 도. 떰 나이 뚜이 쌔 얀 렌 뜨엉.",
+   "ko": "그래서 뽑은 거야. 이 사진은 벽에 붙일 거야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Bởi",
+     "bởi",
+     "버이"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "rửa",
+     "rửa",
+     "르어"
+    ],
+    [
+     "Tấm",
+     "tấm",
+     "떰"
+    ],
+    [
+     "dán",
+     "dán",
+     "얀"
+    ],
+    [
+     "tường",
+     "tường",
+     "뜨엉"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Bạn ác quá. Mà tấm kia ai chụp vậy? Có cả hai đứa mình luôn.",
+   "rd": "반 악 꽈. 마 떰 끼어 아이 쭙 버이? 꼬 까 하이 드어 민 루온.",
+   "ko": "너 너무 못됐다. 그런데 저 사진은 누가 찍었어? 우리 둘이 다 나왔네.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ác",
+     "ác",
+     "악"
+    ],
+    [
+     "tấm",
+     "tấm",
+     "떰"
+    ],
+    [
+     "chụp",
+     "chụp",
+     "쭙"
+    ],
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "đứa",
+     "đứa",
+     "드어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Một chú bán nước dừa chụp giùm. Chú đó để ý thấy tụi mình loay hoay hoài.",
+   "rd": "못 쭈 반 느억 여어 쭙 윰. 쭈 도 데 이 터이 뚜이 민 롸이 화이 호아이.",
+   "ko": "코코넛 주스를 파는 아저씨가 찍어 주셨어. 우리가 계속 쩔쩔매는 걸 눈여겨보셨대.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bán",
+     "bán",
+     "반"
+    ],
+    [
+     "nước",
+     "nước",
+     "느억"
+    ],
+    [
+     "dừa",
+     "dừa",
+     "여어"
+    ],
+    [
+     "chụp",
+     "chụp",
+     "쭙"
+    ],
+    [
+     "giùm",
+     "giùm",
+     "윰"
+    ],
+    [
+     "để ý",
+     "để ý",
+     "데 이"
+    ],
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "loay hoay",
+     "loay hoay",
+     "롸이 화이"
+    ],
+    [
+     "hoài",
+     "hoài",
+     "호아이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "À, tui nhớ rồi. Chú còn kể câu chuyện hồi trẻ chú đi biển nữa.",
+   "rd": "아, 뚜이 녀 로이. 쭈 꼰 께 꺼우 쭈옌 호이 째 쭈 디 비엔 느어.",
+   "ko": "아, 기억난다. 아저씨가 젊을 때 배를 타던 이야기도 해 주셨지.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nhớ",
+     "nhớ",
+     "녀"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "kể",
+     "kể",
+     "께"
+    ],
+    [
+     "câu chuyện",
+     "câu chuyện",
+     "꺼우 쭈옌"
+    ],
+    [
+     "hồi",
+     "hồi",
+     "호이"
+    ],
+    [
+     "trẻ",
+     "trẻ",
+     "째"
+    ],
+    [
+     "biển",
+     "biển",
+     "비엔"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Ừ. Nghe chú kể mà tui tưởng tượng ra cả một bộ phim.",
+   "rd": "으. 응에 쭈 께 마 뚜이 뜨엉 뜨엉 라 까 못 보 핌.",
+   "ko": "응. 아저씨 이야기를 듣는데 영화 한 편이 통째로 떠오르더라.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "kể",
+     "kể",
+     "께"
+    ],
+    [
+     "tưởng tượng",
+     "tưởng tượng",
+     "뜨엉 뜨엉"
+    ],
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "bộ",
+     "bộ",
+     "보"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Tính cách của chú vui ghê. Lần sau mình ghé lại thăm chú nha.",
+   "rd": "띤 깍 꾸어 쭈 부이 게. 런 싸우 민 개 라이 탐 쭈 냐.",
+   "ko": "아저씨 성격이 정말 유쾌하셔. 다음에 또 들러서 뵙자.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tính cách",
+     "tính cách",
+     "띤 깍"
+    ],
+    [
+     "Lần",
+     "lần",
+     "런"
+    ],
+    [
+     "ghé",
+     "ghé",
+     "개"
+    ],
+    [
+     "thăm",
+     "thăm",
+     "탐"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Được. Mà nhìn hình mới thấy, một tháng thôi mà bạn đen hơn nhiều.",
+   "rd": "득. 마 년 힌 머이 터이, 못 탕 토이 마 반 댄 헌 니에우.",
+   "ko": "좋아. 그런데 사진을 보니까 알겠다. 한 달 만에 네가 훨씬 탔네.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nhìn hình",
+     "nhìn hình",
+     "년 힌"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "tháng",
+     "tháng",
+     "탕"
+    ],
+    [
+     "đen",
+     "đen",
+     "댄"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Thì quá khứ trắng, hiện tại đen, có sao đâu.",
+   "rd": "티 꽈 크 짱, 히엔 따이 댄, 꼬 싸오 더우.",
+   "ko": "과거에는 하얬고 지금은 까맣고, 그게 뭐 어때.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "quá khứ",
+     "quá khứ",
+     "꽈 크"
+    ],
+    [
+     "trắng",
+     "trắng",
+     "짱"
+    ],
+    [
+     "hiện tại",
+     "hiện tại",
+     "히엔 따이"
+    ],
+    [
+     "đen",
+     "đen",
+     "댄"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Vậy tấm nhắm mắt này tui ghi là “quá khứ đáng nhớ” nha.",
+   "rd": "버이 떰 냠 맛 나이 뚜이 기 라 “꽈 크 당 녀” 냐.",
+   "ko": "그럼 눈 감은 이 사진에는 “기억할 만한 과거”라고 적을게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tấm",
+     "tấm",
+     "떰"
+    ],
+    [
+     "nhắm mắt",
+     "nhắm mắt",
+     "냠 맛"
+    ],
+    [
+     "quá khứ",
+     "quá khứ",
+     "꽈 크"
+    ],
+    [
+     "đáng",
+     "đáng",
+     "당"
+    ],
+    [
+     "nhớ",
+     "nhớ",
+     "녀"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Ghi vậy thì tui cũng dán một tấm xấu của bạn lên tường nhà tui!",
+   "rd": "기 버이 티 뚜이 꿍 얀 못 떰 써우 꾸어 반 렌 뜨엉 냐 뚜이!",
+   "ko": "그렇게 적으면 나도 네 못 나온 사진을 우리 집 벽에 붙일 거야!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "dán",
+     "dán",
+     "얀"
+    ],
+    [
+     "tấm",
+     "tấm",
+     "떰"
+    ],
+    [
+     "xấu",
+     "xấu",
+     "써우"
+    ],
+    [
+     "tường",
+     "tường",
+     "뜨엉"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ]
+   ],
+   "emotion": "cheerful"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c"
+}

@@ -1,0 +1,116 @@
+{
+ "id": "greet_07",
+ "level": "L3",
+ "part": "인사·만남",
+ "title": "단골이 된 반미 가게",
+ "b": "반미 가게 주인 아주머니",
+ "writer": "claude",
+ "expressions": [
+  "buôn bán",
+  "cha mẹ",
+  "giàu",
+  "nghèo",
+  "sạch",
+  "giá trị",
+  "ước mơ",
+  "công nhận"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Con tới rồi hả? Bữa nay vẫn một ổ thịt, hổng ớt, nhiều rau phải hông?",
+   "ko": "왔구나? 오늘도 고기 반미 하나에 고추는 빼고 채소는 많이, 맞지?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Dạ đúng rồi cô. Cô nhớ hết luôn, con cảm động ghê.",
+   "ko": "네, 맞아요. 다 기억하시네요. 정말 감동이에요."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Khách quen mà. Cô buôn bán ở góc này hai chục năm rồi, mặt ai cô cũng nhớ.",
+   "ko": "단골이잖아. 나는 이 모퉁이에서 20년째 장사하고 있어서 누구 얼굴이든 다 기억해."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Hai chục năm lận hả cô? Hồi đó cô bắt đầu bán sao vậy?",
+   "ko": "20년이나요? 그때는 어떻게 장사를 시작하셨어요?"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Hồi đó nhà cô nghèo lắm. Cha mẹ cô cho cô cái xe đẩy, vậy là đi bán.",
+   "ko": "그때는 우리 집이 아주 가난했어. 부모님이 손수레를 하나 주셔서 그걸로 팔러 나갔지."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Rồi cô bán một mình tới giờ luôn hả?",
+   "ko": "그러고는 지금까지 혼자 팔아 오신 거예요?"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ừ. Nhờ cái xe này mà cô nuôi hai đứa con học xong đại học đó.",
+   "ko": "응. 이 수레 덕분에 아이 둘을 대학까지 다 가르쳤어."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Con công nhận cô giỏi thiệt. Bánh mì của cô ngon nhất khu này.",
+   "ko": "정말 대단하세요. 이 동네에서 여기 반미가 제일 맛있어요."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Ngon là tại cô làm sạch, đồ tươi. Lời ít mà khách tin, cái đó mới có giá trị.",
+   "ko": "맛있는 건 깨끗하게 만들고 재료가 싱싱해서야. 이익은 적어도 손님이 믿어 주니까 그게 정말 값진 거지."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Vậy giờ con của cô làm gì rồi cô?",
+   "ko": "그럼 지금 자녀분들은 무슨 일을 해요?"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Một đứa làm ngân hàng, một đứa làm bác sĩ. Tụi nó kêu cô nghỉ mà cô hổng chịu.",
+   "ko": "한 명은 은행에 다니고 한 명은 의사야. 애들은 나더러 쉬라고 하는데 내가 싫다고 해."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Sao cô hổng nghỉ cho khỏe?",
+   "ko": "왜 편하게 쉬지 않으세요?"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Nghỉ thì buồn lắm. Cô đâu có mơ giàu, cô chỉ thích sáng sáng gặp khách thôi.",
+   "ko": "쉬면 너무 심심해. 부자가 되기를 바라는 게 아니라 아침마다 손님을 만나는 게 좋을 뿐이야."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Vậy ước mơ của cô bây giờ là gì?",
+   "ko": "그럼 지금 꿈은 뭐예요?"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Là con ăn hết ổ này rồi mai lại tới. Nè, cô cho thêm miếng chả.",
+   "ko": "네가 이걸 다 먹고 내일 또 오는 거야. 자, 어묵 한 조각을 더 넣어 줄게."
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Dạ con cảm ơn cô. Vậy thì ước mơ của cô ngày nào cũng thành sự thật rồi!",
+   "ko": "감사합니다. 그럼 그 꿈은 날마다 이루어지고 있네요!"
+  }
+ ]
+}

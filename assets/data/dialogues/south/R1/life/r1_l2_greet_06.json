@@ -1,0 +1,409 @@
+{
+ "id": "r1_l2_greet_06",
+ "region": "R1",
+ "variant": "south",
+ "place": "인사·만남",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "공원에서 아침 운동",
+ "emoji": "👋",
+ "scene": "공원에서 아침 운동. 함께 나오는 사람은 매일 공원에서 운동하는 아저씨.",
+ "speakers": {
+  "A": "{name}",
+  "B": "매일 공원에서 운동하는 아저씨"
+ },
+ "register": "polite",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "dễ ẹc",
+  "vậy thôi hả",
+  "lận",
+  "yếu xìu",
+  "quá trời"
+ ],
+ "b_gender": "male",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Sáng nào chú cũng thấy con chạy bộ ở đây.",
+   "rd": "쌍 나오 쭈 꿍 터이 꼰 짜이 보 어 더이.",
+   "ko": "아침마다 네가 여기서 뛰는 걸 보네.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Sáng",
+     "sáng",
+     "쌍"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ],
+    [
+     "bộ",
+     "bộ",
+     "보"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Dạ, con chạy cho khỏe. Chú tập gì vậy chú?",
+   "rd": "야, 꼰 짜이 쪼 코에. 쭈 떱 이 버이 쭈?",
+   "ko": "네, 건강하려고 뛰어요. 아저씨는 무슨 운동을 하세요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ],
+    [
+     "khỏe",
+     "khỏe",
+     "코에"
+    ],
+    [
+     "Chú tập",
+     "chú tập",
+     "쭈 떱"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Chú tập dưỡng sinh. Con thử hông?",
+   "rd": "쭈 떱 이으엉 씬. 꼰 트 홍?",
+   "ko": "나는 건강 체조를 하지. 한번 해 볼래?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tập",
+     "tập",
+     "떱"
+    ],
+    [
+     "dưỡng sinh",
+     "dưỡng sinh",
+     "이으엉 씬"
+    ],
+    [
+     "thử",
+     "thử",
+     "트"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Dạ thử. Dễ hông chú?",
+   "rd": "야 트. 예 홍 쭈?",
+   "ko": "네, 해 볼게요. 쉬워요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thử",
+     "thử",
+     "트"
+    ],
+    [
+     "Dễ",
+     "dễ",
+     "예"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Dễ ẹc. Giơ tay lên, hít vô, thở ra.",
+   "rd": "예 액. 여 따이 렌, 힛 보, 터 라.",
+   "ko": "엄청 쉬워. 팔을 들고, 들이쉬고, 내쉬고.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Dễ",
+     "dễ",
+     "예"
+    ],
+    [
+     "ẹc",
+     "ẹc",
+     "액"
+    ],
+    [
+     "Giơ",
+     "giơ",
+     "여"
+    ],
+    [
+     "hít",
+     "hít",
+     "힛"
+    ],
+    [
+     "thở",
+     "thở",
+     "터"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Vậy thôi hả chú?",
+   "rd": "버이 토이 하 쭈?",
+   "ko": "이게 다예요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ừ, làm một tiếng đồng hồ.",
+   "rd": "으, 람 못 띠엥 동 호.",
+   "ko": "응, 이걸 한 시간 해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "đồng hồ",
+     "đồng hồ",
+     "동 호"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Một tiếng lận hả? Con mỏi tay rồi nè.",
+   "rd": "못 띠엥 런 하? 꼰 모이 따이 로이 네.",
+   "ko": "한 시간이나요? 벌써 팔이 아픈데요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "lận",
+     "lận",
+     "런"
+    ],
+    [
+     "mỏi",
+     "mỏi",
+     "모이"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Thanh niên gì mà yếu xìu vậy.",
+   "rd": "탄 니엔 이 마 이에우 씨우 버이.",
+   "ko": "젊은 사람이 왜 이렇게 힘이 없어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thanh niên",
+     "thanh niên",
+     "탄 니엔"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ],
+    [
+     "yếu",
+     "yếu",
+     "이에우"
+    ],
+    [
+     "xìu",
+     "xìu",
+     "씨우"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Chú bảy chục tuổi mà khỏe quá trời.",
+   "rd": "쭈 바이 쭉 뚜오이 마 코에 꽈 쩌이.",
+   "ko": "아저씨는 일흔이신데 정말 건강하시네요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chục",
+     "chục",
+     "쭉"
+    ],
+    [
+     "tuổi",
+     "tuổi",
+     "뚜오이"
+    ],
+    [
+     "khỏe",
+     "khỏe",
+     "코에"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Ai nói bảy chục? Chú mới sáu mươi chín thôi.",
+   "rd": "아이 노이 바이 쭉? 쭈 머이 싸우 므어이 찐 토이.",
+   "ko": "누가 일흔이래? 아직 예순아홉이야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "chục",
+     "chục",
+     "쭉"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "mươi",
+     "mươi",
+     "므어이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Dạ, con xin lỗi. Chú trẻ hơn con tưởng… một tuổi.",
+   "rd": "야, 꼰 씬 로이. 쭈 째 헌 꼰 뜨엉… 못 뚜오이.",
+   "ko": "죄송해요. 생각보다 젊으시네요… 한 살.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "xin lỗi",
+     "xin lỗi",
+     "씬 로이"
+    ],
+    [
+     "trẻ",
+     "trẻ",
+     "째"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ],
+    [
+     "tưởng",
+     "tưởng",
+     "뜨엉"
+    ],
+    [
+     "tuổi",
+     "tuổi",
+     "뚜오이"
+    ]
+   ],
+   "emotion": "gentle"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

@@ -1,0 +1,116 @@
+{
+ "id": "shop_09",
+ "level": "L3",
+ "part": "쇼핑·맛집",
+ "title": "과일 가게에서 맛보기",
+ "b": "과일 가게 주인",
+ "writer": "claude",
+ "expressions": [
+  "dưa hấu",
+  "chùm",
+  "ruột",
+  "sạch",
+  "ép",
+  "lừa",
+  "tin tưởng",
+  "ngược"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Trái cây tươi đây con ơi! Dưa hấu ngọt lắm, mua đi con.",
+   "ko": "싱싱한 과일이 왔어요! 수박이 아주 달아, 사 가."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Dưa hấu ngọt thiệt hông cô? Lần trước con mua ở chỗ khác, bổ ra ruột trắng hết.",
+   "ko": "수박이 정말 달아요? 지난번에 다른 데서 샀는데 잘라 보니 속이 다 하얬어요."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Vậy là con bị lừa rồi. Ở đây cô bổ cho con coi trước, hổng đỏ khỏi lấy tiền.",
+   "ko": "그럼 속은 거네. 여기서는 내가 먼저 잘라서 보여 줄게. 빨갛지 않으면 돈을 안 받아."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Dạ vậy thì con tin tưởng cô. Cô chọn giùm con một trái nhỏ nhỏ.",
+   "ko": "그럼 믿을게요. 작은 걸로 하나 골라 주세요."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Trái này nè. Con nghe cô gõ nha, kêu «bộp bộp» là chín.",
+   "ko": "이게 좋아. 내가 두드리는 소리를 들어 봐. «봅 봅» 소리가 나면 익은 거야."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Con nghe trái nào cũng kêu giống nhau hết cô ơi.",
+   "ko": "저한테는 다 똑같은 소리로 들려요."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ha ha, bán ba chục năm mới nghe ra đó con. Nè, cô bổ, con coi ruột đi.",
+   "ko": "하하, 30년을 팔아야 그 소리가 들려. 자, 자를 테니까 속을 봐."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Ồ, đỏ thiệt! Cho con ăn thử một miếng được hông cô?",
+   "ko": "오, 정말 빨개요! 한 조각 먹어 봐도 돼요?"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Ăn đi. Còn chùm nhãn này nữa, con thử luôn.",
+   "ko": "먹어. 이 용안 송이도 있으니까 같이 맛봐."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Ngọt quá. Mà nhãn này ăn sao vậy cô? Con cắn luôn cả vỏ hả?",
+   "ko": "정말 달아요. 그런데 이 용안은 어떻게 먹어요? 껍질째 깨물어요?"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Trời, ngược rồi con! Bóc vỏ ra, ăn phần trắng bên trong, bỏ hột.",
+   "ko": "세상에, 거꾸로야! 껍질을 벗기고 안쪽 하얀 살을 먹고 씨는 버려."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Dạ. Ở nước con hổng có trái này nên con hổng biết.",
+   "ko": "네. 우리 나라에는 이 과일이 없어서 몰랐어요."
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Hổng sao. Trái nào lạ con cứ hỏi, cô chỉ hết.",
+   "ko": "괜찮아. 낯선 과일이 있으면 뭐든 물어봐, 다 알려 줄게."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Vậy con lấy trái dưa với một ký nhãn. Cô rửa sạch giùm con luôn được hông?",
+   "ko": "그럼 수박 한 통이랑 용안 1킬로그램을 살게요. 깨끗이 씻어 주실 수도 있어요?"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Được. Con muốn uống nước dưa thì cô ép luôn cho, thêm năm ngàn thôi.",
+   "ko": "그럼. 수박 주스를 마시고 싶으면 내가 바로 짜 줄게, 5천 동만 더 내면 돼."
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Dạ ép luôn đi cô. Mai con dẫn bạn tới, để tụi nó khỏi cắn vỏ nhãn như con!",
+   "ko": "바로 짜 주세요. 내일은 친구들을 데려올게요. 걔들이 저처럼 용안 껍질을 깨물지 않게요!"
+  }
+ ]
+}

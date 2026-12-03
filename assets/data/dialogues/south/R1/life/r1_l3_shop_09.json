@@ -1,0 +1,789 @@
+{
+ "id": "r1_l3_shop_09",
+ "region": "R1",
+ "variant": "south",
+ "place": "쇼핑·맛집",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "과일 가게에서 맛보기",
+ "emoji": "🛍️",
+ "scene": "과일 가게에서 맛보기. 함께 나오는 사람은 과일 가게 주인.",
+ "speakers": {
+  "A": "{name}",
+  "B": "과일 가게 주인"
+ },
+ "register": "polite",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "dưa hấu",
+  "chùm",
+  "ruột",
+  "sạch",
+  "ép",
+  "lừa",
+  "tin tưởng",
+  "ngược"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Trái cây tươi đây con ơi! Dưa hấu ngọt lắm, mua đi con.",
+   "rd": "짜이 꺼이 뜨어이 더이 꼰 어이! 이어 허우 응옷 람, 무어 디 꼰.",
+   "ko": "싱싱한 과일이 왔어요! 수박이 아주 달아, 사 가.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Trái cây",
+     "trái cây",
+     "짜이 꺼이"
+    ],
+    [
+     "tươi",
+     "tươi",
+     "뜨어이"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "Dưa hấu",
+     "dưa hấu",
+     "이어 허우"
+    ],
+    [
+     "ngọt",
+     "ngọt",
+     "응옷"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Dưa hấu ngọt thiệt hông cô? Lần trước con mua ở chỗ khác, bổ ra ruột trắng hết.",
+   "rd": "이어 허우 응옷 티엣 홍 꼬? 런 쯔억 꼰 무어 어 쪼 칵, 보 라 루옷 짱 헷.",
+   "ko": "수박이 정말 달아요? 지난번에 다른 데서 샀는데 잘라 보니 속이 다 하얬어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Dưa hấu",
+     "dưa hấu",
+     "이어 허우"
+    ],
+    [
+     "ngọt",
+     "ngọt",
+     "응옷"
+    ],
+    [
+     "thiệt",
+     "thiệt",
+     "티엣"
+    ],
+    [
+     "Lần",
+     "lần",
+     "런"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "chỗ",
+     "chỗ",
+     "쪼"
+    ],
+    [
+     "khác",
+     "khác",
+     "칵"
+    ],
+    [
+     "bổ",
+     "bổ",
+     "보"
+    ],
+    [
+     "ruột",
+     "ruột",
+     "루옷"
+    ],
+    [
+     "trắng",
+     "trắng",
+     "짱"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Vậy là con bị lừa rồi. Ở đây cô bổ cho con coi trước, hổng đỏ khỏi lấy tiền.",
+   "rd": "버이 라 꼰 비 르어 로이. 어 더이 꼬 보 쪼 꼰 꼬이 쯔억, 홍 도 코이 러이 띠엔.",
+   "ko": "그럼 속은 거네. 여기서는 내가 먼저 잘라서 보여 줄게. 빨갛지 않으면 돈을 안 받아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bị",
+     "bị",
+     "비"
+    ],
+    [
+     "lừa",
+     "lừa",
+     "르어"
+    ],
+    [
+     "Ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "bổ",
+     "bổ",
+     "보"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ],
+    [
+     "hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "đỏ",
+     "đỏ",
+     "도"
+    ],
+    [
+     "khỏi",
+     "khỏi",
+     "코이"
+    ],
+    [
+     "lấy",
+     "lấy",
+     "러이"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "띠엔"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Dạ vậy thì con tin tưởng cô. Cô chọn giùm con một trái nhỏ nhỏ.",
+   "rd": "야 버이 티 꼰 띤 뜨엉 꼬. 꼬 쫀 윰 꼰 못 짜이 뇨 뇨.",
+   "ko": "그럼 믿을게요. 작은 걸로 하나 골라 주세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "con tin tưởng",
+     "con tin tưởng",
+     "꼰 띤 뜨엉"
+    ],
+    [
+     "chọn",
+     "chọn",
+     "쫀"
+    ],
+    [
+     "giùm",
+     "giùm",
+     "윰"
+    ],
+    [
+     "trái",
+     "trái",
+     "짜이"
+    ],
+    [
+     "nhỏ nhỏ",
+     "nhỏ nhỏ",
+     "뇨 뇨"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Trái này nè. Con nghe cô gõ nha, kêu “bộp bộp” là chín.",
+   "rd": "짜이 나이 네. 꼰 응에 꼬 고 냐, 께우 “봅 봅” 라 찐.",
+   "ko": "이게 좋아. 내가 두드리는 소리를 들어 봐. “봅 봅” 소리가 나면 익은 거야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Trái",
+     "trái",
+     "짜이"
+    ],
+    [
+     "gõ",
+     "gõ",
+     "고"
+    ],
+    [
+     "kêu",
+     "kêu",
+     "께우"
+    ],
+    [
+     "bộp bộp",
+     "bộp bộp",
+     "봅 봅"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Con nghe trái nào cũng kêu giống nhau hết cô ơi.",
+   "rd": "꼰 응에 짜이 나오 꿍 께우 용 냐우 헷 꼬 어이.",
+   "ko": "저한테는 다 똑같은 소리로 들려요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "trái",
+     "trái",
+     "짜이"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "kêu",
+     "kêu",
+     "께우"
+    ],
+    [
+     "giống",
+     "giống",
+     "용"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ha ha, bán ba chục năm mới nghe ra đó con. Nè, cô bổ, con coi ruột đi.",
+   "rd": "하 하, 반 바 쭉 남 머이 응에 라 도 꼰. 네, 꼬 보, 꼰 꼬이 루옷 디.",
+   "ko": "하하, 30년을 팔아야 그 소리가 들려. 자, 자를 테니까 속을 봐.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bán",
+     "bán",
+     "반"
+    ],
+    [
+     "chục",
+     "chục",
+     "쭉"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "bổ",
+     "bổ",
+     "보"
+    ],
+    [
+     "ruột",
+     "ruột",
+     "루옷"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Ồ, đỏ thiệt! Cho con ăn thử một miếng được hông cô?",
+   "rd": "오, 도 티엣! 쪼 꼰 안 트 못 미엥 득 홍 꼬?",
+   "ko": "오, 정말 빨개요! 한 조각 먹어 봐도 돼요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ồ",
+     "ồ",
+     "오"
+    ],
+    [
+     "đỏ",
+     "đỏ",
+     "도"
+    ],
+    [
+     "thiệt",
+     "thiệt",
+     "티엣"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "thử",
+     "thử",
+     "트"
+    ],
+    [
+     "miếng",
+     "miếng",
+     "미엥"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Ăn đi. Còn chùm nhãn này nữa, con thử luôn.",
+   "rd": "안 디. 꼰 쭘 난 나이 느어, 꼰 트 루온.",
+   "ko": "먹어. 이 용안 송이도 있으니까 같이 맛봐.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "Còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "chùm",
+     "chùm",
+     "쭘"
+    ],
+    [
+     "nhãn",
+     "nhãn",
+     "난"
+    ],
+    [
+     "thử",
+     "thử",
+     "트"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Ngọt quá. Mà nhãn này ăn sao vậy cô? Con cắn luôn cả vỏ hả?",
+   "rd": "응옷 꽈. 마 난 나이 안 싸오 버이 꼬? 꼰 깐 루온 까 보 하?",
+   "ko": "정말 달아요. 그런데 이 용안은 어떻게 먹어요? 껍질째 깨물어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ngọt",
+     "ngọt",
+     "응옷"
+    ],
+    [
+     "nhãn",
+     "nhãn",
+     "난"
+    ],
+    [
+     "ăn sao",
+     "ăn sao",
+     "안 싸오"
+    ],
+    [
+     "Con cắn",
+     "con cắn",
+     "꼰 깐"
+    ],
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "vỏ",
+     "vỏ",
+     "보"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Trời, ngược rồi con! Bóc vỏ ra, ăn phần trắng bên trong, bỏ hột.",
+   "rd": "쩌이, 응으억 로이 꼰! 복 보 라, 안 펀 짱 벤 쫑, 보 홋.",
+   "ko": "세상에, 거꾸로야! 껍질을 벗기고 안쪽 하얀 살을 먹고 씨는 버려.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ngược",
+     "ngược",
+     "응으억"
+    ],
+    [
+     "Bóc",
+     "bóc",
+     "복"
+    ],
+    [
+     "vỏ",
+     "vỏ",
+     "보"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "phần",
+     "phần",
+     "펀"
+    ],
+    [
+     "trắng",
+     "trắng",
+     "짱"
+    ],
+    [
+     "bên",
+     "bên",
+     "벤"
+    ],
+    [
+     "bỏ",
+     "bỏ",
+     "보"
+    ],
+    [
+     "hột",
+     "hột",
+     "홋"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Dạ. Ở nước con hổng có trái này nên con hổng biết.",
+   "rd": "야. 어 느억 꼰 홍 꼬 짜이 나이 넨 꼰 홍 비엣.",
+   "ko": "네. 우리 나라에는 이 과일이 없어서 몰랐어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ở",
+     "ở",
+     "어"
+    ],
+    [
+     "nước",
+     "nước",
+     "느억"
+    ],
+    [
+     "hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "trái",
+     "trái",
+     "짜이"
+    ],
+    [
+     "nên",
+     "nên",
+     "넨"
+    ],
+    [
+     "hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Hổng sao. Trái nào lạ con cứ hỏi, cô chỉ hết.",
+   "rd": "홍 싸오. 짜이 나오 라 꼰 끄 호이, 꼬 찌 헷.",
+   "ko": "괜찮아. 낯선 과일이 있으면 뭐든 물어봐, 다 알려 줄게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "Trái",
+     "trái",
+     "짜이"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "lạ",
+     "lạ",
+     "라"
+    ],
+    [
+     "cứ",
+     "cứ",
+     "끄"
+    ],
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Vậy con lấy trái dưa với một ký nhãn. Cô rửa sạch giùm con luôn được hông?",
+   "rd": "버이 꼰 러이 짜이 이어 버이 못 끼 난. 꼬 르어 싹 윰 꼰 루온 득 홍?",
+   "ko": "그럼 수박 한 통이랑 용안 1킬로그램을 살게요. 깨끗이 씻어 주실 수도 있어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "lấy",
+     "lấy",
+     "러이"
+    ],
+    [
+     "trái",
+     "trái",
+     "짜이"
+    ],
+    [
+     "dưa",
+     "dưa",
+     "이어"
+    ],
+    [
+     "ký",
+     "ký",
+     "끼"
+    ],
+    [
+     "nhãn",
+     "nhãn",
+     "난"
+    ],
+    [
+     "rửa",
+     "rửa",
+     "르어"
+    ],
+    [
+     "sạch",
+     "sạch",
+     "싹"
+    ],
+    [
+     "giùm",
+     "giùm",
+     "윰"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Được. Con muốn uống nước dưa thì cô ép luôn cho, thêm năm ngàn thôi.",
+   "rd": "득. 꼰 무온 우옹 느억 이어 티 꼬 엡 루온 쪼, 템 남 응안 토이.",
+   "ko": "그럼. 수박 주스를 마시고 싶으면 내가 바로 짜 줄게, 5천 동만 더 내면 돼.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "nước",
+     "nước",
+     "느억"
+    ],
+    [
+     "dưa",
+     "dưa",
+     "이어"
+    ],
+    [
+     "ép",
+     "ép",
+     "엡"
+    ],
+    [
+     "thêm",
+     "thêm",
+     "템"
+    ],
+    [
+     "ngàn",
+     "ngàn",
+     "응안"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Dạ ép luôn đi cô. Mai con dẫn bạn tới, để tụi nó khỏi cắn vỏ nhãn như con!",
+   "rd": "야 엡 루온 디 꼬. 마이 꼰 연 반 떠이, 데 뚜이 노 코이 깐 보 난 느 꼰!",
+   "ko": "바로 짜 주세요. 내일은 친구들을 데려올게요. 걔들이 저처럼 용안 껍질을 깨물지 않게요!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "ép",
+     "ép",
+     "엡"
+    ],
+    [
+     "dẫn",
+     "dẫn",
+     "연"
+    ],
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "khỏi",
+     "khỏi",
+     "코이"
+    ],
+    [
+     "cắn",
+     "cắn",
+     "깐"
+    ],
+    [
+     "vỏ",
+     "vỏ",
+     "보"
+    ],
+    [
+     "nhãn",
+     "nhãn",
+     "난"
+    ],
+    [
+     "như",
+     "như",
+     "느"
+    ]
+   ],
+   "emotion": "cheerful"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c"
+}

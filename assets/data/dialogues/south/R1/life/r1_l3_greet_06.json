@@ -1,0 +1,708 @@
+{
+ "id": "r1_l3_greet_06",
+ "region": "R1",
+ "variant": "south",
+ "place": "인사·만남",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "공원에서 아침 운동",
+ "emoji": "👋",
+ "scene": "공원에서 아침 운동. 함께 나오는 사람은 매일 공원에서 운동하는 아저씨.",
+ "speakers": {
+  "A": "{name}",
+  "B": "매일 공원에서 운동하는 아저씨"
+ },
+ "register": "polite",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "năng lượng",
+  "tinh thần",
+  "tác dụng",
+  "ho",
+  "khám",
+  "điều trị",
+  "lâu lâu",
+  "đàng hoàng"
+ ],
+ "b_gender": "male",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Chào con. Sáng nào chú cũng thấy con chạy ngang đây.",
+   "rd": "짜오 꼰. 쌍 나오 쭈 꿍 터이 꼰 짜이 응앙 더이.",
+   "ko": "안녕. 아침마다 네가 여기를 뛰어서 지나가는 걸 봐.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chào",
+     "chào",
+     "짜오"
+    ],
+    [
+     "Sáng",
+     "sáng",
+     "쌍"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Dạ con chào chú. Sáng nào con cũng thấy chú tập, mà hổng dám làm phiền.",
+   "rd": "야 꼰 짜오 쭈. 쌍 나오 꼰 꿍 터이 쭈 떱, 마 홍 얌 람 피엔.",
+   "ko": "안녕하세요. 저도 아침마다 운동하시는 걸 봤는데 방해가 될까 봐 말을 못 걸었어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chào",
+     "chào",
+     "짜오"
+    ],
+    [
+     "Sáng",
+     "sáng",
+     "쌍"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "tập",
+     "tập",
+     "떱"
+    ],
+    [
+     "hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "dám",
+     "dám",
+     "얌"
+    ],
+    [
+     "làm phiền",
+     "làm phiền",
+     "람 피엔"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Phiền gì đâu. Chú tập dưỡng sinh ba chục năm rồi, có người hỏi là chú vui.",
+   "rd": "피엔 이 더우. 쭈 떱 이으엉 씬 바 쭉 남 로이, 꼬 응어이 호이 라 쭈 부이.",
+   "ko": "방해는 무슨. 나는 기 체조를 30년째 하고 있어서 누가 물어봐 주면 기뻐.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Phiền",
+     "phiền",
+     "피엔"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "tập dưỡng sinh",
+     "tập dưỡng sinh",
+     "떱 이으엉 씬"
+    ],
+    [
+     "chục",
+     "chục",
+     "쭉"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Ba chục năm lận hả chú? Hèn chi chú nhiều năng lượng ghê.",
+   "rd": "바 쭉 남 런 하 쭈? 핸 찌 쭈 니에우 낭 르엉 게.",
+   "ko": "30년이나요? 어쩐지 기운이 넘치시더라고요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ba chục",
+     "ba chục",
+     "바 쭉"
+    ],
+    [
+     "lận",
+     "lận",
+     "런"
+    ],
+    [
+     "Hèn chi",
+     "hèn chi",
+     "핸 찌"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ],
+    [
+     "năng lượng",
+     "năng lượng",
+     "낭 르엉"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Hồi trẻ chú yếu lắm, ho hoài, đi khám hoài mà hổng hết.",
+   "rd": "호이 째 쭈 이에우 람, 호 호아이, 디 캄 호아이 마 홍 헷.",
+   "ko": "젊을 때는 몸이 아주 약했어. 계속 기침을 하고 계속 진찰을 받아도 낫지 않았어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hồi",
+     "hồi",
+     "호이"
+    ],
+    [
+     "trẻ",
+     "trẻ",
+     "째"
+    ],
+    [
+     "yếu",
+     "yếu",
+     "이에우"
+    ],
+    [
+     "hoài",
+     "hoài",
+     "호아이"
+    ],
+    [
+     "khám",
+     "khám",
+     "캄"
+    ],
+    [
+     "hoài",
+     "hoài",
+     "호아이"
+    ],
+    [
+     "hổng",
+     "hổng",
+     "홍"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Rồi sao chú hết vậy?",
+   "rd": "로이 싸오 쭈 헷 버이?",
+   "ko": "그런데 어떻게 나으셨어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Bác sĩ nói điều trị là một chuyện, mình phải tự tập nữa. Chú tập từ đó tới giờ.",
+   "rd": "박 씨 노이 디에우 찌 라 못 쭈옌, 민 파이 뜨 떱 느어. 쭈 떱 뜨 도 떠이 여.",
+   "ko": "의사가 치료는 치료고 스스로 운동도 해야 한다고 했어. 그때부터 지금까지 하고 있어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Bác sĩ",
+     "bác sĩ",
+     "박 씨"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "điều trị",
+     "điều trị",
+     "디에우 찌"
+    ],
+    [
+     "chuyện",
+     "chuyện",
+     "쭈옌"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "tự tập",
+     "tự tập",
+     "뜨 떱"
+    ],
+    [
+     "tập",
+     "tập",
+     "떱"
+    ],
+    [
+     "từ",
+     "từ",
+     "뜨"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "여"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Tập vầy có tác dụng gì nhiều nhất hả chú?",
+   "rd": "떱 버이 꼬 딱 융 이 니에우 녓 하 쭈?",
+   "ko": "이렇게 운동하면 뭐가 제일 좋아져요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tập vầy",
+     "tập vầy",
+     "떱 버이"
+    ],
+    [
+     "tác dụng",
+     "tác dụng",
+     "딱 융"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ],
+    [
+     "nhất",
+     "nhất",
+     "녓"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Ngủ ngon, ăn ngon, tinh thần nhẹ. Già rồi mà chú ít khi bệnh lắm.",
+   "rd": "응우 응온, 안 응온, 띤 턴 녜. 야 로이 마 쭈 잇 키 벤 람.",
+   "ko": "잘 자고 잘 먹고 마음이 가벼워져. 나이가 들었는데도 나는 좀처럼 아프지 않아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ngủ",
+     "ngủ",
+     "응우"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "tinh thần",
+     "tinh thần",
+     "띤 턴"
+    ],
+    [
+     "nhẹ",
+     "nhẹ",
+     "녜"
+    ],
+    [
+     "Già",
+     "già",
+     "야"
+    ],
+    [
+     "ít",
+     "ít",
+     "잇"
+    ],
+    [
+     "bệnh",
+     "bệnh",
+     "벤"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Con thì chạy được mười phút là thở hổng nổi.",
+   "rd": "꼰 티 짜이 득 므어이 풋 라 터 홍 노이.",
+   "ko": "저는 10분만 뛰어도 숨을 못 쉬겠어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ],
+    [
+     "mười phút",
+     "mười phút",
+     "므어이 풋"
+    ],
+    [
+     "thở",
+     "thở",
+     "터"
+    ],
+    [
+     "hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "nổi",
+     "nổi",
+     "노이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Tại con chạy lẹ quá. Con thử tập với chú, chậm mà chắc.",
+   "rd": "따이 꼰 짜이 레 꽈. 꼰 트 떱 버이 쭈, 쩜 마 짝.",
+   "ko": "네가 너무 빨리 뛰어서 그래. 나랑 같이 해 봐, 느려도 확실해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ],
+    [
+     "lẹ",
+     "lẹ",
+     "레"
+    ],
+    [
+     "thử tập",
+     "thử tập",
+     "트 떱"
+    ],
+    [
+     "chậm",
+     "chậm",
+     "쩜"
+    ],
+    [
+     "chắc",
+     "chắc",
+     "짝"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Dạ được hả chú? Con hổng biết động tác nào hết.",
+   "rd": "야 득 하 쭈? 꼰 홍 비엣 동 딱 나오 헷.",
+   "ko": "그래도 돼요? 저는 동작을 하나도 몰라요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Con hổng",
+     "con hổng",
+     "꼰 홍"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "động tác",
+     "động tác",
+     "동 딱"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Cứ nhìn chú rồi làm theo. Đứng cho đàng hoàng, thở chậm thôi.",
+   "rd": "끄 년 쭈 로이 람 테오. 등 쪼 당 황, 터 쩜 토이.",
+   "ko": "나를 보고 따라 하면 돼. 똑바로 서서 천천히 숨을 쉬어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Cứ",
+     "cứ",
+     "끄"
+    ],
+    [
+     "nhìn",
+     "nhìn",
+     "년"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "Đứng",
+     "đứng",
+     "등"
+    ],
+    [
+     "đàng hoàng",
+     "đàng hoàng",
+     "당 황"
+    ],
+    [
+     "thở",
+     "thở",
+     "터"
+    ],
+    [
+     "chậm",
+     "chậm",
+     "쩜"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Vầy hả chú? Ủa, sao mới giơ tay mà con mỏi rồi?",
+   "rd": "버이 하 쭈? 우어, 싸오 머이 여 따이 마 꼰 모이 로이?",
+   "ko": "이렇게요? 어, 왜 팔만 들었는데 벌써 힘들죠?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Vầy",
+     "vầy",
+     "버이"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "giơ",
+     "giơ",
+     "여"
+    ],
+    [
+     "mỏi",
+     "mỏi",
+     "모이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Ha ha, lâu lâu mới tập thì vậy đó. Mai con ra sớm, chú chỉ từ đầu.",
+   "rd": "하 하, 러우 러우 머이 떱 티 버이 도. 마이 꼰 라 썸, 쭈 찌 뜨 더우.",
+   "ko": "하하, 어쩌다 한 번 하면 그래. 내일 일찍 나와, 처음부터 가르쳐 줄게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "lâu lâu",
+     "lâu lâu",
+     "러우 러우"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "tập",
+     "tập",
+     "떱"
+    ],
+    [
+     "sớm",
+     "sớm",
+     "썸"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "từ",
+     "từ",
+     "뜨"
+    ],
+    [
+     "đầu",
+     "đầu",
+     "더우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Dạ. Con chạy được năm cây mà thua chú cái giơ tay, mai con phải tới thiệt!",
+   "rd": "야. 꼰 짜이 득 남 꺼이 마 투어 쭈 까이 여 따이, 마이 꼰 파이 떠이 티엣!",
+   "ko": "네. 5킬로미터를 뛰는 제가 팔 드는 것 하나로 졌으니 내일은 꼭 와야겠어요!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ],
+    [
+     "cây",
+     "cây",
+     "꺼이"
+    ],
+    [
+     "giơ",
+     "giơ",
+     "여"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "thiệt",
+     "thiệt",
+     "티엣"
+    ]
+   ],
+   "emotion": "cheerful"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c"
+}

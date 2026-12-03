@@ -1,0 +1,662 @@
+{
+ "id": "r1_l3_hobby_10",
+ "region": "R1",
+ "variant": "south",
+ "place": "취미",
+ "purpose": [
+  "culture"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "title": "다녀온 여행 이야기",
+ "emoji": "🎧",
+ "scene": "다녀온 여행 이야기. 함께 나오는 사람은 여행을 좋아하는 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "여행을 좋아하는 친구"
+ },
+ "register": "casual",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "phiêu lưu",
+  "hang",
+  "thuyền",
+  "đảo",
+  "trèo",
+  "khắp nơi",
+  "tưởng tượng",
+  "tự do"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Nghe nói bạn mới đi Quảng Bình về hả? Kể tui nghe với.",
+   "rd": "응에 노이 반 머이 디 꽝 빈 베 하? 께 뚜이 응에 버이.",
+   "ko": "꽝빈에 막 다녀왔다면서? 나한테도 이야기해 줘.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Nghe nói",
+     "nghe nói",
+     "응에 노이"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "Quảng Bình",
+     "quảng bình",
+     "꽝 빈"
+    ],
+    [
+     "Kể",
+     "kể",
+     "께"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Ừ, một chuyến phiêu lưu thiệt sự luôn. Tui đi thuyền vô một cái hang lớn lắm.",
+   "rd": "으, 못 쭈옌 피에우 르우 티엣 쓰 루온. 뚜이 디 투옌 보 못 까이 항 런 람.",
+   "ko": "응, 정말 제대로 된 모험이었어. 배를 타고 엄청나게 큰 동굴에 들어갔어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chuyến",
+     "chuyến",
+     "쭈옌"
+    ],
+    [
+     "phiêu lưu thiệt",
+     "phiêu lưu thiệt",
+     "피에우 르우 티엣"
+    ],
+    [
+     "sự",
+     "sự",
+     "쓰"
+    ],
+    [
+     "thuyền",
+     "thuyền",
+     "투옌"
+    ],
+    [
+     "lớn",
+     "lớn",
+     "런"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Hang đó tối hông? Tui sợ chỗ tối lắm.",
+   "rd": "항 도 또이 홍? 뚜이 써 쪼 또이 람.",
+   "ko": "그 동굴은 어두워? 나는 어두운 데가 정말 무서워.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tối",
+     "tối",
+     "또이"
+    ],
+    [
+     "sợ",
+     "sợ",
+     "써"
+    ],
+    [
+     "chỗ",
+     "chỗ",
+     "쪼"
+    ],
+    [
+     "tối",
+     "tối",
+     "또이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Tối thui. Chỉ có ánh đèn trên nón thôi, mà nhờ vậy mới thấy đá đẹp.",
+   "rd": "또이 투이. 찌 꼬 안 댄 쩬 논 토이, 마 녀 버이 머이 터이 다 뎁.",
+   "ko": "깜깜해. 모자에 달린 불빛밖에 없어. 그런데 그 덕분에 바위가 예쁘게 보여.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tối",
+     "tối",
+     "또이"
+    ],
+    [
+     "Chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "ánh",
+     "ánh",
+     "안"
+    ],
+    [
+     "đèn",
+     "đèn",
+     "댄"
+    ],
+    [
+     "trên",
+     "trên",
+     "쩬"
+    ],
+    [
+     "nón",
+     "nón",
+     "논"
+    ],
+    [
+     "nhờ",
+     "nhờ",
+     "녀"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "đá",
+     "đá",
+     "다"
+    ],
+    [
+     "đẹp",
+     "đẹp",
+     "뎁"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Rồi bạn có phải trèo gì hông?",
+   "rd": "로이 반 꼬 파이 째오 이 홍?",
+   "ko": "그래서 어디를 기어오르기도 했어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "trèo",
+     "trèo",
+     "째오"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Có. Trèo qua mấy tảng đá trơn lắm, tui trượt hai lần.",
+   "rd": "꼬. 째오 꽈 머이 땅 다 쩐 람, 뚜이 쯔엇 하이 런.",
+   "ko": "응. 아주 미끄러운 바위 몇 개를 기어올랐는데 두 번이나 미끄러졌어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Trèo",
+     "trèo",
+     "째오"
+    ],
+    [
+     "tảng",
+     "tảng",
+     "땅"
+    ],
+    [
+     "đá",
+     "đá",
+     "다"
+    ],
+    [
+     "trơn",
+     "trơn",
+     "쩐"
+    ],
+    [
+     "trượt",
+     "trượt",
+     "쯔엇"
+    ],
+    [
+     "lần",
+     "lần",
+     "런"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Trời, có đau hông?",
+   "rd": "쩌이, 꼬 다우 홍?",
+   "ko": "세상에, 아프지 않았어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đau",
+     "đau",
+     "다우"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Hổng đau, chỉ mắc cỡ thôi, tại cả đoàn quay lại nhìn.",
+   "rd": "홍 다우, 찌 막 꺼 토이, 따이 까 도안 꽈이 라이 년.",
+   "ko": "아프지는 않고 창피하기만 했어. 일행이 다 돌아봤거든.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "đau",
+     "đau",
+     "다우"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "mắc",
+     "mắc",
+     "막"
+    ],
+    [
+     "cỡ",
+     "cỡ",
+     "꺼"
+    ],
+    [
+     "tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "đoàn",
+     "đoàn",
+     "도안"
+    ],
+    [
+     "nhìn",
+     "nhìn",
+     "년"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Ha ha. Vậy trong hang có gì đặc biệt?",
+   "rd": "하 하. 버이 쫑 항 꼬 이 닥 비엣?",
+   "ko": "하하. 그럼 동굴 안에는 뭐가 특별했어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "gì",
+     "gì",
+     "이"
+    ],
+    [
+     "đặc biệt",
+     "đặc biệt",
+     "닥 비엣"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Có một cái hồ nhỏ, nước trong tới mức tưởng tượng hổng nổi.",
+   "rd": "꼬 못 까이 호 뇨, 느억 쫑 떠이 믁 뜨엉 뜨엉 홍 노이.",
+   "ko": "작은 호수가 하나 있는데 물이 상상도 못 할 만큼 맑아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hồ",
+     "hồ",
+     "호"
+    ],
+    [
+     "nhỏ",
+     "nhỏ",
+     "뇨"
+    ],
+    [
+     "nước",
+     "nước",
+     "느억"
+    ],
+    [
+     "mức",
+     "mức",
+     "믁"
+    ],
+    [
+     "tưởng tượng",
+     "tưởng tượng",
+     "뜨엉 뜨엉"
+    ],
+    [
+     "hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "nổi",
+     "nổi",
+     "노이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Bạn có bơi hông?",
+   "rd": "반 꼬 버이 홍?",
+   "ko": "수영도 했어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bơi",
+     "bơi",
+     "버이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Có chứ. Nước lạnh mà bơi xong thấy tự do ghê.",
+   "rd": "꼬 쯔. 느억 란 마 버이 쏭 터이 뜨 요 게.",
+   "ko": "당연하지. 물은 차가운데 수영하고 나니까 정말 자유로운 느낌이었어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Nước",
+     "nước",
+     "느억"
+    ],
+    [
+     "lạnh",
+     "lạnh",
+     "란"
+    ],
+    [
+     "bơi",
+     "bơi",
+     "버이"
+    ],
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "tự do",
+     "tự do",
+     "뜨 요"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Nghe mà thèm. Tui đi khắp nơi rồi mà chưa tới đó lần nào.",
+   "rd": "응에 마 탬. 뚜이 디 캅 너이 로이 마 쯔어 떠이 도 런 나오.",
+   "ko": "듣기만 해도 부럽다. 나는 여기저기 다 다녔는데 거기는 한 번도 못 가 봤어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thèm",
+     "thèm",
+     "탬"
+    ],
+    [
+     "khắp nơi",
+     "khắp nơi",
+     "캅 너이"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Vậy lần sau mình đi chung. Tui còn muốn ra mấy cái đảo gần đó nữa.",
+   "rd": "버이 런 싸우 민 디 쭝. 뚜이 꼰 무온 라 머이 까이 다오 건 도 느어.",
+   "ko": "그럼 다음에는 같이 가자. 나는 그 근처 섬들에도 가 보고 싶어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "đảo",
+     "đảo",
+     "다오"
+    ],
+    [
+     "gần",
+     "gần",
+     "건"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Được. Mà bạn là khách du lịch, sao rành hơn tui vậy?",
+   "rd": "득. 마 반 라 칵 유 릭, 싸오 란 헌 뚜이 버이?",
+   "ko": "좋아. 그런데 너는 여행자인데 왜 나보다 더 잘 알아?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "khách",
+     "khách",
+     "칵"
+    ],
+    [
+     "du lịch",
+     "du lịch",
+     "유 릭"
+    ],
+    [
+     "rành",
+     "rành",
+     "란"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Tại tui hỏi đường nhiều quá. Giờ cả xóm ở đó ai cũng biết tên tui!",
+   "rd": "따이 뚜이 호이 드엉 니에우 꽈. 여 까 쏨 어 도 아이 꿍 비엣 뗀 뚜이!",
+   "ko": "길을 너무 많이 물어봤거든. 이제 그 동네 사람들은 모두 내 이름을 알아!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ],
+    [
+     "đường",
+     "đường",
+     "드엉"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ],
+    [
+     "Giờ",
+     "giờ",
+     "여"
+    ],
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "xóm",
+     "xóm",
+     "쏨"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "tên",
+     "tên",
+     "뗀"
+    ]
+   ],
+   "emotion": "cheerful"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c"
+}

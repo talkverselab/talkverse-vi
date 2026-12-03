@@ -1,0 +1,116 @@
+{
+ "id": "shop_10",
+ "level": "L3",
+ "part": "쇼핑·맛집",
+ "title": "밥값 나눠 내기",
+ "b": "같이 밥 먹은 친구",
+ "writer": "claude",
+ "expressions": [
+  "tiền bạc",
+  "chính xác",
+  "phức tạp",
+  "giải quyết",
+  "tức là",
+  "bạn bè",
+  "sòng phẳng",
+  "lâu lâu"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "No quá. Tính tiền đi bạn, bữa nay hết bao nhiêu?",
+   "ko": "배부르다. 계산하자, 오늘은 모두 얼마야?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Chính xác là năm trăm sáu chục ngàn. Mình chia đôi hả?",
+   "ko": "정확히 56만 동이야. 우리 반씩 낼까?"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Khoan, chia đôi sao được. Bạn ăn có một tô, tui ăn hai tô lận.",
+   "ko": "잠깐, 어떻게 반씩 내. 너는 한 그릇만 먹었고 나는 두 그릇이나 먹었잖아."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Có sao đâu, bạn bè mà. Tính kỹ chi cho phức tạp.",
+   "ko": "뭐 어때, 친구 사이인데. 뭘 복잡하게 꼼꼼히 따져."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Hổng được. Chuyện tiền bạc phải sòng phẳng thì chơi với nhau mới lâu.",
+   "ko": "안 돼. 돈 문제는 깔끔해야 오래 사귈 수 있어."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Vậy bạn muốn giải quyết sao?",
+   "ko": "그럼 어떻게 해결하고 싶어?"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ai ăn gì trả nấy. Tức là tui trả hai tô với ly nước mía.",
+   "ko": "각자 먹은 만큼 내자. 그러니까 나는 두 그릇이랑 사탕수수 주스 한 잔 값을 낼게."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Còn dĩa gỏi cuốn mình ăn chung thì sao?",
+   "ko": "우리가 같이 먹은 고이꾸온 한 접시는?"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Dĩa đó sáu cuốn. Bạn ăn hai, tui ăn bốn.",
+   "ko": "그건 여섯 개였어. 네가 두 개를 먹고 내가 네 개를 먹었어."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Trời, bạn đếm luôn hả? Vậy còn chén nước chấm?",
+   "ko": "세상에, 그걸 다 셌어? 그럼 소스 종지는?"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Nước chấm thì quán cho, khỏi tính.",
+   "ko": "소스는 가게에서 그냥 주는 거니까 안 따져도 돼."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Tính vầy tui nhức đầu quá. Thôi bữa nay tui trả hết, lần sau tới lượt bạn.",
+   "ko": "이렇게 따지니까 머리가 아프다. 그냥 오늘은 내가 다 내고 다음에는 네가 내."
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Cũng được. Nhưng lần sau là lâu lâu mới có, lỡ tui quên thì sao?",
+   "ko": "그것도 괜찮지. 그런데 다음이 언제 올지 모르는데 내가 잊어버리면 어떡해?"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Tui ghi vô điện thoại. Bạn mà quên là tui gửi hình hóa đơn liền.",
+   "ko": "내가 휴대폰에 적어 둘게. 네가 잊어버리면 바로 영수증 사진을 보낼 거야."
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Chốt. Vậy lần sau mình ăn quán nào rẻ rẻ thôi nha.",
+   "ko": "좋아, 정했어. 그럼 다음에는 좀 싼 가게에서 먹자."
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Hổng được, lần sau tui chọn quán. Tui cũng sẽ ăn hai tô cho sòng phẳng!",
+   "ko": "안 돼, 다음에는 내가 가게를 고를 거야. 깔끔하게 나도 두 그릇을 먹을 거야!"
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "id": "friend_08",
+ "level": "L3",
+ "part": "친구",
+ "title": "비가 와서 바뀐 계획",
+ "b": "약속한 친구",
+ "writer": "claude",
+ "expressions": [
+  "thông báo",
+  "kết thúc",
+  "giải quyết",
+  "di chuyển",
+  "chờ đợi",
+  "vì thế",
+  "tùy",
+  "dễ dàng"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Alo, bạn coi tin nhắn chưa? Người ta mới thông báo là chiều nay mưa lớn.",
+   "ko": "여보세요, 문자 봤어? 방금 오늘 오후에 큰비가 온다고 알림이 왔어."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Coi rồi. Vậy buổi đi chơi ngoài trời của mình kết thúc trước khi bắt đầu hả?",
+   "ko": "봤어. 그럼 우리 야외 나들이는 시작하기도 전에 끝난 거야?"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Chưa đâu. Mình giải quyết được mà, chỉ cần đổi chỗ thôi.",
+   "ko": "아직 아니야. 우리가 해결할 수 있어, 장소만 바꾸면 돼."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Đổi đi đâu? Trời mưa thì di chuyển cũng khó.",
+   "ko": "어디로 바꿔? 비가 오면 이동하기도 힘들어."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Gần nhà bạn có trung tâm thương mại mà. Trong đó có chỗ chơi, có chỗ ăn.",
+   "ko": "너희 집 근처에 쇼핑몰이 있잖아. 그 안에 놀 데도 있고 먹을 데도 있어."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Ừ ha. Vì thế mà cuối tuần chỗ đó lúc nào cũng đông.",
+   "ko": "그렇네. 그래서 주말이면 거기가 늘 붐비는구나."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Đông cũng được, còn hơn ngồi nhà chờ đợi trời tạnh.",
+   "ko": "붐벼도 괜찮아. 집에 앉아서 비가 그치기를 기다리는 것보다는 나아."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Vậy mấy giờ gặp? Bạn đi bằng gì tới?",
+   "ko": "그럼 몇 시에 만나? 너는 뭘 타고 와?"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Tui kêu xe hơi. Mưa mà chạy xe máy là ướt như chuột.",
+   "ko": "나는 차를 부를 거야. 비 오는데 오토바이를 타면 생쥐처럼 흠뻑 젖어."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Tui đi bộ qua cũng được, có năm phút à.",
+   "ko": "나는 걸어서 가도 돼. 5분밖에 안 걸려."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Sướng ghê. Vậy tới nơi rồi mình làm gì trước?",
+   "ko": "좋겠다. 그럼 도착하면 뭘 먼저 할까?"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Tùy bạn. Coi phim cũng được, chơi trò chơi cũng được.",
+   "ko": "너 좋을 대로 해. 영화를 봐도 되고 게임을 해도 돼."
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Vậy coi phim trước, ăn sau. Tui đặt vé trên điện thoại cho dễ dàng.",
+   "ko": "그럼 영화를 먼저 보고 밥은 나중에 먹자. 쉽게 휴대폰으로 표를 예매할게."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Được. Mà nhớ chọn phim vui vui nha, trời mưa coi phim buồn là tui khóc đó.",
+   "ko": "좋아. 그런데 꼭 재미있는 영화로 골라. 비 오는 날 슬픈 영화를 보면 나는 울어."
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Yên tâm, tui chọn phim hài. À mà… trời hết mưa rồi kìa.",
+   "ko": "걱정 마, 코미디로 고를게. 어 그런데… 저기 봐, 비가 그쳤네."
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Thôi kệ, đặt vé rồi thì đi luôn. Lần sau mình khỏi tin thông báo nữa!",
+   "ko": "에라 모르겠다, 표를 예매했으니까 그냥 가자. 다음부터는 알림을 믿지 말자!"
+  }
+ ],
+ "para_raw": {
+  "1": [
+   "Alo, thấy tin nhắn chưa? Nghe nói chiều nay mưa to lắm đó.",
+   "Alo, đọc tin nhắn chưa? Người ta báo chiều nay mưa dữ lắm."
+  ],
+  "2": [
+   "Thấy rồi. Vậy là kế hoạch đi chơi ngoài trời của mình bị hủy rồi hả?",
+   "Coi rồi. Thế là vụ đi chơi ngoài trời coi như xong trước khi kịp đi hả?"
+  ],
+  "3": [
+   "Đâu có. Vẫn đi được mà, mình chỉ cần đổi địa điểm thôi.",
+   "Còn lâu. Xử lý được hết, mình chỉ cần đổi chỗ thôi là xong."
+  ],
+  "4": [
+   "Đổi đi đâu giờ? Mưa vầy đi lại cũng mệt lắm.",
+   "Đi đâu được? Trời mưa thế này di chuyển khó khăn lắm."
+  ],
+  "5": [
+   "Gần nhà bạn có cái mall mà. Trong đó vừa chơi vừa ăn được luôn.",
+   "Chỗ bạn có trung tâm thương mại gần đó nè. Trong đó có đủ chỗ ăn chỗ chơi."
+  ],
+  "6": [
+   "Ờ ha. Bởi vậy cuối tuần chỗ đó lúc nào cũng nghẹt người.",
+   "Ừ nhỉ. Hèn chi cuối tuần nào chỗ đó cũng đông nghẹt."
+  ],
+  "7": [
+   "Đông xíu cũng không sao, còn hơn là ở nhà đợi mưa tạnh.",
+   "Đông cũng chấp hết, chớ ngồi nhà đợi hết mưa thì chán lắm."
+  ],
+  "8": [
+   "Vậy mấy giờ gặp nhau? Bạn đi xe gì qua?",
+   "Thế mấy giờ gặp? Bạn tính đi bằng gì tới?"
+  ],
+  "9": [
+   "Tui đặt xe hơi. Chứ mưa vầy chạy xe máy là ướt nhẹp luôn.",
+   "Tui gọi Grab car. Mưa mà chạy xe máy là ướt như chuột lột."
+  ],
+  "10": [
+   "Tui đi bộ qua cũng xong, có năm phút hà.",
+   "Tui đi bộ qua cho lẹ, có năm phút thôi mà."
+  ],
+  "11": [
+   "Sướng vậy. Vậy tới đó rồi mình làm gì đầu tiên?",
+   "Thích ghê. Vậy tới nơi rồi mình tính làm gì trước?"
+  ],
+  "12": [
+   "Sao cũng được. Coi phim hay chơi game gì cũng ok.",
+   "Tùy bạn thôi. Xem phim hay chơi trò chơi đều được hết."
+  ],
+  "13": [
+   "Vậy xem phim trước rồi ăn sau. Tui đặt vé qua app cho tiện.",
+   "Thế coi phim trước, ăn sau nha. Tui đặt vé trên mạng cho nhanh."
+  ],
+  "14": [
+   "Ok. Mà nhớ kiếm phim nào vui vui, chớ mưa mà coi phim buồn là tui mếu đó.",
+   "Được. Mà chọn phim nào hài hài nha, mưa mà coi phim buồn chắc tui khóc luôn quá."
+  ],
+  "15": [
+   "Yên tâm đi, tui chọn phim hài mà. Ơ... mà hình như hết mưa rồi.",
+   "Đừng lo, tui kiếm phim hài rồi. À mà... coi kìa, hết mưa rồi."
+  ],
+  "16": [
+   "Thôi kệ, đặt vé rồi thì cứ đi. Lần sau mình đừng tin mấy cái thông báo đó nữa!",
+   "Kệ đi, lỡ đặt vé rồi thì đi luôn. Lần sau khỏi tin mấy lời báo trước nữa!"
+  ]
+ }
+}

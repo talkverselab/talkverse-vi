@@ -1,0 +1,682 @@
+{
+ "id": "r1_l3_friend_10",
+ "region": "R1",
+ "variant": "south",
+ "place": "친구",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "약속을 깜빡한 친구",
+ "emoji": "🧑‍🤝‍🧑",
+ "scene": "약속을 깜빡한 친구. 함께 나오는 사람은 약속을 잊은 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "약속을 잊은 친구"
+ },
+ "register": "casual",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "thề",
+  "tệ",
+  "tức",
+  "xứng đáng",
+  "phạt",
+  "làm ơn",
+  "tào lao",
+  "chính xác"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Bạn đang ở đâu vậy? Tui chờ ở quán nãy giờ gần một tiếng rồi.",
+   "rd": "반 당 어 더우 버이? 뚜이 쩌 어 꽌 나이 여 건 못 띠엥 로이.",
+   "ko": "너 지금 어디야? 내가 가게에서 아까부터 한 시간 가까이 기다렸어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "chờ",
+     "chờ",
+     "쩌"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "quán",
+     "quán",
+     "꽌"
+    ],
+    [
+     "nãy giờ",
+     "nãy giờ",
+     "나이 여"
+    ],
+    [
+     "gần",
+     "gần",
+     "건"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Chết rồi! Hôm nay là thứ năm hả? Tui tưởng mai mới là thứ năm.",
+   "rd": "쩻 로이! 홈 나이 라 트 남 하? 뚜이 뜨엉 마이 머이 라 트 남.",
+   "ko": "큰일 났다! 오늘이 목요일이야? 나는 내일이 목요일인 줄 알았어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chết",
+     "chết",
+     "쩻"
+    ],
+    [
+     "Hôm nay",
+     "hôm nay",
+     "홈 나이"
+    ],
+    [
+     "thứ",
+     "thứ",
+     "트"
+    ],
+    [
+     "tưởng",
+     "tưởng",
+     "뜨엉"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "thứ",
+     "thứ",
+     "트"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Chính xác là thứ năm, bảy giờ tối, đúng như bạn hẹn.",
+   "rd": "찐 싹 라 트 남, 바이 여 또이, 둥 느 반 핸.",
+   "ko": "정확히 목요일 저녁 7시야. 네가 약속한 그대로.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chính xác",
+     "chính xác",
+     "찐 싹"
+    ],
+    [
+     "thứ",
+     "thứ",
+     "트"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "여"
+    ],
+    [
+     "tối",
+     "tối",
+     "또이"
+    ],
+    [
+     "đúng",
+     "đúng",
+     "둥"
+    ],
+    [
+     "như",
+     "như",
+     "느"
+    ],
+    [
+     "hẹn",
+     "hẹn",
+     "핸"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Tui tệ quá. Bạn đừng tức nha, tui chạy qua liền.",
+   "rd": "뚜이 떼 꽈. 반 등 뜩 냐, 뚜이 짜이 꽈 리엔.",
+   "ko": "내가 정말 못됐다. 화내지 마, 지금 바로 달려갈게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tệ",
+     "tệ",
+     "떼"
+    ],
+    [
+     "đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "tức",
+     "tức",
+     "뜩"
+    ],
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ],
+    [
+     "liền",
+     "liền",
+     "리엔"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Tui hổng tức, chỉ đói thôi. Tui uống hết ba ly trà đá rồi đó.",
+   "rd": "뚜이 홍 뜩, 찌 도이 토이. 뚜이 우옹 헷 바 리 짜 다 로이 도.",
+   "ko": "화난 건 아니고 배가 고플 뿐이야. 아이스티를 벌써 세 잔이나 마셨어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "tức",
+     "tức",
+     "뜩"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "đói",
+     "đói",
+     "도이"
+    ],
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "trà",
+     "trà",
+     "짜"
+    ],
+    [
+     "đá",
+     "đá",
+     "다"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Tui thề là lần này tui quên thiệt chứ hổng phải cố ý.",
+   "rd": "뚜이 테 라 런 나이 뚜이 꾸엔 티엣 쯔 홍 파이 꼬 이.",
+   "ko": "맹세하는데 이번에는 정말 잊어버린 거지 일부러 그런 게 아니야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thề",
+     "thề",
+     "테"
+    ],
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "quên",
+     "quên",
+     "꾸엔"
+    ],
+    [
+     "thiệt",
+     "thiệt",
+     "티엣"
+    ],
+    [
+     "hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "cố ý",
+     "cố ý",
+     "꼬 이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Lần trước bạn cũng nói y như vậy.",
+   "rd": "런 쯔억 반 꿍 노이 이 느 버이.",
+   "ko": "지난번에도 너는 똑같이 말했어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Lần",
+     "lần",
+     "런"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ],
+    [
+     "nói y",
+     "nói y",
+     "노이 이"
+    ],
+    [
+     "như",
+     "như",
+     "느"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Lần trước là tại kẹt xe. Lần này mới là quên.",
+   "rd": "런 쯔억 라 따이 깻 쎄. 런 나이 머이 라 꾸엔.",
+   "ko": "지난번은 길이 막혀서였고, 잊어버린 건 이번이 처음이야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Lần",
+     "lần",
+     "런"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ],
+    [
+     "tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "kẹt",
+     "kẹt",
+     "깻"
+    ],
+    [
+     "Lần",
+     "lần",
+     "런"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "quên",
+     "quên",
+     "꾸엔"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Nghe tào lao quá. Vậy theo bạn thì tui nên phạt bạn sao đây?",
+   "rd": "응에 따오 라오 꽈. 버이 테오 반 티 뚜이 넨 팟 반 싸오 더이?",
+   "ko": "말도 안 되는 소리야. 그럼 네 생각에는 내가 너한테 어떤 벌을 줘야 할까?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tào lao",
+     "tào lao",
+     "따오 라오"
+    ],
+    [
+     "nên",
+     "nên",
+     "넨"
+    ],
+    [
+     "phạt",
+     "phạt",
+     "팟"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Bữa nay tui bao hết. Bạn muốn ăn gì cũng được, bạn xứng đáng mà.",
+   "rd": "브어 나이 뚜이 바오 헷. 반 무온 안 이 꿍 득, 반 씅 당 마.",
+   "ko": "오늘은 내가 다 살게. 먹고 싶은 건 뭐든 먹어. 너는 그럴 자격이 있어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Bữa nay",
+     "bữa nay",
+     "브어 나이"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ],
+    [
+     "xứng đáng",
+     "xứng đáng",
+     "씅 당"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Gì cũng được hả? Vậy tui kêu món mắc nhất trong quán.",
+   "rd": "이 꿍 득 하? 버이 뚜이 께우 먼 막 녓 쫑 꽌.",
+   "ko": "뭐든지? 그럼 이 가게에서 제일 비싼 걸 시킬게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Gì",
+     "gì",
+     "이"
+    ],
+    [
+     "kêu",
+     "kêu",
+     "께우"
+    ],
+    [
+     "món",
+     "món",
+     "먼"
+    ],
+    [
+     "mắc",
+     "mắc",
+     "막"
+    ],
+    [
+     "nhất",
+     "nhất",
+     "녓"
+    ],
+    [
+     "quán",
+     "quán",
+     "꽌"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Làm ơn chừa cho tui tiền đi xe về nha.",
+   "rd": "람 언 쯔어 쪼 뚜이 띠엔 디 쎄 베 냐.",
+   "ko": "제발 내가 집에 갈 차비는 남겨 줘.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Làm",
+     "làm",
+     "람"
+    ],
+    [
+     "ơn chừa",
+     "ơn chừa",
+     "언 쯔어"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "띠엔"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Còn tùy bạn tới sớm hay muộn. Mỗi phút là thêm một món.",
+   "rd": "꼰 뛰 반 떠이 썸 하이 무온. 모이 풋 라 템 못 먼.",
+   "ko": "그건 네가 일찍 오느냐 늦게 오느냐에 달렸어. 1분마다 메뉴가 하나씩 늘어나.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "tùy",
+     "tùy",
+     "뛰"
+    ],
+    [
+     "sớm",
+     "sớm",
+     "썸"
+    ],
+    [
+     "muộn",
+     "muộn",
+     "무온"
+    ],
+    [
+     "Mỗi",
+     "mỗi",
+     "모이"
+    ],
+    [
+     "phút",
+     "phút",
+     "풋"
+    ],
+    [
+     "thêm",
+     "thêm",
+     "템"
+    ],
+    [
+     "món",
+     "món",
+     "먼"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Trời ơi, tui đang chạy nè! Năm phút nữa tới!",
+   "rd": "쩌이 어이, 뚜이 당 짜이 네! 남 풋 느어 떠이!",
+   "ko": "아이고, 지금 달리고 있어! 5분 뒤에 도착해!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ],
+    [
+     "Năm phút",
+     "năm phút",
+     "남 풋"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "Vậy là thêm năm món. Tui ghi vô điện thoại rồi đó.",
+   "rd": "버이 라 템 남 먼. 뚜이 기 보 디엔 토아이 로이 도.",
+   "ko": "그럼 다섯 가지 추가네. 벌써 휴대폰에 적어 놨어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thêm",
+     "thêm",
+     "템"
+    ],
+    [
+     "món",
+     "món",
+     "먼"
+    ],
+    [
+     "điện thoại",
+     "điện thoại",
+     "디엔 토아이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "tl": "Lần sau tui sẽ để ba cái báo thức, một cái ghi “bạn tui đang đói”!",
+   "rd": "런 싸우 뚜이 쌔 데 바 까이 바오 특, 못 까이 기 “반 뚜이 당 도이”!",
+   "ko": "다음에는 알람을 세 개 맞춰 놓을게. 하나에는 “내 친구가 배고파하고 있다”라고 적어서!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Lần",
+     "lần",
+     "런"
+    ],
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "báo thức",
+     "báo thức",
+     "바오 특"
+    ],
+    [
+     "đói",
+     "đói",
+     "도이"
+    ]
+   ],
+   "emotion": "cheerful"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c"
+}

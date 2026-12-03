@@ -1,0 +1,381 @@
+{
+ "id": "r1_l2_hobby_08",
+ "region": "R1",
+ "variant": "south",
+ "place": "취미",
+ "purpose": [
+  "culture"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "title": "축구 중계 보는 날",
+ "emoji": "🎧",
+ "scene": "축구 중계 보는 날. 함께 나오는 사람은 축구를 좋아하는 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "축구를 좋아하는 친구"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "mê",
+  "chắc chắn",
+  "tại sao",
+  "ghét",
+  "thức khuya"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Tối nay có đá banh, qua nhà tui coi hông?",
+   "rd": "또이 나이 꼬 다 반, 꽈 냐 뚜이 꼬이 홍?",
+   "ko": "오늘 밤에 축구 하는데, 우리 집에 와서 볼래?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tối",
+     "tối",
+     "또이"
+    ],
+    [
+     "đá",
+     "đá",
+     "다"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Mấy giờ đá?",
+   "rd": "머이 여 다?",
+   "ko": "몇 시에 해?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "giờ",
+     "giờ",
+     "여"
+    ],
+    [
+     "đá",
+     "đá",
+     "다"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Hai giờ sáng.",
+   "rd": "하이 여 쌍.",
+   "ko": "새벽 2시.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "giờ",
+     "giờ",
+     "여"
+    ],
+    [
+     "sáng",
+     "sáng",
+     "쌍"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Hai giờ sáng? Tại sao trễ dữ vậy?",
+   "rd": "하이 여 쌍? 따이 싸오 쩨 여 버이?",
+   "ko": "새벽 2시? 왜 그렇게 늦어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "giờ",
+     "giờ",
+     "여"
+    ],
+    [
+     "sáng",
+     "sáng",
+     "쌍"
+    ],
+    [
+     "Tại sao",
+     "tại sao",
+     "따이 싸오"
+    ],
+    [
+     "trễ",
+     "trễ",
+     "쩨"
+    ],
+    [
+     "dữ",
+     "dữ",
+     "여"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Tại đá ở bên kia thế giới mà.",
+   "rd": "따이 다 어 벤 끼어 테 여이 마.",
+   "ko": "지구 반대편에서 하니까.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "đá",
+     "đá",
+     "다"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "bên",
+     "bên",
+     "벤"
+    ],
+    [
+     "thế giới",
+     "thế giới",
+     "테 여이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Bạn mê đá banh dữ ha.",
+   "rd": "반 메 다 반 여 하.",
+   "ko": "너 축구를 엄청 좋아하는구나.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mê",
+     "mê",
+     "메"
+    ],
+    [
+     "đá",
+     "đá",
+     "다"
+    ],
+    [
+     "dữ",
+     "dữ",
+     "여"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Mê chứ. Đội tui chắc chắn thắng.",
+   "rd": "메 쯔. 도이 뚜이 짝 짠 탕.",
+   "ko": "좋아하지. 우리 팀이 틀림없이 이겨.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Mê",
+     "mê",
+     "메"
+    ],
+    [
+     "Đội",
+     "đội",
+     "도이"
+    ],
+    [
+     "chắc chắn",
+     "chắc chắn",
+     "짝 짠"
+    ],
+    [
+     "thắng",
+     "thắng",
+     "탕"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Lần trước bạn cũng nói vậy, rồi thua ba trái.",
+   "rd": "런 쯔억 반 꿍 노이 버이, 로이 투어 바 짜이.",
+   "ko": "저번에도 그렇게 말했는데 세 골 차로 졌잖아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Lần",
+     "lần",
+     "런"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "trái",
+     "trái",
+     "짜이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Lần đó là tại trọng tài.",
+   "rd": "런 도 라 따이 쫑 따이.",
+   "ko": "그때는 심판 때문이었어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Lần",
+     "lần",
+     "런"
+    ],
+    [
+     "tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "trọng tài",
+     "trọng tài",
+     "쫑 따이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Tui ghét thức khuya lắm, mà thôi, qua coi với bạn.",
+   "rd": "뚜이 갯 특 쿠야 람, 마 토이, 꽈 꼬이 버이 반.",
+   "ko": "나는 밤새우는 걸 정말 싫어하는데, 됐다, 가서 같이 볼게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ghét thức",
+     "ghét thức",
+     "갯 특"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Được đó. Tui mua sẵn đồ ăn rồi.",
+   "rd": "득 도. 뚜이 무어 산 도 안 로이.",
+   "ko": "좋아. 먹을 건 미리 사 놨어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "sẵn",
+     "sẵn",
+     "산"
+    ],
+    [
+     "đồ ăn",
+     "đồ ăn",
+     "도 안"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Vậy tui tới để ăn, bạn lo coi đá banh đi.",
+   "rd": "버이 뚜이 떠이 데 안, 반 로 꼬이 다 반 디.",
+   "ko": "그럼 나는 먹으러 가는 거야, 축구는 네가 봐.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "đá",
+     "đá",
+     "다"
+    ]
+   ],
+   "emotion": "gentle"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

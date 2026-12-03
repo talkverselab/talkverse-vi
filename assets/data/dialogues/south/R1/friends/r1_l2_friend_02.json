@@ -1,0 +1,467 @@
+{
+ "id": "r1_l2_friend_02",
+ "region": "R1",
+ "variant": "south",
+ "place": "친구",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "친구 집에 초대받은 날",
+ "emoji": "🧑‍🤝‍🧑",
+ "scene": "친구 집에 초대받은 날. 함께 나오는 사람은 집으로 초대한 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "집으로 초대한 친구"
+ },
+ "register": "polite",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "tới chơi",
+  "đừng khách sáo",
+  "tự nhiên",
+  "no muốn xỉu",
+  "bữa khác"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Vô đi, vô đi. Nhà tui hơi chật nha.",
+   "rd": "보 디, 보 디. 냐 뚜이 허이 쩟 냐.",
+   "ko": "들어와, 들어와. 우리 집이 좀 좁아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Nhà",
+     "nhà",
+     "냐"
+    ],
+    [
+     "hơi",
+     "hơi",
+     "허이"
+    ],
+    [
+     "chật",
+     "chật",
+     "쩟"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Đâu có, nhà đẹp mà. Tui có mua ít trái cây nè.",
+   "rd": "더우 꼬, 냐 뎁 마. 뚜이 꼬 무어 잇 짜이 꺼이 네.",
+   "ko": "아니야, 집 예쁜데. 과일을 조금 사 왔어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ],
+    [
+     "đẹp",
+     "đẹp",
+     "뎁"
+    ],
+    [
+     "ít",
+     "ít",
+     "잇"
+    ],
+    [
+     "trái cây",
+     "trái cây",
+     "짜이 꺼이"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Trời, tới chơi thôi, mua chi cho tốn tiền.",
+   "rd": "쩌이, 떠이 쩌이 토이, 무어 찌 쪼 똔 띠엔.",
+   "ko": "아이고, 그냥 놀러 오면 되지, 뭘 돈 들여 사 와.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chơi",
+     "chơi",
+     "쩌이"
+    ],
+    [
+     "tốn",
+     "tốn",
+     "똔"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "띠엔"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Có gì đâu. Má bạn có nhà hông?",
+   "rd": "꼬 이 더우. 마 반 꼬 냐 홍?",
+   "ko": "별것 아니야. 어머니는 집에 계셔?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "gì",
+     "gì",
+     "이"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "Má",
+     "má",
+     "마"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Có, má đang nấu cơm. Má ơi, bạn con tới rồi nè!",
+   "rd": "꼬, 마 당 너우 껌. 마 어이, 반 꼰 떠이 로이 네!",
+   "ko": "응, 밥하고 계셔. 엄마, 내 친구 왔어요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "má",
+     "má",
+     "마"
+    ],
+    [
+     "nấu",
+     "nấu",
+     "너우"
+    ],
+    [
+     "cơm",
+     "cơm",
+     "껌"
+    ],
+    [
+     "Má",
+     "má",
+     "마"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Dạ con chào cô. Thơm quá trời luôn.",
+   "rd": "야 꼰 짜오 꼬. 텀 꽈 쩌이 루온.",
+   "ko": "안녕하세요. 냄새가 정말 좋아요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chào",
+     "chào",
+     "짜오"
+    ],
+    [
+     "Thơm",
+     "thơm",
+     "텀"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Má nói bạn đừng khách sáo, cứ tự nhiên như ở nhà.",
+   "rd": "마 노이 반 등 칵 싸오, 끄 뜨 니엔 느 어 냐.",
+   "ko": "엄마가 어려워하지 말고 집처럼 편하게 있으래.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Má",
+     "má",
+     "마"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "khách",
+     "khách",
+     "칵"
+    ],
+    [
+     "sáo",
+     "sáo",
+     "싸오"
+    ],
+    [
+     "cứ",
+     "cứ",
+     "끄"
+    ],
+    [
+     "tự nhiên",
+     "tự nhiên",
+     "뜨 니엔"
+    ],
+    [
+     "như",
+     "như",
+     "느"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Vậy tui ăn thiệt đó nha.",
+   "rd": "버이 뚜이 안 티엣 도 냐.",
+   "ko": "그럼 나 진짜로 먹는다.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ăn thiệt",
+     "ăn thiệt",
+     "안 티엣"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Ăn đi. Má tui mà thấy khách ăn ít là buồn lắm.",
+   "rd": "안 디. 마 뚜이 마 터이 칵 안 잇 라 부온 람.",
+   "ko": "먹어. 우리 엄마는 손님이 적게 먹으면 서운해하셔.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "Má",
+     "má",
+     "마"
+    ],
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "khách",
+     "khách",
+     "칵"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "ít",
+     "ít",
+     "잇"
+    ],
+    [
+     "buồn",
+     "buồn",
+     "부온"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Chén thứ ba rồi đó. Tui no muốn xỉu.",
+   "rd": "짼 트 바 로이 도. 뚜이 노 무온 씨우.",
+   "ko": "벌써 세 그릇째야. 배불러서 쓰러질 것 같아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chén",
+     "chén",
+     "짼"
+    ],
+    [
+     "thứ",
+     "thứ",
+     "트"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "xỉu",
+     "xỉu",
+     "씨우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Chưa đâu, còn chè nữa.",
+   "rd": "쯔어 더우, 꼰 쩨 느어.",
+   "ko": "아직 아니야, 째도 남았어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "chè",
+     "chè",
+     "쩨"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Trời ơi… bữa khác tui tới, chắc phải nhịn đói trước một ngày.",
+   "rd": "쩌이 어이… 브어 칵 뚜이 떠이, 짝 파이 닌 도이 쯔억 못 응아이.",
+   "ko": "아이고… 다음에 올 때는 하루 전부터 굶고 와야겠다.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "bữa",
+     "bữa",
+     "브어"
+    ],
+    [
+     "khác",
+     "khác",
+     "칵"
+    ],
+    [
+     "chắc",
+     "chắc",
+     "짝"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "nhịn đói",
+     "nhịn đói",
+     "닌 도이"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ],
+    [
+     "ngày",
+     "ngày",
+     "응아이"
+    ]
+   ],
+   "emotion": "gentle"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

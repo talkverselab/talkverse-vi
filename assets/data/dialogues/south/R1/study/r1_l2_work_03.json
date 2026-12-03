@@ -1,0 +1,403 @@
+{
+ "id": "r1_l2_work_03",
+ "region": "R1",
+ "variant": "south",
+ "place": "학교",
+ "purpose": [
+  "study"
+ ],
+ "domain": [
+  "study"
+ ],
+ "title": "발표 전 긴장",
+ "emoji": "📚",
+ "scene": "발표 전 긴장. 함께 나오는 사람은 같은 조 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "같은 조 친구"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "run quá",
+  "hít thở",
+  "nội dung",
+  "tập trung",
+  "có vẻ"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Tới lượt nhóm mình rồi. Tui run quá.",
+   "rd": "떠이 르엇 뇸 민 로이. 뚜이 룬 꽈.",
+   "ko": "이제 우리 조 차례야. 너무 떨려.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "lượt",
+     "lượt",
+     "르엇"
+    ],
+    [
+     "nhóm",
+     "nhóm",
+     "뇸"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Bình tĩnh. Hít thở sâu vô.",
+   "rd": "빈 띤. 힛 터 써우 보.",
+   "ko": "진정해. 숨을 깊이 들이쉬어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Bình tĩnh",
+     "bình tĩnh",
+     "빈 띤"
+    ],
+    [
+     "Hít",
+     "hít",
+     "힛"
+    ],
+    [
+     "thở",
+     "thở",
+     "터"
+    ],
+    [
+     "sâu",
+     "sâu",
+     "써우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Tui quên hết nội dung rồi.",
+   "rd": "뚜이 꾸엔 헷 노이 융 로이.",
+   "ko": "내용을 다 까먹었어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "quên",
+     "quên",
+     "꾸엔"
+    ],
+    [
+     "nội dung",
+     "nội dung",
+     "노이 융"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Có giấy mà, nhìn giấy đọc.",
+   "rd": "꼬 여이 마, 년 여이 덥.",
+   "ko": "종이가 있잖아, 보고 읽어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "giấy",
+     "giấy",
+     "여이"
+    ],
+    [
+     "nhìn",
+     "nhìn",
+     "년"
+    ],
+    [
+     "giấy",
+     "giấy",
+     "여이"
+    ],
+    [
+     "đọc",
+     "đọc",
+     "덥"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Tay tui run, đọc hổng được chữ nào.",
+   "rd": "따이 뚜이 룬, 덥 홍 득 쯔 나오.",
+   "ko": "손이 떨려서 한 글자도 못 읽겠어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đọc",
+     "đọc",
+     "덥"
+    ],
+    [
+     "hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "chữ",
+     "chữ",
+     "쯔"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Vậy tập trung nhìn tui thôi, đừng nhìn ai hết.",
+   "rd": "버이 떱 쭝 년 뚜이 토이, 등 년 아이 헷.",
+   "ko": "그럼 나만 집중해서 봐, 다른 사람은 보지 마.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tập trung",
+     "tập trung",
+     "떱 쭝"
+    ],
+    [
+     "nhìn",
+     "nhìn",
+     "년"
+    ],
+    [
+     "đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "nhìn",
+     "nhìn",
+     "년"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Nhìn bạn tui còn mắc cười hơn.",
+   "rd": "년 반 뚜이 꼰 막 끄어이 헌.",
+   "ko": "너를 보면 더 웃음이 나.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Nhìn",
+     "nhìn",
+     "년"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "mắc",
+     "mắc",
+     "막"
+    ],
+    [
+     "cười",
+     "cười",
+     "끄어이"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Mắc cười thì hết run. Tốt mà.",
+   "rd": "막 끄어이 티 헷 룬. 똣 마.",
+   "ko": "웃음이 나면 안 떨리잖아. 잘됐네.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Mắc",
+     "mắc",
+     "막"
+    ],
+    [
+     "cười",
+     "cười",
+     "끄어이"
+    ],
+    [
+     "Tốt",
+     "tốt",
+     "똣"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Có vẻ cô đang nhìn mình kìa.",
+   "rd": "꼬 배 꼬 당 년 민 끼어.",
+   "ko": "선생님이 우리를 보고 계신 것 같아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Có vẻ",
+     "có vẻ",
+     "꼬 배"
+    ],
+    [
+     "nhìn",
+     "nhìn",
+     "년"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Rồi, đi lên. Bạn nói phần đầu, tui nói phần sau.",
+   "rd": "로이, 디 렌. 반 노이 펀 더우, 뚜이 노이 펀 싸우.",
+   "ko": "자, 올라가자. 네가 앞부분을 말하고 내가 뒷부분을 말할게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "phần",
+     "phần",
+     "펀"
+    ],
+    [
+     "đầu",
+     "đầu",
+     "더우"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "phần",
+     "phần",
+     "펀"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Phần đầu là gì?",
+   "rd": "펀 더우 라 이?",
+   "ko": "앞부분이 뭐지?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Phần",
+     "phần",
+     "펀"
+    ],
+    [
+     "đầu",
+     "đầu",
+     "더우"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "\"Xin chào cô và các bạn.\" Nói xong câu đó là hết run liền.",
+   "rd": "\"씬 짜오 꼬 바 깍 반.\" 노이 쏭 꺼우 도 라 헷 룬 리엔.",
+   "ko": "\"선생님, 여러분, 안녕하세요.\" 그 말만 하면 바로 안 떨릴 거야.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "chào",
+     "chào",
+     "짜오"
+    ],
+    [
+     "Nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "câu",
+     "câu",
+     "꺼우"
+    ],
+    [
+     "liền",
+     "liền",
+     "리엔"
+    ]
+   ],
+   "emotion": "gentle"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

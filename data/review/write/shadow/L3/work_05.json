@@ -1,0 +1,116 @@
+{
+ "id": "work_05",
+ "level": "L3",
+ "part": "학교·직장",
+ "title": "점심 메뉴 정하기",
+ "b": "회사 동료",
+ "writer": "claude",
+ "expressions": [
+  "tùy",
+  "cháo",
+  "bánh xèo",
+  "hợp lý",
+  "lâu lâu",
+  "tranh thủ",
+  "công nhận",
+  "no"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Mười hai giờ rồi. Trưa nay bạn muốn ăn gì?",
+   "ko": "벌써 12시네. 오늘 점심에는 뭘 먹고 싶어?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Tùy bạn. Tui ăn gì cũng được.",
+   "ko": "너 좋을 대로 해. 나는 뭘 먹어도 돼."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Đừng nói «tùy» nha, câu đó khó nhất luôn. Bạn chọn đi.",
+   "ko": "«좋을 대로»라고 하지 마, 그 말이 제일 어려워. 네가 골라."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Vậy… cơm tấm hông? Hôm qua ăn rồi mà tui vẫn thèm.",
+   "ko": "그럼… 껌떰 어때? 어제 먹었는데도 또 먹고 싶어."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Hôm qua ăn rồi thì đổi món đi. Lâu lâu mình ăn bánh xèo cho lạ miệng.",
+   "ko": "어제 먹었으면 다른 걸 먹자. 어쩌다 한 번은 색다르게 반쌔오를 먹자."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Bánh xèo thì ngon, mà quán đó xa, đi về hổng kịp giờ làm.",
+   "ko": "반쌔오는 맛있지만 그 가게는 멀어서 다녀오면 근무 시간에 못 맞춰."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ừ ha. Vậy ăn cháo ở đầu hẻm, gần mà lẹ.",
+   "ko": "그렇네. 그럼 골목 어귀에서 죽을 먹자. 가깝고 빨라."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Cháo hả? Trời nóng vầy mà ăn cháo nóng thì đổ mồ hôi chết.",
+   "ko": "죽? 이렇게 더운 날 뜨거운 죽을 먹으면 땀이 엄청 날 텐데."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Bạn nói «tùy» mà món nào cũng chê hết vậy?",
+   "ko": "«좋을 대로»라고 해 놓고 왜 메뉴마다 다 싫다고 해?"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Xin lỗi. Tui hổng chê, tui chỉ nói lý do thôi mà.",
+   "ko": "미안. 싫다는 게 아니라 까닭을 말한 것뿐이야."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Thôi vầy đi, mình ăn bún thịt nướng. Mát, lẹ, lại gần.",
+   "ko": "그럼 이렇게 하자. 분팃느엉을 먹자. 시원하고 빠르고 가깝기까지 해."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Hợp lý. Công nhận bạn chọn giỏi thiệt.",
+   "ko": "그게 좋겠다. 네가 정말 잘 고른다는 건 인정해."
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Chứ sao. Ăn xong còn tranh thủ uống ly cà phê nữa.",
+   "ko": "당연하지. 다 먹고 나서 짬을 내서 커피도 한 잔 마시자."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Được. Mà bữa nay tới lượt ai trả tiền?",
+   "ko": "좋아. 그런데 오늘은 누가 낼 차례야?"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Lượt bạn. Hôm qua tui trả cơm tấm rồi.",
+   "ko": "네 차례야. 어제 껌떰은 내가 냈어."
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Hèn chi hôm qua bạn kêu thêm sườn. Vậy bữa nay tui cũng kêu thêm cho no!",
+   "ko": "어쩐지 어제 네가 갈비를 더 시키더라. 그럼 오늘은 나도 배부르게 더 시킬 거야!"
+  }
+ ]
+}

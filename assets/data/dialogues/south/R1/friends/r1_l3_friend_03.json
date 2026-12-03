@@ -1,0 +1,705 @@
+{
+ "id": "r1_l3_friend_03",
+ "region": "R1",
+ "variant": "south",
+ "place": "친구",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "생일 깜짝 준비",
+ "emoji": "🧑‍🤝‍🧑",
+ "scene": "생일 깜짝 준비. 함께 나오는 사람은 같이 준비하는 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "같이 준비하는 친구"
+ },
+ "register": "casual",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "tổ chức",
+  "nói dối",
+  "phát hiện",
+  "giải thích",
+  "nghi ngờ",
+  "sự thật",
+  "xuất hiện",
+  "hoàn toàn"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Nè, thứ bảy này mình tổ chức sinh nhật bất ngờ cho Lan nha.",
+   "rd": "네, 트 바이 나이 민 또 쯕 씬 녓 벗 응어 쪼 란 냐.",
+   "ko": "있잖아, 이번 토요일에 란한테 깜짝 생일 파티를 열어 주자.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thứ",
+     "thứ",
+     "트"
+    ],
+    [
+     "tổ chức",
+     "tổ chức",
+     "또 쯕"
+    ],
+    [
+     "sinh nhật",
+     "sinh nhật",
+     "씬 녓"
+    ],
+    [
+     "bất ngờ",
+     "bất ngờ",
+     "벗 응어"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Hay đó. Nhưng Lan tinh lắm, chỉ cần mình lỡ miệng là phát hiện liền.",
+   "rd": "하이 도. 니응 란 띤 람, 찌 껀 민 러 미엥 라 팟 히엔 리엔.",
+   "ko": "좋은 생각이야. 그런데 란은 눈치가 빨라서 우리가 말실수만 해도 바로 알아챌 거야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Nhưng",
+     "nhưng",
+     "니응"
+    ],
+    [
+     "Lan tinh",
+     "lan tinh",
+     "란 띤"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "cần",
+     "cần",
+     "껀"
+    ],
+    [
+     "lỡ",
+     "lỡ",
+     "러"
+    ],
+    [
+     "miệng",
+     "miệng",
+     "미엥"
+    ],
+    [
+     "phát hiện",
+     "phát hiện",
+     "팟 히엔"
+    ],
+    [
+     "liền",
+     "liền",
+     "리엔"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Bởi vậy tui mới cần bạn. Bạn rủ Lan đi cà phê, tui ở nhà chuẩn bị.",
+   "rd": "버이 버이 뚜이 머이 껀 반. 반 루 란 디 까 페, 뚜이 어 냐 쭈언 비.",
+   "ko": "그래서 네가 필요한 거야. 네가 란을 카페에 데려가면 나는 집에서 준비할게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Bởi",
+     "bởi",
+     "버이"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "cần",
+     "cần",
+     "껀"
+    ],
+    [
+     "rủ Lan",
+     "rủ lan",
+     "루 란"
+    ],
+    [
+     "cà phê",
+     "cà phê",
+     "까 페"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ],
+    [
+     "chuẩn bị",
+     "chuẩn bị",
+     "쭈언 비"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Vậy là tui phải nói dối hả? Tui nói dối dở lắm, mặt tui đỏ liền.",
+   "rd": "버이 라 뚜이 파이 노이 요이 하? 뚜이 노이 요이 여 람, 맛 뚜이 도 리엔.",
+   "ko": "그럼 내가 거짓말을 해야 하는 거야? 나는 거짓말을 정말 못해. 얼굴이 금방 빨개져.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "nói dối",
+     "nói dối",
+     "노이 요이"
+    ],
+    [
+     "nói dối",
+     "nói dối",
+     "노이 요이"
+    ],
+    [
+     "dở",
+     "dở",
+     "여"
+    ],
+    [
+     "mặt",
+     "mặt",
+     "맛"
+    ],
+    [
+     "đỏ",
+     "đỏ",
+     "도"
+    ],
+    [
+     "liền",
+     "liền",
+     "리엔"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Đâu phải nói dối, chỉ là chưa nói sự thật thôi.",
+   "rd": "더우 파이 노이 요이, 찌 라 쯔어 노이 쓰 텃 토이.",
+   "ko": "거짓말이 아니라 아직 사실을 말하지 않는 것뿐이야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "nói dối",
+     "nói dối",
+     "노이 요이"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "sự thật",
+     "sự thật",
+     "쓰 텃"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Nghe cũng có lý. Mà nếu Lan hỏi sao tự nhiên rủ đi cà phê thì sao?",
+   "rd": "응에 꿍 꼬 리. 마 네우 란 호이 싸오 뜨 니엔 루 디 까 페 티 싸오?",
+   "ko": "듣고 보니 그럴듯하네. 그런데 란이 왜 갑자기 카페에 가자고 하느냐고 물으면 어떡해?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "có lý",
+     "có lý",
+     "꼬 리"
+    ],
+    [
+     "nếu",
+     "nếu",
+     "네우"
+    ],
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ],
+    [
+     "tự nhiên",
+     "tự nhiên",
+     "뜨 니엔"
+    ],
+    [
+     "rủ",
+     "rủ",
+     "루"
+    ],
+    [
+     "cà phê",
+     "cà phê",
+     "까 페"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Thì bạn giải thích là bạn muốn tập nói tiếng Việt. Hoàn toàn hợp lý mà.",
+   "rd": "티 반 야이 틱 라 반 무온 떱 노이 띠엥 비엣. 환 또안 헙 리 마.",
+   "ko": "그러면 베트남어 말하기를 연습하고 싶다고 설명해. 완전히 말이 되잖아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "giải thích",
+     "giải thích",
+     "야이 틱"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "tập",
+     "tập",
+     "떱"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "Việt",
+     "việt",
+     "비엣"
+    ],
+    [
+     "Hoàn toàn",
+     "hoàn toàn",
+     "환 또안"
+    ],
+    [
+     "hợp lý",
+     "hợp lý",
+     "헙 리"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Ừ ha. Vậy mấy giờ tui dẫn Lan về?",
+   "rd": "으 하. 버이 머이 여 뚜이 연 란 베?",
+   "ko": "그렇네. 그럼 몇 시에 란을 데리고 돌아와?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "giờ",
+     "giờ",
+     "여"
+    ],
+    [
+     "dẫn Lan",
+     "dẫn lan",
+     "연 란"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Sáu giờ. Đừng về sớm nha, tui thổi bong bóng chậm lắm.",
+   "rd": "싸우 여. 등 베 썸 냐, 뚜이 토이 봉 봉 쩜 람.",
+   "ko": "6시. 일찍 오지 마, 나는 풍선을 아주 느리게 불거든.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Sáu giờ",
+     "sáu giờ",
+     "싸우 여"
+    ],
+    [
+     "Đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "sớm",
+     "sớm",
+     "썸"
+    ],
+    [
+     "thổi",
+     "thổi",
+     "토이"
+    ],
+    [
+     "bong bóng",
+     "bong bóng",
+     "봉 봉"
+    ],
+    [
+     "chậm",
+     "chậm",
+     "쩜"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Còn bánh kem thì ai mua?",
+   "rd": "꼰 반 껨 티 아이 무어?",
+   "ko": "케이크는 누가 사?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "bánh kem",
+     "bánh kem",
+     "반 껨"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Tui đặt rồi. Chỉ sợ Lan nghi ngờ rồi tự nhiên xuất hiện ở nhà thôi.",
+   "rd": "뚜이 닷 로이. 찌 써 란 응이 응어 로이 뜨 니엔 쑤엇 히엔 어 냐 토이.",
+   "ko": "내가 주문했어. 란이 의심해서 갑자기 집에 나타날까 봐 그게 걱정이야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đặt",
+     "đặt",
+     "닷"
+    ],
+    [
+     "Chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "sợ",
+     "sợ",
+     "써"
+    ],
+    [
+     "nghi ngờ",
+     "nghi ngờ",
+     "응이 응어"
+    ],
+    [
+     "tự nhiên",
+     "tự nhiên",
+     "뜨 니엔"
+    ],
+    [
+     "xuất hiện",
+     "xuất hiện",
+     "쑤엇 히엔"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Vậy tui sẽ kêu thêm một ly nữa để giữ Lan lại.",
+   "rd": "버이 뚜이 쌔 께우 템 못 리 느어 데 여 란 라이.",
+   "ko": "그럼 내가 한 잔을 더 시켜서 란을 붙잡아 둘게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "kêu",
+     "kêu",
+     "께우"
+    ],
+    [
+     "thêm",
+     "thêm",
+     "템"
+    ],
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "giữ",
+     "giữ",
+     "여"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Giỏi. Mà khoan, hôm qua bạn có nói gì với Lan chưa?",
+   "rd": "요이. 마 코안, 홈 꽈 반 꼬 노이 이 버이 란 쯔어?",
+   "ko": "잘한다. 그런데 잠깐, 어제 란한테 무슨 말을 하지는 않았지?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Giỏi",
+     "giỏi",
+     "요이"
+    ],
+    [
+     "hôm qua",
+     "hôm qua",
+     "홈 꽈"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Chưa… Tui chỉ hỏi Lan thích bánh vị gì thôi.",
+   "rd": "쯔어… 뚜이 찌 호이 란 틱 반 비 이 토이.",
+   "ko": "안 했어… 란한테 무슨 맛 케이크를 좋아하느냐고만 물어봤어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ],
+    [
+     "thích",
+     "thích",
+     "틱"
+    ],
+    [
+     "bánh vị",
+     "bánh vị",
+     "반 비"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Trời ơi! Vậy là lộ hết trơn rồi còn gì!",
+   "rd": "쩌이 어이! 버이 라 로 헷 쩐 로이 꼰 이!",
+   "ko": "아이고! 그럼 다 들킨 거잖아!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "lộ",
+     "lộ",
+     "로"
+    ],
+    [
+     "trơn",
+     "trơn",
+     "쩐"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Hèn chi Lan cười hoài rồi nói “thứ bảy gặp nha”…",
+   "rd": "핸 찌 란 끄어이 호아이 로이 노이 “트 바이 갑 냐”…",
+   "ko": "어쩐지 란이 계속 웃으면서 “토요일에 봐”라고 하더라…",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Hèn chi Lan",
+     "hèn chi lan",
+     "핸 찌 란"
+    ],
+    [
+     "cười",
+     "cười",
+     "끄어이"
+    ],
+    [
+     "hoài",
+     "hoài",
+     "호아이"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "thứ",
+     "thứ",
+     "트"
+    ],
+    [
+     "gặp",
+     "gặp",
+     "갑"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c"
+}

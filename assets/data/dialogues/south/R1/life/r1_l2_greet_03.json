@@ -1,0 +1,445 @@
+{
+ "id": "r1_l2_greet_03",
+ "region": "R1",
+ "variant": "south",
+ "place": "인사·만남",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "언어 교환 모임 첫날",
+ "emoji": "👋",
+ "scene": "언어 교환 모임 첫날. 함께 나오는 사람은 모임에서 처음 만난 대학생.",
+ "speakers": {
+  "A": "{name}",
+  "B": "모임에서 처음 만난 대학생"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "hết trơn",
+  "yên tâm",
+  "chịu liền",
+  "hổng sao",
+  "hợp nhau"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Chào anh, anh mới tới nhóm lần đầu hả?",
+   "rd": "짜오 안, 안 머이 떠이 뇸 런 더우 하?",
+   "ko": "안녕하세요, 모임에 처음 오셨어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chào",
+     "chào",
+     "짜오"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "nhóm",
+     "nhóm",
+     "뇸"
+    ],
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "đầu",
+     "đầu",
+     "더우"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Chào chị, chị mới tới nhóm lần đầu hả?",
+   "rd_f": "짜오 찌, 찌 머이 떠이 뇸 런 더우 하?",
+   "emoji": "🥰"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Ừ, lần đầu. Anh hơi run.",
+   "rd": "으, 런 더우. 안 허이 룬.",
+   "ko": "응, 처음이야. 좀 떨리네.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "đầu",
+     "đầu",
+     "더우"
+    ],
+    [
+     "hơi",
+     "hơi",
+     "허이"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Ừ, lần đầu. Chị hơi run.",
+   "rd_f": "으, 런 더우. 찌 허이 룬."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Run gì, ở đây ai cũng nói sai hết trơn.",
+   "rd": "룬 이, 어 더이 아이 꿍 노이 싸이 헷 쩐.",
+   "ko": "떨긴요, 여기서는 다들 틀리게 말해요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "gì",
+     "gì",
+     "이"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "trơn",
+     "trơn",
+     "쩐"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Vậy hả? Vậy thì anh yên tâm rồi.",
+   "rd": "버이 하? 버이 티 안 옌 땀 로이.",
+   "ko": "그래? 그럼 안심이다.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "yên tâm",
+     "yên tâm",
+     "옌 땀"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Vậy hả? Vậy thì chị yên tâm rồi.",
+   "rd_f": "버이 하? 버이 티 찌 옌 땀 로이."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Em tên Vy. Còn anh tên gì?",
+   "rd": "엠 뗀 비. 꼰 안 뗀 이?",
+   "ko": "저는 비예요. 이름이 뭐예요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tên",
+     "tên",
+     "뗀"
+    ],
+    [
+     "Còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "tên",
+     "tên",
+     "뗀"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Em tên Vy. Còn chị tên gì?",
+   "rd_f": "엠 뗀 비. 꼰 찌 뗀 이?"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Anh tên {name}. Vy học năm mấy rồi?",
+   "rd": "안 뗀 {name}. 비 혹 남 머이 로이?",
+   "ko": "나는 {name}야. 비는 몇 학년이야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tên",
+     "tên",
+     "뗀"
+    ],
+    [
+     "Vy học",
+     "vy học",
+     "비 혹"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Chị tên {name}. Vy học năm mấy rồi?",
+   "rd_f": "찌 뗀 {name}. 비 혹 남 머이 로이?"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Em năm ba. Em đang học tiếng Anh, mà khó muốn xỉu.",
+   "rd": "엠 남 바. 엠 당 혹 띠엥 안, 마 코 무온 씨우.",
+   "ko": "3학년이에요. 영어를 배우는데 어려워서 쓰러질 것 같아요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "học",
+     "học",
+     "혹"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "khó",
+     "khó",
+     "코"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "xỉu",
+     "xỉu",
+     "씨우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Tiếng Việt cũng vậy đó. Mấy cái dấu làm anh nhức đầu.",
+   "rd": "띠엥 비엣 꿍 버이 도. 머이 까이 여우 람 안 늑 더우.",
+   "ko": "베트남어도 그래. 성조 때문에 머리가 아파.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "Việt",
+     "việt",
+     "비엣"
+    ],
+    [
+     "dấu",
+     "dấu",
+     "여우"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "nhức",
+     "nhức",
+     "늑"
+    ],
+    [
+     "đầu",
+     "đầu",
+     "더우"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Tiếng Việt cũng vậy đó. Mấy cái dấu làm chị nhức đầu.",
+   "rd_f": "띠엥 비엣 꿍 버이 도. 머이 까이 여우 람 찌 늑 더우."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Vậy mình trao đổi đi. Em dạy dấu, anh dạy em tiếng Anh.",
+   "rd": "버이 민 짜오 도이 디. 엠 야이 여우, 안 야이 엠 띠엥 안.",
+   "ko": "그럼 우리 서로 가르쳐 줘요. 저는 성조를 가르치고, 영어는 가르쳐 주세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "trao đổi",
+     "trao đổi",
+     "짜오 도이"
+    ],
+    [
+     "dạy",
+     "dạy",
+     "야이"
+    ],
+    [
+     "dấu",
+     "dấu",
+     "여우"
+    ],
+    [
+     "dạy",
+     "dạy",
+     "야이"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Vậy mình trao đổi đi. Em dạy dấu, chị dạy em tiếng Anh.",
+   "rd_f": "버이 민 짜오 도이 디. 엠 야이 여우, 찌 야이 엠 띠엥 안."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Chịu liền. Nhưng anh dạy dở lắm nha.",
+   "rd": "찌우 리엔. 니응 안 야이 여 람 냐.",
+   "ko": "바로 좋아. 그런데 나는 가르치는 걸 영 못해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chịu",
+     "chịu",
+     "찌우"
+    ],
+    [
+     "liền",
+     "liền",
+     "리엔"
+    ],
+    [
+     "Nhưng",
+     "nhưng",
+     "니응"
+    ],
+    [
+     "dạy",
+     "dạy",
+     "야이"
+    ],
+    [
+     "dở",
+     "dở",
+     "여"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Chịu liền. Nhưng chị dạy dở lắm nha.",
+   "rd_f": "찌우 리엔. 니응 찌 야이 여 람 냐.",
+   "emoji": "😊"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Hổng sao, em học cũng dở lắm.",
+   "rd": "홍 싸오, 엠 혹 꿍 여 람.",
+   "ko": "괜찮아요, 저도 배우는 걸 영 못해요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "học",
+     "học",
+     "혹"
+    ],
+    [
+     "dở",
+     "dở",
+     "여"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Vậy là hợp nhau quá rồi còn gì.",
+   "rd": "버이 라 헙 냐우 꽈 로이 꼰 이.",
+   "ko": "그럼 우리 딱 맞네.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "hợp",
+     "hợp",
+     "헙"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ],
+   "emotion": "gentle"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

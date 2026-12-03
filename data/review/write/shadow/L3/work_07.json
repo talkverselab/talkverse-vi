@@ -1,0 +1,116 @@
+{
+ "id": "work_07",
+ "level": "L3",
+ "part": "학교·직장",
+ "title": "실수하고 사과하기",
+ "b": "같이 일하는 선배",
+ "writer": "claude",
+ "expressions": [
+  "phát hiện",
+  "hành động",
+  "chấp nhận",
+  "thông cảm",
+  "kinh nghiệm",
+  "nghi ngờ",
+  "giá trị",
+  "đàng hoàng"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Chị ơi, em có chuyện phải nói. Em mới phát hiện ra mình làm sai rồi.",
+   "ko": "선배님, 드릴 말씀이 있어요. 제가 실수한 걸 방금 알았어요."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Sai chuyện gì vậy em? Bình tĩnh nói chị nghe.",
+   "ko": "무슨 실수를 했어? 차분하게 말해 봐."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ, em gửi lộn bảng giá cũ cho khách. Giá trong đó thấp hơn giá bây giờ.",
+   "ko": "네, 손님께 예전 가격표를 잘못 보냈어요. 거기 적힌 값이 지금 값보다 낮아요."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Gửi lúc nào? Khách trả lời chưa?",
+   "ko": "언제 보냈어? 손님이 답했어?"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Dạ mới sáng nay, khách chưa trả lời. Em xin lỗi chị, em tệ quá.",
+   "ko": "오늘 아침에 보냈고 아직 답은 없어요. 죄송해요, 제가 너무 못났어요."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Thôi, sai thì sửa. Em hành động lẹ vậy là tốt rồi.",
+   "ko": "됐어, 틀렸으면 고치면 돼. 이렇게 빨리 움직인 건 잘한 거야."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Dạ, giờ em nên làm gì trước?",
+   "ko": "네, 이제 뭐부터 해야 할까요?"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Em viết thư xin lỗi, gửi kèm bảng giá mới. Nói thiệt là mình nhầm.",
+   "ko": "사과 메일을 쓰고 새 가격표를 같이 보내. 우리가 착각했다고 솔직하게 말하고."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Lỡ khách hổng chấp nhận giá mới thì sao chị?",
+   "ko": "손님이 새 가격을 받아들이지 않으면 어떡하죠?"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Khách quen mà, giải thích đàng hoàng thì người ta thông cảm thôi.",
+   "ko": "단골이잖아. 제대로 설명하면 이해해 줄 거야."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Dạ. Em sợ khách nghi ngờ công ty mình làm ăn hổng kỹ.",
+   "ko": "네. 손님이 우리 회사가 일을 꼼꼼하게 하지 않는다고 의심할까 봐 걱정돼요."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Nhận sai sớm thì người ta càng tin. Cái đó mới có giá trị.",
+   "ko": "잘못을 일찍 인정하면 사람들은 더 믿어 줘. 그게 정말 값진 거야."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Em hiểu rồi. Em viết liền, chị coi giùm em trước khi gửi nha.",
+   "ko": "알겠어요. 바로 쓸게요. 보내기 전에 한번 봐 주세요."
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Được. Hồi mới đi làm chị còn gửi lộn thư cho sếp nữa kìa.",
+   "ko": "그래. 나는 신입일 때 메일을 팀장님한테 잘못 보낸 적도 있어."
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "Thiệt hả chị? Thư gì vậy?",
+   "ko": "정말요? 무슨 메일이었어요?"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "tl": "Thư chị than là sếp nói nhiều. Nhờ vậy chị mới có kinh nghiệm để chỉ em đó!",
+   "ko": "팀장님이 말이 많다고 투덜거린 메일이었어. 그 덕분에 너한테 알려 줄 경험이 생긴 거야!"
+  }
+ ]
+}

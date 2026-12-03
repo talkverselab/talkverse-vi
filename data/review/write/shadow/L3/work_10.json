@@ -1,0 +1,116 @@
+{
+ "id": "work_10",
+ "level": "L3",
+ "part": "학교·직장",
+ "title": "퇴근길",
+ "b": "같이 퇴근하는 동료",
+ "writer": "claude",
+ "expressions": [
+  "đầu tư",
+  "tiền bạc",
+  "giàu",
+  "nghèo",
+  "buôn bán",
+  "kế hoạch",
+  "tưởng tượng",
+  "hiện tại"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Về chung nha. Bữa nay mệt ghê, tui chỉ muốn về nhà nằm thôi.",
+   "ko": "같이 퇴근하자. 오늘 정말 피곤해서 집에 가서 눕고만 싶어."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Tui cũng vậy. Mà sao dạo này bạn hay coi điện thoại lúc nghỉ trưa vậy?",
+   "ko": "나도 그래. 그런데 요즘 왜 점심시간에 휴대폰을 자주 봐?"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Tui đang học đầu tư. Lương mình đâu có nhiều, phải tính đường dài.",
+   "ko": "투자를 공부하는 중이야. 우리 월급이 많지 않으니까 멀리 내다봐야지."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Đầu tư cái gì? Tui nghe là thấy sợ mất tiền rồi.",
+   "ko": "뭐에 투자해? 나는 듣기만 해도 돈을 잃을까 봐 겁나."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Mới tập thôi, mỗi tháng để ra một ít. Tui đâu có mơ giàu lẹ.",
+   "ko": "이제 막 연습하는 거야. 달마다 조금씩 떼어 놓아. 빨리 부자가 되기를 바라는 건 아니야."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Vậy còn đỡ. Tui thì có bao nhiêu tiền bạc là xài hết bấy nhiêu.",
+   "ko": "그럼 다행이네. 나는 돈이 생기는 대로 다 써 버려."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Vậy sao được. Hiện tại mình còn trẻ, sau này già thì sao?",
+   "ko": "그러면 안 되지. 지금은 우리가 젊지만 나중에 늙으면 어떡해?"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Bạn nói giống má tui quá. Vậy kế hoạch của bạn là gì?",
+   "ko": "너 우리 엄마처럼 말한다. 그럼 네 계획은 뭐야?"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Năm năm nữa tui muốn mở một tiệm nhỏ, buôn bán đồ ăn sáng.",
+   "ko": "5년 뒤에 작은 가게를 열어서 아침거리를 팔고 싶어."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Bán gì? Bánh mì hả?",
+   "ko": "뭘 팔 건데? 반미?"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Xôi. Xôi của má tui ngon lắm, sáng nào cả xóm cũng xếp hàng.",
+   "ko": "찹쌀밥. 우리 엄마 찹쌀밥이 정말 맛있어서 아침마다 온 동네 사람들이 줄을 서."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Nghe là muốn ăn rồi. Tui tưởng tượng ra cái bảng hiệu luôn.",
+   "ko": "듣기만 해도 먹고 싶다. 간판까지 눈앞에 그려져."
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Bảng hiệu ghi gì?",
+   "ko": "간판에는 뭐라고 써?"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "«Xôi má tui». Nghèo hay giàu gì ăn cũng được.",
+   "ko": "«우리 엄마 찹쌀밥». 가난한 사람이든 부자든 누구나 먹을 수 있는 거지."
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Tên hay đó! Vậy bạn có muốn góp tiền chung với tui hông?",
+   "ko": "이름 좋다! 그럼 너도 나랑 같이 돈을 보탤래?"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Tiền thì tui chưa có, nhưng tui xin làm khách đầu tiên, ngày nào cũng ăn!",
+   "ko": "돈은 아직 없지만 내가 첫 손님이 될게. 날마다 먹을 거야!"
+  }
+ ]
+}

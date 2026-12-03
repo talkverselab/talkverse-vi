@@ -1,0 +1,745 @@
+{
+ "id": "r1_l3_greet_03",
+ "region": "R1",
+ "variant": "south",
+ "place": "인사·만남",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "언어 교환 모임 첫날",
+ "emoji": "👋",
+ "scene": "언어 교환 모임 첫날. 함께 나오는 사람은 모임에서 처음 만난 대학생.",
+ "speakers": {
+  "A": "{name}",
+  "B": "모임에서 처음 만난 대학생"
+ },
+ "register": "casual",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "thành viên",
+  "hoạt động",
+  "tổ chức",
+  "tự do",
+  "thể hiện",
+  "tính cách",
+  "bạn bè",
+  "khả năng"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Chào bạn! Bạn tới nhóm trao đổi ngôn ngữ lần đầu hả?",
+   "rd": "짜오 반! 반 떠이 뇸 짜오 도이 응온 응으 런 더우 하?",
+   "ko": "안녕! 언어 교환 모임에는 처음 왔어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chào",
+     "chào",
+     "짜오"
+    ],
+    [
+     "nhóm",
+     "nhóm",
+     "뇸"
+    ],
+    [
+     "trao đổi",
+     "trao đổi",
+     "짜오 도이"
+    ],
+    [
+     "ngôn ngữ",
+     "ngôn ngữ",
+     "응온 응으"
+    ],
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "đầu",
+     "đầu",
+     "더우"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Ừ, lần đầu. Tui hơi hồi hộp, hổng biết ở đây hoạt động sao.",
+   "rd": "으, 런 더우. 뚜이 허이 호이 홉, 홍 비엣 어 더이 홧 동 싸오.",
+   "ko": "응, 처음이야. 좀 떨려. 여기서는 어떻게 하는지 모르겠어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "đầu",
+     "đầu",
+     "더우"
+    ],
+    [
+     "hơi",
+     "hơi",
+     "허이"
+    ],
+    [
+     "hồi hộp",
+     "hồi hộp",
+     "호이 홉"
+    ],
+    [
+     "hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "hoạt động",
+     "hoạt động",
+     "홧 동"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Dễ lắm. Nửa tiếng đầu nói tiếng Việt, nửa tiếng sau nói tiếng Anh.",
+   "rd": "예 람. 느어 띠엥 더우 노이 띠엥 비엣, 느어 띠엥 싸우 노이 띠엥 안.",
+   "ko": "아주 쉬워. 처음 30분은 베트남어로 말하고 나중 30분은 영어로 말해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Dễ",
+     "dễ",
+     "예"
+    ],
+    [
+     "Nửa",
+     "nửa",
+     "느어"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "đầu",
+     "đầu",
+     "더우"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "Việt",
+     "việt",
+     "비엣"
+    ],
+    [
+     "nửa",
+     "nửa",
+     "느어"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Vậy nửa tiếng đầu chắc tui chỉ ngồi cười thôi.",
+   "rd": "버이 느어 띠엥 더우 짝 뚜이 찌 응오이 끄어이 토이.",
+   "ko": "그럼 처음 30분 동안 나는 앉아서 웃기만 하겠네.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nửa",
+     "nửa",
+     "느어"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "đầu",
+     "đầu",
+     "더우"
+    ],
+    [
+     "chắc",
+     "chắc",
+     "짝"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "cười",
+     "cười",
+     "끄어이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Đâu có, bạn nói nãy giờ rõ lắm mà. Bạn học lâu chưa?",
+   "rd": "더우 꼬, 반 노이 나이 여 로 람 마. 반 혹 러우 쯔어?",
+   "ko": "아니야, 아까부터 아주 또렷하게 말하던데. 배운 지 오래됐어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "nãy giờ",
+     "nãy giờ",
+     "나이 여"
+    ],
+    [
+     "rõ",
+     "rõ",
+     "로"
+    ],
+    [
+     "học",
+     "học",
+     "혹"
+    ],
+    [
+     "lâu",
+     "lâu",
+     "러우"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Mới ba tháng. Tui nghe thì được, mà nói thì chưa thể hiện được hết ý.",
+   "rd": "머이 바 탕. 뚜이 응에 티 득, 마 노이 티 쯔어 테 히엔 득 헷 이.",
+   "ko": "이제 석 달 됐어. 듣는 건 되는데 말할 때는 생각을 다 나타내지 못해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "tháng",
+     "tháng",
+     "탕"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "thể hiện",
+     "thể hiện",
+     "테 히엔"
+    ],
+    [
+     "hết ý",
+     "hết ý",
+     "헷 이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ba tháng mà vầy là có khả năng lắm đó. Tui học tiếng Anh ba năm rồi vẫn run.",
+   "rd": "바 탕 마 버이 라 꼬 카 낭 람 도. 뚜이 혹 띠엥 안 바 남 로이 번 룬.",
+   "ko": "석 달에 이 정도면 소질이 대단한 거야. 나는 영어를 3년 배웠는데도 아직 떨려.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tháng",
+     "tháng",
+     "탕"
+    ],
+    [
+     "vầy",
+     "vầy",
+     "버이"
+    ],
+    [
+     "khả năng",
+     "khả năng",
+     "카 낭"
+    ],
+    [
+     "học",
+     "học",
+     "혹"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "vẫn",
+     "vẫn",
+     "번"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Vậy mình giúp nhau nha. Nhóm này có bao nhiêu thành viên?",
+   "rd": "버이 민 윱 냐우 냐. 뇸 나이 꼬 바오 니에우 탄 비엔?",
+   "ko": "그럼 우리 서로 돕자. 이 모임에는 회원이 몇 명이야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "giúp",
+     "giúp",
+     "윱"
+    ],
+    [
+     "Nhóm",
+     "nhóm",
+     "뇸"
+    ],
+    [
+     "bao nhiêu",
+     "bao nhiêu",
+     "바오 니에우"
+    ],
+    [
+     "thành viên",
+     "thành viên",
+     "탄 비엔"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Chừng ba chục. Mỗi tuần tới một nửa, tại ai cũng bận.",
+   "rd": "쯩 바 쭉. 모이 뚜언 떠이 못 느어, 따이 아이 꿍 번.",
+   "ko": "서른 명쯤. 다들 바빠서 주마다 반쯤 와.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chừng",
+     "chừng",
+     "쯩"
+    ],
+    [
+     "chục",
+     "chục",
+     "쭉"
+    ],
+    [
+     "Mỗi",
+     "mỗi",
+     "모이"
+    ],
+    [
+     "tuần",
+     "tuần",
+     "뚜언"
+    ],
+    [
+     "một nửa",
+     "một nửa",
+     "못 느어"
+    ],
+    [
+     "tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "bận",
+     "bận",
+     "번"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Ai tổ chức nhóm vậy?",
+   "rd": "아이 또 쯕 뇸 버이?",
+   "ko": "모임은 누가 꾸려?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tổ chức",
+     "tổ chức",
+     "또 쯕"
+    ],
+    [
+     "nhóm",
+     "nhóm",
+     "뇸"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Một chị làm hướng dẫn viên. Chị đó vui tính lắm, tính cách giống bà chủ quán.",
+   "rd": "못 찌 람 흐엉 연 비엔. 찌 도 부이 띤 람, 띤 깍 용 바 쭈 꽌.",
+   "ko": "관광 안내원으로 일하는 언니야. 정말 유쾌한 사람인데 성격이 꼭 가게 여주인 같아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "hướng dẫn viên",
+     "hướng dẫn viên",
+     "흐엉 연 비엔"
+    ],
+    [
+     "vui tính",
+     "vui tính",
+     "부이 띤"
+    ],
+    [
+     "tính cách",
+     "tính cách",
+     "띤 깍"
+    ],
+    [
+     "giống",
+     "giống",
+     "용"
+    ],
+    [
+     "chủ",
+     "chủ",
+     "쭈"
+    ],
+    [
+     "quán",
+     "quán",
+     "꽌"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Giống bà chủ quán là sao?",
+   "rd": "용 바 쭈 꽌 라 싸오?",
+   "ko": "가게 여주인 같다는 게 무슨 뜻이야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Giống",
+     "giống",
+     "용"
+    ],
+    [
+     "chủ",
+     "chủ",
+     "쭈"
+    ],
+    [
+     "quán",
+     "quán",
+     "꽌"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Là gặp ai cũng hỏi “ăn cơm chưa”. Lát nữa chị ấy hỏi bạn cho coi.",
+   "rd": "라 갑 아이 꿍 호이 “안 껌 쯔어”. 랏 느어 찌 어이 호이 반 쪼 꼬이.",
+   "ko": "누구를 만나든 “밥 먹었어?” 하고 묻는다는 뜻이야. 조금 있으면 너한테도 물을 거야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "gặp",
+     "gặp",
+     "갑"
+    ],
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "cơm",
+     "cơm",
+     "껌"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "Lát",
+     "lát",
+     "랏"
+    ],
+    [
+     "ấy",
+     "ấy",
+     "어이"
+    ],
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Ha ha. Ở đây nói chuyện tự do hả, hay có chủ đề?",
+   "rd": "하 하. 어 더이 노이 쭈옌 뜨 요 하, 하이 꼬 쭈 데?",
+   "ko": "하하. 여기서는 자유롭게 이야기해, 아니면 주제가 있어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "nói chuyện",
+     "nói chuyện",
+     "노이 쭈옌"
+    ],
+    [
+     "tự do",
+     "tự do",
+     "뜨 요"
+    ],
+    [
+     "chủ đề",
+     "chủ đề",
+     "쭈 데"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Có chủ đề. Tuần này là “bạn bè”. Bạn kể về một người bạn của bạn là được.",
+   "rd": "꼬 쭈 데. 뚜언 나이 라 “반 베”. 반 께 베 못 응어이 반 꾸어 반 라 득.",
+   "ko": "주제가 있어. 이번 주는 “친구”야. 네 친구 한 명에 대해 이야기하면 돼.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chủ đề",
+     "chủ đề",
+     "쭈 데"
+    ],
+    [
+     "Tuần",
+     "tuần",
+     "뚜언"
+    ],
+    [
+     "bạn bè",
+     "bạn bè",
+     "반 베"
+    ],
+    [
+     "kể",
+     "kể",
+     "께"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Vậy dễ rồi. Tui sẽ kể về người bạn Việt Nam đầu tiên của tui — là bạn đó!",
+   "rd": "버이 예 로이. 뚜이 쌔 께 베 응어이 반 비엣 남 더우 띠엔 꾸어 뚜이 — 라 반 도!",
+   "ko": "그럼 쉽네. 내 첫 베트남 친구에 대해 이야기할게. 바로 너야!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "dễ",
+     "dễ",
+     "예"
+    ],
+    [
+     "kể",
+     "kể",
+     "께"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "Việt Nam",
+     "việt nam",
+     "비엣 남"
+    ],
+    [
+     "đầu tiên",
+     "đầu tiên",
+     "더우 띠엔"
+    ],
+    [
+     "—",
+     "—",
+     "—"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c"
+}

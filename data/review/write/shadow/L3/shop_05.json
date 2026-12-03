@@ -1,0 +1,116 @@
+{
+ "id": "shop_05",
+ "level": "L3",
+ "part": "쇼핑·맛집",
+ "title": "맛집 앞에서 줄 서기",
+ "b": "줄을 같이 선 사람",
+ "writer": "claude",
+ "expressions": [
+  "chờ đợi",
+  "ngôi sao",
+  "hình ảnh",
+  "công nhận",
+  "tranh thủ",
+  "đống",
+  "vô cùng",
+  "biết đâu"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Bạn ơi, đây là cuối hàng hả? Hàng dài dữ vậy.",
+   "ko": "저기요, 여기가 줄 끝이에요? 줄이 엄청 기네요."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Đúng rồi. Tui đứng đây hai mươi phút rồi mà mới nhích được chút xíu.",
+   "ko": "맞아요. 저는 여기 20분째 서 있는데 아주 조금밖에 못 움직였어요."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Quán này nổi tiếng lắm hả?",
+   "ko": "이 가게가 그렇게 유명해요?"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Nổi tiếng vô cùng. Tuần trước có một ngôi sao tới ăn rồi đăng hình ảnh lên mạng.",
+   "ko": "엄청나게 유명해요. 지난주에 스타 한 명이 와서 먹고 사진을 인터넷에 올렸어요."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Hèn chi. Tui thì đi ngang thấy đông nên đứng thử.",
+   "ko": "어쩐지. 저는 지나가다가 사람이 많아서 한번 서 봤어요."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Bạn hổng biết bán gì mà cũng xếp hàng hả?",
+   "ko": "뭘 파는지도 모르면서 줄을 서신 거예요?"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Ừ. Tui nghĩ đông vậy thì chắc phải ngon.",
+   "ko": "네. 이렇게 붐비면 분명히 맛있을 거라고 생각했어요."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ha ha, công nhận bạn gan. Ở đây bán bún bò, nước lèo nấu mười hai tiếng.",
+   "ko": "하하, 배짱 좋으시다는 건 인정해요. 여기는 분보를 파는데 국물을 열두 시간 끓여요."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Nghe là thấy đói rồi. Mà chờ đợi vầy thì tới trưa mới được ăn quá.",
+   "ko": "듣기만 해도 배가 고프네요. 그런데 이렇게 기다리면 점심때가 돼야 먹겠어요."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Tui tranh thủ coi thực đơn trước nè. Bạn coi chung đi.",
+   "ko": "저는 틈을 내서 메뉴판을 미리 보고 있어요. 같이 보세요."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Cảm ơn bạn. Tô đặc biệt có gì khác tô thường?",
+   "ko": "고마워요. 특 그릇은 보통 그릇이랑 뭐가 달라요?"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Có thêm một đống thịt với giò. Ăn xong khỏi ăn tối luôn.",
+   "ko": "고기랑 족발이 한 무더기 더 들어가요. 먹고 나면 저녁을 안 먹어도 돼요."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Vậy tui kêu tô đặc biệt. Chờ lâu vầy thì phải ăn cho đáng.",
+   "ko": "그럼 저는 특으로 시킬게요. 이렇게 오래 기다렸으니 그만큼 먹어야죠."
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Mà quán chỉ có bàn bốn người. Hay mình ngồi chung, biết đâu được vô sớm hơn.",
+   "ko": "그런데 이 가게는 4인용 탁자밖에 없어요. 우리 같이 앉을까요? 더 일찍 들어갈 수 있을지도 몰라요."
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "Ý hay đó. Hai người lạ xếp hàng chung, giờ ăn chung luôn.",
+   "ko": "좋은 생각이에요. 모르는 두 사람이 같이 줄을 서다가 이제 같이 먹기까지 하네요."
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "tl": "Ăn xong mà ngon thì mình cũng đăng hình lên mạng, cho hàng dài thêm nữa!",
+   "ko": "먹어 보고 맛있으면 우리도 사진을 인터넷에 올려요. 줄이 더 길어지게요!"
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "id": "hobby_08",
+ "level": "L3",
+ "part": "흥미·취미",
+ "title": "축구 중계 보는 날",
+ "b": "축구를 좋아하는 친구",
+ "writer": "claude",
+ "expressions": [
+  "đấu",
+  "giải thưởng",
+  "ngôi sao",
+  "chuyên nghiệp",
+  "thể hiện",
+  "phạt",
+  "hồi hộp",
+  "giây"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Lẹ lên bạn ơi, trận đấu sắp bắt đầu rồi! Tui giữ chỗ cho bạn nè.",
+   "ko": "빨리 와, 경기가 곧 시작해! 네 자리 맡아 놨어."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Tới rồi tới rồi. Bữa nay đội nào đá với đội nào vậy?",
+   "ko": "왔어 왔어. 오늘은 어느 팀이랑 어느 팀이 붙어?"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Việt Nam đá với Thái Lan. Trận này mà thắng là được vô chung kết.",
+   "ko": "베트남이랑 태국이 붙어. 이 경기를 이기면 결승에 올라가."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Hèn chi quán đông dữ vậy. Ai là ngôi sao của đội mình?",
+   "ko": "어쩐지 가게가 엄청 붐비더라. 우리 팀에서는 누가 스타야?"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Số mười đó. Ảnh đá chuyên nghiệp ở nước ngoài mấy năm rồi.",
+   "ko": "10번 선수야. 그 형은 외국에서 프로로 몇 년째 뛰고 있어."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Ồ, anh đó chạy lẹ ghê. Ủa, sao trọng tài thổi còi vậy?",
+   "ko": "오, 저 사람 정말 빠르다. 어, 심판이 왜 휘슬을 불어?"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Phạt đền! Trời ơi, hồi hộp quá, tui hổng dám coi.",
+   "ko": "페널티킥이야! 아이고, 너무 떨려서 못 보겠어."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Bạn che mắt thì sao biết vô hay hổng vô?",
+   "ko": "눈을 가리면 들어갔는지 안 들어갔는지 어떻게 알아?"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Thì nghe cả quán la là biết. … Vô rồi hả?",
+   "ko": "가게 사람들이 다 소리 지르는 걸 들으면 알아. … 들어갔어?"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Vô rồi! Một không! Mọi người ôm nhau quá trời kìa.",
+   "ko": "들어갔어! 1 대 0! 저기 봐, 사람들이 서로 얼싸안고 난리야."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Đã quá! Bữa nay đội mình thể hiện hay hơn mấy trận trước nhiều.",
+   "ko": "속이 다 시원하다! 오늘 우리 팀은 지난 경기들보다 훨씬 잘하네."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Mà còn bao lâu nữa mới hết trận?",
+   "ko": "그런데 경기가 끝나려면 얼마나 남았어?"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Còn ba mươi giây thôi. Giữ được là thắng.",
+   "ko": "30초밖에 안 남았어. 지키기만 하면 이겨."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Hai mươi giây… mười giây… Hết giờ rồi!",
+   "ko": "20초… 10초… 시간이 다 됐다!"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Thắng rồi! Năm nay mà được giải thưởng là tui khao cả quán luôn!",
+   "ko": "이겼다! 올해 우승 상을 타면 내가 가게 사람들한테 다 쏠게!"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Bạn nói lớn quá, cả quán quay lại nhìn bạn rồi kìa. Chắc bạn phải khao thiệt đó!",
+   "ko": "너무 크게 말했어. 저기 봐, 가게 사람들이 다 너를 돌아보잖아. 진짜로 쏴야겠다!"
+  }
+ ]
+}

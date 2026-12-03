@@ -1,0 +1,402 @@
+{
+ "id": "r1_l2_greet_01",
+ "region": "R1",
+ "variant": "south",
+ "place": "인사·만남",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "숙소 이웃과 아침 인사",
+ "emoji": "👋",
+ "scene": "숙소 이웃과 아침 인사. 함께 나오는 사람은 옆방에 사는 이웃.",
+ "speakers": {
+  "A": "{name}",
+  "B": "옆방에 사는 이웃"
+ },
+ "register": "polite",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "dữ vậy",
+  "quá trời",
+  "khỏi",
+  "ngại quá",
+  "hàng xóm mà"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Chào chị, buổi sáng vui vẻ nha!",
+   "rd": "짜오 찌, 부오이 쌍 부이 배 냐!",
+   "ko": "안녕하세요, 좋은 아침이에요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chào",
+     "chào",
+     "짜오"
+    ],
+    [
+     "buổi",
+     "buổi",
+     "부오이"
+    ],
+    [
+     "sáng",
+     "sáng",
+     "쌍"
+    ],
+    [
+     "vui vẻ",
+     "vui vẻ",
+     "부이 배"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Ủa, em dậy sớm dữ vậy?",
+   "rd": "우어, 엠 여이 썸 여 버이?",
+   "ko": "어머, 왜 이렇게 일찍 일어났어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "dậy",
+     "dậy",
+     "여이"
+    ],
+    [
+     "sớm",
+     "sớm",
+     "썸"
+    ],
+    [
+     "dữ",
+     "dữ",
+     "여"
+    ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😮"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ, tại con gà nhà ai gáy quá trời.",
+   "rd": "야, 따이 꼰 가 냐 아이 가이 꽈 쩌이.",
+   "ko": "네, 누구네 닭이 엄청 울어서요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "gà",
+     "gà",
+     "가"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ],
+    [
+     "gáy",
+     "gáy",
+     "가이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Trời đất ơi, gà nhà chị đó em.",
+   "rd": "쩌이 덧 어이, 가 냐 찌 도 엠.",
+   "ko": "아이고, 그거 우리 집 닭이야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đất",
+     "đất",
+     "덧"
+    ],
+    [
+     "gà",
+     "gà",
+     "가"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ủa vậy hả? Dạ… nó gáy hay lắm chị.",
+   "rd": "우어 버이 하? 야… 노 가이 하이 람 찌.",
+   "ko": "어, 그래요? 아… 참 잘 울더라고요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "gáy",
+     "gáy",
+     "가이"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Thôi đi, khỏi nịnh. Em ăn sáng chưa?",
+   "rd": "토이 디, 코이 닌. 엠 안 쌍 쯔어?",
+   "ko": "됐어, 아부는 안 해도 돼. 아침은 먹었어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "khỏi",
+     "khỏi",
+     "코이"
+    ],
+    [
+     "nịnh",
+     "nịnh",
+     "닌"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "sáng",
+     "sáng",
+     "쌍"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Dạ chưa, em tính ra đầu hẻm mua bánh mì.",
+   "rd": "야 쯔어, 엠 띤 라 더우 헴 무어 반 미.",
+   "ko": "아직요, 골목 어귀에 나가서 반미를 사려고요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "tính",
+     "tính",
+     "띤"
+    ],
+    [
+     "đầu",
+     "đầu",
+     "더우"
+    ],
+    [
+     "hẻm",
+     "hẻm",
+     "헴"
+    ],
+    [
+     "bánh mì",
+     "bánh mì",
+     "반 미"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Khỏi đi, qua đây ăn xôi với chị nè.",
+   "rd": "코이 디, 꽈 더이 안 쏘이 버이 찌 네.",
+   "ko": "갈 것 없어, 이리 와서 나랑 찹쌀밥 먹자.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Khỏi",
+     "khỏi",
+     "코이"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "ăn xôi",
+     "ăn xôi",
+     "안 쏘이"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Thiệt hả chị? Ngại quá à.",
+   "rd": "티엣 하 찌? 응아이 꽈 아.",
+   "ko": "정말요? 너무 죄송한데요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thiệt",
+     "thiệt",
+     "티엣"
+    ],
+    [
+     "Ngại",
+     "ngại",
+     "응아이"
+    ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😲"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Ngại gì mà ngại, hàng xóm mà.",
+   "rd": "응아이 이 마 응아이, 항 쏨 마.",
+   "ko": "죄송하긴 뭘, 이웃끼린데.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ngại",
+     "ngại",
+     "응아이"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ],
+    [
+     "ngại",
+     "ngại",
+     "응아이"
+    ],
+    [
+     "hàng xóm",
+     "hàng xóm",
+     "항 쏨"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Dạ, em cảm ơn chị nha. Mai em hết giận con gà luôn.",
+   "rd": "야, 엠 깜 언 찌 냐. 마이 엠 헷 연 꼰 가 루온.",
+   "ko": "네, 감사히 먹을게요. 내일부터는 닭한테 화 안 낼게요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "cảm ơn",
+     "cảm ơn",
+     "깜 언"
+    ],
+    [
+     "giận",
+     "giận",
+     "연"
+    ],
+    [
+     "gà",
+     "gà",
+     "가"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Ừ, mai nó kêu em dậy ăn xôi tiếp.",
+   "rd": "으, 마이 노 께우 엠 여이 안 쏘이 띠엡.",
+   "ko": "그래, 내일도 걔가 찹쌀밥 먹으라고 깨워 줄 거야.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "kêu",
+     "kêu",
+     "께우"
+    ],
+    [
+     "dậy",
+     "dậy",
+     "여이"
+    ],
+    [
+     "ăn xôi",
+     "ăn xôi",
+     "안 쏘이"
+    ],
+    [
+     "tiếp",
+     "tiếp",
+     "띠엡"
+    ]
+   ],
+   "emotion": "gentle"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

@@ -1,0 +1,116 @@
+{
+ "id": "greet_04",
+ "level": "L3",
+ "part": "인사·만남",
+ "title": "투어 버스 옆자리",
+ "b": "옆자리에 앉은 현지 여행자",
+ "writer": "claude",
+ "expressions": [
+  "thuyền",
+  "đảo",
+  "chặng",
+  "di chuyển",
+  "khắp nơi",
+  "tưởng tượng",
+  "ngày xưa",
+  "câu chuyện"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Chỗ này có ai ngồi chưa bạn?",
+   "ko": "이 자리에 누가 앉았어요?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Chưa có ai. Bạn ngồi đi. Bạn cũng đi tour đảo hả?",
+   "ko": "아무도 없어요. 앉으세요. 섬 투어에 가세요?"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Ừ. Tui đi lần thứ hai rồi, lần trước mưa nên chưa ra tới đảo.",
+   "ko": "네. 저는 두 번째예요. 지난번에는 비가 와서 섬까지 못 갔어요."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Vậy hả? Hôm nay trời đẹp, chắc là đi được.",
+   "ko": "그래요? 오늘은 날씨가 좋으니까 갈 수 있겠네요."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Mong vậy. Mà bạn là khách nước ngoài hả? Nói tiếng Việt giỏi ghê.",
+   "ko": "그러면 좋겠어요. 그런데 외국에서 오셨어요? 베트남어를 정말 잘하시네요."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Tui đang ở Sài Gòn mấy tháng. Cuối tuần là tui tranh thủ đi khắp nơi.",
+   "ko": "사이공에서 몇 달째 지내고 있어요. 주말이면 짬을 내서 여기저기 다녀요."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Sướng vậy. Tui là người ở đây mà còn chưa đi được nhiều bằng bạn.",
+   "ko": "좋겠어요. 저는 여기 사람인데도 당신만큼 많이 다니지 못했어요."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Chặng này đi xe bao lâu rồi mới xuống thuyền vậy?",
+   "ko": "이 구간은 버스로 얼마나 가야 배로 갈아타요?"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Chừng hai tiếng xe, rồi di chuyển bằng thuyền thêm bốn mươi phút.",
+   "ko": "버스로 두 시간쯤 가고, 다시 배로 40분을 더 가요."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Tui chưa đi thuyền ở Việt Nam lần nào. Có lắc lắm hông?",
+   "ko": "저는 베트남에서 배를 타 본 적이 없어요. 많이 흔들려요?"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Lắc chút xíu thôi. Bạn cứ tưởng tượng mình đang nằm võng là được.",
+   "ko": "조금만 흔들려요. 해먹에 누워 있다고 상상하면 돼요."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Nghe dễ chịu ha. Mà trên đảo có gì đặc biệt?",
+   "ko": "듣기에는 편안하네요. 그런데 섬에는 뭐가 특별해요?"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Có một cái giếng cổ. Người ta kể ngày xưa có một cô gái ngồi đó chờ người yêu đi biển.",
+   "ko": "오래된 우물이 있어요. 옛날에 한 아가씨가 거기 앉아서 바다에 나간 연인을 기다렸다고 해요."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Rồi người đó có về hông?",
+   "ko": "그래서 그 사람은 돌아왔어요?"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Câu chuyện đó có hai kiểu kết. Lát nữa hướng dẫn viên kể, bạn nghe thử kiểu nào.",
+   "ko": "그 이야기는 결말이 두 가지예요. 조금 있다가 안내원이 이야기하니까 어느 쪽인지 들어 보세요."
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Vậy nếu hướng dẫn viên kể kết buồn thì bạn kể tui nghe kết vui nha!",
+   "ko": "그럼 안내원이 슬픈 결말을 이야기하면 저한테 행복한 결말을 들려주세요!"
+  }
+ ]
+}

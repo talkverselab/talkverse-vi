@@ -1,0 +1,116 @@
+{
+ "id": "work_08",
+ "level": "L3",
+ "part": "학교·직장",
+ "title": "시험이 끝난 날",
+ "b": "같은 반 친구",
+ "writer": "claude",
+ "expressions": [
+  "kết thúc",
+  "áp lực",
+  "xứng đáng",
+  "tự do",
+  "ước mơ",
+  "sướng",
+  "tổ chức",
+  "biết đâu"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Thi xong rồi! Cuối cùng cũng kết thúc. Tui muốn la lên một cái quá.",
+   "ko": "시험 끝났다! 드디어 끝났어. 소리를 한번 지르고 싶어."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "La đi, ai cấm đâu. Mấy tuần nay áp lực ghê, tui toàn ngủ có bốn tiếng.",
+   "ko": "질러, 누가 말려. 요 몇 주는 부담이 엄청났어. 나는 계속 네 시간만 잤어."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Bạn làm bài được hông?",
+   "ko": "너는 시험 잘 봤어?"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Phần nghe thì tạm được. Phần viết thì tui viết lộn dấu hỏi với dấu ngã hoài.",
+   "ko": "듣기는 그럭저럭 봤어. 쓰기는 물음표 성조랑 물결 성조를 계속 헷갈려서 썼어."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Cái đó người Việt còn lộn mà. Bạn học có mấy tháng mà vậy là giỏi rồi.",
+   "ko": "그건 베트남 사람도 헷갈려. 너는 몇 달밖에 안 배웠는데 그 정도면 잘하는 거야."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Cảm ơn bạn. Giờ thì tự do rồi, mình xứng đáng được đi chơi một bữa.",
+   "ko": "고마워. 이제 자유니까 우리는 하루쯤 놀러 갈 자격이 있어."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Chứ sao. Lớp mình tính tổ chức đi ăn tối nay đó, bạn đi hông?",
+   "ko": "당연하지. 우리 반이 오늘 저녁에 밥 먹는 자리를 마련한다는데, 갈래?"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Đi chứ. Ăn ở đâu?",
+   "ko": "가야지. 어디서 먹어?"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Quán lẩu gần trường. Thầy cũng tới nữa.",
+   "ko": "학교 근처 전골집에서. 선생님도 오신대."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Thầy tới hả? Vậy tui có phải nói tiếng Việt suốt hông?",
+   "ko": "선생님이 오셔? 그럼 나는 계속 베트남어로 말해야 해?"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Thi xong rồi thì nói sai cũng hổng bị trừ điểm đâu.",
+   "ko": "시험이 끝났으니까 틀리게 말해도 점수가 깎이지 않아."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Nghe sướng ghê. Mà thi xong rồi bạn tính làm gì?",
+   "ko": "그 말 들으니 정말 좋다. 그런데 시험이 끝났으니 너는 뭘 할 생각이야?"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Tui có ước mơ đi du học. Biết đâu sang năm tui qua nước bạn.",
+   "ko": "나는 유학을 가는 게 꿈이야. 어쩌면 내년에 너희 나라에 갈지도 몰라."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Thiệt hả? Vậy lúc đó tới lượt tui dẫn bạn đi chơi.",
+   "ko": "정말? 그럼 그때는 내가 너를 데리고 놀러 다닐 차례네."
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Nhớ nha. Mà bạn phải dạy tui tiếng của bạn trước đó.",
+   "ko": "꼭이야. 그런데 그 전에 네 나라 말을 나한테 가르쳐 줘야 해."
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Được. Bài đầu tiên: «thi xong rồi, đi ăn thôi»!",
+   "ko": "좋아. 첫 수업은 «시험 끝났다, 밥 먹으러 가자»야!"
+  }
+ ]
+}

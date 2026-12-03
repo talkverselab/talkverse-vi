@@ -1,0 +1,146 @@
+{
+ "id": "love_01",
+ "level": "L3",
+ "part": "연애·남녀 관계",
+ "title": "같이 저녁 먹자고 말 꺼내기",
+ "b": "요즘 자주 만나는 사람",
+ "writer": "claude",
+ "expressions": [
+  "thắc mắc",
+  "tình cờ",
+  "để ý",
+  "thể hiện",
+  "nói thiệt",
+  "sự thật",
+  "chính xác",
+  "hẹn"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Anh ơi, em có một thắc mắc nhỏ. Sao tuần này ngày nào anh cũng ghé quán vậy?",
+   "ko": "저기요, 작은 궁금증이 하나 있어요. 이번 주에는 왜 날마다 가게에 들르세요?",
+   "tl_f": "Em ơi, anh có một thắc mắc nhỏ. Sao tuần này ngày nào em cũng ghé quán vậy?",
+   "ko_f": "저기요, 작은 궁금증이 하나 있어요. 이번 주에는 왜 날마다 가게에 들르세요?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Thì… cà phê ở đây ngon mà. Với lại anh tình cờ đi ngang thôi.",
+   "ko": "그게… 여기 커피가 맛있잖아요. 그리고 우연히 지나가던 길이었어요.",
+   "tl_f": "Thì… cà phê ở đây ngon mà. Với lại em tình cờ đi ngang thôi.",
+   "ko_f": "그게… 여기 커피가 맛있잖아요. 그리고 우연히 지나가던 길이었어요."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Tình cờ mà bảy ngày liền hả? Em để ý thấy anh toàn ngồi đúng một bàn.",
+   "ko": "우연인데 이레 내내요? 늘 똑같은 자리에만 앉으시는 걸 눈여겨봤어요.",
+   "tl_f": "Tình cờ mà bảy ngày liền hả? Anh để ý thấy em toàn ngồi đúng một bàn.",
+   "ko_f": "우연인데 이레 내내요? 늘 똑같은 자리에만 앉으시는 걸 눈여겨봤어요."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Tại bàn đó… gần quầy, kêu nước cho dễ.",
+   "ko": "그 자리가… 계산대에 가까워서 주문하기 편해서요."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Vậy hả? Mà anh kêu nước xong đâu có uống, cứ ngồi nhìn ra quầy hoài.",
+   "ko": "그래요? 그런데 주문하고는 안 마시고 계속 계산대 쪽만 보시던데요.",
+   "tl_f": "Vậy hả? Mà em kêu nước xong đâu có uống, cứ ngồi nhìn ra quầy hoài.",
+   "ko_f": "그래요? 그런데 주문하고는 안 마시고 계속 계산대 쪽만 보시던데요."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Trời, em thấy hết rồi hả? Anh thể hiện lộ quá ha.",
+   "ko": "세상에, 다 보셨어요? 제가 너무 티를 냈네요.",
+   "tl_f": "Trời, anh thấy hết rồi hả? Em thể hiện lộ quá ha.",
+   "ko_f": "세상에, 다 보셨어요? 제가 너무 티를 냈네요."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Lộ lắm. Mấy bạn làm chung còn hỏi em là «khách quen của ai vậy».",
+   "ko": "엄청요. 같이 일하는 친구들이 «누구 단골이야?» 하고 저한테 물어봤어요.",
+   "tl_f": "Lộ lắm. Mấy bạn làm chung còn hỏi anh là «khách quen của ai vậy».",
+   "ko_f": "엄청요. 같이 일하는 친구들이 «누구 단골이야?» 하고 저한테 물어봤어요."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Thôi anh nói thiệt nha. Anh ghé là để gặp em đó.",
+   "ko": "그럼 솔직하게 말할게요. 당신을 보려고 들른 거예요.",
+   "tl_f": "Thôi em nói thiệt nha. Em ghé là để gặp anh đó.",
+   "ko_f": "그럼 솔직하게 말할게요. 당신을 보려고 들른 거예요."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Em cũng đoán vậy, mà muốn nghe sự thật từ anh cơ.",
+   "ko": "저도 그렇게 짐작했는데, 직접 사실대로 듣고 싶었어요.",
+   "tl_f": "Anh cũng đoán vậy, mà muốn nghe sự thật từ em cơ.",
+   "ko_f": "저도 그렇게 짐작했는데, 직접 사실대로 듣고 싶었어요."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Vậy… em có phiền hông?",
+   "ko": "그럼… 불편하지는 않으세요?",
+   "tl_f": "Vậy… anh có phiền hông?",
+   "ko_f": "그럼… 불편하지는 않으세요?"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Hổng phiền. Chỉ là anh uống cà phê nhiều quá, em lo anh mất ngủ.",
+   "ko": "불편하지 않아요. 다만 커피를 너무 많이 드셔서 잠을 못 주무실까 봐 걱정돼요.",
+   "tl_f": "Hổng phiền. Chỉ là em uống cà phê nhiều quá, anh lo em mất ngủ.",
+   "ko_f": "불편하지 않아요. 다만 커피를 너무 많이 드셔서 잠을 못 주무실까 봐 걱정돼요."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Chính xác là tối nào anh cũng thức tới hai giờ sáng.",
+   "ko": "정확히 말하면 밤마다 새벽 2시까지 깨어 있어요.",
+   "tl_f": "Chính xác là tối nào em cũng thức tới hai giờ sáng.",
+   "ko_f": "정확히 말하면 밤마다 새벽 2시까지 깨어 있어요."
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Thấy chưa. Vậy từ mai anh đừng kêu cà phê nữa.",
+   "ko": "거봐요. 그럼 내일부터는 커피를 시키지 마세요.",
+   "tl_f": "Thấy chưa. Vậy từ mai em đừng kêu cà phê nữa.",
+   "ko_f": "거봐요. 그럼 내일부터는 커피를 시키지 마세요."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Vậy anh lấy cớ gì để ghé đây?",
+   "ko": "그럼 저는 무슨 핑계로 여기에 들러요?",
+   "tl_f": "Vậy em lấy cớ gì để ghé đây?",
+   "ko_f": "그럼 저는 무슨 핑계로 여기에 들러요?"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Khỏi cần cớ. Sáu giờ em tan ca, anh hẹn em đi ăn tối là được.",
+   "ko": "핑계는 필요 없어요. 저는 6시에 일이 끝나니까 저녁 먹자고 약속을 잡으시면 돼요.",
+   "tl_f": "Khỏi cần cớ. Sáu giờ anh tan ca, em hẹn anh đi ăn tối là được.",
+   "ko_f": "핑계는 필요 없어요. 저는 6시에 일이 끝나니까 저녁 먹자고 약속을 잡으시면 돼요."
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Thiệt hả? Vậy là bảy ly cà phê của anh hổng uổng rồi!",
+   "ko": "정말요? 그럼 제가 마신 커피 일곱 잔이 헛되지 않았네요!",
+   "tl_f": "Thiệt hả? Vậy là bảy ly cà phê của em hổng uổng rồi!",
+   "ko_f": "정말요? 그럼 제가 마신 커피 일곱 잔이 헛되지 않았네요!"
+  }
+ ]
+}

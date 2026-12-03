@@ -1,0 +1,729 @@
+{
+ "id": "r1_l3_hobby_03",
+ "region": "R1",
+ "variant": "south",
+ "place": "취미",
+ "purpose": [
+  "culture"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "title": "아침 달리기 모임",
+ "emoji": "🎧",
+ "scene": "아침 달리기 모임. 함께 나오는 사람은 달리기 모임에서 만난 사람.",
+ "speakers": {
+  "A": "{name}",
+  "B": "달리기 모임에서 만난 사람"
+ },
+ "register": "polite",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "thành viên",
+  "hoạt động",
+  "tinh thần",
+  "năng lượng",
+  "đạt",
+  "vượt",
+  "chặng",
+  "trượt"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Chào bạn! Bạn là thành viên mới của nhóm chạy bộ hả?",
+   "rd": "짜오 반! 반 라 탄 비엔 머이 꾸어 뇸 짜이 보 하?",
+   "ko": "안녕하세요! 달리기 모임에 새로 온 분이세요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chào",
+     "chào",
+     "짜오"
+    ],
+    [
+     "thành viên",
+     "thành viên",
+     "탄 비엔"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "nhóm",
+     "nhóm",
+     "뇸"
+    ],
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ],
+    [
+     "bộ",
+     "bộ",
+     "보"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Dạ đúng rồi. Bữa nay là buổi đầu của tui, hơi hồi hộp.",
+   "rd": "야 둥 로이. 브어 나이 라 부오이 더우 꾸어 뚜이, 허이 호이 홉.",
+   "ko": "네, 맞아요. 오늘이 저한테는 첫날이라 좀 떨려요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đúng",
+     "đúng",
+     "둥"
+    ],
+    [
+     "Bữa nay",
+     "bữa nay",
+     "브어 나이"
+    ],
+    [
+     "buổi",
+     "buổi",
+     "부오이"
+    ],
+    [
+     "đầu",
+     "đầu",
+     "더우"
+    ],
+    [
+     "hơi",
+     "hơi",
+     "허이"
+    ],
+    [
+     "hồi hộp",
+     "hồi hộp",
+     "호이 홉"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Đừng lo. Nhóm mình hoạt động cho vui là chính, hổng ai ép ai hết.",
+   "rd": "등 로. 뇸 민 홧 동 쪼 부이 라 찐, 홍 아이 엡 아이 헷.",
+   "ko": "걱정하지 마세요. 우리 모임은 즐겁게 하는 게 먼저라서 아무도 억지로 시키지 않아요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "Nhóm",
+     "nhóm",
+     "뇸"
+    ],
+    [
+     "hoạt động",
+     "hoạt động",
+     "홧 동"
+    ],
+    [
+     "chính",
+     "chính",
+     "찐"
+    ],
+    [
+     "hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "ép",
+     "ép",
+     "엡"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Vậy bữa nay mình chạy bao xa?",
+   "rd": "버이 브어 나이 민 짜이 바오 싸?",
+   "ko": "그럼 오늘은 얼마나 뛰어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bữa nay",
+     "bữa nay",
+     "브어 나이"
+    ],
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Năm cây số, chia làm hai chặng. Giữa đường có nghỉ uống nước.",
+   "rd": "남 꺼이 쏘, 찌어 람 하이 짱. 여어 드엉 꼬 응이 우옹 느억.",
+   "ko": "5킬로미터를 두 구간으로 나눠서 뛰어요. 중간에 쉬면서 물을 마셔요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "cây số",
+     "cây số",
+     "꺼이 쏘"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "chặng",
+     "chặng",
+     "짱"
+    ],
+    [
+     "Giữa",
+     "giữa",
+     "여어"
+    ],
+    [
+     "đường",
+     "đường",
+     "드엉"
+    ],
+    [
+     "nghỉ",
+     "nghỉ",
+     "응이"
+    ],
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "nước",
+     "nước",
+     "느억"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Năm cây hả? Bình thường tui chạy được có hai cây là hết năng lượng.",
+   "rd": "남 꺼이 하? 빈 트엉 뚜이 짜이 득 꼬 하이 꺼이 라 헷 낭 르엉.",
+   "ko": "5킬로미터요? 저는 평소에 2킬로미터만 뛰어도 기운이 다 빠져요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "cây",
+     "cây",
+     "꺼이"
+    ],
+    [
+     "Bình thường",
+     "bình thường",
+     "빈 트엉"
+    ],
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ],
+    [
+     "cây",
+     "cây",
+     "꺼이"
+    ],
+    [
+     "năng lượng",
+     "năng lượng",
+     "낭 르엉"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Hổng sao. Mệt thì đi bộ, miễn là tới đích.",
+   "rd": "홍 싸오. 멧 티 디 보, 미엔 라 떠이 딕.",
+   "ko": "괜찮아요. 힘들면 걸어도 돼요. 끝까지 가기만 하면 돼요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "Mệt",
+     "mệt",
+     "멧"
+    ],
+    [
+     "bộ",
+     "bộ",
+     "보"
+    ],
+    [
+     "miễn",
+     "miễn",
+     "미엔"
+    ],
+    [
+     "đích",
+     "đích",
+     "딕"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Mọi người ở đây chạy lâu chưa?",
+   "rd": "모이 응어이 어 더이 짜이 러우 쯔어?",
+   "ko": "여기 분들은 달린 지 오래됐어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Mọi",
+     "mọi",
+     "모이"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ],
+    [
+     "lâu",
+     "lâu",
+     "러우"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Có người mười năm, có người mới một tuần. Tinh thần là quan trọng nhất.",
+   "rd": "꼬 응어이 므어이 남, 꼬 응어이 머이 못 뚜언. 띤 턴 라 꽌 쫑 녓.",
+   "ko": "10년 된 사람도 있고 일주일 된 사람도 있어요. 마음가짐이 가장 중요해요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "tuần",
+     "tuần",
+     "뚜언"
+    ],
+    [
+     "Tinh thần",
+     "tinh thần",
+     "띤 턴"
+    ],
+    [
+     "quan trọng",
+     "quan trọng",
+     "꽌 쫑"
+    ],
+    [
+     "nhất",
+     "nhất",
+     "녓"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Nghe vậy tui yên tâm rồi. Mà sáng sớm đường có trơn hông?",
+   "rd": "응에 버이 뚜이 옌 땀 로이. 마 쌍 썸 드엉 꼬 쩐 홍?",
+   "ko": "그 말을 들으니 마음이 놓여요. 그런데 이른 아침에는 길이 미끄럽지 않아요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "yên tâm",
+     "yên tâm",
+     "옌 땀"
+    ],
+    [
+     "sáng",
+     "sáng",
+     "쌍"
+    ],
+    [
+     "sớm",
+     "sớm",
+     "썸"
+    ],
+    [
+     "đường",
+     "đường",
+     "드엉"
+    ],
+    [
+     "trơn",
+     "trơn",
+     "쩐"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Hôm qua mưa nên hơi trơn. Bạn chạy chậm thôi, coi chừng trượt chân.",
+   "rd": "홈 꽈 므어 넨 허이 쩐. 반 짜이 쩜 토이, 꼬이 쯩 쯔엇 쩐.",
+   "ko": "어제 비가 와서 좀 미끄러워요. 천천히 뛰세요, 발이 미끄러지지 않게 조심하고요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hôm qua",
+     "hôm qua",
+     "홈 꽈"
+    ],
+    [
+     "mưa",
+     "mưa",
+     "므어"
+    ],
+    [
+     "nên",
+     "nên",
+     "넨"
+    ],
+    [
+     "hơi",
+     "hơi",
+     "허이"
+    ],
+    [
+     "trơn",
+     "trơn",
+     "쩐"
+    ],
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ],
+    [
+     "chậm",
+     "chậm",
+     "쩜"
+    ],
+    [
+     "coi chừng",
+     "coi chừng",
+     "꼬이 쯩"
+    ],
+    [
+     "trượt",
+     "trượt",
+     "쯔엇"
+    ],
+    [
+     "chân",
+     "chân",
+     "쩐"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Dạ. Vậy tui chạy sau cùng cho chắc.",
+   "rd": "야. 버이 뚜이 짜이 싸우 꿍 쪼 짝.",
+   "ko": "네. 그럼 안전하게 맨 뒤에서 뛸게요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ],
+    [
+     "sau cùng",
+     "sau cùng",
+     "싸우 꿍"
+    ],
+    [
+     "chắc",
+     "chắc",
+     "짝"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Được. Tháng sau nhóm còn có giải chạy mười cây nữa, bạn thử đi.",
+   "rd": "득. 탕 싸우 뇸 꼰 꼬 야이 짜이 므어이 꺼이 느어, 반 트 디.",
+   "ko": "좋아요. 다음 달에는 모임에서 10킬로미터 대회도 여는데 한번 나가 보세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tháng",
+     "tháng",
+     "탕"
+    ],
+    [
+     "nhóm",
+     "nhóm",
+     "뇸"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "giải",
+     "giải",
+     "야이"
+    ],
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ],
+    [
+     "cây",
+     "cây",
+     "꺼이"
+    ],
+    [
+     "thử",
+     "thử",
+     "트"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Mười cây thì chắc tui chưa đạt nổi đâu.",
+   "rd": "므어이 꺼이 티 짝 뚜이 쯔어 닷 노이 더우.",
+   "ko": "10킬로미터는 아직 제가 해낼 수 없을 것 같아요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "cây",
+     "cây",
+     "꺼이"
+    ],
+    [
+     "chắc",
+     "chắc",
+     "짝"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "đạt",
+     "đạt",
+     "닷"
+    ],
+    [
+     "nổi",
+     "nổi",
+     "노이"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Ai cũng nói vậy hết. Rồi một tháng sau là vượt qua hết.",
+   "rd": "아이 꿍 노이 버이 헷. 로이 못 탕 싸우 라 브엇 꽈 헷.",
+   "ko": "다들 그렇게 말해요. 그러다가 한 달 뒤에는 다 해내요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "tháng",
+     "tháng",
+     "탕"
+    ],
+    [
+     "vượt",
+     "vượt",
+     "브엇"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Vậy tui đặt mục tiêu nhỏ trước: bữa nay chạy xong mà còn sức ăn sáng!",
+   "rd": "버이 뚜이 닷 묵 띠에우 뇨 쯔억: 브어 나이 짜이 쏭 마 꼰 쓱 안 쌍!",
+   "ko": "그럼 저는 작은 목표부터 세울게요. 오늘 다 뛰고 나서도 아침 먹을 힘이 남아 있는 것!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "đặt",
+     "đặt",
+     "닷"
+    ],
+    [
+     "mục tiêu",
+     "mục tiêu",
+     "묵 띠에우"
+    ],
+    [
+     "nhỏ",
+     "nhỏ",
+     "뇨"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ],
+    [
+     "bữa nay",
+     "bữa nay",
+     "브어 나이"
+    ],
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ],
+    [
+     "mà còn",
+     "mà còn",
+     "마 꼰"
+    ],
+    [
+     "sức",
+     "sức",
+     "쓱"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "sáng",
+     "sáng",
+     "쌍"
+    ]
+   ],
+   "emotion": "cheerful"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c"
+}

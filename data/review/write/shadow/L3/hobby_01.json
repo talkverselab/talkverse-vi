@@ -1,0 +1,116 @@
+{
+ "id": "hobby_01",
+ "level": "L3",
+ "part": "흥미·취미",
+ "title": "요즘 듣는 음악",
+ "b": "음악을 좋아하는 친구",
+ "writer": "claude",
+ "expressions": [
+  "âm nhạc",
+  "sôi động",
+  "sến",
+  "ca sĩ",
+  "biểu diễn",
+  "cảm nhận",
+  "tâm trạng",
+  "lẫn"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Bạn đang nghe gì vậy? Tui thấy bạn gật gù nãy giờ.",
+   "ko": "뭘 듣고 있어? 아까부터 고개를 끄덕이고 있던데."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Nhạc Việt đó. Tui mới tìm được một ca sĩ hát hay lắm.",
+   "ko": "베트남 노래야. 노래를 정말 잘하는 가수를 방금 찾았어."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Cho tui nghe với. Ủa, bài này sến quá vậy?",
+   "ko": "나도 좀 들려줘. 어, 이 노래 왜 이렇게 구슬프고 촌스러워?"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Sến là sao? Tui thấy âm nhạc kiểu này dễ nghe mà.",
+   "ko": "촌스럽다는 게 무슨 뜻이야? 나는 이런 음악이 듣기 편한데."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Sến là nhạc buồn buồn, toàn chuyện chia tay. Ông bà tui hay nghe lắm.",
+   "ko": "슬프고 온통 헤어지는 이야기뿐인 노래를 그렇게 불러. 우리 할아버지 할머니가 자주 들으셔."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Vậy hả? Tui đâu có hiểu hết lời, chỉ cảm nhận được là giọng ấm.",
+   "ko": "그래? 나는 가사를 다 알아듣지 못하고 목소리가 따뜻하다는 것만 느꼈어."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Thì cũng hay. Mà bạn thử nghe nhạc sôi động hơn đi, tui gửi cho vài bài.",
+   "ko": "그것도 좋지. 그런데 좀 더 신나는 음악도 들어 봐. 내가 몇 곡 보내 줄게."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Được. Bạn hay nghe nhạc lúc nào?",
+   "ko": "좋아. 너는 주로 언제 음악을 들어?"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Lúc chạy xe. Tâm trạng vui thì nghe nhạc nhanh, buồn thì nghe nhạc chậm.",
+   "ko": "오토바이를 탈 때. 기분이 좋으면 빠른 노래를 듣고 우울하면 느린 노래를 들어."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Tui thì nghe lẫn lộn hết, miễn là giọng hay.",
+   "ko": "나는 이것저것 섞어서 다 들어. 목소리만 좋으면 돼."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Cuối tuần này có buổi biểu diễn ngoài trời ở phố đi bộ đó. Đi hông?",
+   "ko": "이번 주말에 보행자 거리에서 야외 공연이 있어. 갈래?"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Đi chứ. Có ca sĩ nào nổi tiếng hông?",
+   "ko": "가야지. 유명한 가수가 나와?"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Toàn mấy bạn sinh viên thôi, mà hát hay hổng thua ai đâu.",
+   "ko": "다 대학생들이야. 그래도 노래는 누구한테도 안 져."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Vậy càng thích. Mà họ có hát nhạc sến hông?",
+   "ko": "그럼 더 좋지. 그런데 구슬픈 옛 노래도 불러?"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Chắc là hông. Bạn thích nhạc sến thiệt hả?",
+   "ko": "아마 안 부를걸. 너 정말 그런 노래를 좋아해?"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Thích. Tui tính học thuộc một bài để hát tặng ông bà bạn!",
+   "ko": "좋아해. 한 곡을 외워서 너희 할아버지 할머니께 불러 드릴 생각이야!"
+  }
+ ]
+}

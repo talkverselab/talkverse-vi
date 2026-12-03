@@ -1,0 +1,147 @@
+{
+ "id": "love_10",
+ "level": "L3",
+ "part": "연애·남녀 관계",
+ "title": "떠나기 전날 인사",
+ "b": "정이 든 사람",
+ "writer": "claude",
+ "expressions": [
+  "kết thúc",
+  "quá khứ",
+  "hiện tại",
+  "tình yêu",
+  "ngôi sao",
+  "thề",
+  "cho dù"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Mai anh bay rồi ha. Chuyến đi của anh kết thúc lẹ quá.",
+   "ko": "내일 비행기 타시네요. 여행이 너무 빨리 끝나 버렸어요.",
+   "tl_f": "Mai em bay rồi ha. Chuyến đi của em kết thúc lẹ quá.",
+   "ko_f": "내일 비행기 타시네요. 여행이 너무 빨리 끝나 버렸어요."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Ừ. Mới đó mà một tháng rồi. Anh chưa muốn về chút nào.",
+   "ko": "네. 눈 깜짝할 사이에 한 달이 지났어요. 아직 조금도 돌아가고 싶지 않아요.",
+   "tl_f": "Ừ. Mới đó mà một tháng rồi. Em chưa muốn về chút nào.",
+   "ko_f": "네. 눈 깜짝할 사이에 한 달이 지났어요. 아직 조금도 돌아가고 싶지 않아요."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Em cũng vậy. Tối nay trời nhiều sao ghê, anh coi kìa.",
+   "ko": "저도 그래요. 오늘 밤은 별이 정말 많네요. 저기 보세요.",
+   "tl_f": "Anh cũng vậy. Tối nay trời nhiều sao ghê, em coi kìa.",
+   "ko_f": "저도 그래요. 오늘 밤은 별이 정말 많네요. 저기 보세요."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Đẹp thiệt. Ngôi sao sáng nhất kia tên gì vậy em?",
+   "ko": "정말 예뻐요. 저기 가장 밝은 별은 이름이 뭐예요?",
+   "tl_f": "Đẹp thiệt. Ngôi sao sáng nhất kia tên gì vậy anh?",
+   "ko_f": "정말 예뻐요. 저기 가장 밝은 별은 이름이 뭐예요?"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Em hổng biết. Mà từ nay em gọi nó là sao của anh nha.",
+   "ko": "저도 몰라요. 그래도 이제부터 저 별을 당신 별이라고 부를게요.",
+   "tl_f": "Anh hổng biết. Mà từ nay anh gọi nó là sao của em nha.",
+   "ko_f": "저도 몰라요. 그래도 이제부터 저 별을 당신 별이라고 부를게요."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Vậy mỗi lần nhìn lên là em nhớ tới anh hả?",
+   "ko": "그럼 올려다볼 때마다 제 생각을 하는 거예요?",
+   "tl_f": "Vậy mỗi lần nhìn lên là anh nhớ tới em hả?",
+   "ko_f": "그럼 올려다볼 때마다 제 생각을 하는 거예요?"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ừ. Cho dù anh ở xa, mình vẫn nhìn chung một bầu trời mà.",
+   "ko": "네. 멀리 계셔도 우리는 같은 하늘을 보고 있잖아요.",
+   "tl_f": "Ừ. Cho dù em ở xa, mình vẫn nhìn chung một bầu trời mà.",
+   "ko_f": "네. 멀리 계셔도 우리는 같은 하늘을 보고 있잖아요."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Em nói làm anh muốn khóc quá.",
+   "ko": "그렇게 말하니까 눈물이 나려고 해요.",
+   "tl_f": "Anh nói làm em muốn khóc quá.",
+   "ko_f": "그렇게 말하니까 눈물이 나려고 해요."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Đừng khóc. Em hổng muốn mình thành chuyện quá khứ đâu.",
+   "ko": "울지 마세요. 저는 우리가 지나간 일이 되는 게 싫어요.",
+   "tl_f": "Đừng khóc. Anh hổng muốn mình thành chuyện quá khứ đâu.",
+   "ko_f": "울지 마세요. 저는 우리가 지나간 일이 되는 게 싫어요."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Anh cũng vậy. Hiện tại anh chưa hứa được nhiều, nhưng anh thề là sẽ quay lại.",
+   "ko": "저도 그래요. 지금은 많은 걸 약속할 수 없지만 꼭 돌아오겠다고 맹세해요.",
+   "tl_f": "Em cũng vậy. Hiện tại em chưa hứa được nhiều, nhưng em thề là sẽ quay lại.",
+   "ko_f": "저도 그래요. 지금은 많은 걸 약속할 수 없지만 꼭 돌아오겠다고 맹세해요."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Chừng nào anh quay lại?",
+   "ko": "언제 돌아오세요?",
+   "tl_f": "Chừng nào em quay lại?",
+   "ko_f": "언제 돌아오세요?"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Tết này. Anh đặt vé rồi, chỉ là chưa nói với em thôi.",
+   "ko": "이번 설에요. 표를 이미 예매했는데 아직 말을 안 했을 뿐이에요.",
+   "tl_f": "Tết này. Em đặt vé rồi, chỉ là chưa nói với anh thôi.",
+   "ko_f": "이번 설에요. 표를 이미 예매했는데 아직 말을 안 했을 뿐이에요."
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Thiệt hả? Sao anh giấu em?",
+   "ko": "정말요? 왜 저한테 숨기셨어요?",
+   "tl_f": "Thiệt hả? Sao em giấu anh?",
+   "ko_f": "정말요? 왜 저한테 숨기셨어요?"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Tại anh muốn coi em có buồn hông. Giờ thì anh biết rồi.",
+   "ko": "제가 가면 슬퍼하는지 보고 싶었어요. 이제는 알겠네요.",
+   "tl_f": "Tại em muốn coi anh có buồn hông. Giờ thì em biết rồi.",
+   "ko_f": "제가 가면 슬퍼하는지 보고 싶었어요. 이제는 알겠네요."
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Anh kỳ quá! Làm em buồn cả tuần nay.",
+   "ko": "너무해요! 저는 이번 주 내내 슬펐단 말이에요.",
+   "tl_f": "Em kỳ quá! Làm anh buồn cả tuần nay.",
+   "ko_f": "너무해요! 저는 이번 주 내내 슬펐단 말이에요."
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Xin lỗi em. Tình yêu mà, ai cũng có lúc hơi khờ. Tết anh đền cho em gấp đôi nha!",
+   "ko": "미안해요. 사랑이잖아요, 누구나 조금 바보 같을 때가 있죠. 설에 두 배로 갚을게요!",
+   "tl_f": "Xin lỗi anh. Tình yêu mà, ai cũng có lúc hơi khờ. Tết em đền cho anh gấp đôi nha!",
+   "ko_f": "미안해요. 사랑이잖아요, 누구나 조금 바보 같을 때가 있죠. 설에 두 배로 갚을게요!"
+  }
+ ]
+}

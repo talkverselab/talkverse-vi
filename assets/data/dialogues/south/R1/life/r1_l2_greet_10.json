@@ -1,0 +1,384 @@
+{
+ "id": "r1_l2_greet_10",
+ "region": "R1",
+ "variant": "south",
+ "place": "인사·만남",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "영어를 배우는 대학생",
+ "emoji": "👋",
+ "scene": "영어를 배우는 대학생. 함께 나오는 사람은 영어를 배우는 대학생.",
+ "speakers": {
+  "A": "{name}",
+  "B": "영어를 배우는 대학생"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "được chứ",
+  "chịu hông",
+  "mắc cỡ",
+  "oẳn tù tì",
+  "hết trơn"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Anh ơi, em hỏi cái này được hông?",
+   "rd": "안 어이, 엠 호이 까이 나이 득 홍?",
+   "ko": "저기요, 뭐 하나 물어봐도 돼요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Chị ơi, em hỏi cái này được hông?",
+   "rd_f": "찌 어이, 엠 호이 까이 나이 득 홍?",
+   "emoji": "🥰"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Được chứ, em hỏi đi.",
+   "rd": "득 쯔, 엠 호이 디.",
+   "ko": "그럼, 물어봐.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Em đang học tiếng Anh. Anh nói chuyện với em mười phút nha?",
+   "rd": "엠 당 혹 띠엥 안. 안 노이 쭈옌 버이 엠 므어이 풋 냐?",
+   "ko": "제가 영어를 배우고 있는데요. 10분만 얘기해 주실래요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "học",
+     "học",
+     "혹"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "nói chuyện",
+     "nói chuyện",
+     "노이 쭈옌"
+    ],
+    [
+     "phút",
+     "phút",
+     "풋"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Em đang học tiếng Anh. Chị nói chuyện với em mười phút nha?",
+   "rd_f": "엠 당 혹 띠엥 안. 찌 노이 쭈옌 버이 엠 므어이 풋 냐?",
+   "emoji": "😌"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Được, mà anh cũng đang học tiếng Việt đó.",
+   "rd": "득, 마 안 꿍 당 혹 띠엥 비엣 도.",
+   "ko": "좋아, 그런데 나도 베트남어를 배우는 중이야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "học",
+     "học",
+     "혹"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "Việt",
+     "việt",
+     "비엣"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Được, mà chị cũng đang học tiếng Việt đó.",
+   "rd_f": "득, 마 찌 꿍 당 혹 띠엥 비엣 도.",
+   "emoji": "🥰"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Vậy năm phút tiếng Anh, năm phút tiếng Việt, chịu hông?",
+   "rd": "버이 남 풋 띠엥 안, 남 풋 띠엥 비엣, 찌우 홍?",
+   "ko": "그럼 영어 5분, 베트남어 5분, 어때요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "phút",
+     "phút",
+     "풋"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "phút",
+     "phút",
+     "풋"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "Việt",
+     "việt",
+     "비엣"
+    ],
+    [
+     "chịu",
+     "chịu",
+     "찌우"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Chịu. Ai nói trước?",
+   "rd": "찌우. 아이 노이 쯔억?",
+   "ko": "좋아. 누가 먼저 해?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chịu",
+     "chịu",
+     "찌우"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Anh nói trước đi, em mắc cỡ lắm.",
+   "rd": "안 노이 쯔억 디, 엠 막 꺼 람.",
+   "ko": "먼저 하세요, 저는 부끄러워서요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ],
+    [
+     "mắc",
+     "mắc",
+     "막"
+    ],
+    [
+     "cỡ",
+     "cỡ",
+     "꺼"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Chị nói trước đi, em mắc cỡ lắm.",
+   "rd_f": "찌 노이 쯔억 디, 엠 막 꺼 람."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Anh cũng mắc cỡ. Hay là mình oẳn tù tì đi?",
+   "rd": "안 꿍 막 꺼. 하이 라 민 완 뚜 띠 디?",
+   "ko": "나도 부끄러워. 그럼 가위바위보를 할까?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mắc cỡ",
+     "mắc cỡ",
+     "막 꺼"
+    ],
+    [
+     "oẳn",
+     "oẳn",
+     "완"
+    ],
+    [
+     "tù tì",
+     "tù tì",
+     "뚜 띠"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Chị cũng mắc cỡ. Hay là mình oẳn tù tì đi?",
+   "rd_f": "찌 꿍 막 꺼. 하이 라 민 완 뚜 띠 디?"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Rồi. Oẳn tù tì ra cái gì, ra cái này!",
+   "rd": "로이. 완 뚜 띠 라 까이 이, 라 까이 나이!",
+   "ko": "좋아요. 가위바위보!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Oẳn tù",
+     "oẳn tù",
+     "완 뚜"
+    ],
+    [
+     "tì",
+     "tì",
+     "띠"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Em thua rồi nha. Nói đi.",
+   "rd": "엠 투어 로이 냐. 노이 디.",
+   "ko": "네가 졌다. 말해 봐.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Nói",
+     "nói",
+     "노이"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Ơ… hello. Hết rồi, em quên hết trơn.",
+   "rd": "어… 헬로. 헷 로이, 엠 꾸엔 헷 쩐.",
+   "ko": "어… 헬로. 끝이에요, 다 까먹었어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "quên",
+     "quên",
+     "꾸엔"
+    ],
+    [
+     "trơn",
+     "trơn",
+     "쩐"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Hổng sao, anh cũng chỉ biết \"xin chào\" thôi.",
+   "rd": "홍 싸오, 안 꿍 찌 비엣 \"씬 짜오\" 토이.",
+   "ko": "괜찮아, 나도 \"씬 짜오\"밖에 몰라.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "chào",
+     "chào",
+     "짜오"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Hổng sao, chị cũng chỉ biết \"xin chào\" thôi.",
+   "rd_f": "홍 싸오, 찌 꿍 찌 비엣 \"씬 짜오\" 토이."
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

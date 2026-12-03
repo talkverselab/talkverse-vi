@@ -1,0 +1,409 @@
+{
+ "id": "r1_l2_work_07",
+ "region": "R1",
+ "variant": "south",
+ "place": "직장",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "실수하고 사과하기",
+ "emoji": "💼",
+ "scene": "실수하고 사과하기. 함께 나오는 사람은 같이 일하는 선배.",
+ "speakers": {
+  "A": "{name}",
+  "B": "같이 일하는 선배"
+ },
+ "register": "polite",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "lỗi của em",
+  "kiểm tra",
+  "thật ra",
+  "lần sau",
+  "cẩn thận"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Chị ơi, em xin lỗi. Lỗi của em.",
+   "rd": "찌 어이, 엠 씬 로이. 로이 꾸어 엠.",
+   "ko": "저기, 죄송합니다. 제 잘못이에요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "xin lỗi",
+     "xin lỗi",
+     "씬 로이"
+    ],
+    [
+     "Lỗi",
+     "lỗi",
+     "로이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Chuyện gì vậy em?",
+   "rd": "쭈옌 이 버이 엠?",
+   "ko": "무슨 일이야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chuyện",
+     "chuyện",
+     "쭈옌"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ, em gởi lộn thư cho khách.",
+   "rd": "야, 엠 거이 롱 트 쪼 칵.",
+   "ko": "네, 손님한테 메일을 잘못 보냈어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "gởi lộn",
+     "gởi lộn",
+     "거이 롱"
+    ],
+    [
+     "thư",
+     "thư",
+     "트"
+    ],
+    [
+     "khách",
+     "khách",
+     "칵"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Gởi lộn sao?",
+   "rd": "거이 롱 싸오?",
+   "ko": "어떻게 잘못 보냈는데?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Gởi lộn",
+     "gởi lộn",
+     "거이 롱"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Thật ra em tính gởi cho bạn em, mà bấm lộn tên khách.",
+   "rd": "텃 라 엠 띤 거이 쪼 반 엠, 마 밤 롱 뗀 칵.",
+   "ko": "사실 친구한테 보내려던 건데 손님 이름을 잘못 눌렀어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thật",
+     "thật",
+     "텃"
+    ],
+    [
+     "tính",
+     "tính",
+     "띤"
+    ],
+    [
+     "gởi",
+     "gởi",
+     "거이"
+    ],
+    [
+     "bấm lộn",
+     "bấm lộn",
+     "밤 롱"
+    ],
+    [
+     "tên",
+     "tên",
+     "뗀"
+    ],
+    [
+     "khách",
+     "khách",
+     "칵"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Trong thư em viết gì?",
+   "rd": "쫑 트 엠 비엣 이?",
+   "ko": "메일에 뭐라고 썼는데?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thư",
+     "thư",
+     "트"
+    ],
+    [
+     "viết",
+     "viết",
+     "비엣"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Dạ… \"Trưa nay ăn bún đậu hông?\"",
+   "rd": "야… \"쯔어 나이 안 분 더우 홍?\"",
+   "ko": "네… \"오늘 점심에 분더우 먹을래?\"요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Trưa",
+     "trưa",
+     "쯔어"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "bún đậu",
+     "bún đậu",
+     "분 더우"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Trời đất. Rồi khách trả lời chưa?",
+   "rd": "쩌이 덧. 로이 칵 짜 러이 쯔어?",
+   "ko": "세상에. 그래서 손님이 답은 했어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đất",
+     "đất",
+     "덧"
+    ],
+    [
+     "khách",
+     "khách",
+     "칵"
+    ],
+    [
+     "trả lời",
+     "trả lời",
+     "짜 러이"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Dạ rồi. Khách nói \"Ăn. Mấy giờ?\"",
+   "rd": "야 로이. 칵 노이 \"안. 머이 여?\"",
+   "ko": "네. \"먹죠. 몇 시요?\"라고 하셨어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Khách",
+     "khách",
+     "칵"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "Ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "여"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Ha ha! Thôi, lần sau nhớ kiểm tra tên trước khi gởi nha.",
+   "rd": "하 하! 토이, 런 싸우 녀 끼엠 짜 뗀 쯔억 키 거이 냐.",
+   "ko": "하하! 됐어, 다음에는 보내기 전에 이름을 꼭 확인해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "nhớ",
+     "nhớ",
+     "녀"
+    ],
+    [
+     "kiểm tra",
+     "kiểm tra",
+     "끼엠 짜"
+    ],
+    [
+     "tên",
+     "tên",
+     "뗀"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ],
+    [
+     "gởi",
+     "gởi",
+     "거이"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Dạ, em sẽ cẩn thận hơn. Vậy trưa nay em có nên đi hông chị?",
+   "rd": "야, 엠 쌔 껀 턴 헌. 버이 쯔어 나이 엠 꼬 넨 디 홍 찌?",
+   "ko": "네, 더 조심할게요. 그럼 오늘 점심에 제가 가야 할까요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "cẩn thận",
+     "cẩn thận",
+     "껀 턴"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ],
+    [
+     "trưa",
+     "trưa",
+     "쯔어"
+    ],
+    [
+     "nên",
+     "nên",
+     "넨"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Đi chứ. Khách mời mà. Nhớ trả tiền.",
+   "rd": "디 쯔. 칵 머이 마. 녀 짜 띠엔.",
+   "ko": "가야지. 손님이 응한 거잖아. 계산은 꼭 네가 해.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Khách",
+     "khách",
+     "칵"
+    ],
+    [
+     "mời",
+     "mời",
+     "머이"
+    ],
+    [
+     "Nhớ",
+     "nhớ",
+     "녀"
+    ],
+    [
+     "trả",
+     "trả",
+     "짜"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "띠엔"
+    ]
+   ],
+   "emotion": "gentle"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

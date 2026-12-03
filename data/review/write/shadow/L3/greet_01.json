@@ -1,0 +1,118 @@
+{
+ "id": "greet_01",
+ "level": "L3",
+ "part": "인사·만남",
+ "title": "숙소 이웃과 아침 인사",
+ "b": "옆방에 사는 이웃",
+ "writer": "claude",
+ "expressions": [
+  "hỏi thăm",
+  "ông bà",
+  "xung quanh",
+  "thoải mái",
+  "làm ơn",
+  "thông cảm",
+  "dơ",
+  "dẹp"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Chào con. Con mới dọn tới phòng số ba hả?",
+   "ko": "안녕. 3호실에 새로 이사 왔니?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Dạ, con mới tới hôm qua. Con chào cô, con tên là Alex.",
+   "ko": "네, 어제 왔어요. 안녕하세요, 저는 알렉스라고 해요.",
+   "tl_f": "Dạ, con mới tới hôm qua. Con chào cô, con tên là Stella.",
+   "ko_f": "네, 어제 왔어요. 안녕하세요, 저는 스텔라라고 해요."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Cô ở phòng kế bên. Có gì cần thì cứ qua gõ cửa, đừng ngại nha.",
+   "ko": "나는 옆방에 살아. 필요한 게 있으면 건너와서 문을 두드려, 어려워하지 말고."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Dạ con cảm ơn cô. Con muốn hỏi thăm một chút, xung quanh đây có chợ hông cô?",
+   "ko": "감사합니다. 하나 여쭤보고 싶은데, 이 근처에 시장이 있어요?"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Có, đi bộ năm phút là tới. Sáng sớm đồ tươi lắm, trưa là dẹp hết.",
+   "ko": "있지, 걸어서 5분이면 가. 이른 아침에는 물건이 아주 싱싱한데 점심때면 다 걷어 가."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Dạ. Mà cô ơi, tối qua con dọn đồ hơi ồn, cô thông cảm cho con nha.",
+   "ko": "네. 그런데 어젯밤에 제가 짐을 옮기느라 좀 시끄러웠는데 이해해 주세요."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Có sao đâu. Ở đây ai cũng thoải mái hết, chỉ có ông bà ở phòng một là ngủ sớm thôi.",
+   "ko": "괜찮아. 여기 사람들은 다 편하게 지내. 1호실 할아버지 할머니만 일찍 주무셔."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Vậy sau chín giờ con sẽ đi nhẹ nhẹ.",
+   "ko": "그럼 9시가 넘으면 살살 걸어 다닐게요."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Ngoan quá. Mà con ở một mình hả? Có biết nấu ăn hông?",
+   "ko": "착하기도 해라. 그런데 혼자 사니? 요리는 할 줄 알아?"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Dạ con biết nấu mì gói thôi.",
+   "ko": "라면만 끓일 줄 알아요."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Trời đất, ăn vậy sao có sức. Chiều nay cô nấu canh chua, cô đem qua cho một tô.",
+   "ko": "세상에, 그렇게 먹고 어떻게 힘이 나. 오늘 저녁에 내가 깐쭈어를 끓이니까 한 그릇 가져다줄게."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Dạ thôi, con ngại lắm cô ơi.",
+   "ko": "아니에요, 너무 죄송해요."
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Ngại gì, hàng xóm mà. Con chỉ cần làm ơn rửa tô sạch rồi trả cô là được.",
+   "ko": "죄송하긴, 이웃인데. 그릇만 깨끗이 씻어서 돌려주면 돼."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Dạ, con sẽ rửa thiệt sạch. À, cái hành lang hơi dơ, để con quét luôn cho.",
+   "ko": "네, 아주 깨끗이 씻을게요. 아, 복도가 좀 지저분한데 제가 쓸게요."
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Thôi khỏi, cái đó tới lượt phòng hai quét. Ở đây chia lượt đàng hoàng lắm.",
+   "ko": "됐어, 그건 2호실이 쓸 차례야. 여기는 순서를 제대로 나눠서 해."
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Vậy lượt của con là ngày nào cô? Con mới tới một ngày mà thấy như ở nhà rồi!",
+   "ko": "그럼 제 차례는 무슨 요일이에요? 온 지 하루밖에 안 됐는데 벌써 집 같아요!"
+  }
+ ]
+}

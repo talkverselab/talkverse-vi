@@ -1,0 +1,116 @@
+{
+ "id": "work_03",
+ "level": "L3",
+ "part": "학교·직장",
+ "title": "발표 전 긴장",
+ "b": "같은 조 친구",
+ "writer": "claude",
+ "expressions": [
+  "diễn tập",
+  "tinh thần",
+  "áp lực",
+  "khả năng",
+  "thể hiện",
+  "thoải mái",
+  "chính xác",
+  "xuất hiện"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Mai tới lượt nhóm mình rồi. Tui run quá, tối qua ngủ hổng được.",
+   "ko": "내일이 우리 조 차례야. 너무 떨려서 어젯밤에 잠을 못 잤어."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Tui cũng vậy. Hay là mình diễn tập thêm một lần nữa?",
+   "ko": "나도 그래. 우리 한 번 더 연습해 볼까?"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Được. Mà tui sợ nhất là đứng trước lớp rồi quên hết.",
+   "ko": "좋아. 그런데 나는 반 친구들 앞에 섰다가 다 잊어버리는 게 제일 무서워."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Bạn có khả năng nói tốt mà. Chỉ là áp lực quá thôi.",
+   "ko": "너는 말을 잘하는 능력이 있잖아. 부담이 너무 커서 그런 것뿐이야."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Bạn nói vậy cho tui lên tinh thần hả?",
+   "ko": "내 기운을 북돋우려고 그렇게 말하는 거야?"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Hổng phải. Tuần trước bạn kể chuyện, cả lớp cười quá trời mà.",
+   "ko": "아니야. 지난주에 네가 이야기했을 때 반 친구들이 엄청 웃었잖아."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Tại lúc đó tui thoải mái. Còn thuyết trình thì phải nói cho chính xác.",
+   "ko": "그때는 내가 편안했으니까. 그런데 발표는 정확하게 말해야 하잖아."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Thì mình ghi mấy chữ chính ra giấy nhỏ. Quên thì liếc một cái.",
+   "ko": "그럼 중요한 낱말 몇 개를 작은 종이에 적자. 잊어버리면 슬쩍 한 번 보면 돼."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Cô có cho coi giấy hông?",
+   "ko": "선생님이 종이를 봐도 된다고 하셔?"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Cô nói được coi, miễn đừng đọc hết là được.",
+   "ko": "봐도 된다고 하셨어. 다 읽지만 않으면 된대."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Vậy tui đỡ lo rồi. Bạn nói phần đầu hay phần sau?",
+   "ko": "그럼 걱정이 좀 줄었어. 너는 앞부분을 맡을래, 뒷부분을 맡을래?"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Tui nói phần đầu. Tui thể hiện dở cũng được, người ta sẽ nhớ phần sau của bạn.",
+   "ko": "내가 앞부분을 할게. 내가 좀 못해도 괜찮아, 사람들은 네 뒷부분을 기억할 테니까."
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Bạn tốt ghê. Vậy tập luôn đi. Tui bấm giờ nha.",
+   "ko": "너 정말 착하다. 그럼 바로 연습하자. 내가 시간을 잴게."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Khoan, cái hình này sao hổng xuất hiện trên màn hình?",
+   "ko": "잠깐, 이 그림은 왜 화면에 안 나타나지?"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Tại bạn chưa cắm dây. Mai mà vậy là cả lớp cười trước khi mình nói đó.",
+   "ko": "네가 선을 안 꽂아서 그래. 내일도 이러면 우리가 말하기도 전에 반 친구들이 다 웃을 거야."
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Vậy cũng tốt. Cả lớp cười rồi thì mình hết run!",
+   "ko": "그것도 좋네. 다들 웃고 나면 우리는 안 떨릴 테니까!"
+  }
+ ]
+}

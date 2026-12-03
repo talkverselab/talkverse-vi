@@ -1,0 +1,741 @@
+{
+ "id": "r1_l3_hobby_04",
+ "region": "R1",
+ "variant": "south",
+ "place": "취미",
+ "purpose": [
+  "culture"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "title": "베트남 요리 배우기",
+ "emoji": "🎧",
+ "scene": "베트남 요리 배우기. 함께 나오는 사람은 요리를 잘하는 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "요리를 잘하는 친구"
+ },
+ "register": "casual",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "bánh xèo",
+  "bột",
+  "gừng",
+  "sử dụng",
+  "đảo",
+  "chính xác",
+  "tác dụng",
+  "tệ"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Bữa nay tui chỉ bạn làm bánh xèo nha. Món này nhìn khó mà làm dễ lắm.",
+   "rd": "브어 나이 뚜이 찌 반 람 반 쌔오 냐. 먼 나이 년 코 마 람 예 람.",
+   "ko": "오늘은 반쌔오 만드는 법을 가르쳐 줄게. 이 음식은 어려워 보여도 만들기는 아주 쉬워.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Bữa nay",
+     "bữa nay",
+     "브어 나이"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "bánh xèo",
+     "bánh xèo",
+     "반 쌔오"
+    ],
+    [
+     "Món",
+     "món",
+     "먼"
+    ],
+    [
+     "nhìn",
+     "nhìn",
+     "년"
+    ],
+    [
+     "khó",
+     "khó",
+     "코"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "dễ",
+     "dễ",
+     "예"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Tui thích bánh xèo lắm. Mà bột này pha sao vậy?",
+   "rd": "뚜이 틱 반 쌔오 람. 마 봇 나이 파 싸오 버이?",
+   "ko": "나는 반쌔오를 정말 좋아해. 그런데 이 반죽은 어떻게 개는 거야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thích",
+     "thích",
+     "틱"
+    ],
+    [
+     "bánh xèo",
+     "bánh xèo",
+     "반 쌔오"
+    ],
+    [
+     "bột",
+     "bột",
+     "봇"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Bột gạo với nước cốt dừa, thêm chút bột nghệ cho vàng.",
+   "rd": "봇 가오 버이 느억 꼿 여어, 템 쭛 봇 응에 쪼 방.",
+   "ko": "쌀가루에 코코넛 밀크를 넣고, 노랗게 되라고 강황 가루를 조금 넣어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Bột",
+     "bột",
+     "봇"
+    ],
+    [
+     "gạo",
+     "gạo",
+     "가오"
+    ],
+    [
+     "nước",
+     "nước",
+     "느억"
+    ],
+    [
+     "cốt",
+     "cốt",
+     "꼿"
+    ],
+    [
+     "dừa",
+     "dừa",
+     "여어"
+    ],
+    [
+     "thêm",
+     "thêm",
+     "템"
+    ],
+    [
+     "chút",
+     "chút",
+     "쭛"
+    ],
+    [
+     "bột nghệ",
+     "bột nghệ",
+     "봇 응에"
+    ],
+    [
+     "vàng",
+     "vàng",
+     "방"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Chính xác là bao nhiêu nước? Tui hay pha lỏng quá.",
+   "rd": "찐 싹 라 바오 니에우 느억? 뚜이 하이 파 롱 꽈.",
+   "ko": "물은 정확히 얼마나 넣어? 나는 자주 너무 묽게 개거든.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chính xác",
+     "chính xác",
+     "찐 싹"
+    ],
+    [
+     "bao nhiêu",
+     "bao nhiêu",
+     "바오 니에우"
+    ],
+    [
+     "nước",
+     "nước",
+     "느억"
+    ],
+    [
+     "lỏng",
+     "lỏng",
+     "롱"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Hổng cần chính xác đâu. Cứ pha tới khi nào bột chảy như sữa là được.",
+   "rd": "홍 껀 찐 싹 더우. 끄 파 떠이 키 나오 봇 짜이 느 스어 라 득.",
+   "ko": "정확할 필요는 없어. 반죽이 우유처럼 흐를 때까지 개면 돼.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "cần",
+     "cần",
+     "껀"
+    ],
+    [
+     "chính xác",
+     "chính xác",
+     "찐 싹"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "Cứ",
+     "cứ",
+     "끄"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "bột",
+     "bột",
+     "봇"
+    ],
+    [
+     "chảy",
+     "chảy",
+     "짜이"
+    ],
+    [
+     "như",
+     "như",
+     "느"
+    ],
+    [
+     "sữa",
+     "sữa",
+     "스어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Vậy còn nước chấm? Tui thấy có gừng ở đây.",
+   "rd": "버이 꼰 느억 쩜? 뚜이 터이 꼬 긍 어 더이.",
+   "ko": "그럼 찍어 먹는 소스는? 여기 생강이 있네.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "nước chấm",
+     "nước chấm",
+     "느억 쩜"
+    ],
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "gừng",
+     "gừng",
+     "긍"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Gừng là để nấu chè chút nữa. Nước chấm thì sử dụng nước mắm, chanh, đường.",
+   "rd": "긍 라 데 너우 쩨 쭛 느어. 느억 쩜 티 쓰 융 느억 맘, 짠, 드엉.",
+   "ko": "생강은 조금 있다가 째를 끓일 때 쓸 거야. 소스에는 느억맘, 라임, 설탕을 써.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Gừng",
+     "gừng",
+     "긍"
+    ],
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "nấu",
+     "nấu",
+     "너우"
+    ],
+    [
+     "chè",
+     "chè",
+     "쩨"
+    ],
+    [
+     "chút",
+     "chút",
+     "쭛"
+    ],
+    [
+     "Nước chấm",
+     "nước chấm",
+     "느억 쩜"
+    ],
+    [
+     "sử dụng",
+     "sử dụng",
+     "쓰 융"
+    ],
+    [
+     "nước mắm",
+     "nước mắm",
+     "느억 맘"
+    ],
+    [
+     "đường",
+     "đường",
+     "드엉"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Rồi, giờ đổ bột vô chảo hả?",
+   "rd": "로이, 여 도 봇 보 짜오 하?",
+   "ko": "알겠어. 이제 반죽을 팬에 부으면 돼?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "giờ",
+     "giờ",
+     "여"
+    ],
+    [
+     "đổ",
+     "đổ",
+     "도"
+    ],
+    [
+     "bột",
+     "bột",
+     "봇"
+    ],
+    [
+     "vô chảo",
+     "vô chảo",
+     "보 짜오"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Khoan, chảo phải thiệt nóng. Nghe tiếng “xèo” là đúng.",
+   "rd": "코안, 짜오 파이 티엣 농. 응에 띠엥 “쌔오” 라 둥.",
+   "ko": "잠깐, 팬이 아주 뜨거워야 해. “쌔오” 소리가 나면 제대로 된 거야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chảo",
+     "chảo",
+     "짜오"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "thiệt nóng",
+     "thiệt nóng",
+     "티엣 농"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "xèo",
+     "xèo",
+     "쌔오"
+    ],
+    [
+     "đúng",
+     "đúng",
+     "둥"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "À, vì thế mà nó tên là bánh xèo hả?",
+   "rd": "아, 비 테 마 노 뗀 라 반 쌔오 하?",
+   "ko": "아, 그래서 이름이 반쌔오구나?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "vì",
+     "vì",
+     "비"
+    ],
+    [
+     "tên",
+     "tên",
+     "뗀"
+    ],
+    [
+     "bánh xèo",
+     "bánh xèo",
+     "반 쌔오"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Đúng rồi. Giờ bạn đảo chảo cho bột tráng đều ra.",
+   "rd": "둥 로이. 여 반 다오 짜오 쪼 봇 짱 데우 라.",
+   "ko": "맞아. 이제 팬을 돌려서 반죽이 고르게 퍼지게 해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đúng",
+     "đúng",
+     "둥"
+    ],
+    [
+     "Giờ",
+     "giờ",
+     "여"
+    ],
+    [
+     "đảo",
+     "đảo",
+     "다오"
+    ],
+    [
+     "chảo",
+     "chảo",
+     "짜오"
+    ],
+    [
+     "bột tráng",
+     "bột tráng",
+     "봇 짱"
+    ],
+    [
+     "đều",
+     "đều",
+     "데우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Vầy hả? Ủa, sao bánh của tui dày như cái nệm vậy?",
+   "rd": "버이 하? 우어, 싸오 반 꾸어 뚜이 야이 느 까이 넴 버이?",
+   "ko": "이렇게? 어, 왜 내 반쌔오는 매트리스처럼 두껍지?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Vầy",
+     "vầy",
+     "버이"
+    ],
+    [
+     "bánh",
+     "bánh",
+     "반"
+    ],
+    [
+     "dày",
+     "dày",
+     "야이"
+    ],
+    [
+     "như",
+     "như",
+     "느"
+    ],
+    [
+     "nệm",
+     "nệm",
+     "넴"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Tại bạn đổ nhiều bột quá. Hổng sao, cái đầu tiên của ai cũng tệ hết.",
+   "rd": "따이 반 도 니에우 봇 꽈. 홍 싸오, 까이 더우 띠엔 꾸어 아이 꿍 떼 헷.",
+   "ko": "반죽을 너무 많이 부어서 그래. 괜찮아, 누구나 첫 장은 엉망이야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "đổ",
+     "đổ",
+     "도"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ],
+    [
+     "bột",
+     "bột",
+     "봇"
+    ],
+    [
+     "Hổng sao",
+     "hổng sao",
+     "홍 싸오"
+    ],
+    [
+     "đầu tiên",
+     "đầu tiên",
+     "더우 띠엔"
+    ],
+    [
+     "tệ",
+     "tệ",
+     "떼"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Vậy cái này tui ăn, cái đẹp để dành chụp hình.",
+   "rd": "버이 까이 나이 뚜이 안, 까이 뎁 데 얀 쭙 힌.",
+   "ko": "그럼 이건 내가 먹고 예쁜 건 사진 찍게 남겨 둘게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "đẹp",
+     "đẹp",
+     "뎁"
+    ],
+    [
+     "để dành",
+     "để dành",
+     "데 얀"
+    ],
+    [
+     "chụp",
+     "chụp",
+     "쭙"
+    ],
+    [
+     "hình",
+     "hình",
+     "힌"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Ăn với rau nhiều vô nha. Rau có tác dụng làm bớt ngán.",
+   "rd": "안 버이 라우 니에우 보 냐. 라우 꼬 딱 융 람 벗 응안.",
+   "ko": "채소를 많이 곁들여 먹어. 채소가 느끼함을 덜어 줘.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ],
+    [
+     "tác dụng",
+     "tác dụng",
+     "딱 융"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "bớt",
+     "bớt",
+     "벗"
+    ],
+    [
+     "ngán",
+     "ngán",
+     "응안"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Ngon quá! Dày như nệm mà ăn vẫn ngon, vậy là tui có khiếu rồi!",
+   "rd": "응온 꽈! 야이 느 넴 마 안 번 응온, 버이 라 뚜이 꼬 키에우 로이!",
+   "ko": "정말 맛있다! 매트리스처럼 두꺼운데도 맛있으니까 나는 소질이 있는 거네!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Dày",
+     "dày",
+     "야이"
+    ],
+    [
+     "như",
+     "như",
+     "느"
+    ],
+    [
+     "nệm",
+     "nệm",
+     "넴"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "vẫn",
+     "vẫn",
+     "번"
+    ],
+    [
+     "khiếu",
+     "khiếu",
+     "키에우"
+    ]
+   ],
+   "emotion": "cheerful"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c"
+}

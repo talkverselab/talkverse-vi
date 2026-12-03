@@ -1,0 +1,182 @@
+{
+ "id": "friend_01",
+ "level": "L3",
+ "part": "친구",
+ "title": "주말 계획 짜기",
+ "b": "친한 친구",
+ "writer": "claude",
+ "expressions": [
+  "kế hoạch",
+  "tranh thủ",
+  "hợp lý",
+  "biết đâu",
+  "coi chừng",
+  "tùy bạn",
+  "khắp nơi",
+  "công nhận"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Tháng sau tui được nghỉ ba ngày. Mình lên kế hoạch đi đâu đó đi.",
+   "ko": "다음 달에 사흘을 쉬어. 우리 어디 갈지 계획을 세우자."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Ba ngày thì tranh thủ đi Đà Lạt được đó. Tui nghe nói trên đó mát lắm.",
+   "ko": "사흘이면 짬을 내서 달랏에 갈 수 있어. 거기는 엄청 시원하다고 들었어."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Hợp lý. Mà đi xe khách hay bay? Bay thì lẹ nhưng mắc hơn.",
+   "ko": "괜찮네. 그런데 버스로 갈까, 비행기로 갈까? 비행기는 빠르지만 더 비싸."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Đi xe khách ban đêm đi. Ngủ một giấc là tới, khỏi tốn tiền khách sạn một đêm.",
+   "ko": "밤 버스로 가자. 한숨 자면 도착하니까 하룻밤 숙박비도 아낄 수 있어."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Công nhận bạn tính giỏi ghê. Vậy trên đó mình ở đâu?",
+   "ko": "너 계산 잘한다는 건 인정해. 그럼 거기서는 어디서 자?"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Tui thấy có mấy chỗ homestay nhỏ nhỏ, nhìn ra đồi thông. Giá cũng mềm.",
+   "ko": "작은 홈스테이가 몇 군데 있더라. 소나무 언덕이 보이고 값도 싸."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Nghe thích quá. Mà coi chừng mùa này hay mưa đó nha.",
+   "ko": "듣기만 해도 좋다. 그런데 이맘때는 비가 자주 오니까 조심해야 해."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Mưa thì mình ngồi quán cà phê, biết đâu lại vui hơn đi khắp nơi.",
+   "ko": "비가 오면 카페에 앉아 있지 뭐. 여기저기 돌아다니는 것보다 더 재미있을지도 몰라."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Bạn lúc nào cũng nghĩ ra được cách hết. Vậy ai đặt vé?",
+   "ko": "너는 언제나 방법을 생각해 내는구나. 그럼 표는 누가 예매해?"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Tùy bạn. Bạn đặt vé thì tui đặt phòng, chia ra cho đều.",
+   "ko": "네 마음대로 해. 네가 표를 예매하면 내가 방을 예약할게. 공평하게 나누자."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Được. Mà tui nói trước, tui hay ngủ quên lắm, bạn phải gọi tui đó.",
+   "ko": "좋아. 그런데 미리 말해 두는데, 나는 자주 늦잠을 자니까 네가 깨워 줘야 해."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Xe chạy mười giờ đêm mà bạn cũng ngủ quên được hả?",
+   "ko": "버스가 밤 10시에 출발하는데도 늦잠을 잘 수 있어?"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Được chứ. Lần trước tui ngủ trưa, dậy thì trời tối thui luôn.",
+   "ko": "그럼. 지난번에는 낮잠을 잤는데 일어나 보니 완전히 깜깜했어."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Trời đất. Vậy bữa đó tui qua nhà bạn trước một tiếng cho chắc.",
+   "ko": "세상에. 그럼 그날은 확실하게 하려고 내가 한 시간 일찍 너희 집에 갈게."
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Vậy thì tốt quá. Tiện thể xách ba lô giùm tui luôn nha.",
+   "ko": "그러면 정말 좋지. 가는 김에 내 배낭도 좀 들어 줘."
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Thôi đi, tui là bạn của bạn chứ đâu phải người xách đồ!",
+   "ko": "됐거든, 나는 네 친구지 짐꾼이 아니야!"
+  }
+ ],
+ "para_raw": {
+  "1": [
+   "Tháng tới tui được nghỉ ba ngày. Tụi mình tính đi đâu chơi đi.",
+   "Tháng sau tui rảnh ba ngày nè. Mình lên lịch đi đâu đó cho vui."
+  ],
+  "2": [
+   "Ba ngày thì đi Đà Lạt là vừa đẹp. Tui nghe bảo trên đó trời mát lắm.",
+   "Ba ngày thì tranh thủ ghé Đà Lạt đi. Nghe nói trên đó không khí thoáng lắm."
+  ],
+  "3": [
+   "Đúng rồi đó. Mà đi xe khách hay đi máy bay? Bay cho lẹ mà hơi tốn kém.",
+   "Hợp lý luôn. Mà mình đi xe hay bay? Bay thì nhanh nhưng mà mắc hơn."
+  ],
+  "4": [
+   "Đi xe khách đêm đi. Ngủ một giấc là tới nơi, đỡ tốn tiền phòng một đêm.",
+   "Đi xe khách chuyến đêm đi. Ngủ một giấc tới luôn, khỏi tốn tiền khách sạn một đêm."
+  ],
+  "5": [
+   "Công nhận bạn tính hay thiệt. Vậy tới đó mình ở chỗ nào?",
+   "Bạn tính toán giỏi ghê. Vậy trên đó mình ở đâu cho tiện?"
+  ],
+  "6": [
+   "Tui thấy mấy cái homestay nhỏ nhỏ, nhìn ra đồi thông. Giá cũng rẻ.",
+   "Tui thấy có mấy chỗ homestay xinh xinh, hướng ra đồi thông. Giá mềm lắm."
+  ],
+  "7": [
+   "Nghe hấp dẫn quá. Mà coi chừng tầm này hay mưa lắm đó.",
+   "Nghe thích thiệt. Mà cẩn thận mùa này dễ mưa lắm nha."
+  ],
+  "8": [
+   "Mưa thì mình ghé quán cà phê, biết đâu lại thú vị hơn đi lòng vòng.",
+   "Mưa thì mình ngồi cà phê thôi, có khi lại vui hơn là chạy đi khắp nơi."
+  ],
+  "9": [
+   "Bạn lúc nào cũng có cách hết. Vậy giờ ai đặt vé đây?",
+   "Bạn lúc nào cũng nghĩ ra chiêu hết. Vậy ai lo vụ đặt vé?"
+  ],
+  "10": [
+   "Sao cũng được. Bạn đặt vé thì tui đặt phòng, chia ra cho công bằng.",
+   "Tùy bạn thôi. Bạn lo vé thì tui lo phòng, chia ra cho đều."
+  ],
+  "11": [
+   "Ok. Mà tui nói trước, tui dễ ngủ quên lắm, bạn nhớ gọi tui nha.",
+   "Được. Mà tui báo trước, tui hay ngủ quên lắm, bạn phải gọi tui dậy đó."
+  ],
+  "12": [
+   "Xe chạy mười giờ đêm mà bạn cũng ngủ quên cho được hả?",
+   "Mười giờ đêm xe chạy mà bạn cũng ngủ quên được luôn sao?"
+  ],
+  "13": [
+   "Được chứ. Bữa trước tui ngủ trưa, tới lúc dậy là trời tối thui.",
+   "Được chứ sao không. Lần trước tui ngủ trưa, tỉnh dậy thấy trời tối mịt luôn."
+  ],
+  "14": [
+   "Trời ơi. Vậy hôm đó tui ghé nhà bạn trước một tiếng cho chắc ăn.",
+   "Trời đất. Vậy bữa đó tui qua nhà bạn sớm một tiếng cho chắc."
+  ],
+  "15": [
+   "Vậy thì hay quá. Sẵn tiện xách ba lô giùm tui luôn nha.",
+   "Vậy thì tốt quá rồi. Tiện thể xách giùm tui cái ba lô luôn nhen."
+  ],
+  "16": [
+   "Thôi đi, tui là bạn bạn chứ có phải là người làm thuê đâu!",
+   "Thôi thôi, tui là bạn bạn chứ đâu phải là người xách đồ cho bạn!"
+  ]
+ }
+}

@@ -1,0 +1,760 @@
+{
+ "id": "r1_l3_shop_05",
+ "region": "R1",
+ "variant": "south",
+ "place": "쇼핑·맛집",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "맛집 앞에서 줄 서기",
+ "emoji": "🛍️",
+ "scene": "맛집 앞에서 줄 서기. 함께 나오는 사람은 줄을 같이 선 사람.",
+ "speakers": {
+  "A": "{name}",
+  "B": "줄을 같이 선 사람"
+ },
+ "register": "casual",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "chờ đợi",
+  "ngôi sao",
+  "hình ảnh",
+  "công nhận",
+  "tranh thủ",
+  "đống",
+  "vô cùng",
+  "biết đâu"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Bạn ơi, đây là cuối hàng hả? Hàng dài dữ vậy.",
+   "rd": "반 어이, 더이 라 꾸오이 항 하? 항 야이 여 버이.",
+   "ko": "저기요, 여기가 줄 끝이에요? 줄이 엄청 기네요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "cuối",
+     "cuối",
+     "꾸오이"
+    ],
+    [
+     "hàng",
+     "hàng",
+     "항"
+    ],
+    [
+     "Hàng",
+     "hàng",
+     "항"
+    ],
+    [
+     "dài",
+     "dài",
+     "야이"
+    ],
+    [
+     "dữ",
+     "dữ",
+     "여"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Đúng rồi. Tui đứng đây hai mươi phút rồi mà mới nhích được chút xíu.",
+   "rd": "둥 로이. 뚜이 등 더이 하이 므어이 풋 로이 마 머이 닉 득 쭛 씨우.",
+   "ko": "맞아요. 저는 여기 20분째 서 있는데 아주 조금밖에 못 움직였어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đúng",
+     "đúng",
+     "둥"
+    ],
+    [
+     "đứng",
+     "đứng",
+     "등"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "mươi",
+     "mươi",
+     "므어이"
+    ],
+    [
+     "phút",
+     "phút",
+     "풋"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "nhích",
+     "nhích",
+     "닉"
+    ],
+    [
+     "chút xíu",
+     "chút xíu",
+     "쭛 씨우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Quán này nổi tiếng lắm hả?",
+   "rd": "꽌 나이 노이 띠엥 람 하?",
+   "ko": "이 가게가 그렇게 유명해요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Quán",
+     "quán",
+     "꽌"
+    ],
+    [
+     "nổi tiếng",
+     "nổi tiếng",
+     "노이 띠엥"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Nổi tiếng vô cùng. Tuần trước có một ngôi sao tới ăn rồi đăng hình ảnh lên mạng.",
+   "rd": "노이 띠엥 보 꿍. 뚜언 쯔억 꼬 못 응오이 싸오 떠이 안 로이 당 힌 안 렌 망.",
+   "ko": "엄청나게 유명해요. 지난주에 스타 한 명이 와서 먹고 사진을 인터넷에 올렸어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Nổi tiếng",
+     "nổi tiếng",
+     "노이 띠엥"
+    ],
+    [
+     "vô cùng",
+     "vô cùng",
+     "보 꿍"
+    ],
+    [
+     "Tuần",
+     "tuần",
+     "뚜언"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ],
+    [
+     "ngôi sao",
+     "ngôi sao",
+     "응오이 싸오"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "đăng",
+     "đăng",
+     "당"
+    ],
+    [
+     "hình ảnh",
+     "hình ảnh",
+     "힌 안"
+    ],
+    [
+     "mạng",
+     "mạng",
+     "망"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Hèn chi. Tui thì đi ngang thấy đông nên đứng thử.",
+   "rd": "핸 찌. 뚜이 티 디 응앙 터이 동 넨 등 트.",
+   "ko": "어쩐지. 저는 지나가다가 사람이 많아서 한번 서 봤어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hèn chi",
+     "hèn chi",
+     "핸 찌"
+    ],
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "đông",
+     "đông",
+     "동"
+    ],
+    [
+     "nên",
+     "nên",
+     "넨"
+    ],
+    [
+     "đứng",
+     "đứng",
+     "등"
+    ],
+    [
+     "thử",
+     "thử",
+     "트"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Bạn hổng biết bán gì mà cũng xếp hàng hả?",
+   "rd": "반 홍 비엣 반 이 마 꿍 쎕 항 하?",
+   "ko": "뭘 파는지도 모르면서 줄을 서신 거예요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "bán",
+     "bán",
+     "반"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ],
+    [
+     "xếp hàng",
+     "xếp hàng",
+     "쎕 항"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Ừ. Tui nghĩ đông vậy thì chắc phải ngon.",
+   "rd": "으. 뚜이 응이 동 버이 티 짝 파이 응온.",
+   "ko": "네. 이렇게 붐비면 분명히 맛있을 거라고 생각했어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nghĩ",
+     "nghĩ",
+     "응이"
+    ],
+    [
+     "đông",
+     "đông",
+     "동"
+    ],
+    [
+     "chắc",
+     "chắc",
+     "짝"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ha ha, công nhận bạn gan. Ở đây bán bún bò, nước lèo nấu mười hai tiếng.",
+   "rd": "하 하, 꽁 년 반 간. 어 더이 반 분 보, 느억 래오 너우 므어이 하이 띠엥.",
+   "ko": "하하, 배짱 좋으시다는 건 인정해요. 여기는 분보를 파는데 국물을 열두 시간 끓여요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "công nhận",
+     "công nhận",
+     "꽁 년"
+    ],
+    [
+     "Ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "bán",
+     "bán",
+     "반"
+    ],
+    [
+     "bún bò",
+     "bún bò",
+     "분 보"
+    ],
+    [
+     "nước",
+     "nước",
+     "느억"
+    ],
+    [
+     "lèo",
+     "lèo",
+     "래오"
+    ],
+    [
+     "nấu",
+     "nấu",
+     "너우"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Nghe là thấy đói rồi. Mà chờ đợi vầy thì tới trưa mới được ăn quá.",
+   "rd": "응에 라 터이 도이 로이. 마 쩌 더이 버이 티 떠이 쯔어 머이 득 안 꽈.",
+   "ko": "듣기만 해도 배가 고프네요. 그런데 이렇게 기다리면 점심때가 돼야 먹겠어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "đói",
+     "đói",
+     "도이"
+    ],
+    [
+     "chờ đợi",
+     "chờ đợi",
+     "쩌 더이"
+    ],
+    [
+     "vầy",
+     "vầy",
+     "버이"
+    ],
+    [
+     "trưa",
+     "trưa",
+     "쯔어"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Tui tranh thủ coi thực đơn trước nè. Bạn coi chung đi.",
+   "rd": "뚜이 짠 투 꼬이 특 던 쯔억 네. 반 꼬이 쭝 디.",
+   "ko": "저는 틈을 내서 메뉴판을 미리 보고 있어요. 같이 보세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tranh thủ",
+     "tranh thủ",
+     "짠 투"
+    ],
+    [
+     "thực đơn",
+     "thực đơn",
+     "특 던"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Cảm ơn bạn. Tô đặc biệt có gì khác tô thường?",
+   "rd": "깜 언 반. 또 닥 비엣 꼬 이 칵 또 트엉?",
+   "ko": "고마워요. 특 그릇은 보통 그릇이랑 뭐가 달라요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Cảm ơn",
+     "cảm ơn",
+     "깜 언"
+    ],
+    [
+     "Tô",
+     "tô",
+     "또"
+    ],
+    [
+     "đặc biệt",
+     "đặc biệt",
+     "닥 비엣"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ],
+    [
+     "khác",
+     "khác",
+     "칵"
+    ],
+    [
+     "tô",
+     "tô",
+     "또"
+    ],
+    [
+     "thường",
+     "thường",
+     "트엉"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Có thêm một đống thịt với giò. Ăn xong khỏi ăn tối luôn.",
+   "rd": "꼬 템 못 동 팃 버이 요. 안 쏭 코이 안 또이 루온.",
+   "ko": "고기랑 족발이 한 무더기 더 들어가요. 먹고 나면 저녁을 안 먹어도 돼요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thêm",
+     "thêm",
+     "템"
+    ],
+    [
+     "đống",
+     "đống",
+     "동"
+    ],
+    [
+     "thịt",
+     "thịt",
+     "팃"
+    ],
+    [
+     "giò",
+     "giò",
+     "요"
+    ],
+    [
+     "Ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "khỏi",
+     "khỏi",
+     "코이"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "tối",
+     "tối",
+     "또이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Vậy tui kêu tô đặc biệt. Chờ lâu vầy thì phải ăn cho đáng.",
+   "rd": "버이 뚜이 께우 또 닥 비엣. 쩌 러우 버이 티 파이 안 쪼 당.",
+   "ko": "그럼 저는 특으로 시킬게요. 이렇게 오래 기다렸으니 그만큼 먹어야죠.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "kêu",
+     "kêu",
+     "께우"
+    ],
+    [
+     "tô",
+     "tô",
+     "또"
+    ],
+    [
+     "đặc biệt",
+     "đặc biệt",
+     "닥 비엣"
+    ],
+    [
+     "Chờ",
+     "chờ",
+     "쩌"
+    ],
+    [
+     "lâu vầy",
+     "lâu vầy",
+     "러우 버이"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "đáng",
+     "đáng",
+     "당"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Mà quán chỉ có bàn bốn người. Hay mình ngồi chung, biết đâu được vô sớm hơn.",
+   "rd": "마 꽌 찌 꼬 반 본 응어이. 하이 민 응오이 쭝, 비엣 더우 득 보 썸 헌.",
+   "ko": "그런데 이 가게는 4인용 탁자밖에 없어요. 우리 같이 앉을까요? 더 일찍 들어갈 수 있을지도 몰라요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "quán",
+     "quán",
+     "꽌"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "bàn",
+     "bàn",
+     "반"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "biết đâu",
+     "biết đâu",
+     "비엣 더우"
+    ],
+    [
+     "sớm",
+     "sớm",
+     "썸"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "Ý hay đó. Hai người lạ xếp hàng chung, giờ ăn chung luôn.",
+   "rd": "이 하이 도. 하이 응어이 라 쎕 항 쭝, 여 안 쭝 루온.",
+   "ko": "좋은 생각이에요. 모르는 두 사람이 같이 줄을 서다가 이제 같이 먹기까지 하네요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ý",
+     "ý",
+     "이"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "lạ",
+     "lạ",
+     "라"
+    ],
+    [
+     "xếp hàng",
+     "xếp hàng",
+     "쎕 항"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "여"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "tl": "Ăn xong mà ngon thì mình cũng đăng hình lên mạng, cho hàng dài thêm nữa!",
+   "rd": "안 쏭 마 응온 티 민 꿍 당 힌 렌 망, 쪼 항 야이 템 느어!",
+   "ko": "먹어 보고 맛있으면 우리도 사진을 인터넷에 올려요. 줄이 더 길어지게요!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "đăng hình",
+     "đăng hình",
+     "당 힌"
+    ],
+    [
+     "mạng",
+     "mạng",
+     "망"
+    ],
+    [
+     "hàng",
+     "hàng",
+     "항"
+    ],
+    [
+     "dài",
+     "dài",
+     "야이"
+    ],
+    [
+     "thêm",
+     "thêm",
+     "템"
+    ]
+   ],
+   "emotion": "cheerful"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c"
+}

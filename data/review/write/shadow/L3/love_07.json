@@ -1,0 +1,144 @@
+{
+ "id": "love_07",
+ "level": "L3",
+ "part": "연애·남녀 관계",
+ "title": "문자 답이 늦은 까닭",
+ "b": "좋아하는 사람",
+ "writer": "claude",
+ "expressions": [
+  "im lặng",
+  "tưởng tượng",
+  "nghi ngờ",
+  "phức tạp",
+  "tâm lý",
+  "hợp lý",
+  "nói dối",
+  "hỏi thăm"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Em ơi, tối qua anh nhắn mà em im lặng luôn. Anh lo quá trời.",
+   "ko": "저기, 어젯밤에 문자를 보냈는데 아무 말이 없었잖아요. 정말 많이 걱정했어요.",
+   "tl_f": "Anh ơi, tối qua em nhắn mà anh im lặng luôn. Em lo quá trời.",
+   "ko_f": "저기, 어젯밤에 문자를 보냈는데 아무 말이 없었잖아요. 정말 많이 걱정했어요."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Em xin lỗi. Tối qua có chuyện hơi phức tạp một chút.",
+   "ko": "미안해요. 어젯밤에 좀 복잡한 일이 있었어요.",
+   "tl_f": "Anh xin lỗi. Tối qua có chuyện hơi phức tạp một chút.",
+   "ko_f": "미안해요. 어젯밤에 좀 복잡한 일이 있었어요."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Chuyện gì vậy? Anh nằm tưởng tượng ra đủ thứ hết.",
+   "ko": "무슨 일이요? 누워서 온갖 상상을 다 했어요.",
+   "tl_f": "Chuyện gì vậy? Em nằm tưởng tượng ra đủ thứ hết.",
+   "ko_f": "무슨 일이요? 누워서 온갖 상상을 다 했어요."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Anh tưởng tượng ra cái gì?",
+   "ko": "무슨 상상을 하셨는데요?",
+   "tl_f": "Em tưởng tượng ra cái gì?",
+   "ko_f": "무슨 상상을 하셨는데요?"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Thì… anh nghĩ là em giận anh, hay là em có người khác rồi.",
+   "ko": "그게… 저한테 화가 났거나 다른 사람이 생긴 줄 알았어요.",
+   "tl_f": "Thì… em nghĩ là anh giận em, hay là anh có người khác rồi.",
+   "ko_f": "그게… 저한테 화가 났거나 다른 사람이 생긴 줄 알았어요."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Trời đất, anh nghi ngờ em vậy luôn hả?",
+   "ko": "세상에, 저를 그렇게까지 의심하셨어요?",
+   "tl_f": "Trời đất, em nghi ngờ anh vậy luôn hả?",
+   "ko_f": "세상에, 저를 그렇게까지 의심하셨어요?"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Đâu phải nghi ngờ. Tại anh hay lo, tâm lý anh yếu lắm.",
+   "ko": "의심한 게 아니에요. 제가 걱정이 많아서 그래요. 마음이 아주 약하거든요.",
+   "tl_f": "Đâu phải nghi ngờ. Tại em hay lo, tâm lý em yếu lắm.",
+   "ko_f": "의심한 게 아니에요. 제가 걱정이 많아서 그래요. 마음이 아주 약하거든요."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Sự thật thì đơn giản lắm. Điện thoại em rớt vô nồi canh.",
+   "ko": "사실은 아주 단순해요. 제 휴대폰이 국 냄비에 빠졌어요.",
+   "tl_f": "Sự thật thì đơn giản lắm. Điện thoại anh rớt vô nồi canh.",
+   "ko_f": "사실은 아주 단순해요. 제 휴대폰이 국 냄비에 빠졌어요."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Hả? Nồi canh? Sao lại rớt vô đó được?",
+   "ko": "네? 국 냄비요? 어쩌다 거기에 빠져요?"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Em vừa nấu ăn vừa đọc tin nhắn của anh, cười một cái là tuột tay.",
+   "ko": "요리하면서 보내신 문자를 읽다가 웃는 바람에 손에서 미끄러졌어요.",
+   "tl_f": "Anh vừa nấu ăn vừa đọc tin nhắn của em, cười một cái là tuột tay.",
+   "ko_f": "요리하면서 보내신 문자를 읽다가 웃는 바람에 손에서 미끄러졌어요."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Vậy là tại tin nhắn của anh hả?",
+   "ko": "그럼 제 문자 때문이에요?",
+   "tl_f": "Vậy là tại tin nhắn của em hả?",
+   "ko_f": "그럼 제 문자 때문이에요?"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Chứ còn ai nữa. Sáng nay em mới mượn được điện thoại của má.",
+   "ko": "그럼 누구 때문이겠어요. 오늘 아침에야 엄마 휴대폰을 빌릴 수 있었어요.",
+   "tl_f": "Chứ còn ai nữa. Sáng nay anh mới mượn được điện thoại của má.",
+   "ko_f": "그럼 누구 때문이겠어요. 오늘 아침에야 엄마 휴대폰을 빌릴 수 있었어요."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Nghe cũng hợp lý. Mà em hổng nói dối anh chứ?",
+   "ko": "듣고 보니 말이 되네요. 그런데 거짓말하는 건 아니죠?",
+   "tl_f": "Nghe cũng hợp lý. Mà anh hổng nói dối em chứ?",
+   "ko_f": "듣고 보니 말이 되네요. 그런데 거짓말하는 건 아니죠?"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Anh tới nhà em mà coi, điện thoại còn nằm trong hũ gạo kìa.",
+   "ko": "우리 집에 와서 보세요. 휴대폰이 아직 쌀통 안에 들어 있어요.",
+   "tl_f": "Em tới nhà anh mà coi, điện thoại còn nằm trong hũ gạo kìa.",
+   "ko_f": "우리 집에 와서 보세요. 휴대폰이 아직 쌀통 안에 들어 있어요."
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "Thôi anh tin rồi. Vậy má em có hỏi thăm gì về anh hông?",
+   "ko": "됐어요, 믿을게요. 그럼 어머니가 저에 대해 뭐라고 물어보시지는 않았어요?",
+   "tl_f": "Thôi em tin rồi. Vậy má anh có hỏi thăm gì về em hông?",
+   "ko_f": "됐어요, 믿을게요. 그럼 어머니가 저에 대해 뭐라고 물어보시지는 않았어요?"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "tl": "Có. Má hỏi «đứa nào nhắn mà làm con tui nấu hư nồi canh vậy»!",
+   "ko": "물어보셨어요. «누가 문자를 보냈길래 우리 애가 국을 다 망쳤냐»고요!"
+  }
+ ]
+}

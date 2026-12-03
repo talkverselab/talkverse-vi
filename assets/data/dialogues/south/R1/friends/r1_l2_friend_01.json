@@ -1,0 +1,391 @@
+{
+ "id": "r1_l2_friend_01",
+ "region": "R1",
+ "variant": "south",
+ "place": "친구",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "주말 계획 짜기",
+ "emoji": "🧑‍🤝‍🧑",
+ "scene": "주말 계획 짜기. 함께 나오는 사람은 친한 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "친한 친구"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "có gì vui hông",
+  "ngán",
+  "nghe được đó",
+  "bao",
+  "chốt"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Cuối tuần này có gì vui hông?",
+   "rd": "꾸오이 뚜언 나이 꼬 이 부이 홍?",
+   "ko": "이번 주말에 뭐 재미있는 일 없어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Cuối",
+     "cuối",
+     "꾸오이"
+    ],
+    [
+     "tuần",
+     "tuần",
+     "뚜언"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Chưa biết nữa. Ở nhà hoài cũng ngán.",
+   "rd": "쯔어 비엣 느어. 어 냐 호아이 꿍 응안.",
+   "ko": "아직 모르겠어. 집에만 있는 것도 지겨워.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "Ở",
+     "ở",
+     "어"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ],
+    [
+     "hoài",
+     "hoài",
+     "호아이"
+    ],
+    [
+     "ngán",
+     "ngán",
+     "응안"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Hay là mình đi Vũng Tàu?",
+   "rd": "하이 라 민 디 붕 따우?",
+   "ko": "우리 붕따우에 갈까?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Vũng Tàu",
+     "vũng tàu",
+     "붕 따우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Nghe được đó. Đi bằng gì?",
+   "rd": "응에 득 도. 디 방 이?",
+   "ko": "그거 괜찮네. 뭘 타고 가?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bằng",
+     "bằng",
+     "방"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Đi xe máy. Bạn chở tui.",
+   "rd": "디 쎄 마이. 반 쩌 뚜이.",
+   "ko": "오토바이로. 네가 나를 태워.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "xe máy",
+     "xe máy",
+     "쎄 마이"
+    ],
+    [
+     "chở",
+     "chở",
+     "쩌"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ủa, sao hổng phải bạn chở?",
+   "rd": "우어, 싸오 홍 파이 반 쩌?",
+   "ko": "어, 왜 네가 안 태우고?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "chở",
+     "chở",
+     "쩌"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Tại tui đâu có biết chạy xe.",
+   "rd": "따이 뚜이 더우 꼬 비엣 짜이 쎄.",
+   "ko": "나는 오토바이를 못 타잖아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Vậy tui chở, bạn bao ăn hải sản nha.",
+   "rd": "버이 뚜이 쩌, 반 바오 안 하이 산 냐.",
+   "ko": "그럼 내가 태울 테니까 네가 해산물을 사.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chở",
+     "chở",
+     "쩌"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "hải sản",
+     "hải sản",
+     "하이 산"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Bao luôn. Mà ăn ít ít thôi nha.",
+   "rd": "바오 루온. 마 안 잇 잇 토이 냐.",
+   "ko": "살게. 대신 조금만 먹어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "ít",
+     "ít",
+     "잇"
+    ],
+    [
+     "ít",
+     "ít",
+     "잇"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Hổng dám hứa. Tui ăn khỏe lắm.",
+   "rd": "홍 얌 흐어. 뚜이 안 코에 람.",
+   "ko": "약속은 못 해. 나 많이 먹거든.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "dám",
+     "dám",
+     "얌"
+    ],
+    [
+     "hứa",
+     "hứa",
+     "흐어"
+    ],
+    [
+     "ăn khỏe",
+     "ăn khỏe",
+     "안 코에"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Thôi kệ, chốt nha. Sáu giờ sáng đi.",
+   "rd": "토이 께, 쫏 냐. 싸우 여 쌍 디.",
+   "ko": "에라 모르겠다, 정한 거다. 아침 6시에 가자.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "kệ",
+     "kệ",
+     "께"
+    ],
+    [
+     "chốt",
+     "chốt",
+     "쫏"
+    ],
+    [
+     "Sáu giờ",
+     "sáu giờ",
+     "싸우 여"
+    ],
+    [
+     "sáng",
+     "sáng",
+     "쌍"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Sáu giờ hả? Vậy bạn phải gọi tui dậy đó.",
+   "rd": "싸우 여 하? 버이 반 파이 고이 뚜이 여이 도.",
+   "ko": "6시? 그럼 네가 나를 깨워 줘야 해.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "giờ",
+     "giờ",
+     "여"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "gọi",
+     "gọi",
+     "고이"
+    ],
+    [
+     "dậy",
+     "dậy",
+     "여이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

@@ -1,0 +1,395 @@
+{
+ "id": "r1_l2_greet_04",
+ "region": "R1",
+ "variant": "south",
+ "place": "인사·만남",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "투어 버스 옆자리",
+ "emoji": "👋",
+ "scene": "투어 버스 옆자리. 함께 나오는 사람은 옆자리에 앉은 현지 여행자.",
+ "speakers": {
+  "A": "{name}",
+  "B": "옆자리에 앉은 현지 여행자"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "thiệt hông",
+  "chết rồi",
+  "giỡn thôi",
+  "hết hồn",
+  "yên tâm"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Xin lỗi, chỗ này có ai ngồi chưa bạn?",
+   "rd": "씬 로이, 쪼 나이 꼬 아이 응오이 쯔어 반?",
+   "ko": "실례해요, 여기 자리 있어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Xin lỗi",
+     "xin lỗi",
+     "씬 로이"
+    ],
+    [
+     "chỗ",
+     "chỗ",
+     "쪼"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Chưa, bạn ngồi đi.",
+   "rd": "쯔어, 반 응오이 디.",
+   "ko": "아니요, 앉으세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Cảm ơn nha. Xe này đi Mũi Né phải hông bạn?",
+   "rd": "깜 언 냐. 쎄 나이 디 무이 네 파이 홍 반?",
+   "ko": "고마워요. 이 버스 무이네 가는 거 맞죠?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Cảm ơn",
+     "cảm ơn",
+     "깜 언"
+    ],
+    [
+     "Mũi Né",
+     "mũi né",
+     "무이 네"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Ủa, xe này đi Đà Lạt mà bạn.",
+   "rd": "우어, 쎄 나이 디 다 랏 마 반.",
+   "ko": "어, 이 버스는 달랏 가는데요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đà Lạt",
+     "đà lạt",
+     "다 랏"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Hả? Thiệt hông? Chết rồi!",
+   "rd": "하? 티엣 홍? 쩻 로이!",
+   "ko": "네? 진짜요? 큰일 났네!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thiệt",
+     "thiệt",
+     "티엣"
+    ],
+    [
+     "Chết",
+     "chết",
+     "쩻"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Giỡn thôi, đi Mũi Né đó.",
+   "rd": "연 토이, 디 무이 네 도.",
+   "ko": "장난이에요, 무이네 가요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Giỡn",
+     "giỡn",
+     "연"
+    ],
+    [
+     "Mũi Né",
+     "mũi né",
+     "무이 네"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Trời ơi, hết hồn. Tim mình muốn rớt ra ngoài luôn.",
+   "rd": "쩌이 어이, 헷 혼. 띰 민 무온 럿 라 응오아이 루온.",
+   "ko": "아이고, 깜짝이야. 심장이 튀어나오는 줄 알았어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hết hồn",
+     "hết hồn",
+     "헷 혼"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "rớt",
+     "rớt",
+     "럿"
+    ],
+    [
+     "ngoài",
+     "ngoài",
+     "응오아이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Xin lỗi nha. Tại mặt bạn nghiêm túc quá.",
+   "rd": "씬 로이 냐. 따이 맛 반 응이엠 뚝 꽈.",
+   "ko": "미안해요. 표정이 너무 진지해서요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Xin lỗi",
+     "xin lỗi",
+     "씬 로이"
+    ],
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "mặt",
+     "mặt",
+     "맛"
+    ],
+    [
+     "nghiêm túc",
+     "nghiêm túc",
+     "응이엠 뚝"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Lần đầu mình đi xe khách ở Việt Nam mà.",
+   "rd": "런 더우 민 디 쎄 칵 어 비엣 남 마.",
+   "ko": "베트남에서 시외버스는 처음 타거든요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Lần",
+     "lần",
+     "런"
+    ],
+    [
+     "đầu",
+     "đầu",
+     "더우"
+    ],
+    [
+     "xe khách",
+     "xe khách",
+     "쎄 칵"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "Việt Nam",
+     "việt nam",
+     "비엣 남"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Vậy để mình làm hướng dẫn viên cho. Miễn phí luôn.",
+   "rd": "버이 데 민 람 흐엉 연 비엔 쪼. 미엔 피 루온.",
+   "ko": "그럼 내가 가이드를 해 줄게요. 공짜로요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "hướng dẫn viên",
+     "hướng dẫn viên",
+     "흐엉 연 비엔"
+    ],
+    [
+     "Miễn phí",
+     "miễn phí",
+     "미엔 피"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Hướng dẫn viên mà giỡn kiểu đó, mình hơi lo đó nha.",
+   "rd": "흐엉 연 비엔 마 연 끼에우 도, 민 허이 로 도 냐.",
+   "ko": "가이드가 그런 장난을 치니까 좀 걱정되는데요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hướng dẫn viên",
+     "hướng dẫn viên",
+     "흐엉 연 비엔"
+    ],
+    [
+     "giỡn",
+     "giỡn",
+     "연"
+    ],
+    [
+     "kiểu",
+     "kiểu",
+     "끼에우"
+    ],
+    [
+     "hơi",
+     "hơi",
+     "허이"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Yên tâm, tới nơi mình mới giỡn tiếp.",
+   "rd": "옌 땀, 떠이 너이 민 머이 연 띠엡.",
+   "ko": "걱정 마요, 장난은 도착해서 또 칠게요.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Yên tâm",
+     "yên tâm",
+     "옌 땀"
+    ],
+    [
+     "nơi",
+     "nơi",
+     "너이"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "giỡn",
+     "giỡn",
+     "연"
+    ],
+    [
+     "tiếp",
+     "tiếp",
+     "띠엡"
+    ]
+   ],
+   "emotion": "gentle"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

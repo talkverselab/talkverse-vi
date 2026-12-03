@@ -1,0 +1,145 @@
+{
+ "id": "love_09",
+ "level": "L3",
+ "part": "연애·남녀 관계",
+ "title": "사소한 오해 풀기",
+ "b": "사귄 지 얼마 안 된 사람",
+ "writer": "claude",
+ "expressions": [
+  "hiểu lầm",
+  "xuất hiện",
+  "theo dõi",
+  "bằng chứng",
+  "hoàn toàn",
+  "tính cách",
+  "chấp nhận"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Em ơi, anh hỏi cái này, em đừng giận nha.",
+   "ko": "저기, 뭐 하나 물어볼게요. 화내지 마세요.",
+   "tl_f": "Anh ơi, em hỏi cái này, anh đừng giận nha.",
+   "ko_f": "저기, 뭐 하나 물어볼게요. 화내지 마세요."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Anh hỏi đi. Sao mặt anh nghiêm vậy?",
+   "ko": "물어보세요. 왜 그렇게 표정이 심각해요?",
+   "tl_f": "Em hỏi đi. Sao mặt em nghiêm vậy?",
+   "ko_f": "물어보세요. 왜 그렇게 표정이 심각해요?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Chiều qua anh thấy em đi với một anh cao cao, cười nói vui lắm.",
+   "ko": "어제 오후에 키가 큰 어떤 사람이랑 같이 걸으면서 아주 즐겁게 웃고 이야기하는 걸 봤어요.",
+   "tl_f": "Chiều qua em thấy anh đi với một chị cao cao, cười nói vui lắm.",
+   "ko_f": "어제 오후에 키가 큰 어떤 사람이랑 같이 걸으면서 아주 즐겁게 웃고 이야기하는 걸 봤어요."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Chiều qua hả? À… vậy là anh theo dõi em đó hả?",
+   "ko": "어제 오후요? 아… 그럼 저를 따라다니신 거예요?",
+   "tl_f": "Chiều qua hả? À… vậy là em theo dõi anh đó hả?",
+   "ko_f": "어제 오후요? 아… 그럼 저를 따라다니신 거예요?"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Đâu có! Anh tình cờ đi ngang, rồi tự nhiên hai người xuất hiện trước mặt.",
+   "ko": "아니에요! 우연히 지나가는데 갑자기 두 사람이 눈앞에 나타났어요.",
+   "tl_f": "Đâu có! Em tình cờ đi ngang, rồi tự nhiên hai người xuất hiện trước mặt.",
+   "ko_f": "아니에요! 우연히 지나가는데 갑자기 두 사람이 눈앞에 나타났어요."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Rồi anh nghĩ gì?",
+   "ko": "그래서 무슨 생각을 하셨어요?",
+   "tl_f": "Rồi em nghĩ gì?",
+   "ko_f": "그래서 무슨 생각을 하셨어요?"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Anh hổng muốn nghĩ bậy, mà trong lòng cứ khó chịu hoài.",
+   "ko": "나쁜 쪽으로 생각하고 싶지 않았는데 마음이 계속 불편했어요.",
+   "tl_f": "Em hổng muốn nghĩ bậy, mà trong lòng cứ khó chịu hoài.",
+   "ko_f": "나쁜 쪽으로 생각하고 싶지 않았는데 마음이 계속 불편했어요."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Anh hiểu lầm hoàn toàn rồi. Người đó là anh họ của em, mới ở quê lên.",
+   "ko": "완전히 오해하셨어요. 그 사람은 제 사촌이에요. 고향에서 막 올라왔어요.",
+   "tl_f": "Em hiểu lầm hoàn toàn rồi. Người đó là chị họ của anh, mới ở quê lên.",
+   "ko_f": "완전히 오해하셨어요. 그 사람은 제 사촌이에요. 고향에서 막 올라왔어요."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Anh họ hả? Thiệt hông đó?",
+   "ko": "사촌이요? 정말이에요?",
+   "tl_f": "Chị họ hả? Thiệt hông đó?",
+   "ko_f": "사촌이요? 정말이에요?"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Anh cần bằng chứng hả? Nè, hình cả nhà chụp hồi Tết, đứng kế em đó.",
+   "ko": "증거가 필요하세요? 자, 설에 온 가족이 찍은 사진이에요. 제 옆에 서 있잖아요.",
+   "tl_f": "Em cần bằng chứng hả? Nè, hình cả nhà chụp hồi Tết, đứng kế anh đó.",
+   "ko_f": "증거가 필요하세요? 자, 설에 온 가족이 찍은 사진이에요. 제 옆에 서 있잖아요."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Ờ ha, giống em thiệt. Anh xin lỗi, anh tệ quá.",
+   "ko": "아 그렇네요, 정말 닮았어요. 미안해요, 제가 너무 못났어요.",
+   "tl_f": "Ờ ha, giống anh thiệt. Em xin lỗi, em tệ quá.",
+   "ko_f": "아 그렇네요, 정말 닮았어요. 미안해요, 제가 너무 못났어요."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Hổng sao. Tính cách anh là vậy, có gì là hỏi liền, em thích vậy hơn.",
+   "ko": "괜찮아요. 원래 성격이 그러시잖아요. 무슨 일이 있으면 바로 묻는 것, 저는 그게 더 좋아요.",
+   "tl_f": "Hổng sao. Tính cách em là vậy, có gì là hỏi liền, anh thích vậy hơn.",
+   "ko_f": "괜찮아요. 원래 성격이 그러시잖아요. 무슨 일이 있으면 바로 묻는 것, 저는 그게 더 좋아요."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Vậy là em chấp nhận lời xin lỗi của anh hả?",
+   "ko": "그럼 제 사과를 받아 주시는 거예요?",
+   "tl_f": "Vậy là anh chấp nhận lời xin lỗi của em hả?",
+   "ko_f": "그럼 제 사과를 받아 주시는 거예요?"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Chấp nhận. Mà còn một chuyện nữa anh chưa biết.",
+   "ko": "받아 줄게요. 그런데 아직 모르시는 일이 하나 더 있어요.",
+   "tl_f": "Chấp nhận. Mà còn một chuyện nữa em chưa biết.",
+   "ko_f": "받아 줄게요. 그런데 아직 모르시는 일이 하나 더 있어요."
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "Chuyện gì nữa vậy?",
+   "ko": "또 무슨 일이요?"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "tl": "Hôm qua em đang kể về anh cho người nhà nghe. Cuối tuần này cả nhà muốn gặp anh đó!",
+   "ko": "어제 가족한테 당신 이야기를 하던 중이었어요. 이번 주말에 온 가족이 당신을 만나고 싶어 해요!",
+   "tl_f": "Hôm qua anh đang kể về em cho người nhà nghe. Cuối tuần này cả nhà muốn gặp em đó!",
+   "ko_f": "어제 가족한테 당신 이야기를 하던 중이었어요. 이번 주말에 온 가족이 당신을 만나고 싶어 해요!"
+  }
+ ]
+}

@@ -1,0 +1,405 @@
+{
+ "id": "r1_l2_love_09",
+ "region": "R1",
+ "variant": "south",
+ "place": "연애",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "사소한 오해 풀기",
+ "emoji": "💕",
+ "scene": "사소한 오해 풀기. 함께 나오는 사람은 사귄 지 얼마 안 된 사람.",
+ "speakers": {
+  "A": "{name}",
+  "B": "사귄 지 얼마 안 된 사람"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "nhờ",
+  "cho bất ngờ",
+  "ghen bậy",
+  "hổng sao",
+  "còn thấy vui"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Hôm qua anh đi với ai ở chợ đêm vậy?",
+   "rd": "홈 꽈 안 디 버이 아이 어 쩌 뎀 버이?",
+   "ko": "어제 야시장에 누구랑 갔어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hôm qua",
+     "hôm qua",
+     "홈 꽈"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "chợ",
+     "chợ",
+     "쩌"
+    ],
+    [
+     "đêm",
+     "đêm",
+     "뎀"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Hôm qua em đi với ai ở chợ đêm vậy?",
+   "rd_f": "홈 꽈 엠 디 버이 아이 어 쩌 뎀 버이?",
+   "emoji": "😌"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Ủa, em thấy anh hả?",
+   "rd": "우어, 엠 터이 안 하?",
+   "ko": "어, 나를 봤어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ]
+   ],
+   "emotion": "surprised",
+   "tl_f": "Ủa, anh thấy em hả?",
+   "rd_f": "우어, 안 터이 엠 하?",
+   "emoji": "😮"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Thấy. Hai người cười nói vui lắm mà.",
+   "rd": "터이. 하이 응어이 끄어이 노이 부이 람 마.",
+   "ko": "봤어요. 둘이 아주 즐겁게 웃고 떠들던데요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "cười",
+     "cười",
+     "끄어이"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "À, người đó là chủ nhà trọ của anh.",
+   "rd": "아, 응어이 도 라 쭈 냐 쪼 꾸어 안.",
+   "ko": "아, 그 사람은 우리 숙소 주인이에요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "chủ",
+     "chủ",
+     "쭈"
+    ],
+    [
+     "nhà trọ",
+     "nhà trọ",
+     "냐 쪼"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "À, người đó là chủ nhà trọ của em.",
+   "rd_f": "아, 응어이 도 라 쭈 냐 쪼 꾸어 엠."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Chủ nhà trọ mà đi chợ đêm chung hả?",
+   "rd": "쭈 냐 쪼 마 디 쩌 뎀 쭝 하?",
+   "ko": "숙소 주인이랑 야시장을 같이 가요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chủ",
+     "chủ",
+     "쭈"
+    ],
+    [
+     "nhà trọ",
+     "nhà trọ",
+     "냐 쪼"
+    ],
+    [
+     "chợ",
+     "chợ",
+     "쩌"
+    ],
+    [
+     "đêm",
+     "đêm",
+     "뎀"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Tại anh nhờ chỉ chỗ mua đồ.",
+   "rd": "따이 안 녀 찌 쪼 무어 도.",
+   "ko": "물건 살 곳을 알려 달라고 부탁했거든요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "nhờ",
+     "nhờ",
+     "녀"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "chỗ",
+     "chỗ",
+     "쪼"
+    ],
+    [
+     "đồ",
+     "đồ",
+     "도"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Tại em nhờ chỉ chỗ mua đồ.",
+   "rd_f": "따이 엠 녀 찌 쪼 무어 도."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Mua gì mà phải đi buổi tối?",
+   "rd": "무어 이 마 파이 디 부오이 또이?",
+   "ko": "뭘 사는데 밤에 가야 해요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "gì",
+     "gì",
+     "이"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "buổi",
+     "buổi",
+     "부오이"
+    ],
+    [
+     "tối",
+     "tối",
+     "또이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Mua cái này nè. Tặng em đó.",
+   "rd": "무어 까이 나이 네. 땅 엠 도.",
+   "ko": "이걸 샀어요. 그쪽한테 주려고요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tặng",
+     "tặng",
+     "땅"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Mua cái này nè. Tặng anh đó.",
+   "rd_f": "무어 까이 나이 네. 땅 안 도.",
+   "emoji": "😊"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Hả? Cho em hả?",
+   "rd": "하? 쪼 엠 하?",
+   "ko": "네? 나한테요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [],
+   "emotion": "surprised",
+   "tl_f": "Hả? Cho anh hả?",
+   "rd_f": "하? 쪼 안 하?",
+   "emoji": "😮"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Ừ. Anh tính để mai mới đưa, cho bất ngờ.",
+   "rd": "으. 안 띤 데 마이 머이 드어, 쪼 벗 응어.",
+   "ko": "네. 깜짝 놀라게 내일 주려고 했는데요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tính",
+     "tính",
+     "띤"
+    ],
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "đưa",
+     "đưa",
+     "드어"
+    ],
+    [
+     "bất ngờ",
+     "bất ngờ",
+     "벗 응어"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Ừ. Em tính để mai mới đưa, cho bất ngờ.",
+   "rd_f": "으. 엠 띤 데 마이 머이 드어, 쪼 벗 응어."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Trời ơi… em xin lỗi. Em ghen bậy rồi.",
+   "rd": "쩌이 어이… 엠 씬 로이. 엠 갠 버이 로이.",
+   "ko": "아이고… 미안해요. 괜히 질투했네요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "xin lỗi",
+     "xin lỗi",
+     "씬 로이"
+    ],
+    [
+     "bậy",
+     "bậy",
+     "버이"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Trời ơi… anh xin lỗi. Anh ghen bậy rồi.",
+   "rd_f": "쩌이 어이… 안 씬 로이. 안 갠 버이 로이."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Hổng sao. Biết em ghen, anh còn thấy vui nữa.",
+   "rd": "홍 싸오. 비엣 엠 갠, 안 꼰 터이 부이 느어.",
+   "ko": "괜찮아요. 질투했다니까 오히려 기분이 좋은데요.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Hổng",
+     "hổng",
+     "홍"
+    ],
+    [
+     "Biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Hổng sao. Biết anh ghen, em còn thấy vui nữa.",
+   "rd_f": "홍 싸오. 비엣 안 갠, 엠 꼰 터이 부이 느어."
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "사귄 지 얼마 안 된 사람(남자)"
+ },
+ "b_gender_f": "male"
+}
