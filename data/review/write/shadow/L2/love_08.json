@@ -1,0 +1,89 @@
+{
+ "id": "love_08",
+ "level": "L2",
+ "part": "연애·남녀 관계",
+ "title": "친구에게 좋아하는 사람 털어놓기",
+ "b": "친한 친구",
+ "writer": "claude",
+ "expressions": [
+  "đừng nói ai",
+  "hèn chi",
+  "riết",
+  "từ từ",
+  "kiểu này"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Nè, tui kể chuyện này, đừng nói ai nha.",
+   "ko": "있잖아, 내가 얘기를 하나 할 건데, 아무한테도 말하지 마."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Rồi, kể đi. Chuyện gì mà bí mật dữ vậy?",
+   "ko": "알았어, 말해 봐. 무슨 일인데 그렇게 비밀이야?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Tui thích một người rồi.",
+   "ko": "나 좋아하는 사람이 생겼어."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Thiệt hả? Ai vậy? Tui biết hông?",
+   "ko": "진짜? 누구야? 내가 아는 사람이야?"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Biết. Người làm ở quán cà phê đầu hẻm đó.",
+   "ko": "알아. 골목 어귀 카페에서 일하는 사람이야."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "À, hèn chi bữa nào bạn cũng uống ba ly cà phê.",
+   "ko": "아, 그래서 네가 맨날 커피를 세 잔씩 마셨구나."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Ừ, uống riết tối hổng ngủ được luôn.",
+   "ko": "응, 하도 마셔서 밤에 잠을 못 자."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Rồi nói chuyện với người ta chưa?",
+   "ko": "그래서 그 사람이랑 얘기는 해 봤어?"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Rồi. Tui nói \"cho một ly cà phê sữa đá\".",
+   "ko": "해 봤지. \"연유 커피 한 잔 주세요\"라고 했어."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Trời đất, cái đó là gọi nước mà!",
+   "ko": "세상에, 그건 주문이잖아!"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Thì từ từ. Mai tui tính nói thêm \"ít ngọt\".",
+   "ko": "천천히 하는 거지. 내일은 \"덜 달게\"도 말해 볼 거야."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Kiểu này chắc sang năm mới xin được số điện thoại.",
+   "ko": "이러다가는 내년에나 번호를 받겠다."
+  }
+ ]
+}

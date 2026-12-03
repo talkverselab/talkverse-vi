@@ -1,0 +1,99 @@
+{
+ "id": "love_02",
+ "level": "L2",
+ "part": "연애·남녀 관계",
+ "title": "첫 데이트 장소 정하기",
+ "b": "처음 데이트하기로 한 사람",
+ "writer": "claude",
+ "expressions": [
+  "sao cũng được",
+  "bữa nào cũng",
+  "miễn là",
+  "chịu thua",
+  "tính sẵn"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Chủ nhật này mình đi đâu đây em?",
+   "ko": "이번 일요일에 우리 어디 갈까요?",
+   "tl_f": "Chủ nhật này mình đi đâu đây anh?",
+   "ko_f": "이번 일요일에 우리 어디 갈까요?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Em sao cũng được. Anh chọn đi.",
+   "ko": "나는 아무 데나 좋아요. 골라 봐요.",
+   "tl_f": "Anh sao cũng được. Em chọn đi.",
+   "ko_f": "나는 아무 데나 좋아요. 골라 봐요."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Đi coi phim nha?",
+   "ko": "영화 보러 갈까요?"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Coi phim thì đâu có nói chuyện được.",
+   "ko": "영화를 보면 얘기를 못 하잖아요."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Vậy đi cà phê?",
+   "ko": "그럼 카페에 갈까요?"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Cà phê thì bữa nào cũng đi rồi.",
+   "ko": "카페는 맨날 가잖아요."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Vậy đi sở thú?",
+   "ko": "그럼 동물원은요?"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Trời nắng lắm, em sợ đen.",
+   "ko": "햇볕이 너무 세서 탈까 봐요.",
+   "tl_f": "Trời nắng lắm, anh sợ đen.",
+   "ko_f": "햇볕이 너무 세서 탈까 봐요."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Ủa, vậy mà nói sao cũng được hả?",
+   "ko": "어, 그러면서 아무 데나 좋다고 했어요?"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Thì sao cũng được, miễn là hổng phải ba chỗ đó.",
+   "ko": "아무 데나 좋아요, 그 세 군데만 아니면요."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Thôi, anh chịu thua. Em chọn đi.",
+   "ko": "됐어요, 내가 졌어요. 그쪽이 골라요.",
+   "tl_f": "Thôi, em chịu thua. Anh chọn đi.",
+   "ko_f": "됐어요, 내가 졌어요. 그쪽이 골라요."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Vậy đi ăn kem nha. Em tính sẵn từ hôm qua rồi.",
+   "ko": "그럼 아이스크림 먹으러 가요. 사실 어제부터 정해 놨어요.",
+   "tl_f": "Vậy đi ăn kem nha. Anh tính sẵn từ hôm qua rồi.",
+   "ko_f": "그럼 아이스크림 먹으러 가요. 사실 어제부터 정해 놨어요."
+  }
+ ]
+}

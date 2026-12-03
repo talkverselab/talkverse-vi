@@ -1,0 +1,107 @@
+{
+ "id": "love_07",
+ "level": "L2",
+ "part": "연애·남녀 관계",
+ "title": "문자 답이 늦은 까닭",
+ "b": "좋아하는 사람",
+ "writer": "claude",
+ "expressions": [
+  "mất tiêu",
+  "lận",
+  "bự chảng",
+  "nói thiệt",
+  "hoài"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Tối qua sao em hổng trả lời tin nhắn của anh?",
+   "ko": "어젯밤에 왜 내 문자에 답을 안 했어요?",
+   "tl_f": "Tối qua sao anh hổng trả lời tin nhắn của em?",
+   "ko_f": "어젯밤에 왜 내 문자에 답을 안 했어요?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Xin lỗi anh, em ngủ quên mất tiêu.",
+   "ko": "미안해요, 깜빡 잠들어 버렸어요.",
+   "tl_f": "Xin lỗi em, anh ngủ quên mất tiêu.",
+   "ko_f": "미안해요, 깜빡 잠들어 버렸어요."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Anh chờ tới mười hai giờ lận đó.",
+   "ko": "12시까지나 기다렸어요.",
+   "tl_f": "Em chờ tới mười hai giờ lận đó.",
+   "ko_f": "12시까지나 기다렸어요."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Thiệt hả? Tội anh quá.",
+   "ko": "정말요? 미안해서 어떡해요.",
+   "tl_f": "Thiệt hả? Tội em quá.",
+   "ko_f": "정말요? 미안해서 어떡해요."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Mà anh thấy em còn đăng hình lúc mười một giờ.",
+   "ko": "그런데 11시에 사진을 올린 걸 봤는데요.",
+   "tl_f": "Mà em thấy anh còn đăng hình lúc mười một giờ.",
+   "ko_f": "그런데 11시에 사진을 올린 걸 봤는데요."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ủa… anh thấy hả?",
+   "ko": "어… 봤어요?",
+   "tl_f": "Ủa… em thấy hả?",
+   "ko_f": "어… 봤어요?"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Thấy chứ. Hình tô phở bự chảng.",
+   "ko": "봤죠. 엄청 큰 쌀국수 사진을요."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Thôi được rồi, em nói thiệt nha.",
+   "ko": "알았어요, 솔직히 말할게요.",
+   "tl_f": "Thôi được rồi, anh nói thiệt nha.",
+   "ko_f": "알았어요, 솔직히 말할게요."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Ừ, nói đi.",
+   "ko": "네, 말해 봐요."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Em viết đi viết lại hoài, mà hổng biết trả lời sao cho hay.",
+   "ko": "썼다 지웠다를 계속했는데, 어떻게 답해야 좋을지 모르겠더라고요.",
+   "tl_f": "Anh viết đi viết lại hoài, mà hổng biết trả lời sao cho hay.",
+   "ko_f": "썼다 지웠다를 계속했는데, 어떻게 답해야 좋을지 모르겠더라고요."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Trời, vậy mà anh tưởng em hổng thích anh.",
+   "ko": "아이고, 나는 나를 안 좋아하는 줄 알았잖아요.",
+   "tl_f": "Trời, vậy mà em tưởng anh hổng thích em.",
+   "ko_f": "아이고, 나는 나를 안 좋아하는 줄 알았잖아요."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Thích mới khó trả lời đó.",
+   "ko": "좋아하니까 답하기가 어려운 거예요."
+  }
+ ]
+}

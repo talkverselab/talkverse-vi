@@ -12,6 +12,8 @@ GEMMA = 'http://100.84.94.23:11434/api/chat'
 
 def fill(s, f):
     a = 'chị' if f else 'anh'
+    x, y = ('em', 'anh') if f else ('anh', 'em')   # {a} = 학습자, {b} = 상대(연애 편)
+    s = s.replace('{A}', x.capitalize()).replace('{a}', x).replace('{B}', y.capitalize()).replace('{b}', y)
     return s.replace('{Anh}', a.capitalize()).replace('{anh}', a).replace('{name}', 'Stella' if f else 'Alex')
 
 
@@ -31,6 +33,7 @@ def build():
                     t['tl_f'] = fill(vi, True); t['ko_f'] = fill(ko, True).replace('Stella', '스텔라')
                 turns.append(t)
             low = ' '.join(t['tl'] for t in turns).lower()
+            assert '{' not in low, eid
             miss = [x for x in m.EP[eid] if x.lower() not in low]
             if miss: raise SystemExit(f'{eid}: 표현이 대사에 없음 {miss}')
             e = {'id': eid, 'level': lv, 'part': part, 'title': s['title'], 'b': s['b'], 'writer': 'claude', 'expressions': m.EP[eid], 'turns': turns}

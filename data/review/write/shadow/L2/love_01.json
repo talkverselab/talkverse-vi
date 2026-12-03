@@ -1,0 +1,107 @@
+{
+ "id": "love_01",
+ "level": "L2",
+ "part": "연애·남녀 관계",
+ "title": "같이 저녁 먹자고 말 꺼내기",
+ "b": "요즘 자주 만나는 사람",
+ "writer": "claude",
+ "expressions": [
+  "hỏi vậy thôi",
+  "rủ",
+  "từ chối",
+  "khờ quá",
+  "tới lượt"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Anh ơi, tối nay anh rảnh hông?",
+   "ko": "오늘 저녁에 시간 있어요?",
+   "tl_f": "Em ơi, tối nay em rảnh hông?",
+   "ko_f": "오늘 저녁에 시간 있어요?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Rảnh. Có chuyện gì hả em?",
+   "ko": "있어요. 무슨 일 있어요?",
+   "tl_f": "Rảnh. Có chuyện gì hả anh?",
+   "ko_f": "있어요. 무슨 일 있어요?"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Đâu có gì. Em hỏi vậy thôi.",
+   "ko": "아니에요. 그냥 물어봤어요.",
+   "tl_f": "Đâu có gì. Anh hỏi vậy thôi.",
+   "ko_f": "아니에요. 그냥 물어봤어요."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Ủa, hỏi vậy thôi hả? Anh tưởng em rủ đi ăn chứ.",
+   "ko": "어, 그냥 물어본 거예요? 밥 먹자고 하는 줄 알았는데요.",
+   "tl_f": "Ủa, hỏi vậy thôi hả? Em tưởng anh rủ đi ăn chứ.",
+   "ko_f": "어, 그냥 물어본 거예요? 밥 먹자고 하는 줄 알았는데요."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Thì… em cũng tính rủ đó.",
+   "ko": "그게… 사실 그러려고 했어요.",
+   "tl_f": "Thì… anh cũng tính rủ đó.",
+   "ko_f": "그게… 사실 그러려고 했어요."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Vậy sao hổng nói luôn?",
+   "ko": "그럼 왜 바로 말하지 않았어요?"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Tại em sợ anh từ chối.",
+   "ko": "거절할까 봐요.",
+   "tl_f": "Tại anh sợ em từ chối.",
+   "ko_f": "거절할까 봐요."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Khờ quá. Anh chờ em rủ cả tuần nay rồi.",
+   "ko": "바보같이. 일주일 내내 기다렸는데요.",
+   "tl_f": "Khờ quá. Em chờ anh rủ cả tuần nay rồi.",
+   "ko_f": "바보같이. 일주일 내내 기다렸는데요."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Thiệt hả? Vậy bảy giờ nha, quán bún bò đầu hẻm.",
+   "ko": "정말요? 그럼 7시에요, 골목 어귀 분보 집에서."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Được. Mà ai trả tiền?",
+   "ko": "좋아요. 그런데 누가 내요?"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Người rủ trả. Nhưng lần sau tới lượt anh rủ đó.",
+   "ko": "부른 사람이 내죠. 대신 다음에는 그쪽이 부를 차례예요.",
+   "tl_f": "Người rủ trả. Nhưng lần sau tới lượt em rủ đó.",
+   "ko_f": "부른 사람이 내죠. 대신 다음에는 그쪽이 부를 차례예요."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Vậy mai anh rủ liền.",
+   "ko": "그럼 내일 바로 부를게요.",
+   "tl_f": "Vậy mai em rủ liền.",
+   "ko_f": "그럼 내일 바로 부를게요."
+  }
+ ]
+}

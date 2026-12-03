@@ -1,0 +1,105 @@
+{
+ "id": "love_10",
+ "level": "L2",
+ "part": "연애·남녀 관계",
+ "title": "떠나기 전날 인사",
+ "b": "정이 든 사람",
+ "writer": "claude",
+ "expressions": [
+  "lẹ ghê",
+  "mới đó mà",
+  "chút nào",
+  "giỡn thôi",
+  "chừng nào"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Mai anh bay rồi hả?",
+   "ko": "내일 비행기를 타요?",
+   "tl_f": "Mai em bay rồi hả?",
+   "ko_f": "내일 비행기를 타요?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Ừ, tám giờ sáng.",
+   "ko": "네, 아침 8시요."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Lẹ ghê. Mới đó mà hết một tháng rồi.",
+   "ko": "진짜 빠르네요. 어느새 한 달이 다 갔어요."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Anh cũng hổng muốn đi chút nào.",
+   "ko": "나도 정말 가기 싫어요.",
+   "tl_f": "Em cũng hổng muốn đi chút nào.",
+   "ko_f": "나도 정말 가기 싫어요."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Vậy thì ở lại đi.",
+   "ko": "그럼 가지 마요."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Ở lại rồi ai nuôi anh?",
+   "ko": "여기 남으면 누가 나를 먹여 살려요?",
+   "tl_f": "Ở lại rồi ai nuôi em?",
+   "ko_f": "여기 남으면 누가 나를 먹여 살려요?"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Em nuôi. Ngày ba bữa cơm tấm.",
+   "ko": "내가요. 하루 세 끼를 껌땀으로요.",
+   "tl_f": "Anh nuôi. Ngày ba bữa cơm tấm.",
+   "ko_f": "내가요. 하루 세 끼를 껌땀으로요."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Nghe hấp dẫn dữ ha.",
+   "ko": "그거 꽤 끌리는데요."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Giỡn thôi. Mà nhớ nhắn tin cho em nha.",
+   "ko": "농담이에요. 그런데 문자는 꼭 해요.",
+   "tl_f": "Giỡn thôi. Mà nhớ nhắn tin cho anh nha.",
+   "ko_f": "농담이에요. 그런데 문자는 꼭 해요."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Nhớ chứ. Ngày nào anh cũng nhắn.",
+   "ko": "당연하죠. 매일 할게요.",
+   "tl_f": "Nhớ chứ. Ngày nào em cũng nhắn.",
+   "ko_f": "당연하죠. 매일 할게요."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Nói thì hay lắm. Rồi chừng nào anh quay lại?",
+   "ko": "말은 잘해요. 그래서 언제 다시 와요?",
+   "tl_f": "Nói thì hay lắm. Rồi chừng nào em quay lại?",
+   "ko_f": "말은 잘해요. 그래서 언제 다시 와요?"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Anh đặt vé rồi. Ba tháng nữa gặp lại nha.",
+   "ko": "벌써 표를 끊었어요. 석 달 뒤에 다시 만나요.",
+   "tl_f": "Em đặt vé rồi. Ba tháng nữa gặp lại nha.",
+   "ko_f": "벌써 표를 끊었어요. 석 달 뒤에 다시 만나요."
+  }
+ ]
+}

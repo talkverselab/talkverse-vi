@@ -1,0 +1,103 @@
+{
+ "id": "love_03",
+ "level": "L2",
+ "part": "연애·남녀 관계",
+ "title": "약속에 늦은 날",
+ "b": "기다리고 있던 데이트 상대",
+ "writer": "claude",
+ "expressions": [
+  "kẹt xe",
+  "ngủ quên",
+  "biết ngay mà",
+  "muốn chết",
+  "đền"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Anh tới trễ nửa tiếng rồi đó.",
+   "ko": "30분이나 늦었어요.",
+   "tl_f": "Em tới trễ nửa tiếng rồi đó.",
+   "ko_f": "30분이나 늦었어요."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Xin lỗi em, kẹt xe quá trời luôn.",
+   "ko": "미안해요, 길이 엄청 막혔어요.",
+   "tl_f": "Xin lỗi anh, kẹt xe quá trời luôn.",
+   "ko_f": "미안해요, 길이 엄청 막혔어요."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Kẹt xe hả? Sao tóc anh còn ướt vậy?",
+   "ko": "길이 막혔다고요? 그런데 머리는 왜 젖어 있어요?",
+   "tl_f": "Kẹt xe hả? Sao tóc em còn ướt vậy?",
+   "ko_f": "길이 막혔다고요? 그런데 머리는 왜 젖어 있어요?"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Ờ… tại anh ngủ quên, mới gội đầu xong.",
+   "ko": "어… 사실 늦잠을 자서 방금 머리를 감고 나왔어요.",
+   "tl_f": "Ờ… tại em ngủ quên, mới gội đầu xong.",
+   "ko_f": "어… 사실 늦잠을 자서 방금 머리를 감고 나왔어요."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Biết ngay mà.",
+   "ko": "그럴 줄 알았어요."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Em giận hả?",
+   "ko": "화났어요?",
+   "tl_f": "Anh giận hả?",
+   "ko_f": "화났어요?"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Giận chứ. Đứng chờ mỏi chân muốn chết.",
+   "ko": "화났죠. 서서 기다리느라 다리가 아파 죽겠어요."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Vậy để anh đền. Em muốn ăn gì cũng được.",
+   "ko": "그럼 내가 갚을게요. 먹고 싶은 건 뭐든 좋아요.",
+   "tl_f": "Vậy để em đền. Anh muốn ăn gì cũng được.",
+   "ko_f": "그럼 내가 갚을게요. 먹고 싶은 건 뭐든 좋아요."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Gì cũng được hả? Nói rồi đó nha.",
+   "ko": "뭐든요? 말했어요."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Ừ, nói rồi.",
+   "ko": "네, 말했어요."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Vậy lẩu hải sản, loại mắc nhứt.",
+   "ko": "그럼 해물 전골, 제일 비싼 걸로요."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Lần sau anh đặt ba cái đồng hồ báo thức luôn.",
+   "ko": "다음에는 알람을 세 개 맞춰야겠네요.",
+   "tl_f": "Lần sau em đặt ba cái đồng hồ báo thức luôn.",
+   "ko_f": "다음에는 알람을 세 개 맞춰야겠네요."
+  }
+ ]
+}
