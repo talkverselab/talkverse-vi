@@ -559,7 +559,7 @@ class _Tile extends StatelessWidget {
           alignment: Alignment.centerLeft,
           child: Text(w.word, style: TextStyle(fontSize: size, fontWeight: FontWeight.w800, color: w.excluded ? AppTheme.muted : AppTheme.ink)),
         );
-    final gloss = Text(w.ko,
+    final gloss = Text(UiLang.trWord(w.ko),
         maxLines: url == null && !AbstractGlyphs.instance.has(w.word) ? 1 : 2,
         overflow: TextOverflow.ellipsis,
         style: TextStyle(fontSize: w.excluded ? 11.5 : 13, fontWeight: FontWeight.w700, color: w.excluded ? AppTheme.muted : AppTheme.ink2, height: 1.3));

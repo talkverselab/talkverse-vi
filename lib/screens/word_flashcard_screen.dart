@@ -111,7 +111,7 @@ class _WordFlashcardScreenState extends State<WordFlashcardScreen> {
                           Text(c.vi, textAlign: TextAlign.center, style: const TextStyle(fontSize: 40, fontWeight: FontWeight.w900, color: Colors.white)),
                           if (c.rd.isNotEmpty && AppPrefs.showRead.value) Padding(padding: const EdgeInsets.only(top: 6), child: Text(c.rd, style: const TextStyle(fontSize: 15, color: Colors.white70))),
                           const SizedBox(height: 12),
-                          Text(c.ko, textAlign: TextAlign.center, style: const TextStyle(fontSize: 16, color: Colors.white70)),
+                          Text(UiLang.trWord(c.ko), textAlign: TextAlign.center, style: const TextStyle(fontSize: 16, color: Colors.white70)),
                           const SizedBox(height: 14),
                           const Icon(Icons.volume_up, color: Colors.white54),
                         ])
@@ -132,7 +132,7 @@ class _WordFlashcardScreenState extends State<WordFlashcardScreen> {
                                     ),
                                   ),
                           ),
-                          Text(c.ko, textAlign: TextAlign.center, style: const TextStyle(fontSize: 30, fontWeight: FontWeight.w800, color: AppTheme.ink)),
+                          Text(UiLang.trWord(c.ko), textAlign: TextAlign.center, style: const TextStyle(fontSize: 30, fontWeight: FontWeight.w800, color: AppTheme.ink)),
                           const SizedBox(height: 14),
                           const Text('누르면 뒤집어요', style: TextStyle(fontSize: 12, color: AppTheme.muted)),
                         ]),

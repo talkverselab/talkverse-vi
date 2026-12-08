@@ -218,7 +218,7 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
               for (final w in _missed)
                 Padding(
                   padding: const EdgeInsets.symmetric(vertical: 2),
-                  child: Text('${w.vi}  ${w.rd.isEmpty ? '' : '[${w.rd}] '}${w.ko}', textAlign: TextAlign.center, style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w700, color: AppTheme.ink)),
+                  child: Text('${w.vi}  ${w.rd.isEmpty ? '' : '[${w.rd}] '}${UiLang.trWord(w.ko)}', textAlign: TextAlign.center, style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w700, color: AppTheme.ink)),
                 ),
             ],
             const SizedBox(height: 16),
@@ -239,7 +239,7 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
         Text('${q.tone ? '성조' : '뜻'} · ${_i + 1} / $n', style: const TextStyle(fontSize: 12, color: AppTheme.muted)),
         const SizedBox(height: 14),
         Text(
-          q.tone ? w.ko : w.vi,
+          q.tone ? UiLang.trWord(w.ko) : w.vi,
           key: const ValueKey('wq-stem'),
           style: const TextStyle(fontSize: 30, fontWeight: FontWeight.w900, color: AppTheme.ink, decoration: TextDecoration.underline, decorationColor: AppTheme.muted),
         ),
@@ -274,7 +274,7 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
                     },
               child: Row(children: [
                 SizedBox(width: 26, child: Text('${k + 1}', style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppTheme.muted))),
-                Expanded(child: Text(q.options[k], style: TextStyle(fontSize: q.tone ? 20 : 16, fontWeight: FontWeight.w800, color: AppTheme.ink))),
+                Expanded(child: Text(q.tone ? q.options[k] : UiLang.trWord(q.options[k]), style: TextStyle(fontSize: q.tone ? 20 : 16, fontWeight: FontWeight.w800, color: AppTheme.ink))),
               ]),
             ),
           ),
