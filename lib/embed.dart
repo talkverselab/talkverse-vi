@@ -16,6 +16,7 @@ import 'core/embed_env.dart';
 import 'core/theme.dart';
 import 'data/repositories/dialogue_repository.dart';
 import 'screens/splash_screen.dart';
+import 'screens/start_gate.dart';
 import 'screens/sync_screen.dart';
 import 'services/content_sync.dart';
 import 'services/script_sync.dart';
@@ -96,8 +97,11 @@ class TalkverseApp extends StatelessWidget {
         debugShowCheckedModeBanner: false,
         theme: AppTheme.light(),
         themeMode: ThemeMode.light,
-        // 흐름: 스플래시 → 로그인 → (처음이면 화면 언어) → 방언 선택 → 홈(daydream 셸)
-        home: syncFirst ? const SyncScreen(next: SplashScreen()) : const SplashScreen(),
+        // 흐름(단독 앱, 12-08 전 언어 통일): (처음) 내려받기 → 화면 언어 → 방언 → 홈. 로그인은 프로필에서만.
+        // 통합 앱 안에서는 예전대로 스플래시 → 방언 → 홈.
+        home: (syncFirst && !SyncScreen.done)
+            ? SyncScreen(next: Embed.embedded ? const SplashScreen() : const StartGate())
+            : (Embed.embedded ? const SplashScreen() : const StartGate()),
       ),
     );
   }

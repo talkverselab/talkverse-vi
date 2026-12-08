@@ -5,7 +5,7 @@ import '../core/app_prefs.dart';
 import '../core/theme.dart';
 import '../widgets/dream_sky.dart';
 import 'home_shell_screen.dart';
-import 'login_screen.dart';
+import 'ui_lang_select_screen.dart';
 
 /// 방언 선택. 북부=하노이 / 남부=호치민.
 /// 선택값은 전역 [AppPrefs.dialect]에 저장되고, 모든 콘텐츠는 이 값으로 북/남 열을 골라 참조한다.
@@ -35,9 +35,11 @@ class DialectSelectScreen extends StatelessWidget {
     if (reselect) {
       Navigator.of(context).pop();
     } else {
-      // 온보딩 경로: 로그인으로 되돌아가기
+      // 온보딩 경로: 화면 언어 고르기로 되돌아가기
       Navigator.of(context).pushReplacement(
-        MaterialPageRoute<void>(builder: (_) => const LoginScreen()),
+        MaterialPageRoute<void>(builder: (c) => UiLangSelectScreen(
+          onDone: () => Navigator.of(c).pushReplacement(MaterialPageRoute<void>(builder: (_) => const DialectSelectScreen())),
+        )),
       );
     }
   }
