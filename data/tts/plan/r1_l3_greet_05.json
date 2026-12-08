@@ -1,0 +1,56 @@
+{
+ "ep": "r1_l3_greet_05",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": [
+   "gentle"
+  ],
+  "2": [
+   "gentle"
+  ],
+  "3": [
+   "gentle"
+  ],
+  "4": [
+   "gentle"
+  ],
+  "5": [
+   "gentle"
+  ],
+  "6": [
+   "gentle"
+  ],
+  "7": [
+   "gentle"
+  ],
+  "8": [
+   "gentle"
+  ],
+  "9": [
+   "cheerful"
+  ],
+  "10": [
+   "gentle"
+  ],
+  "11": [
+   "gentle"
+  ],
+  "12": [
+   "gentle"
+  ],
+  "13": [
+   "surprised"
+  ],
+  "14": [
+   "gentle"
+  ],
+  "15": [
+   "cheerful"
+  ],
+  "16": [
+   "cheerful"
+  ]
+ }
+}

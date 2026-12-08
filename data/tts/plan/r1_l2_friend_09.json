@@ -1,0 +1,44 @@
+{
+ "ep": "r1_l2_friend_09",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": [
+   "cheerful"
+  ],
+  "2": [
+   "gentle"
+  ],
+  "3": [
+   "cheerful"
+  ],
+  "4": [
+   "gentle"
+  ],
+  "5": [
+   "gentle"
+  ],
+  "6": [
+   "gentle"
+  ],
+  "7": [
+   "gentle"
+  ],
+  "8": [
+   "gentle"
+  ],
+  "9": [
+   "cheerful"
+  ],
+  "10": [
+   "gentle"
+  ],
+  "11": [
+   "gentle"
+  ],
+  "12": [
+   "gentle"
+  ]
+ }
+}

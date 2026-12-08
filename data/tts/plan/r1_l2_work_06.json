@@ -1,0 +1,44 @@
+{
+ "ep": "r1_l2_work_06",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": [
+   "gentle"
+  ],
+  "2": [
+   "gentle"
+  ],
+  "3": [
+   "gentle"
+  ],
+  "4": [
+   "cheerful"
+  ],
+  "5": [
+   "gentle"
+  ],
+  "6": [
+   "gentle"
+  ],
+  "7": [
+   "gentle"
+  ],
+  "8": [
+   "gentle"
+  ],
+  "9": [
+   "surprised"
+  ],
+  "10": [
+   "gentle"
+  ],
+  "11": [
+   "gentle"
+  ],
+  "12": [
+   "gentle"
+  ]
+ }
+}

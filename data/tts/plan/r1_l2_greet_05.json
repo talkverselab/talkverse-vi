@@ -1,0 +1,44 @@
+{
+ "ep": "r1_l2_greet_05",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": [
+   "gentle"
+  ],
+  "2": [
+   "gentle"
+  ],
+  "3": [
+   "gentle"
+  ],
+  "4": [
+   "gentle"
+  ],
+  "5": [
+   "cheerful"
+  ],
+  "6": [
+   "gentle"
+  ],
+  "7": [
+   "gentle"
+  ],
+  "8": [
+   "cheerful"
+  ],
+  "9": [
+   "surprised"
+  ],
+  "10": [
+   "gentle"
+  ],
+  "11": [
+   "cheerful"
+  ],
+  "12": [
+   "gentle"
+  ]
+ }
+}
