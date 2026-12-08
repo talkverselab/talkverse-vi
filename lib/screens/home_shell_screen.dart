@@ -327,7 +327,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
                     children: [
                       Text(
                         title,
-                        maxLines: 1,
+                        maxLines: UiLang.code == 'ko' ? 1 : 2,
                         overflow: TextOverflow.ellipsis,
                         style: const TextStyle(
                           color: AppTheme.ink,

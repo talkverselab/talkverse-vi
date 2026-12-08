@@ -280,13 +280,18 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
                   child: Row(
                     children: [
                       SizedBox(
-                        width: 44,
-                        child: Text(
-                          isRef(ls) ? tr('참고') : trf('{0}회', [n]),
-                          style: const TextStyle(
-                            fontSize: 13,
-                            fontWeight: FontWeight.w800,
-                            color: _C.ai,
+                        width: UiLang.code == 'ko' ? 44 : 72,
+                        child: FittedBox(
+                          fit: BoxFit.scaleDown,
+                          alignment: Alignment.centerLeft,
+                          child: Text(
+                            isRef(ls) ? tr('참고') : trf('{0}회', [n]),
+                            maxLines: 1,
+                            style: const TextStyle(
+                              fontSize: 13,
+                              fontWeight: FontWeight.w800,
+                              color: _C.ai,
+                            ),
                           ),
                         ),
                       ),

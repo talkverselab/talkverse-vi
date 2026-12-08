@@ -21,7 +21,7 @@ class AppendixScreen extends StatelessWidget {
         backgroundColor: AppTheme.washed,
         appBar: AppBar(title: const Text('부록')),
         body: ListView(padding: const EdgeInsets.fromLTRB(16, 12, 16, 24), children: [
-          _tile(context, '📝', '수능 베트남어 기본 어휘', '교육과정 기본 어휘표 · 2028학년도부터 856낱말 · 2027학년도까지 828낱말',
+          _tile(context, '📝', '수능 베트남어 기본 어휘', '2028학년도부터 856낱말 · 2027학년도까지 828낱말',
               const ValueKey('appendix-csat'), (_) => const CsatWordsScreen()),
         ]),
       );
