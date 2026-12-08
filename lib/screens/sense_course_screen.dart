@@ -210,7 +210,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
             children: [
               Expanded(
                 child: Text(
-                  'S$li  ${lv['title']}',
+                  'S$li  ${UiLang.tr(lv['title'] as String? ?? '')}',
                   style: const TextStyle(
                     fontSize: 14,
                     fontWeight: FontWeight.w800,
@@ -414,7 +414,7 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
       backgroundColor: _C.washi,
       appBar: AppBar(
         title: Text(
-          'S${sensePos(all, lv)} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title']}',
+          'S${sensePos(all, lv)} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${UiLang.tr(ls['title'] as String? ?? '')}',
           overflow: TextOverflow.ellipsis,
         ),
       ),

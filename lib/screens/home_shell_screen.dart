@@ -147,7 +147,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
               NavigationDestination(
                 icon: Icon(t.$1),
                 selectedIcon: Icon(t.$2),
-                label: t.$3,
+                label: UiLang.tr(t.$3),
               ),
           ],
         ),
@@ -190,7 +190,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
                     NavigationRailDestination(
                       icon: Icon(t.$1),
                       selectedIcon: Icon(t.$2),
-                      label: Text(t.$3),
+                      label: Text(UiLang.tr(t.$3)),
                     ),
                 ],
                 trailing: Expanded(

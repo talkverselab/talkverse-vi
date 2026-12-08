@@ -76,7 +76,7 @@ class _EpisodeScreenState extends State<EpisodeScreen> {
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   Text(d.title, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(color: AppTheme.ink, fontSize: 17, fontWeight: FontWeight.w800, letterSpacing: -0.4)),
-                  Text('${widget.repository.label} · ${d.topic} · ${d.id}', style: const TextStyle(color: AppTheme.muted, fontSize: 12)),
+                  Text(widget.repository.label, style: const TextStyle(color: AppTheme.muted, fontSize: 12)),
                 ]),
               ),
               IconButton(

@@ -77,6 +77,12 @@ class CliffUnit {
   final String id, title, emoji, region;
   final List<_Word> words;
   const CliffUnit(this.id, this.title, this.emoji, this.region, this.words);
+
+  /// 화면에 그리는 이름 — 「뼈대 말 2」는 이름만 옮기고 번호를 붙인다(통째로는 번역이 없다).
+  String get shown {
+    final m = RegExp(r'^(.*) (\d+)$').firstMatch(title);
+    return m == null ? UiLang.tr(title) : '${UiLang.tr(m[1]!)} ${m[2]}';
+  }
 }
 
 /// 낱말을 단계 → 분야 → 20개 안팎 묶음으로 나눈다. 한 단계에서 6개가 안 되는 분야는 「그 밖의 말」로 모은다.
@@ -362,7 +368,7 @@ class _UnitRow extends StatelessWidget {
                 child: Text(unit.emoji, style: const TextStyle(fontSize: 22)),
               ),
               title: Row(children: [
-                Flexible(child: Text(unit.title, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(color: AppTheme.ink, fontSize: 15, fontWeight: FontWeight.w800))),
+                Flexible(child: Text(unit.shown, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(color: AppTheme.ink, fontSize: 15, fontWeight: FontWeight.w800))),
                 const SizedBox(width: 6),
                 Text('${teach.length}낱말', style: const TextStyle(color: AppTheme.muted, fontSize: 12, fontWeight: FontWeight.w700)),
               ]),
@@ -388,7 +394,7 @@ class _UnitScreen extends StatelessWidget {
     final teach = words.where((w) => !w.excluded).toList();
     return Scaffold(
       backgroundColor: AppTheme.washed,
-      appBar: AppBar(backgroundColor: AppTheme.washed, foregroundColor: AppTheme.ink, elevation: 0, title: Text('${unit.emoji} ${cliffLabel(unit.region)} · ${unit.title}', style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800))),
+      appBar: AppBar(backgroundColor: AppTheme.washed, foregroundColor: AppTheme.ink, elevation: 0, title: Text('${unit.emoji} ${cliffLabel(unit.region)} · ${unit.shown}', style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800))),
       body: ListView(padding: const EdgeInsets.fromLTRB(12, 4, 12, 12), children: [_Unit(unit: unit)]),
       bottomNavigationBar: SafeArea(
         child: Padding(
@@ -434,7 +440,7 @@ class _Unit extends StatelessWidget {
           Padding(
             padding: const EdgeInsets.fromLTRB(2, 6, 2, 6),
             child: Row(children: [
-              Text(unit.title, style: const TextStyle(color: AppTheme.ink, fontSize: 14, fontWeight: FontWeight.w800)),
+              Text(unit.shown, style: const TextStyle(color: AppTheme.ink, fontSize: 14, fontWeight: FontWeight.w800)),
               const SizedBox(width: 8),
               Text('${words.length}낱말',
                   style: const TextStyle(color: AppTheme.muted, fontSize: 11)),
