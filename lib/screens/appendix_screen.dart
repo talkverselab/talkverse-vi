@@ -97,8 +97,8 @@ class _CsatWordsScreenState extends State<CsatWordsScreen> {
               Padding(
                 padding: const EdgeInsets.fromLTRB(4, 10, 4, 12),
                 child: Text(
-                  '${_new ? '2022 개정' : '2015 개정'} 교육과정 기본 어휘표의 낱말 ${shown.length}개입니다. 수능은 이 낱말을 중심으로 출제합니다. '
-                  '수·요일·나라 이름과, 표의 낱말끼리 합친 말(xe + đạp = xe đạp)은 표에 없어도 기본 어휘로 봅니다.',
+                  '수능 기본 어휘 ${shown.length}개입니다. 수능은 이 낱말을 중심으로 출제합니다. '
+                  '수·요일·나라 이름과, 여기 낱말끼리 합친 말(xe + đạp = xe đạp)은 목록에 없어도 기본 어휘로 봅니다.',
                   style: const TextStyle(fontSize: 12.5, color: AppTheme.muted, height: 1.5),
                 ),
               ),

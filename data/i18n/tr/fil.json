@@ -405,7 +405,7 @@
 "영상을 불러오지 못했어요": "Hindi ma-load ang video",
 "영어": "English",
 "영어 하실 수 있어요?": "Marunong ka bang mag-English?",
-"예: Alex": "Hal.: Minsu",
+"예: Alex": "hal.: Alex",
 "예: 호텔에 늦게 도착해서 체크인": "Hal.: Late na dumating sa hotel at nag-check in",
 "예시 10문장": "10 halimbawang pangungusap",
 "오늘 복습": "Review ngayong araw",
@@ -804,6 +804,8 @@
 "🎉 달성률 {0}% 달성! 절반을 넘었어요. 입에 붙기 시작했어요.": "🎉 Naabot ang {0}% progreso! Lampas ka na sa kalahati. Nagsisimula na itong dumikit sa dila mo.",
 "👏 달성률 {0}% 달성! 지난번보다 더 많이 말했어요.": "👏 Naabot ang {0}% progreso! Mas marami kang nasabi kaysa noong nakaraan.",
 "🔥 {0}일 연속": "🔥 {0} araw na sunod-sunod",
-"🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Ika-{0} araw mo nang araw-araw na nag-aaral. Ang galing!"
+"🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Ika-{0} araw mo nang araw-araw na nag-aaral. Ang galing!",
+"수능 기본 어휘 {0}개입니다. 수능은 이 낱말을 중심으로 출제합니다. 수·요일·나라 이름과, 여기 낱말끼리 합친 말(xe + đạp = xe đạp)은 목록에 없어도 기본 어휘로 봅니다.": "May {0} batayang salita sa CSAT (pagsusulit sa pagpasok sa unibersidad ng Korea). Karamihan sa pagsusulit ay hango sa mga salitang ito. Ang mga numero, araw, pangalan ng bansa, at mga salitang nabuo sa pagsasama ng mga salita rito (xe + đạp = xe đạp) ay itinuturing na batayang bokabularyo kahit wala sa listahan.",
+"{0}/{1}회 마침": "{0}/{1} session ang tapos"
 }
 }

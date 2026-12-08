@@ -405,7 +405,7 @@
 "영상을 불러오지 못했어요": "Videoni yuklab bo‘lmadi",
 "영어": "Ingliz tili",
 "영어 하실 수 있어요?": "Inglizcha gapira olasizmi?",
-"예: Alex": "Masalan: Minsu",
+"예: Alex": "masalan: Alex",
 "예: 호텔에 늦게 도착해서 체크인": "Masalan: mehmonxonaga kech yetib kelib, ro‘yxatdan o‘tish",
 "예시 10문장": "10 ta namuna gap",
 "오늘 복습": "Bugungi takrorlash",
@@ -804,6 +804,8 @@
 "🎉 달성률 {0}% 달성! 절반을 넘었어요. 입에 붙기 시작했어요.": "🎉 O‘zlashtirish {0}% ga yetdi! Yarmidan oshdingiz. Tilingizga o‘rnasha boshladi.",
 "👏 달성률 {0}% 달성! 지난번보다 더 많이 말했어요.": "👏 O‘zlashtirish {0}% ga yetdi! O‘tgan safargidan ko‘proq aytdingiz.",
 "🔥 {0}일 연속": "🔥 Ketma-ket {0} kun",
-"🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 {0} kundan beri har kuni shug‘ullanyapsiz. Zo‘r!"
+"🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 {0} kundan beri har kuni shug‘ullanyapsiz. Zo‘r!",
+"수능 기본 어휘 {0}개입니다. 수능은 이 낱말을 중심으로 출제합니다. 수·요일·나라 이름과, 여기 낱말끼리 합친 말(xe + đạp = xe đạp)은 목록에 없어도 기본 어휘로 봅니다.": "Bu Koreya CSAT imtihonining {0} ta asosiy so'zi. CSAT shu so'zlar asosida tuziladi. Sonlar, hafta kunlari, davlat nomlari va shu so'zlarni qo'shib yasalgan so'zlar (xe + đạp = xe đạp) ro'yxatda bo'lmasa ham asosiy lug'at hisoblanadi.",
+"{0}/{1}회 마침": "{1} ta mashg'ulotdan {0} tasi tugadi"
 }
 }

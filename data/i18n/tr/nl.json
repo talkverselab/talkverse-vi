@@ -654,7 +654,8 @@
 "💬 이 편의 핵심 표현": "💬 Kernuitdrukkingen van deze aflevering",
 "😊 일주일 안에 돌아왔어요. 다시 온 게 제일 잘한 거예요!": "😊 Je bent binnen een week terug. Terugkomen is het beste wat je kon doen!",
 "🤗 다시 돌아왔어요! 돌아온 것만으로 충분히 잘했어요.": "🤗 Je bent er weer! Alleen al terugkomen is goed gedaan.",
-"2028학년도부터 856낱말 · 2027학년도까지 828낱말": "856 woorden vanaf 2028 · 828 woorden t/m 2027"
+"2028학년도부터 856낱말 · 2027학년도까지 828낱말": "856 woorden vanaf 2028 · 828 woorden t/m 2027",
+"예: Alex": "bijv. Alex"
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",
@@ -804,6 +805,8 @@
 "🎉 달성률 {0}% 달성! 절반을 넘었어요. 입에 붙기 시작했어요.": "🎉 Voortgang {0}% bereikt! Je bent over de helft. Het begint in je mond te zitten.",
 "👏 달성률 {0}% 달성! 지난번보다 더 많이 말했어요.": "👏 Voortgang {0}% bereikt! Je hebt meer gezegd dan de vorige keer.",
 "🔥 {0}일 연속": "🔥 {0} dagen op rij",
-"🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Je doet het al {0} dagen elke dag. Top!"
+"🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Je doet het al {0} dagen elke dag. Top!",
+"수능 기본 어휘 {0}개입니다. 수능은 이 낱말을 중심으로 출제합니다. 수·요일·나라 이름과, 여기 낱말끼리 합친 말(xe + đạp = xe đạp)은 목록에 없어도 기본 어휘로 봅니다.": "Dit zijn {0} basiswoorden voor de Koreaanse CSAT. De CSAT wordt rond deze woorden opgesteld. Getallen, dagen van de week, landnamen en samenstellingen van deze woorden (xe + đạp = xe đạp) tellen ook als basiswoordenschat als ze niet in de lijst staan.",
+"{0}/{1}회 마침": "{0} van {1} sessies voltooid"
 }
 }

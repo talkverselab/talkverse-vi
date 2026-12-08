@@ -654,7 +654,8 @@
 "💬 이 편의 핵심 표현": "💬 Espressioni chiave di questo episodio",
 "😊 일주일 안에 돌아왔어요. 다시 온 게 제일 잘한 거예요!": "😊 Sei tornato entro una settimana. Tornare è la cosa migliore che potessi fare!",
 "🤗 다시 돌아왔어요! 돌아온 것만으로 충분히 잘했어요.": "🤗 Bentornato! Essere tornato è già un ottimo risultato.",
-"2028학년도부터 856낱말 · 2027학년도까지 828낱말": "856 parole dal 2028 · 828 parole fino al 2027"
+"2028학년도부터 856낱말 · 2027학년도까지 828낱말": "856 parole dal 2028 · 828 parole fino al 2027",
+"예: Alex": "es. Alex"
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",
@@ -804,6 +805,8 @@
 "🎉 달성률 {0}% 달성! 절반을 넘었어요. 입에 붙기 시작했어요.": "🎉 Progressi al {0}%! Hai superato la metà. Comincia a venirti naturale.",
 "👏 달성률 {0}% 달성! 지난번보다 더 많이 말했어요.": "👏 Progressi al {0}%! Hai detto più frasi dell'ultima volta.",
 "🔥 {0}일 연속": "🔥 {0} giorni di fila",
-"🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Lo fai ogni giorno da {0} giorni. Fantastico!"
+"🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Lo fai ogni giorno da {0} giorni. Fantastico!",
+"수능 기본 어휘 {0}개입니다. 수능은 이 낱말을 중심으로 출제합니다. 수·요일·나라 이름과, 여기 낱말끼리 합친 말(xe + đạp = xe đạp)은 목록에 없어도 기본 어휘로 봅니다.": "Sono {0} parole di base del CSAT coreano. Il CSAT viene costruito intorno a queste parole. Numeri, giorni della settimana, nomi di paesi e parole composte da queste (xe + đạp = xe đạp) contano come vocabolario di base anche se non sono nell'elenco.",
+"{0}/{1}회 마침": "{0} sessioni su {1} completate"
 }
 }

@@ -192,10 +192,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
       ),
       const SizedBox(height: 4),
       Text(
-        '${trf('{0}/{1}회 마침', [
-          real.where((e) => _done.contains(e.$2['id'])).length,
-          real.length,
-        ])} · 세 번씩 읽으면 100%',
+        '${_doneLabel(real.where((e) => _done.contains(e.$2['id'])).length, real.length)} · 세 번씩 읽으면 100%',
         style: const TextStyle(fontSize: 12, color: _C.muted),
       ),
     ];
@@ -912,3 +909,6 @@ class _LessonVideoState extends State<LessonVideo> {
     );
   }
 }
+
+/// 「3/10회 마침」 — 따로 둔 까닭: 화면 문구 뽑기 도구가 틀로 잡게.
+String _doneLabel(int a, int b) => '$a/$b회 마침';
