@@ -192,5 +192,6 @@
  ],
  "f_written": true,
  "cliff": "L1",
- "written_by": "x"
+ "written_by": "x",
+ "free": true
 }

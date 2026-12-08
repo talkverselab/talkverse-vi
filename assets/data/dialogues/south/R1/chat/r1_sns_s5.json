@@ -202,5 +202,6 @@
   "m": "r1_chat_s15",
   "f": "r1_chat_s15_f"
  },
- "written_by": "x"
+ "written_by": "x",
+ "free": true
 }

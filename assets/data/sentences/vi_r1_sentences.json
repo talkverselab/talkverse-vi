@@ -471,7 +471,8 @@
    "addr": {
     "self": "anh",
     "other": "em"
-   }
+   },
+   "hidden": true
   },
   {
    "vi": "Anh không thể rời mắt khỏi em.",

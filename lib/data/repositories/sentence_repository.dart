@@ -24,6 +24,8 @@ class SentenceRepository {
     final raw = await loadAssetString(_assetPath);
     final map = json.decode(raw) as Map<String, dynamic>;
     final list = (map['sentences'] as List<dynamic>)
+        // 12세 이용가: 몸매 평가 같은 문장은 자료에 hidden 표시만 하고 화면에서 뺀다(uk 공통 판정 12-08 10번)
+        .where((e) => (e as Map<String, dynamic>)['hidden'] != true)
         .map((e) => Sentence.fromJson(e as Map<String, dynamic>))
         .toList(growable: false);
     _cache = list;

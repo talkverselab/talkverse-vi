@@ -232,5 +232,6 @@
   "m": "r1_chat_s7",
   "f": "r1_chat_s7_f"
  },
- "written_by": "x"
+ "written_by": "x",
+ "free": true
 }
