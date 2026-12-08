@@ -375,7 +375,7 @@ class _ControlBar extends StatelessWidget {
       data: SliderTheme.of(context).copyWith(trackHeight: 4, thumbColor: AppTheme.langVi, activeTrackColor: AppTheme.langVi, inactiveTrackColor: AppTheme.line, overlayShape: SliderComponentShape.noOverlay, thumbShape: const RoundSliderThumbShape(enabledThumbRadius: 7)),
       child: Slider(value: index.toDouble(), min: 0, max: (total - 1).clamp(1, 999).toDouble(), divisions: total > 1 ? total - 1 : 1, onChanged: (v) => onSeek(v.round())),
     );
-    final subs = Row(mainAxisSize: MainAxisSize.min, children: [
+    final subItems = <Widget>[
       const Text('자막', style: TextStyle(fontSize: 12, fontWeight: FontWeight.w800, color: AppTheme.ink)),
       const SizedBox(width: 4),
       chip('베트남어', true, null, fixed: true),
@@ -399,7 +399,8 @@ class _ControlBar extends StatelessWidget {
           ),
         ),
       ),
-    ]);
+    ];
+    final subs = Row(mainAxisSize: MainAxisSize.min, children: subItems);
     final speed = Row(mainAxisSize: MainAxisSize.min, children: [
       const Text('속도', style: TextStyle(fontSize: 12, fontWeight: FontWeight.w800, color: AppTheme.ink)),
       chip(rateLabel, true, onRate),
@@ -413,7 +414,8 @@ class _ControlBar extends StatelessWidget {
             ? Row(children: [playBtn, const SizedBox(width: 10), Expanded(child: slider), pos, const SizedBox(width: 12), speed, const SizedBox(width: 10), subs])
             : Column(mainAxisSize: MainAxisSize.min, children: [
                 Row(children: [playBtn, const SizedBox(width: 6), Expanded(child: slider), pos]),
-                SingleChildScrollView(scrollDirection: Axis.horizontal, child: Row(children: [speed, const SizedBox(width: 8), subs])),
+                // 글자가 긴 화면 언어에서도 단추가 화면 밖으로 밀리지 않게 줄을 바꾼다
+                Align(alignment: Alignment.centerLeft, child: Wrap(spacing: 4, runSpacing: 4, crossAxisAlignment: WrapCrossAlignment.center, children: [speed, ...subItems])),
               ]),
       ),
     );

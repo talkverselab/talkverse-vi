@@ -198,7 +198,8 @@ class _Pin extends StatelessWidget {
             Container(
               padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
               decoration: BoxDecoration(color: AppTheme.paper.withValues(alpha: 0.92), borderRadius: BorderRadius.circular(10)),
-              child: Text(place.name, style: TextStyle(fontSize: (size * 0.24).clamp(10.0, 13.0), fontWeight: FontWeight.w800, color: color)),
+              constraints: BoxConstraints(maxWidth: size * 1.7),
+              child: Text(place.name, maxLines: 2, textAlign: TextAlign.center, style: TextStyle(fontSize: (size * 0.24).clamp(10.0, 13.0), height: 1.15, fontWeight: FontWeight.w800, color: color)),
             ),
           ]),
         ),
