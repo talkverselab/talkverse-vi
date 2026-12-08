@@ -274,8 +274,11 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
         Expanded(child: _cell(letter ? '큰 글자' : '글자', letter ? cap : u.glyph, h)),
         const SizedBox(width: 8),
         Expanded(child: _cell(letter ? '작은 글자' : '이름', letter ? u.glyph : u.name, h)),
-        const SizedBox(width: 8),
-        Expanded(child: _cell('한글로', ko, h, small: ko.length > 3)),
+        // 한글 소리 예시는 한국어 화면에서만(다른 화면 언어에서는 칸을 숨긴다)
+        if (UiLang.code == 'ko') ...[
+          const SizedBox(width: 8),
+          Expanded(child: _cell('한글로', ko, h, small: ko.length > 3)),
+        ],
       ]),
     ]);
   }

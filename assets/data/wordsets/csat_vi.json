@@ -395,7 +395,7 @@
 },
 {
 "word": "bệnh",
-"ko": "병",
+"ko": "병 (아픔)",
 "reading": "벤",
 "y15": true,
 "y22": true
@@ -423,7 +423,7 @@
 },
 {
 "word": "bụng",
-"ko": "배",
+"ko": "배 (몸)",
 "reading": "붕",
 "y15": true,
 "y22": true
@@ -472,7 +472,7 @@
 },
 {
 "word": "chai",
-"ko": "병",
+"ko": "병 (담는 것)",
 "reading": "짜이",
 "y15": true,
 "y22": true
@@ -1431,7 +1431,7 @@
 },
 {
 "word": "dậy",
-"ko": "일어나다",
+"ko": "일어나다 (잠에서)",
 "reading": "여이",
 "y15": true,
 "y22": true
@@ -2075,7 +2075,7 @@
 },
 {
 "word": "hỏi",
-"ko": "묻다",
+"ko": "묻다 (질문)",
 "reading": "호이",
 "y15": true,
 "y22": true
@@ -5463,14 +5463,14 @@
 },
 {
 "word": "tàu thuỷ/thuyền",
-"ko": "배",
+"ko": "배 (탈것)",
 "reading": "따우 투이 / 투옌",
 "y15": false,
 "y22": true
 },
 {
 "word": "tàu thủy/thuyền",
-"ko": "배",
+"ko": "배 (탈것)",
 "reading": "따우 투이 / 투옌",
 "y15": true,
 "y22": false
@@ -5806,7 +5806,7 @@
 },
 {
 "word": "viết",
-"ko": "쓰다",
+"ko": "쓰다 (글)",
 "reading": "비엣",
 "y15": true,
 "y22": true
@@ -5855,7 +5855,7 @@
 },
 {
 "word": "vài",
-"ko": "몇",
+"ko": "몇 (두셋)",
 "reading": "바이",
 "y15": true,
 "y22": true

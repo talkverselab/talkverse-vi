@@ -56,11 +56,18 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
   void initState() {
     super.initState();
     AppPrefs.dialectNotifier.addListener(_onDialect);
+    UiLang.contentRev.addListener(_onContent);
+  }
+
+  // 화면 언어를 고른 뒤 뜻풀이 묶음이 늦게 오면 홈 제목이 한국어로 남던 것 — 받으면 다시 그린다
+  void _onContent() {
+    if (mounted) setState(() {});
   }
 
   @override
   void dispose() {
     AppPrefs.dialectNotifier.removeListener(_onDialect);
+    UiLang.contentRev.removeListener(_onContent);
     super.dispose();
   }
 

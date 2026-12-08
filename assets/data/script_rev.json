@@ -3,7 +3,7 @@
 "cliff/curve_vi.json": "aae40cb6d488",
 "cliff/domains_vi.json": "58f2ea8aed2b",
 "cliff/levels_vi.json": "95e3695b874f",
-"cliff/words_vi.json": "a109d5a66043",
+"cliff/words_vi.json": "805a8137b71a",
 "dialogues/north/R1/chat/r1_msg_s1.json": "6e94056aa194",
 "dialogues/north/R1/chat/r1_msg_s10.json": "364b5f0065df",
 "dialogues/north/R1/chat/r1_msg_s11.json": "a111e61a6f26",
@@ -547,5 +547,5 @@
 "sentences/vi_r1_sentences.json": "edc9cf8db504",
 "sentences/vi_scene_cards.json": "4e81165e3fa3"
 },
-"rev": 63
+"rev": 64
 }
