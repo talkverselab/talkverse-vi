@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
+import '../core/ui_lang.dart';
 
 import '../core/app_prefs.dart';
 import '../core/platform.dart';
@@ -380,7 +381,7 @@ class _ControlBar extends StatelessWidget {
       const SizedBox(width: 4),
       chip('베트남어', true, null, fixed: true),
       chip('독음', showRead, onRead),
-      chip('한국어', showKo, onKo),
+      chip(UiLang.code == 'ko' ? '한국어' : '뜻', showKo, onKo),
       const SizedBox(width: 8),
       ValueListenableBuilder<bool>(
         valueListenable: AppPrefs.showCum,

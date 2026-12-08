@@ -128,7 +128,9 @@ class _MapCanvas extends StatelessWidget {
               ),
               for (final p in places)
                 Positioned(
-                  left: p.x * c.maxWidth - pin / 2,
+                  // 이름표가 두 줄까지 들어가는 폭(핀의 2.6배)을 주고, 지도 밖으로 나가지 않게 당긴다
+                  left: (p.x * c.maxWidth - pin * 1.3).clamp(0.0, (c.maxWidth - pin * 2.6).clamp(0.0, double.infinity)),
+                  width: pin * 2.6,
                   top: p.y * c.maxHeight - pin * 1.25,
                   child: _Pin(place: p, size: pin, on: p.id == selected, done: doneCount?[p.id] ?? p.episodes.where(done.contains).length, onTap: () => onTap(p)),
                 ),
@@ -198,7 +200,7 @@ class _Pin extends StatelessWidget {
             Container(
               padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
               decoration: BoxDecoration(color: AppTheme.paper.withValues(alpha: 0.92), borderRadius: BorderRadius.circular(10)),
-              constraints: BoxConstraints(maxWidth: size * 1.7),
+              constraints: BoxConstraints(maxWidth: size * 2.6),
               child: Text(place.name, maxLines: 2, textAlign: TextAlign.center, style: TextStyle(fontSize: (size * 0.24).clamp(10.0, 13.0), height: 1.15, fontWeight: FontWeight.w800, color: color)),
             ),
           ]),

@@ -282,7 +282,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
                           fit: BoxFit.scaleDown,
                           alignment: Alignment.centerLeft,
                           child: Text(
-                            isRef(ls) ? tr('참고') : trf('{0}회', [n]),
+                            isRef(ls) ? tr('참고') : _sessionLabel(n),
                             maxLines: 1,
                             style: const TextStyle(
                               fontSize: 13,
@@ -416,7 +416,7 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
       backgroundColor: _C.washi,
       appBar: AppBar(
         title: Text(
-          'S${sensePos(all, lv)} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${UiLang.tr(ls['title'] as String? ?? '')}',
+          'S${sensePos(all, lv)} · ${isRef ? tr('참고') : _sessionLabel(n)}  ${UiLang.tr(ls['title'] as String? ?? '')}',
           overflow: TextOverflow.ellipsis,
         ),
       ),
@@ -696,8 +696,9 @@ class _Memorize extends StatelessWidget {
                       Text.rich(
                         TextSpan(
                           style: koStyle,
+                          // 번역 화면: 색 표시가 살아 있는 문장 번역을 쓴다(조각마다 따로 옮기면 뜻이 끊긴다)
                           children: markedSpans(
-                            sentences[i]['ko'] as String,
+                            UiLang.trWord(sentences[i]['ko'] as String),
                             koStyle,
                           ),
                         ),
@@ -911,4 +912,7 @@ class _LessonVideoState extends State<LessonVideo> {
 }
 
 /// 「3/10회 마침」 — 따로 둔 까닭: 화면 문구 뽑기 도구가 틀로 잡게.
+/// 「1회」 — 화면 언어 묶음의 「{0}회」 번역에 번호를 끼운다(그냥 「1회」로 넘기면 번역 화면에서 한글뿐인 글로 보고 숨긴다).
+String _sessionLabel(Object n) => UiLang.tr('{0}회').replaceAll('{0}', '$n');
+
 String _doneLabel(int a, int b) => '$a/$b회 마침';

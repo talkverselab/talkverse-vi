@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../core/theme.dart';
+import '../core/ui_lang.dart';
 
 /// 조음 위치 6곳.
 enum Artic { lips, teeth, alveolar, retroflex, palate, velum, glottis }
@@ -22,7 +23,8 @@ class MouthSection extends StatelessWidget {
 
   static Map<Artic, String> _labels() => {
         Artic.lips: '입술',
-        Artic.teeth: '이',
+        // 한 글자 「이」는 낱말 뜻(này)·독음과 겹쳐서 화면 문구 표에 넣지 않는다
+        Artic.teeth: UiLang.code == 'ko' ? '\uC774' : UiLang.tr('이(치아)'),
         Artic.alveolar: '잇몸',
         Artic.retroflex: '잇몸 뒤',
         Artic.palate: '센입천장',
