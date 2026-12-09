@@ -255,7 +255,7 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
               Text('${u.glyph} · ${u.group == 'tone' ? '성조 ${u.name}' : u.group == 'final' ? '끝소리' : u.name}',
                   style: const TextStyle(fontSize: 17, fontWeight: FontWeight.bold, color: AppTheme.accentInk)),
               const SizedBox(height: 2),
-              Text('IPA [${u.ipa(_south)}] · ${_south ? '남부' : '북부'}',
+              Text('IPA [${u.ipa(_south)}] · ${UiLang.tr(_south ? '남부' : '북부')}',
                   style: TextStyle(fontSize: 12, color: AppTheme.ink2, fontFamily: AppTheme.mono)),
             ]),
           ),

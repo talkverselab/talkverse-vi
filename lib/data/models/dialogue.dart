@@ -143,7 +143,8 @@ class Dialogue {
       scene: j['scene'] as String? ?? '',
       sceneF: j['scene_f'] as String?,
       id: n,
-      topic: _placeLabel[j['place']] ?? (j['place'] as String? ?? ''),
+      // 표에 없는 영문 장소 id(street·store…)는 내부 이름이라 보이지 않게 한다
+      topic: _placeLabel[j['place']] ?? (RegExp(r'^[a-z_]+$').hasMatch(j['place'] as String? ?? '') ? '' : (j['place'] as String? ?? '')),
       title: j['title'] as String? ?? '',
       twist: tw == null ? '' : (tw['ko'] as String? ?? ''),
       targets: ((j['expressions'] as List<dynamic>?) ?? const []).map((e) => e.toString()).toList(growable: false),
