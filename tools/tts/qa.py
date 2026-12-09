@@ -11,6 +11,66 @@ MIN = float(os.environ.get('QA_MIN', '0.72'))   # 합격선(uk 2026-11-23 바뀐
 norm = lambda s: re.sub(r'[\W_]+', '', s.lower(), flags=re.U)   # 베트남어: 성조 부호 포함 소문자, 공백·문장부호 제거
 
 
+# 받아쓰기가 숫자로 적은 말(300.000·18·25k)을 베트남어 읽기 후보 여럿으로 바꿔 원문과 가장 가까운 쪽으로 견준다(uk 12-09 14:20, ko 본보기).
+_D = 'không một hai ba bốn năm sáu bảy tám chín'.split()
+_STYLES = [dict(th=th, ten=ten, one=one, four=four, five=five, le=le)
+           for th in ('ngàn', 'nghìn') for ten in ('mươi', 'chục', '') for one in ('mốt', 'một')
+           for four in ('tư', 'bốn') for five in ('lăm', 'năm') for le in ('lẻ', 'linh')]
+
+
+def _three(n, full, S):
+    h, t, u = n // 100, n // 10 % 10, n % 10; w = []
+    if h or full:
+        w += [_D[h], 'trăm']
+    if t == 0:
+        if u:
+            w += ([S['le']] if (h or full) else []) + [_D[u]]
+    elif t == 1:
+        w += ['mười'] + (['lăm' if u == 5 else _D[u]] if u else [])
+    else:
+        w += [_D[t]]
+        if u == 0:
+            w += ['mươi' if S['ten'] == '' else S['ten']]
+        else:
+            w += ([S['ten']] if S['ten'] else []) + [{1: S['one'], 4: S['four'], 5: S['five']}.get(u, _D[u])]
+    return w
+
+
+def _read(n, S):
+    if n == 0:
+        return 'không'
+    w = []; groups = []
+    while n:
+        groups.append(n % 1000); n //= 1000
+    names = ['', S['th'], 'triệu', 'tỷ']
+    for i in range(len(groups) - 1, -1, -1):
+        g = groups[i]
+        if g == 0:
+            continue
+        w += _three(g, i < len(groups) - 1, S) + ([names[i]] if i < len(names) and names[i] else [])
+    return ' '.join(w)
+
+
+def _cands(tok):
+    k = tok.lower().endswith('k'); d = re.sub(r'[.,]', '', tok.rstrip('kK'))
+    if not d.isdigit() or len(d) > 12:
+        return [tok]
+    n = int(d) * (1000 if k else 1)
+    return sorted({_read(n, S) for S in _STYLES})
+
+
+def num_best(heard, want):
+    toks = re.split(r'(\d{1,3}(?:[.,]\d{3})+|\d+[kK]?)', heard)
+    if len(toks) == 1:
+        return difflib.SequenceMatcher(None, want, norm(heard)).ratio()
+    out = ''
+    for i, t in enumerate(toks):          # 숫자마다 앞쪽을 고정한 채 원문에 가장 가까운 읽기를 고른다
+        if i % 2 == 0:
+            out += t; continue
+        out += max(_cands(t), key=lambda c: difflib.SequenceMatcher(None, want, norm(out + ' ' + c + ' ' + ''.join(toks[i + 1:]))).ratio()) + ' '
+    return max(difflib.SequenceMatcher(None, want, norm(heard)).ratio(), difflib.SequenceMatcher(None, want, norm(out)).ratio())
+
+
 def dur(f):
     return float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f], capture_output=True, text=True).stdout or 0)
 
@@ -29,8 +89,8 @@ def score(f, text):
         return 0.0, d
     if n <= 1:                            # 한 음절은 받아쓰기를 믿을 수 없다 — 길이만 본다
         return (1.0 if d <= 2.0 else 0.0), d
-    g = norm(mlx_whisper.transcribe(f, path_or_hf_repo=M, language='vi', condition_on_previous_text=False)['text'])
-    return difflib.SequenceMatcher(None, w, g).ratio(), d
+    g = mlx_whisper.transcribe(f, path_or_hf_repo=M, language='vi', condition_on_previous_text=False)['text']
+    return num_best(g, w), d
 
 
 def main():
