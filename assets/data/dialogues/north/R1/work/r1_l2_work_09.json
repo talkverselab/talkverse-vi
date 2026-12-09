@@ -1,0 +1,390 @@
+{
+ "id": "r1_l2_work_09",
+ "region": "R1",
+ "variant": "north",
+ "place": "직장",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "사무실 에어컨 온도",
+ "emoji": "💼",
+ "scene": "사무실 에어컨 온도. 함께 나오는 사람은 옆자리 동료.",
+ "speakers": {
+  "A": "{name}",
+  "B": "옆자리 동료"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "lạnh run",
+  "tăng lên",
+  "thay đổi",
+  "chịu không nổi",
+  "quyết định"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Bạn ơi, bạn có thấy lạnh không?",
+   "rd": "반 어이, 반 꼬 터이 란 콩?",
+   "ko": "저기, 안 추워?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "lạnh",
+     "lạnh",
+     "란"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Không, tôi thấy mát mà.",
+   "rd": "콩, 또이 터이 맛 마.",
+   "ko": "아니, 나는 시원한데.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "mát",
+     "mát",
+     "맛"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Tôi lạnh run luôn này. Điều hòa mấy độ thế?",
+   "rd": "또이 란 준 루온 나이. 디에우 화 머이 도 테?",
+   "ko": "나는 덜덜 떨려. 에어컨이 몇 도야?",
+   "note": "",
+   "tags": [
+    "expr:lạnh run"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "lạnh",
+     "lạnh",
+     "란"
+    ],
+    [
+     "Điều",
+     "điều",
+     "디에우"
+    ],
+    [
+     "hòa",
+     "hòa",
+     "화"
+    ],
+    [
+     "độ",
+     "độ",
+     "도"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Mười tám độ.",
+   "rd": "므어이 땀 도.",
+   "ko": "18도.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "độ",
+     "độ",
+     "도"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Mười tám? Tăng lên chút được không?",
+   "rd": "므어이 땀? 땅 렌 쭛 득 콩?",
+   "ko": "18도? 좀 올리면 안 돼?",
+   "note": "",
+   "tags": [
+    "expr:tăng lên"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tăng",
+     "tăng",
+     "땅"
+    ],
+    [
+     "chút",
+     "chút",
+     "쭛"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Tăng lên thì tôi nóng, làm không nổi.",
+   "rd": "땅 렌 티 또이 농, 람 콩 노이.",
+   "ko": "올리면 내가 더워서 일을 못 해.",
+   "note": "",
+   "tags": [
+    "expr:tăng lên"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tăng",
+     "tăng",
+     "땅"
+    ],
+    [
+     "nóng",
+     "nóng",
+     "농"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "nổi",
+     "nổi",
+     "노이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Còn tôi lạnh, chịu không nổi.",
+   "rd": "꼰 또이 란, 찌우 콩 노이.",
+   "ko": "나는 추워서 못 견디겠어.",
+   "note": "",
+   "tags": [
+    "expr:chịu không nổi"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "lạnh",
+     "lạnh",
+     "란"
+    ],
+    [
+     "chịu",
+     "chịu",
+     "찌우"
+    ],
+    [
+     "nổi",
+     "nổi",
+     "노이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Thế hai mươi lăm độ nhé?",
+   "rd": "테 하이 므어이 람 도 녜?",
+   "ko": "그럼 25도로 할까?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mươi",
+     "mươi",
+     "므어이"
+    ],
+    [
+     "lăm độ",
+     "lăm độ",
+     "람 도"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Được, cảm ơn bạn.",
+   "rd": "득, 깜 언 반.",
+   "ko": "좋아, 고마워.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "cảm ơn",
+     "cảm ơn",
+     "깜 언"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Đùa thôi. Hai mươi độ, không thay đổi nữa.",
+   "rd": "두어 토이. 하이 므어이 도, 콩 타이 도이 느어.",
+   "ko": "농담이야. 20도, 더는 안 바꿔.",
+   "note": "",
+   "tags": [
+    "expr:thay đổi"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đùa",
+     "đùa",
+     "두어"
+    ],
+    [
+     "mươi độ",
+     "mươi độ",
+     "므어이 도"
+    ],
+    [
+     "thay đổi",
+     "thay đổi",
+     "타이 도이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Thôi được. Thế tôi quyết định mặc áo khoác, đội mũ, quấn khăn.",
+   "rd": "토이 득. 테 또이 꾸엣 딘 막 아오 코악, 도이 무, 꾸언 칸.",
+   "ko": "알았어. 그럼 나는 겉옷을 입고 모자를 쓰고 목도리를 두르기로 정했어.",
+   "note": "",
+   "tags": [
+    "expr:quyết định"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "quyết định",
+     "quyết định",
+     "꾸엣 딘"
+    ],
+    [
+     "mặc",
+     "mặc",
+     "막"
+    ],
+    [
+     "áo khoác",
+     "áo khoác",
+     "아오 코악"
+    ],
+    [
+     "đội",
+     "đội",
+     "도이"
+    ],
+    [
+     "mũ",
+     "mũ",
+     "무"
+    ],
+    [
+     "quấn khăn",
+     "quấn khăn",
+     "꾸언 칸"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Nhìn bạn giống đi Đà Lạt ghê. Thôi, hai mươi hai độ đấy.",
+   "rd": "년 반 종 디 다 랏 게. 토이, 하이 므어이 하이 도 더이.",
+   "ko": "너 꼭 달랏에 가는 사람 같다. 됐어, 22도로 해 줄게.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Nhìn",
+     "nhìn",
+     "년"
+    ],
+    [
+     "giống",
+     "giống",
+     "종"
+    ],
+    [
+     "Đà Lạt",
+     "đà lạt",
+     "다 랏"
+    ],
+    [
+     "mươi",
+     "mươi",
+     "므어이"
+    ],
+    [
+     "độ",
+     "độ",
+     "도"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

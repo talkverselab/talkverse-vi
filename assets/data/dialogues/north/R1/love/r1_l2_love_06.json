@@ -1,0 +1,388 @@
+{
+ "id": "r1_l2_love_06",
+ "region": "R1",
+ "variant": "north",
+ "place": "연애",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "오토바이 뒤에 처음 탄 날",
+ "emoji": "💕",
+ "scene": "오토바이 뒤에 처음 탄 날. 함께 나오는 사람은 오토바이를 태워 주는 사람.",
+ "speakers": {
+  "A": "{name}",
+  "B": "오토바이를 태워 주는 사람"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "mũ bảo hiểm",
+  "không sao",
+  "vịn",
+  "chậm chậm thôi",
+  "sát rạt"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Lên xe đi anh. Đội mũ bảo hiểm vào.",
+   "rd": "렌 쎄 디 안. 도이 무 바오 히엠 바오.",
+   "ko": "타요. 헬멧을 써요.",
+   "note": "",
+   "tags": [
+    "expr:mũ bảo hiểm"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đội",
+     "đội",
+     "도이"
+    ],
+    [
+     "mũ bảo hiểm",
+     "mũ bảo hiểm",
+     "무 바오 히엠"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Lên xe đi em. Đội mũ bảo hiểm vào.",
+   "rd_f": "렌 쎄 디 엠. 도이 무 바오 히엠 바오."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Anh chưa ngồi xe máy lần nào hết.",
+   "rd": "안 쯔어 응오이 쎄 마이 런 나오 헷.",
+   "ko": "오토바이는 한 번도 안 타 봤어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "xe máy",
+     "xe máy",
+     "쎄 마이"
+    ],
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Em chưa ngồi xe máy lần nào hết.",
+   "rd_f": "엠 쯔어 응오이 쎄 마이 런 나오 헷."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Không sao, em chạy chậm thôi.",
+   "rd": "콩 싸오, 엠 짜이 쩜 토이.",
+   "ko": "괜찮아요, 천천히 갈게요.",
+   "note": "",
+   "tags": [
+    "expr:không sao"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ],
+    [
+     "chậm",
+     "chậm",
+     "쩜"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Không sao, anh chạy chậm thôi.",
+   "rd_f": "콩 싸오, 안 짜이 쩜 토이."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Tay anh để đâu đây?",
+   "rd": "따이 안 데 더우 더이?",
+   "ko": "손은 어디에 둬요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "đâu đây",
+     "đâu đây",
+     "더우 더이"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Tay em để đâu đây?",
+   "rd_f": "따이 엠 데 더우 더이?"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Vịn vai em cũng được, ôm eo cũng được.",
+   "rd": "빈 바이 엠 꿍 득, 옴 애오 꿍 득.",
+   "ko": "어깨를 잡아도 되고 허리를 잡아도 돼요.",
+   "note": "",
+   "tags": [
+    "expr:vịn"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Vịn",
+     "vịn",
+     "빈"
+    ],
+    [
+     "ôm",
+     "ôm",
+     "옴"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Vịn vai anh cũng được, ôm eo cũng được.",
+   "rd_f": "빈 바이 안 꿍 득, 옴 애오 꿍 득."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Thế anh vịn vai nhé.",
+   "rd": "테 안 빈 바이 녜.",
+   "ko": "그럼 어깨를 잡을게요.",
+   "note": "",
+   "tags": [
+    "expr:vịn"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "vịn",
+     "vịn",
+     "빈"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Thế em vịn vai nhé.",
+   "rd_f": "테 엠 빈 바이 녜.",
+   "emoji": "😊"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Rồi, đi nhé!",
+   "rd": "조이, 디 녜!",
+   "ko": "자, 가요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Á! Chậm chậm thôi em ơi!",
+   "rd": "아! 쩜 쩜 토이 엠 어이!",
+   "ko": "아! 천천히요!",
+   "note": "",
+   "tags": [
+    "expr:chậm chậm thôi"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Á",
+     "á",
+     "아"
+    ],
+    [
+     "Chậm",
+     "chậm",
+     "쩜"
+    ],
+    [
+     "chậm",
+     "chậm",
+     "쩜"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Á! Chậm chậm thôi anh ơi!",
+   "rd_f": "아! 쩜 쩜 토이 안 어이!"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Mới hai mươi cây số một giờ mà.",
+   "rd": "머이 하이 므어이 꺼이 쏘 못 저 마.",
+   "ko": "이제 시속 20킬로인데요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "mươi",
+     "mươi",
+     "므어이"
+    ],
+    [
+     "cây số",
+     "cây số",
+     "꺼이 쏘"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "저"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Sao xe nào cũng chạy sát rạt thế?",
+   "rd": "싸오 쎄 나오 꿍 짜이 쌋 잣 테?",
+   "ko": "왜 오토바이가 다 이렇게 바짝 붙어서 가요?",
+   "note": "",
+   "tags": [
+    "expr:sát rạt"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ],
+    [
+     "sát",
+     "sát",
+     "쌋"
+    ],
+    [
+     "rạt",
+     "rạt",
+     "잣"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Sài Gòn mà. Ơ, sao giờ anh ôm eo rồi?",
+   "rd": "싸이 곤 마. 어, 싸오 저 안 옴 애오 조이?",
+   "ko": "사이공이잖아요. 어, 왜 이제는 허리를 잡아요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Sài Gòn",
+     "sài gòn",
+     "싸이 곤"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "저"
+    ],
+    [
+     "ôm",
+     "ôm",
+     "옴"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Sài Gòn mà. Ơ, sao giờ em ôm eo rồi?",
+   "rd_f": "싸이 곤 마. 어, 싸오 저 엠 옴 애오 조이?"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Tại… sợ quá. Đừng có cười!",
+   "rd": "따이… 써 꽈. 등 꼬 끄어이!",
+   "ko": "그게… 너무 무서워서요. 웃지 마요!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "sợ",
+     "sợ",
+     "써"
+    ],
+    [
+     "Đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "cười",
+     "cười",
+     "끄어이"
+    ]
+   ],
+   "emotion": "cheerful"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "오토바이를 태워 주는 사람(남자)"
+ },
+ "b_gender_f": "male"
+}

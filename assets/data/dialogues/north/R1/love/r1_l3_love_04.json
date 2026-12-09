@@ -1,0 +1,851 @@
+{
+ "id": "r1_l3_love_04",
+ "region": "R1",
+ "variant": "north",
+ "place": "연애",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "선물 고르는 걸 도와줌",
+ "emoji": "💕",
+ "scene": "선물 고르는 걸 도와줌. 함께 나오는 사람은 선물 가게에서 만난 점원.",
+ "speakers": {
+  "A": "{name}",
+  "B": "선물 가게에서 만난 점원"
+ },
+ "register": "casual",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "phụ nữ",
+  "ý nghĩa",
+  "yêu thích",
+  "quả tim",
+  "cửa hàng",
+  "duy nhất",
+  "thuyết phục",
+  "bất kỳ"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Chào anh. Anh tìm quà cho ai thế? Cửa hàng em có đủ thứ hết.",
+   "rd": "짜오 안. 안 띰 꽈 쪼 아이 테? 끄어 항 엠 꼬 두 트 헷.",
+   "ko": "어서 오세요. 누구한테 줄 선물을 찾으세요? 우리 가게에는 없는 게 없어요.",
+   "note": "",
+   "tags": [
+    "expr:cửa hàng"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chào",
+     "chào",
+     "짜오"
+    ],
+    [
+     "tìm",
+     "tìm",
+     "띰"
+    ],
+    [
+     "quà",
+     "quà",
+     "꽈"
+    ],
+    [
+     "Cửa hàng",
+     "cửa hàng",
+     "끄어 항"
+    ],
+    [
+     "đủ",
+     "đủ",
+     "두"
+    ],
+    [
+     "thứ",
+     "thứ",
+     "트"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Chào em. Em tìm quà cho ai thế? Cửa hàng anh có đủ thứ hết.",
+   "rd_f": "짜오 엠. 엠 띰 꽈 쪼 아이 테? 끄어 항 안 꼬 두 트 헷."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Anh tìm quà sinh nhật cho mẹ. Mà anh không biết phụ nữ lớn tuổi thích gì.",
+   "rd": "안 띰 꽈 씬 녓 쪼 메. 마 안 콩 비엣 푸 느 런 뚜오이 틱 지.",
+   "ko": "엄마 생신 선물을 찾고 있어요. 그런데 나이 드신 여자분들이 뭘 좋아하시는지 모르겠어요.",
+   "note": "",
+   "tags": [
+    "expr:phụ nữ"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "tìm",
+     "tìm",
+     "띰"
+    ],
+    [
+     "quà",
+     "quà",
+     "꽈"
+    ],
+    [
+     "sinh nhật",
+     "sinh nhật",
+     "씬 녓"
+    ],
+    [
+     "mẹ",
+     "mẹ",
+     "메"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "phụ nữ",
+     "phụ nữ",
+     "푸 느"
+    ],
+    [
+     "lớn tuổi",
+     "lớn tuổi",
+     "런 뚜오이"
+    ],
+    [
+     "thích",
+     "thích",
+     "틱"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Em tìm quà sinh nhật cho mẹ. Mà em không biết phụ nữ lớn tuổi thích gì.",
+   "rd_f": "엠 띰 꽈 씬 녓 쪼 메. 마 엠 콩 비엣 푸 느 런 뚜오이 틱 지."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Mẹ anh có màu nào yêu thích không?",
+   "rd": "메 안 꼬 마우 나오 이에우 틱 콩?",
+   "ko": "어머니께서 좋아하시는 색이 있어요?",
+   "note": "",
+   "tags": [
+    "expr:yêu thích"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Mẹ",
+     "mẹ",
+     "메"
+    ],
+    [
+     "màu",
+     "màu",
+     "마우"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "yêu",
+     "yêu",
+     "이에우"
+    ],
+    [
+     "thích",
+     "thích",
+     "틱"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Mẹ em có màu nào yêu thích không?",
+   "rd_f": "메 엠 꼬 마우 나오 이에우 틱 콩?",
+   "emoji": "😌"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Hình như màu tím. Mẹ có cái váy tím mặc mãi luôn.",
+   "rd": "힌 느 마우 띰. 메 꼬 까이 바이 띰 막 마이 루온.",
+   "ko": "보라색인 것 같아요. 엄마한테 보라색 치마가 있는데 늘 입으세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hình như",
+     "hình như",
+     "힌 느"
+    ],
+    [
+     "màu",
+     "màu",
+     "마우"
+    ],
+    [
+     "tím",
+     "tím",
+     "띰"
+    ],
+    [
+     "Mẹ",
+     "mẹ",
+     "메"
+    ],
+    [
+     "váy",
+     "váy",
+     "바이"
+    ],
+    [
+     "tím",
+     "tím",
+     "띰"
+    ],
+    [
+     "mặc",
+     "mặc",
+     "막"
+    ],
+    [
+     "mãi",
+     "mãi",
+     "마이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Thế anh xem cái khăn lụa này. Màu sắc nhẹ nhàng, hợp với váy tím lắm.",
+   "rd": "테 안 쌤 까이 칸 루어 나이. 마우 싹 녜 낭, 헙 버이 바이 띰 람.",
+   "ko": "그럼 이 비단 스카프를 보세요. 색이 은은해서 보라색 치마하고 아주 잘 어울려요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "khăn",
+     "khăn",
+     "칸"
+    ],
+    [
+     "lụa",
+     "lụa",
+     "루어"
+    ],
+    [
+     "Màu sắc",
+     "màu sắc",
+     "마우 싹"
+    ],
+    [
+     "nhẹ nhàng",
+     "nhẹ nhàng",
+     "녜 낭"
+    ],
+    [
+     "hợp",
+     "hợp",
+     "헙"
+    ],
+    [
+     "váy",
+     "váy",
+     "바이"
+    ],
+    [
+     "tím",
+     "tím",
+     "띰"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Thế em xem cái khăn lụa này. Màu sắc nhẹ nhàng, hợp với váy tím lắm.",
+   "rd_f": "테 엠 쌤 까이 칸 루어 나이. 마우 싹 녜 낭, 헙 버이 바이 띰 람."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Đẹp đấy. Mà khăn thì mẹ anh có nhiều rồi.",
+   "rd": "뎁 더이. 마 칸 티 메 안 꼬 니에우 조이.",
+   "ko": "예쁘네요. 그런데 스카프는 엄마가 이미 많이 갖고 계세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đẹp",
+     "đẹp",
+     "뎁"
+    ],
+    [
+     "khăn",
+     "khăn",
+     "칸"
+    ],
+    [
+     "mẹ",
+     "mẹ",
+     "메"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Đẹp đấy. Mà khăn thì mẹ em có nhiều rồi.",
+   "rd_f": "뎁 더이. 마 칸 티 메 엠 꼬 니에우 조이."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Thế cái hộp gỗ hình trái tim này thì sao? Bên trong để được nhẫn với hoa tai.",
+   "rd": "테 까이 홉 고 힌 짜이 띰 나이 티 싸오? 벤 쫑 데 득 년 버이 화 따이.",
+   "ko": "그럼 이 하트 모양 나무 상자는 어때요? 안에 반지랑 귀걸이를 넣을 수 있어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hộp",
+     "hộp",
+     "홉"
+    ],
+    [
+     "gỗ",
+     "gỗ",
+     "고"
+    ],
+    [
+     "hình",
+     "hình",
+     "힌"
+    ],
+    [
+     "trái tim",
+     "trái tim",
+     "짜이 띰"
+    ],
+    [
+     "Bên",
+     "bên",
+     "벤"
+    ],
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "nhẫn",
+     "nhẫn",
+     "년"
+    ],
+    [
+     "hoa tai",
+     "hoa tai",
+     "화 따이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Dễ thương ghê. Cái này có ý nghĩa gì đặc biệt không?",
+   "rd": "제 트엉 게. 까이 나이 꼬 이 응이아 지 닥 비엣 콩?",
+   "ko": "정말 귀엽네요. 이건 무슨 특별한 뜻이 있어요?",
+   "note": "",
+   "tags": [
+    "expr:ý nghĩa"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Dễ",
+     "dễ",
+     "제"
+    ],
+    [
+     "thương",
+     "thương",
+     "트엉"
+    ],
+    [
+     "ý nghĩa",
+     "ý nghĩa",
+     "이 응이아"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ],
+    [
+     "đặc biệt",
+     "đặc biệt",
+     "닥 비엣"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Có chứ. Mỗi cái làm bằng một mảnh gỗ riêng, nên cái nào cũng là duy nhất.",
+   "rd": "꼬 쯔. 모이 까이 람 방 못 만 고 지엥, 넨 까이 나오 꿍 라 주이 녓.",
+   "ko": "있죠. 하나하나를 서로 다른 나무 조각으로 만들어서 어느 것이든 세상에 하나뿐이에요.",
+   "note": "",
+   "tags": [
+    "expr:duy nhất"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Mỗi",
+     "mỗi",
+     "모이"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "bằng",
+     "bằng",
+     "방"
+    ],
+    [
+     "mảnh",
+     "mảnh",
+     "만"
+    ],
+    [
+     "gỗ",
+     "gỗ",
+     "고"
+    ],
+    [
+     "riêng",
+     "riêng",
+     "지엥"
+    ],
+    [
+     "nên",
+     "nên",
+     "넨"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "duy nhất",
+     "duy nhất",
+     "주이 녓"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Nghe hay nhỉ. Mà bốn trăm nghìn thì hơi đắt.",
+   "rd": "응에 하이 니. 마 본 짬 응인 티 허이 닷.",
+   "ko": "그럴듯하네요. 그런데 40만 동은 좀 비싸요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "trăm",
+     "trăm",
+     "짬"
+    ],
+    [
+     "nghìn",
+     "nghìn",
+     "응인"
+    ],
+    [
+     "hơi",
+     "hơi",
+     "허이"
+    ],
+    [
+     "đắt",
+     "đắt",
+     "닷"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Anh nghĩ xem, quà cho mẹ mà. Bất kỳ người mẹ nào nhận cũng cảm động hết.",
+   "rd": "안 응이 쌤, 꽈 쪼 메 마. 벗 끼 응어이 메 나오 년 꿍 깜 동 헷.",
+   "ko": "생각해 보세요, 어머니께 드릴 선물이잖아요. 어느 어머니든 받으면 다 감동하세요.",
+   "note": "",
+   "tags": [
+    "expr:bất kỳ"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "nghĩ",
+     "nghĩ",
+     "응이"
+    ],
+    [
+     "quà",
+     "quà",
+     "꽈"
+    ],
+    [
+     "mẹ",
+     "mẹ",
+     "메"
+    ],
+    [
+     "Bất kỳ",
+     "bất kỳ",
+     "벗 끼"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "mẹ",
+     "mẹ",
+     "메"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "nhận",
+     "nhận",
+     "년"
+    ],
+    [
+     "cảm động",
+     "cảm động",
+     "깜 동"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Em nghĩ xem, quà cho mẹ mà. Bất kỳ người mẹ nào nhận cũng cảm động hết.",
+   "rd_f": "엠 응이 쌤, 꽈 쪼 메 마. 벗 끼 응어이 메 나오 년 꿍 깜 동 헷."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Em thuyết phục giỏi ghê. Thế em có khắc tên lên được không?",
+   "rd": "엠 투엣 푹 조이 게. 테 엠 꼬 칵 뗀 렌 득 콩?",
+   "ko": "설득을 정말 잘하시네요. 그럼 이름을 새겨 줄 수 있어요?",
+   "note": "",
+   "tags": [
+    "expr:thuyết phục"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "thuyết phục",
+     "thuyết phục",
+     "투엣 푹"
+    ],
+    [
+     "giỏi",
+     "giỏi",
+     "조이"
+    ],
+    [
+     "khắc",
+     "khắc",
+     "칵"
+    ],
+    [
+     "tên",
+     "tên",
+     "뗀"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Anh thuyết phục giỏi ghê. Thế anh có khắc tên lên được không?",
+   "rd_f": "안 투엣 푹 조이 게. 테 안 꼬 칵 뗀 렌 득 콩?",
+   "emoji": "🥰"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Được, khắc miễn phí. Anh muốn khắc chữ gì?",
+   "rd": "득, 칵 미엔 피. 안 무온 칵 쯔 지?",
+   "ko": "그럼요, 공짜로 새겨 드려요. 무슨 글자를 새길까요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "khắc",
+     "khắc",
+     "칵"
+    ],
+    [
+     "miễn phí",
+     "miễn phí",
+     "미엔 피"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "khắc",
+     "khắc",
+     "칵"
+    ],
+    [
+     "chữ",
+     "chữ",
+     "쯔"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Được, khắc miễn phí. Em muốn khắc chữ gì?",
+   "rd_f": "득, 칵 미엔 피. 엠 무온 칵 쯔 지?"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Khắc là “Con thương mẹ”. Mà khắc tiếng Việt thì mẹ anh đọc không hiểu.",
+   "rd": "칵 라 “꼰 트엉 메”. 마 칵 띠엥 비엣 티 메 안 덥 콩 히에우.",
+   "ko": "“Con thương mẹ”라고 새겨 주세요. 그런데 베트남어로 새기면 엄마가 읽어도 모르실 거예요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Khắc",
+     "khắc",
+     "칵"
+    ],
+    [
+     "Con thương",
+     "con thương",
+     "꼰 트엉"
+    ],
+    [
+     "mẹ",
+     "mẹ",
+     "메"
+    ],
+    [
+     "khắc",
+     "khắc",
+     "칵"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "Việt",
+     "việt",
+     "비엣"
+    ],
+    [
+     "mẹ",
+     "mẹ",
+     "메"
+    ],
+    [
+     "đọc",
+     "đọc",
+     "덥"
+    ],
+    [
+     "hiểu",
+     "hiểu",
+     "히에우"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Khắc là “Con thương mẹ”. Mà khắc tiếng Việt thì mẹ em đọc không hiểu.",
+   "rd_f": "칵 라 “꼰 트엉 메”. 마 칵 띠엥 비엣 티 메 엠 덥 콩 히에우."
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Thế mới quý. Mẹ hỏi thì anh gọi điện giải thích, thế là có cớ nói chuyện với mẹ lâu hơn.",
+   "rd": "테 머이 꾸이. 메 호이 티 안 고이 디엔 자이 틱, 테 라 꼬 꺼 노이 쭈옌 버이 메 러우 헌.",
+   "ko": "그래서 더 귀한 거예요. 어머니께서 물어보시면 전화로 설명해 드리세요. 그러면 어머니와 더 오래 이야기할 핑계가 생기잖아요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "quý",
+     "quý",
+     "꾸이"
+    ],
+    [
+     "Mẹ",
+     "mẹ",
+     "메"
+    ],
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ],
+    [
+     "gọi",
+     "gọi",
+     "고이"
+    ],
+    [
+     "điện",
+     "điện",
+     "디엔"
+    ],
+    [
+     "giải thích",
+     "giải thích",
+     "자이 틱"
+    ],
+    [
+     "cớ",
+     "cớ",
+     "꺼"
+    ],
+    [
+     "nói chuyện",
+     "nói chuyện",
+     "노이 쭈옌"
+    ],
+    [
+     "mẹ",
+     "mẹ",
+     "메"
+    ],
+    [
+     "lâu",
+     "lâu",
+     "러우"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Thế mới quý. Mẹ hỏi thì em gọi điện giải thích, thế là có cớ nói chuyện với mẹ lâu hơn.",
+   "rd_f": "테 머이 꾸이. 메 호이 티 엠 고이 디엔 자이 틱, 테 라 꼬 꺼 노이 쭈옌 버이 메 러우 헌."
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Trời, em không chỉ bán quà mà còn bán luôn cảm xúc. Anh lấy hai cái!",
+   "rd": "쩌이, 엠 콩 찌 반 꽈 마 꼰 반 루온 깜 쑥. 안 러이 하이 까이!",
+   "ko": "세상에, 선물만 파는 게 아니라 감동까지 파시네요. 두 개 주세요!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "không chỉ",
+     "không chỉ",
+     "콩 찌"
+    ],
+    [
+     "bán",
+     "bán",
+     "반"
+    ],
+    [
+     "quà",
+     "quà",
+     "꽈"
+    ],
+    [
+     "mà còn",
+     "mà còn",
+     "마 꼰"
+    ],
+    [
+     "bán",
+     "bán",
+     "반"
+    ],
+    [
+     "cảm xúc",
+     "cảm xúc",
+     "깜 쑥"
+    ],
+    [
+     "lấy",
+     "lấy",
+     "러이"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Trời, anh không chỉ bán quà mà còn bán luôn cảm xúc. Em lấy hai cái!",
+   "rd_f": "쩌이, 안 콩 찌 반 꽈 마 꼰 반 루온 깜 쑥. 엠 러이 하이 까이!"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "선물 가게에서 만난 점원(남자)"
+ },
+ "b_gender_f": "male"
+}

@@ -1,0 +1,939 @@
+{
+ "id": "r1_l3_shop_08",
+ "region": "R1",
+ "variant": "north",
+ "place": "쇼핑·맛집",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "편의점 계산대",
+ "emoji": "🛍️",
+ "scene": "편의점 계산대. 함께 나오는 사람은 편의점 점원.",
+ "speakers": {
+  "A": "{name}",
+  "B": "편의점 점원"
+ },
+ "register": "polite",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "tủ",
+  "thùng",
+  "hai trăm",
+  "chứa",
+  "rác",
+  "sạch sẽ",
+  "bất cứ",
+  "mau"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Em ơi, tính tiền giúp anh. Một chai nước, một ổ bánh mì với hộp sữa chua.",
+   "rd": "엠 어이, 띤 띠엔 줍 안. 못 짜이 느억, 못 오 반 미 버이 홉 스어 쭈어.",
+   "ko": "저기요, 계산해 주세요. 물 한 병, 빵 하나, 그리고 요구르트 한 통이에요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tính",
+     "tính",
+     "띤"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "띠엔"
+    ],
+    [
+     "giúp",
+     "giúp",
+     "줍"
+    ],
+    [
+     "nước",
+     "nước",
+     "느억"
+    ],
+    [
+     "ổ",
+     "ổ",
+     "오"
+    ],
+    [
+     "bánh mì",
+     "bánh mì",
+     "반 미"
+    ],
+    [
+     "hộp",
+     "hộp",
+     "홉"
+    ],
+    [
+     "sữa",
+     "sữa",
+     "스어"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Em ơi, tính tiền giúp chị. Một chai nước, một ổ bánh mì với hộp sữa chua.",
+   "rd_f": "엠 어이, 띤 띠엔 줍 찌. 못 짜이 느억, 못 오 반 미 버이 홉 스어 쭈어."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Dạ. Anh có muốn hâm nóng bánh mì không?",
+   "rd": "자. 안 꼬 무온 험 농 반 미 콩?",
+   "ko": "네. 빵을 데워 드릴까요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "hâm nóng",
+     "hâm nóng",
+     "험 농"
+    ],
+    [
+     "bánh mì",
+     "bánh mì",
+     "반 미"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Dạ. Chị có muốn hâm nóng bánh mì không?",
+   "rd_f": "자. 찌 꼬 무온 험 농 반 미 콩?",
+   "emoji": "🥰"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Có, hâm giúp anh. Mà sữa chua này lấy ở tủ lạnh ngoài cùng, còn hạn không em?",
+   "rd": "꼬, 험 줍 안. 마 스어 쭈어 나이 러이 어 뚜 란 응오아이 꿍, 꼰 한 콩 엠?",
+   "ko": "네, 데워 주세요. 그런데 이 요구르트는 맨 바깥쪽 냉장고에서 꺼냈는데 유통 기한이 남았어요?",
+   "note": "",
+   "tags": [
+    "expr:tủ"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "hâm",
+     "hâm",
+     "험"
+    ],
+    [
+     "giúp",
+     "giúp",
+     "줍"
+    ],
+    [
+     "sữa chua",
+     "sữa chua",
+     "스어 쭈어"
+    ],
+    [
+     "lấy",
+     "lấy",
+     "러이"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "tủ lạnh",
+     "tủ lạnh",
+     "뚜 란"
+    ],
+    [
+     "ngoài",
+     "ngoài",
+     "응오아이"
+    ],
+    [
+     "cùng",
+     "cùng",
+     "꿍"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "hạn",
+     "hạn",
+     "한"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Có, hâm giúp chị. Mà sữa chua này lấy ở tủ lạnh ngoài cùng, còn hạn không em?",
+   "rd_f": "꼬, 험 줍 찌. 마 스어 쭈어 나이 러이 어 뚜 란 응오아이 꿍, 꼰 한 콩 엠?",
+   "lemmas_f": [
+    [
+     "hâm giúp",
+     "hâm giúp",
+     "험 줍"
+    ],
+    [
+     "sữa chua",
+     "sữa chua",
+     "스어 쭈어"
+    ],
+    [
+     "lấy",
+     "lấy",
+     "러이"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "tủ lạnh",
+     "tủ lạnh",
+     "뚜 란"
+    ],
+    [
+     "ngoài",
+     "ngoài",
+     "응오아이"
+    ],
+    [
+     "cùng",
+     "cùng",
+     "꿍"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "hạn",
+     "hạn",
+     "한"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Dạ còn đến tuần sau. Tổng cộng bốn mươi hai nghìn. Anh có thẻ thành viên chưa?",
+   "rd": "자 꼰 덴 뚜언 싸우. 똥 꽁 본 므어이 하이 응인. 안 꼬 테 탄 비엔 쯔어?",
+   "ko": "다음 주까지 남았어요. 모두 4만 2천 동이에요. 회원 카드는 있으세요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "tuần",
+     "tuần",
+     "뚜언"
+    ],
+    [
+     "Tổng cộng",
+     "tổng cộng",
+     "똥 꽁"
+    ],
+    [
+     "bốn mươi",
+     "bốn mươi",
+     "본 므어이"
+    ],
+    [
+     "nghìn",
+     "nghìn",
+     "응인"
+    ],
+    [
+     "thẻ",
+     "thẻ",
+     "테"
+    ],
+    [
+     "thành viên",
+     "thành viên",
+     "탄 비엔"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Dạ còn đến tuần sau. Tổng cộng bốn mươi hai nghìn. Chị có thẻ thành viên chưa?",
+   "rd_f": "자 꼰 덴 뚜언 싸우. 똥 꽁 본 므어이 하이 응인. 찌 꼬 테 탄 비엔 쯔어?"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Chưa. Làm thẻ có lợi gì không em?",
+   "rd": "쯔어. 람 테 꼬 러이 지 콩 엠?",
+   "ko": "아직 없어요. 카드를 만들면 무슨 좋은 점이 있어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "Làm",
+     "làm",
+     "람"
+    ],
+    [
+     "thẻ",
+     "thẻ",
+     "테"
+    ],
+    [
+     "lợi",
+     "lợi",
+     "러이"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Dạ mua đủ hai trăm nghìn thì được tặng một ly cà phê. Bất cứ cửa hàng nào trong thành phố cũng dùng được.",
+   "rd": "자 무어 두 하이 짬 응인 티 득 땅 못 리 까 페. 벗 끄 끄어 항 나오 쫑 탄 포 꿍 중 득.",
+   "ko": "20만 동어치를 사시면 커피 한 잔을 드려요. 시내에 있는 어느 가게에서든 쓰실 수 있어요.",
+   "note": "",
+   "tags": [
+    "expr:hai trăm",
+    "expr:bất cứ"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "đủ",
+     "đủ",
+     "두"
+    ],
+    [
+     "trăm",
+     "trăm",
+     "짬"
+    ],
+    [
+     "nghìn",
+     "nghìn",
+     "응인"
+    ],
+    [
+     "tặng",
+     "tặng",
+     "땅"
+    ],
+    [
+     "cà phê",
+     "cà phê",
+     "까 페"
+    ],
+    [
+     "Bất cứ",
+     "bất cứ",
+     "벗 끄"
+    ],
+    [
+     "cửa hàng",
+     "cửa hàng",
+     "끄어 항"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "thành phố",
+     "thành phố",
+     "탄 포"
+    ],
+    [
+     "dùng",
+     "dùng",
+     "중"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Thế làm đi. Ngày nào anh cũng ghé đây mà.",
+   "rd": "테 람 디. 응아이 나오 안 꿍 개 더이 마.",
+   "ko": "그럼 만들어 주세요. 저는 날마다 여기 들르니까요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "Ngày",
+     "ngày",
+     "응아이"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "ghé",
+     "ghé",
+     "개"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Thế làm đi. Ngày nào chị cũng ghé đây mà.",
+   "rd_f": "테 람 디. 응아이 나오 찌 꿍 개 더이 마.",
+   "emoji": "😌"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Dạ anh đọc số điện thoại giúp em. Xong rồi. Anh cần túi không?",
+   "rd": "자 안 덥 쏘 디엔 토아이 줍 엠. 쏭 조이. 안 껀 뚜이 콩?",
+   "ko": "전화번호를 불러 주세요. 다 됐어요. 봉지가 필요하세요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đọc",
+     "đọc",
+     "덥"
+    ],
+    [
+     "số",
+     "số",
+     "쏘"
+    ],
+    [
+     "điện thoại",
+     "điện thoại",
+     "디엔 토아이"
+    ],
+    [
+     "giúp",
+     "giúp",
+     "줍"
+    ],
+    [
+     "cần",
+     "cần",
+     "껀"
+    ],
+    [
+     "túi",
+     "túi",
+     "뚜이"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Dạ chị đọc số điện thoại giúp em. Xong rồi. Chị cần túi không?",
+   "rd_f": "자 찌 덥 쏘 디엔 토아이 줍 엠. 쏭 조이. 찌 껀 뚜이 콩?",
+   "emoji": "😌"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Khỏi, anh có túi vải. Bỏ túi ni lông chỉ thêm rác thôi.",
+   "rd": "코이, 안 꼬 뚜이 바이. 보 뚜이 니 롱 찌 템 작 토이.",
+   "ko": "괜찮아요, 천 가방이 있어요. 비닐봉지에 담으면 쓰레기만 늘어요.",
+   "note": "",
+   "tags": [
+    "expr:rác"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Khỏi",
+     "khỏi",
+     "코이"
+    ],
+    [
+     "túi",
+     "túi",
+     "뚜이"
+    ],
+    [
+     "vải",
+     "vải",
+     "바이"
+    ],
+    [
+     "Bỏ túi",
+     "bỏ túi",
+     "보 뚜이"
+    ],
+    [
+     "ni lông",
+     "ni lông",
+     "니 롱"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "thêm",
+     "thêm",
+     "템"
+    ],
+    [
+     "rác",
+     "rác",
+     "작"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Khỏi, chị có túi vải. Bỏ túi ni lông chỉ thêm rác thôi.",
+   "rd_f": "코이, 찌 꼬 뚜이 바이. 보 뚜이 니 롱 찌 템 작 토이."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Anh hay ghê. Mà anh ơi, tờ năm trăm này em không đủ tiền thừa để trả lại. Anh có tiền lẻ hơn không?",
+   "rd": "안 하이 게. 마 안 어이, 떠 남 짬 나이 엠 콩 두 띠엔 트어 데 짜 라이. 안 꼬 띠엔 레 헌 콩?",
+   "ko": "멋지세요. 그런데 이 50만 동짜리는 거스름돈이 모자라요. 더 작은 돈이 있으세요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tờ",
+     "tờ",
+     "떠"
+    ],
+    [
+     "năm trăm",
+     "năm trăm",
+     "남 짬"
+    ],
+    [
+     "đủ",
+     "đủ",
+     "두"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "띠엔"
+    ],
+    [
+     "thừa",
+     "thừa",
+     "트어"
+    ],
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "trả",
+     "trả",
+     "짜"
+    ],
+    [
+     "tiền lẻ",
+     "tiền lẻ",
+     "띠엔 레"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Chị hay ghê. Mà chị ơi, tờ năm trăm này em không đủ tiền thừa để trả lại. Chị có tiền lẻ hơn không?",
+   "rd_f": "찌 하이 게. 마 찌 어이, 떠 남 짬 나이 엠 콩 두 띠엔 트어 데 짜 라이. 찌 꼬 띠엔 레 헌 콩?",
+   "emoji": "🥰"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Để xem... anh chỉ có tờ đấy thôi. Hay anh mua thêm gì cho chẵn?",
+   "rd": "데 쌤... 안 찌 꼬 떠 더이 토이. 하이 안 무어 템 지 쪼 짠?",
+   "ko": "어디 보자... 그것밖에 없어요. 아니면 뭘 더 사서 거스름돈을 맞출까요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Để",
+     "để",
+     "데"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "tờ",
+     "tờ",
+     "떠"
+    ],
+    [
+     "thêm",
+     "thêm",
+     "템"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ],
+    [
+     "chẵn",
+     "chẵn",
+     "짠"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Để xem... chị chỉ có tờ đấy thôi. Hay chị mua thêm gì cho chẵn?",
+   "rd_f": "데 쌤... 찌 찌 꼬 떠 더이 토이. 하이 찌 무어 템 지 쪼 짠?"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Dạ anh quét mã này trả bằng điện thoại cũng được, mau lắm.",
+   "rd": "자 안 꾸엣 마 나이 짜 방 디엔 토아이 꿍 득, 마우 람.",
+   "ko": "이 코드를 찍어서 휴대폰으로 내셔도 돼요. 아주 빨라요.",
+   "note": "",
+   "tags": [
+    "expr:mau"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "quét mã",
+     "quét mã",
+     "꾸엣 마"
+    ],
+    [
+     "trả",
+     "trả",
+     "짜"
+    ],
+    [
+     "bằng",
+     "bằng",
+     "방"
+    ],
+    [
+     "điện thoại",
+     "điện thoại",
+     "디엔 토아이"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Dạ chị quét mã này trả bằng điện thoại cũng được, mau lắm.",
+   "rd_f": "자 찌 꾸엣 마 나이 짜 방 디엔 토아이 꿍 득, 마우 람."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "À nhỉ, quên mất. Rồi, trả xong. Mà em ơi, ở đây có chỗ ngồi ăn không?",
+   "rd": "아 니, 꾸엔 멋. 조이, 짜 쏭. 마 엠 어이, 어 더이 꼬 쪼 응오이 안 콩?",
+   "ko": "아, 맞다, 깜빡했어요. 자, 냈어요. 그런데 여기 앉아서 먹을 자리가 있어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "quên",
+     "quên",
+     "꾸엔"
+    ],
+    [
+     "mất",
+     "mất",
+     "멋"
+    ],
+    [
+     "trả",
+     "trả",
+     "짜"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "chỗ",
+     "chỗ",
+     "쪼"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Dạ có, phía sau mấy thùng nước. Ăn xong anh bỏ vỏ vào thùng rác giúp em, bàn mới lau sạch sẽ đấy.",
+   "rd": "자 꼬, 피어 싸우 머이 퉁 느억. 안 쏭 안 보 보 바오 퉁 작 줍 엠, 반 머이 라우 싹 쌔 더이.",
+   "ko": "네, 음료 상자들 뒤쪽에 있어요. 다 드시면 껍질은 쓰레기통에 넣어 주세요. 탁자를 방금 깨끗이 닦았어요.",
+   "note": "",
+   "tags": [
+    "expr:thùng",
+    "expr:rác",
+    "expr:sạch sẽ"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "phía",
+     "phía",
+     "피어"
+    ],
+    [
+     "thùng",
+     "thùng",
+     "퉁"
+    ],
+    [
+     "nước",
+     "nước",
+     "느억"
+    ],
+    [
+     "Ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "bỏ",
+     "bỏ",
+     "보"
+    ],
+    [
+     "vỏ",
+     "vỏ",
+     "보"
+    ],
+    [
+     "thùng",
+     "thùng",
+     "퉁"
+    ],
+    [
+     "rác",
+     "rác",
+     "작"
+    ],
+    [
+     "giúp",
+     "giúp",
+     "줍"
+    ],
+    [
+     "bàn",
+     "bàn",
+     "반"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "sạch",
+     "sạch",
+     "싹"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Dạ có, phía sau mấy thùng nước. Ăn xong chị bỏ vỏ vào thùng rác giúp em, bàn mới lau sạch sẽ đấy.",
+   "rd_f": "자 꼬, 피어 싸우 머이 퉁 느억. 안 쏭 찌 보 보 바오 퉁 작 줍 엠, 반 머이 라우 싹 쌔 더이.",
+   "emoji": "😌"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "Biết rồi. Ơ, cái hộp sữa chua này sao nhẹ quá thế? Bên trong đâu có chứa gì.",
+   "rd": "비엣 조이. 어, 까이 홉 스어 쭈어 나이 싸오 녜 꽈 테? 벤 쫑 더우 꼬 쯔어 지.",
+   "ko": "알겠어요. 어, 이 요구르트 통은 왜 이렇게 가벼워요? 안에 아무것도 안 들었는데요.",
+   "note": "",
+   "tags": [
+    "expr:chứa"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "hộp",
+     "hộp",
+     "홉"
+    ],
+    [
+     "sữa chua",
+     "sữa chua",
+     "스어 쭈어"
+    ],
+    [
+     "nhẹ",
+     "nhẹ",
+     "녜"
+    ],
+    [
+     "Bên",
+     "bên",
+     "벤"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "chứa",
+     "chứa",
+     "쯔어"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "tl": "Chết, đấy là hộp mẫu để trưng bày. Em đổi hộp thật cho anh ngay, may mà anh chưa cắm thìa vào!",
+   "rd": "쩻, 더이 라 홉 머우 데 쯩 바이. 엠 도이 홉 텃 쪼 안 응아이, 마이 마 안 쯔어 깜 티어 바오!",
+   "ko": "큰일이네요, 그건 진열해 두는 견본 통이에요. 바로 진짜로 바꿔 드릴게요. 숟가락을 꽂기 전이라 다행이에요!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Chết",
+     "chết",
+     "쩻"
+    ],
+    [
+     "hộp mẫu",
+     "hộp mẫu",
+     "홉 머우"
+    ],
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "trưng bày",
+     "trưng bày",
+     "쯩 바이"
+    ],
+    [
+     "đổi",
+     "đổi",
+     "도이"
+    ],
+    [
+     "hộp",
+     "hộp",
+     "홉"
+    ],
+    [
+     "thật",
+     "thật",
+     "텃"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "cắm",
+     "cắm",
+     "깜"
+    ],
+    [
+     "thìa",
+     "thìa",
+     "티어"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Chết, đấy là hộp mẫu để trưng bày. Em đổi hộp thật cho chị ngay, may mà chị chưa cắm thìa vào!",
+   "rd_f": "쩻, 더이 라 홉 머우 데 쯩 바이. 엠 도이 홉 텃 쪼 찌 응아이, 마이 마 찌 쯔어 깜 티어 바오!"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c"
+}

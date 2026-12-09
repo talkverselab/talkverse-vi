@@ -1,0 +1,684 @@
+{
+ "id": "r1_l3_shop_03",
+ "region": "R1",
+ "variant": "north",
+ "place": "쇼핑·맛집",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "기념품 고르기",
+ "emoji": "🛍️",
+ "scene": "기념품 고르기. 함께 나오는 사람은 기념품 가게 주인.",
+ "speakers": {
+  "A": "{name}",
+  "B": "기념품 가게 주인"
+ },
+ "register": "polite",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "búp bê",
+  "trang trí",
+  "mẫu",
+  "ngựa",
+  "thuyền",
+  "cặp",
+  "tùy",
+  "nhét"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Con cứ xem thoải mái nhé. Mua quà mang về à?",
+   "rd": "꼰 끄 쌤 토아이 마이 녜. 무어 꽈 망 베 아?",
+   "ko": "편하게 구경해. 가져갈 선물을 사려고?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "cứ",
+     "cứ",
+     "끄"
+    ],
+    [
+     "thoải mái",
+     "thoải mái",
+     "토아이 마이"
+    ],
+    [
+     "quà",
+     "quà",
+     "꽈"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Dạ. Con muốn mua quà cho mấy đứa bạn, mà không biết chọn cái gì.",
+   "rd": "자. 꼰 무온 무어 꽈 쪼 머이 드어 반, 마 콩 비엣 쫀 까이 지.",
+   "ko": "네. 친구들 선물을 사고 싶은데 뭘 골라야 할지 모르겠어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "quà",
+     "quà",
+     "꽈"
+    ],
+    [
+     "đứa",
+     "đứa",
+     "드어"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "chọn",
+     "chọn",
+     "쫀"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Bạn con là con trai hay con gái?",
+   "rd": "반 꼰 라 꼰 짜이 하이 꼰 가이?",
+   "ko": "친구들이 남자야, 여자야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "gái",
+     "gái",
+     "가이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Dạ có cả hai. Tổng cộng sáu đứa.",
+   "rd": "자 꼬 까 하이. 똥 꽁 싸우 드어.",
+   "ko": "둘 다 있어요. 모두 여섯 명이에요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "Tổng cộng",
+     "tổng cộng",
+     "똥 꽁"
+    ],
+    [
+     "đứa",
+     "đứa",
+     "드어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Thế con xem mấy con búp bê mặc áo dài này. Con gái thích lắm.",
+   "rd": "테 꼰 쌤 머이 꼰 붑 베 막 아오 자이 나이. 꼰 가이 틱 람.",
+   "ko": "그럼 아오자이를 입은 이 인형들을 봐. 여자아이들이 아주 좋아해.",
+   "note": "",
+   "tags": [
+    "expr:búp bê"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "búp bê",
+     "búp bê",
+     "붑 베"
+    ],
+    [
+     "mặc",
+     "mặc",
+     "막"
+    ],
+    [
+     "áo dài",
+     "áo dài",
+     "아오 자이"
+    ],
+    [
+     "gái",
+     "gái",
+     "가이"
+    ],
+    [
+     "thích",
+     "thích",
+     "틱"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Dễ thương ghê. Còn mẫu nào cho con trai không cô?",
+   "rd": "제 트엉 게. 꼰 머우 나오 쪼 꼰 짜이 콩 꼬?",
+   "ko": "정말 귀여워요. 남자한테 줄 만한 것도 있어요?",
+   "note": "",
+   "tags": [
+    "expr:mẫu"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Dễ",
+     "dễ",
+     "제"
+    ],
+    [
+     "thương",
+     "thương",
+     "트엉"
+    ],
+    [
+     "Còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "mẫu",
+     "mẫu",
+     "머우"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Có con ngựa gỗ, hay chiếc thuyền nhỏ này. Để trang trí bàn làm việc đẹp lắm.",
+   "rd": "꼬 꼰 응으어 고, 하이 찌엑 투옌 뇨 나이. 데 짱 찌 반 람 비엑 뎁 람.",
+   "ko": "나무 말이 있고 이 작은 배도 있어. 책상을 꾸미기에 아주 예뻐.",
+   "note": "",
+   "tags": [
+    "expr:trang trí",
+    "expr:ngựa",
+    "expr:thuyền"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "ngựa",
+     "ngựa",
+     "응으어"
+    ],
+    [
+     "gỗ",
+     "gỗ",
+     "고"
+    ],
+    [
+     "chiếc",
+     "chiếc",
+     "찌엑"
+    ],
+    [
+     "thuyền",
+     "thuyền",
+     "투옌"
+    ],
+    [
+     "nhỏ",
+     "nhỏ",
+     "뇨"
+    ],
+    [
+     "Để",
+     "để",
+     "데"
+    ],
+    [
+     "trang trí",
+     "trang trí",
+     "짱 찌"
+    ],
+    [
+     "bàn",
+     "bàn",
+     "반"
+    ],
+    [
+     "làm việc",
+     "làm việc",
+     "람 비엑"
+    ],
+    [
+     "đẹp",
+     "đẹp",
+     "뎁"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Chiếc thuyền đẹp ghê. Cái này làm bằng tay à cô?",
+   "rd": "찌엑 투옌 뎁 게. 까이 나이 람 방 따이 아 꼬?",
+   "ko": "배가 정말 예뻐요. 이건 손으로 만든 거예요?",
+   "note": "",
+   "tags": [
+    "expr:thuyền"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chiếc",
+     "chiếc",
+     "찌엑"
+    ],
+    [
+     "thuyền",
+     "thuyền",
+     "투옌"
+    ],
+    [
+     "đẹp",
+     "đẹp",
+     "뎁"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "bằng",
+     "bằng",
+     "방"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Bằng tay hết. Chồng cô làm đấy, một chiếc mất hai ngày.",
+   "rd": "방 따이 헷. 쫑 꼬 람 더이, 못 찌엑 멋 하이 응아이.",
+   "ko": "전부 손으로 만들었어. 우리 남편이 만드는데 하나에 이틀이 걸려.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Bằng",
+     "bằng",
+     "방"
+    ],
+    [
+     "Chồng",
+     "chồng",
+     "쫑"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "chiếc",
+     "chiếc",
+     "찌엑"
+    ],
+    [
+     "mất",
+     "mất",
+     "멋"
+    ],
+    [
+     "ngày",
+     "ngày",
+     "응아이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Thế con lấy ba chiếc thuyền, ba con búp bê.",
+   "rd": "테 꼰 러이 바 찌엑 투옌, 바 꼰 붑 베.",
+   "ko": "그럼 배 세 개랑 인형 세 개를 살게요.",
+   "note": "",
+   "tags": [
+    "expr:búp bê",
+    "expr:thuyền"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "lấy",
+     "lấy",
+     "러이"
+    ],
+    [
+     "chiếc",
+     "chiếc",
+     "찌엑"
+    ],
+    [
+     "thuyền",
+     "thuyền",
+     "투옌"
+    ],
+    [
+     "búp bê",
+     "búp bê",
+     "붑 베"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Mua thế thì cô tặng con một cặp đũa. Màu nào tùy con chọn.",
+   "rd": "무어 테 티 꼬 땅 꼰 못 깝 두어. 마우 나오 뛰 꼰 쫀.",
+   "ko": "그렇게 사면 젓가락 한 벌을 덤으로 줄게. 색은 네가 마음대로 골라.",
+   "note": "",
+   "tags": [
+    "expr:cặp",
+    "expr:tùy"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "tặng",
+     "tặng",
+     "땅"
+    ],
+    [
+     "cặp",
+     "cặp",
+     "깝"
+    ],
+    [
+     "đũa",
+     "đũa",
+     "두어"
+    ],
+    [
+     "Màu",
+     "màu",
+     "마우"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "tùy",
+     "tùy",
+     "뛰"
+    ],
+    [
+     "chọn",
+     "chọn",
+     "쫀"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Dạ con cảm ơn cô. Mà cô gói kỹ giúp con nhé, con sợ gãy.",
+   "rd": "자 꼰 깜 언 꼬. 마 꼬 고이 끼 줍 꼰 녜, 꼰 써 가이.",
+   "ko": "감사합니다. 그런데 꼼꼼하게 싸 주세요. 부러질까 봐 걱정돼요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "cảm ơn",
+     "cảm ơn",
+     "깜 언"
+    ],
+    [
+     "gói",
+     "gói",
+     "고이"
+    ],
+    [
+     "kỹ",
+     "kỹ",
+     "끼"
+    ],
+    [
+     "giúp",
+     "giúp",
+     "줍"
+    ],
+    [
+     "sợ",
+     "sợ",
+     "써"
+    ],
+    [
+     "gãy",
+     "gãy",
+     "가이"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Yên tâm. Cô bọc giấy rồi con nhét vào giữa đống quần áo là an toàn.",
+   "rd": "옌 땀. 꼬 복 저이 조이 꼰 냇 바오 저어 동 꾸언 아오 라 안 또안.",
+   "ko": "걱정 마. 내가 종이로 쌀 테니까 옷 더미 한가운데에 끼워 넣으면 안전해.",
+   "note": "",
+   "tags": [
+    "expr:nhét"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Yên tâm",
+     "yên tâm",
+     "옌 땀"
+    ],
+    [
+     "bọc",
+     "bọc",
+     "복"
+    ],
+    [
+     "giấy",
+     "giấy",
+     "저이"
+    ],
+    [
+     "nhét",
+     "nhét",
+     "냇"
+    ],
+    [
+     "giữa",
+     "giữa",
+     "저어"
+    ],
+    [
+     "đống",
+     "đống",
+     "동"
+    ],
+    [
+     "quần áo",
+     "quần áo",
+     "꾸언 아오"
+    ],
+    [
+     "an toàn",
+     "an toàn",
+     "안 또안"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Dạ. Mà vali của con nhỏ lắm, không biết có nhét hết không.",
+   "rd": "자. 마 발리 꾸어 꼰 뇨 람, 콩 비엣 꼬 냇 헷 콩.",
+   "ko": "네. 그런데 제 여행 가방이 아주 작아서 다 들어갈지 모르겠어요.",
+   "note": "",
+   "tags": [
+    "expr:nhét"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "con nhỏ",
+     "con nhỏ",
+     "꼰 뇨"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "nhét",
+     "nhét",
+     "냇"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Thế cô bán luôn cho con cái túi vải này, đẹp mà rẻ.",
+   "rd": "테 꼬 반 루온 쪼 꼰 까이 뚜이 바이 나이, 뎁 마 재.",
+   "ko": "그럼 이 천 가방도 팔게. 예쁘고 싸.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bán",
+     "bán",
+     "반"
+    ],
+    [
+     "túi",
+     "túi",
+     "뚜이"
+    ],
+    [
+     "vải",
+     "vải",
+     "바이"
+    ],
+    [
+     "đẹp",
+     "đẹp",
+     "뎁"
+    ],
+    [
+     "rẻ",
+     "rẻ",
+     "재"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Trời, cô bán hàng giỏi quá. Con vào mua quà cho bạn mà giờ thành mua cho con luôn rồi!",
+   "rd": "쩌이, 꼬 반 항 조이 꽈. 꼰 바오 무어 꽈 쪼 반 마 저 탄 무어 쪼 꼰 루온 조이!",
+   "ko": "세상에, 장사를 정말 잘하시네요. 친구 선물을 사러 들어왔는데 이제는 제 것까지 사게 됐어요!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "bán",
+     "bán",
+     "반"
+    ],
+    [
+     "hàng",
+     "hàng",
+     "항"
+    ],
+    [
+     "giỏi",
+     "giỏi",
+     "조이"
+    ],
+    [
+     "quà",
+     "quà",
+     "꽈"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "저"
+    ],
+    [
+     "thành",
+     "thành",
+     "탄"
+    ]
+   ],
+   "emotion": "cheerful"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c"
+}

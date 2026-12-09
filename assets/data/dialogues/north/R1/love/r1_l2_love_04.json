@@ -1,0 +1,432 @@
+{
+ "id": "r1_l2_love_04",
+ "region": "R1",
+ "variant": "north",
+ "place": "연애",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "선물 고르는 걸 도와줌",
+ "emoji": "💕",
+ "scene": "선물 고르는 걸 도와줌. 함께 나오는 사람은 선물 가게에서 만난 점원.",
+ "speakers": {
+  "A": "{name}",
+  "B": "선물 가게에서 만난 점원"
+ },
+ "register": "polite",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "không biết nữa",
+  "người ta",
+  "dễ thương ghê",
+  "được đấy",
+  "giúp"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Em ơi, anh muốn mua quà cho một người bạn.",
+   "rd": "엠 어이, 안 무온 무어 꽈 쪼 못 응어이 반.",
+   "ko": "저기요, 친구한테 줄 선물을 사려고요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "quà",
+     "quà",
+     "꽈"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Em ơi, chị muốn mua quà cho một người bạn.",
+   "rd_f": "엠 어이, 찌 무온 무어 꽈 쪼 못 응어이 반."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Dạ, bạn bình thường hay bạn đặc biệt thế anh?",
+   "rd": "자, 반 빈 트엉 하이 반 닥 비엣 테 안?",
+   "ko": "네, 그냥 친구예요, 특별한 친구예요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bình thường",
+     "bình thường",
+     "빈 트엉"
+    ],
+    [
+     "đặc biệt",
+     "đặc biệt",
+     "닥 비엣"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Dạ, bạn bình thường hay bạn đặc biệt thế chị?",
+   "rd_f": "자, 반 빈 트엉 하이 반 닥 비엣 테 찌?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Ờ… bạn hơi đặc biệt.",
+   "rd": "어… 반 허이 닥 비엣.",
+   "ko": "어… 조금 특별한 친구요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hơi",
+     "hơi",
+     "허이"
+    ],
+    [
+     "đặc biệt",
+     "đặc biệt",
+     "닥 비엣"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Em hiểu rồi. Người đấy thích màu gì?",
+   "rd": "엠 히에우 조이. 응어이 더이 틱 마우 지?",
+   "ko": "알겠어요. 그분은 무슨 색을 좋아하세요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hiểu",
+     "hiểu",
+     "히에우"
+    ],
+    [
+     "Người",
+     "người",
+     "응어이"
+    ],
+    [
+     "thích",
+     "thích",
+     "틱"
+    ],
+    [
+     "màu",
+     "màu",
+     "마우"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Anh không biết nữa.",
+   "rd": "안 콩 비엣 느어.",
+   "ko": "모르겠어요.",
+   "note": "",
+   "tags": [
+    "expr:không biết nữa"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Chị không biết nữa.",
+   "rd_f": "찌 콩 비엣 느어."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Thế thích ăn gì, anh biết không?",
+   "rd": "테 틱 안 지, 안 비엣 콩?",
+   "ko": "그럼 뭘 즐겨 먹는지는 아세요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thế thích",
+     "thế thích",
+     "테 틱"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Thế thích ăn gì, chị biết không?",
+   "rd_f": "테 틱 안 지, 찌 비엣 콩?",
+   "emoji": "🥰"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Cũng không biết luôn.",
+   "rd": "꿍 콩 비엣 루온.",
+   "ko": "그것도 몰라요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ơ, thế anh biết gì về người ta?",
+   "rd": "어, 테 안 비엣 지 베 응어이 따?",
+   "ko": "어, 그럼 그분에 대해 뭘 아세요?",
+   "note": "",
+   "tags": [
+    "expr:người ta"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ]
+   ],
+   "emotion": "surprised",
+   "tl_f": "Ơ, thế chị biết gì về người ta?",
+   "rd_f": "어, 테 찌 비엣 지 베 응어이 따?"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Anh biết người đấy cười đẹp lắm.",
+   "rd": "안 비엣 응어이 더이 끄어이 뎁 람.",
+   "ko": "웃는 게 정말 예쁘다는 건 알아요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "cười",
+     "cười",
+     "끄어이"
+    ],
+    [
+     "đẹp",
+     "đẹp",
+     "뎁"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Chị biết người đấy cười đẹp lắm.",
+   "rd_f": "찌 비엣 응어이 더이 끄어이 뎁 람."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Trời ơi, dễ thương ghê. Thế lấy cái móc khóa hình mặt cười này đi.",
+   "rd": "쩌이 어이, 제 트엉 게. 테 러이 까이 목 코아 힌 맛 끄어이 나이 디.",
+   "ko": "아이고, 귀여우셔라. 그럼 이 웃는 얼굴 열쇠고리로 하세요.",
+   "note": "",
+   "tags": [
+    "expr:dễ thương ghê"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "dễ thương",
+     "dễ thương",
+     "제 트엉"
+    ],
+    [
+     "lấy",
+     "lấy",
+     "러이"
+    ],
+    [
+     "móc",
+     "móc",
+     "목"
+    ],
+    [
+     "khóa hình",
+     "khóa hình",
+     "코아 힌"
+    ],
+    [
+     "mặt",
+     "mặt",
+     "맛"
+    ],
+    [
+     "cười",
+     "cười",
+     "끄어이"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Được đấy. Gói đẹp đẹp giúp anh nhé.",
+   "rd": "득 더이. 고이 뎁 뎁 줍 안 녜.",
+   "ko": "좋네요. 예쁘게 포장해 주세요.",
+   "note": "",
+   "tags": [
+    "expr:được đấy",
+    "expr:giúp"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Gói",
+     "gói",
+     "고이"
+    ],
+    [
+     "đẹp",
+     "đẹp",
+     "뎁"
+    ],
+    [
+     "đẹp",
+     "đẹp",
+     "뎁"
+    ],
+    [
+     "giúp",
+     "giúp",
+     "줍"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Được đấy. Gói đẹp đẹp giúp chị nhé.",
+   "rd_f": "득 더이. 고이 뎁 뎁 줍 찌 녜.",
+   "emoji": "😊"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Dạ. Mà lần sau anh nhớ hỏi người ta thích màu gì nhé.",
+   "rd": "자. 마 런 싸우 안 녀 호이 응어이 따 틱 마우 지 녜.",
+   "ko": "네. 그리고 다음에는 무슨 색을 좋아하는지 꼭 물어보세요.",
+   "note": "",
+   "tags": [
+    "expr:người ta"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "nhớ",
+     "nhớ",
+     "녀"
+    ],
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "thích",
+     "thích",
+     "틱"
+    ],
+    [
+     "màu",
+     "màu",
+     "마우"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Dạ. Mà lần sau chị nhớ hỏi người ta thích màu gì nhé.",
+   "rd_f": "자. 마 런 싸우 찌 녀 호이 응어이 따 틱 마우 지 녜.",
+   "emoji": "😊"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

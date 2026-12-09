@@ -1,0 +1,446 @@
+{
+ "id": "r1_l2_love_01",
+ "region": "R1",
+ "variant": "north",
+ "place": "연애",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "같이 저녁 먹자고 말 꺼내기",
+ "emoji": "💕",
+ "scene": "같이 저녁 먹자고 말 꺼내기. 함께 나오는 사람은 요즘 자주 만나는 사람.",
+ "speakers": {
+  "A": "{name}",
+  "B": "요즘 자주 만나는 사람"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "hỏi thế thôi",
+  "rủ",
+  "từ chối",
+  "khờ quá",
+  "đến lượt"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Anh ơi, tối nay anh rảnh không?",
+   "rd": "안 어이, 또이 나이 안 잔 콩?",
+   "ko": "오늘 저녁에 시간 있어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tối",
+     "tối",
+     "또이"
+    ],
+    [
+     "rảnh",
+     "rảnh",
+     "잔"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Em ơi, tối nay em rảnh không?",
+   "rd_f": "엠 어이, 또이 나이 엠 잔 콩?",
+   "emoji": "🥰"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Rảnh. Có chuyện gì à em?",
+   "rd": "잔. 꼬 쭈옌 지 아 엠?",
+   "ko": "있어요. 무슨 일 있어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Rảnh",
+     "rảnh",
+     "잔"
+    ],
+    [
+     "chuyện",
+     "chuyện",
+     "쭈옌"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Rảnh. Có chuyện gì à anh?",
+   "rd_f": "잔. 꼬 쭈옌 지 아 안?"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Đâu có gì. Em hỏi thế thôi.",
+   "rd": "더우 꼬 지. 엠 호이 테 토이.",
+   "ko": "아니에요. 그냥 물어봤어요.",
+   "note": "",
+   "tags": [
+    "expr:hỏi thế thôi"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ],
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Đâu có gì. Anh hỏi thế thôi.",
+   "rd_f": "더우 꼬 지. 안 호이 테 토이."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Ơ, hỏi thế thôi à? Anh tưởng em rủ đi ăn chứ.",
+   "rd": "어, 호이 테 토이 아? 안 뜨엉 엠 주 디 안 쯔.",
+   "ko": "어, 그냥 물어본 거예요? 밥 먹자고 하는 줄 알았는데요.",
+   "note": "",
+   "tags": [
+    "expr:hỏi thế thôi",
+    "expr:rủ"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ],
+    [
+     "tưởng",
+     "tưởng",
+     "뜨엉"
+    ],
+    [
+     "rủ",
+     "rủ",
+     "주"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ]
+   ],
+   "emotion": "surprised",
+   "tl_f": "Ơ, hỏi thế thôi à? Em tưởng anh rủ đi ăn chứ.",
+   "rd_f": "어, 호이 테 토이 아? 엠 뜨엉 안 주 디 안 쯔.",
+   "emoji": "😲"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Thì… em cũng tính rủ đấy.",
+   "rd": "티… 엠 꿍 띤 주 더이.",
+   "ko": "그게… 사실 그러려고 했어요.",
+   "note": "",
+   "tags": [
+    "expr:rủ"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "tính",
+     "tính",
+     "띤"
+    ],
+    [
+     "rủ",
+     "rủ",
+     "주"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Thì… anh cũng tính rủ đấy.",
+   "rd_f": "티… 안 꿍 띤 주 더이.",
+   "emoji": "😌"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Thế sao không nói luôn?",
+   "rd": "테 싸오 콩 노이 루온?",
+   "ko": "그럼 왜 바로 말하지 않았어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thế sao",
+     "thế sao",
+     "테 싸오"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Tại em sợ anh từ chối.",
+   "rd": "따이 엠 써 안 뜨 쪼이.",
+   "ko": "거절할까 봐요.",
+   "note": "",
+   "tags": [
+    "expr:từ chối"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "sợ",
+     "sợ",
+     "써"
+    ],
+    [
+     "từ chối",
+     "từ chối",
+     "뜨 쪼이"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Tại anh sợ em từ chối.",
+   "rd_f": "따이 안 써 엠 뜨 쪼이."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Khờ quá. Anh chờ em rủ cả tuần nay rồi.",
+   "rd": "커 꽈. 안 쩌 엠 주 까 뚜언 나이 조이.",
+   "ko": "바보같이. 일주일 내내 기다렸는데요.",
+   "note": "",
+   "tags": [
+    "expr:rủ",
+    "expr:khờ quá"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Khờ",
+     "khờ",
+     "커"
+    ],
+    [
+     "chờ",
+     "chờ",
+     "쩌"
+    ],
+    [
+     "rủ",
+     "rủ",
+     "주"
+    ],
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "tuần",
+     "tuần",
+     "뚜언"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Khờ quá. Em chờ anh rủ cả tuần nay rồi.",
+   "rd_f": "커 꽈. 엠 쩌 안 주 까 뚜언 나이 조이."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Thật à? Thế bảy giờ nhé, quán bún bò đầu ngõ.",
+   "rd": "텃 아? 테 바이 저 녜, 꽌 분 보 더우 응오.",
+   "ko": "정말요? 그럼 7시에요, 골목 어귀 분보 집에서.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thật",
+     "thật",
+     "텃"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "저"
+    ],
+    [
+     "quán",
+     "quán",
+     "꽌"
+    ],
+    [
+     "bún bò",
+     "bún bò",
+     "분 보"
+    ],
+    [
+     "đầu",
+     "đầu",
+     "더우"
+    ],
+    [
+     "ngõ",
+     "ngõ",
+     "응오"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Được. Mà ai trả tiền?",
+   "rd": "득. 마 아이 짜 띠엔?",
+   "ko": "좋아요. 그런데 누가 내요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "trả",
+     "trả",
+     "짜"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "띠엔"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Người rủ trả. Nhưng lần sau đến lượt anh rủ đấy.",
+   "rd": "응어이 주 짜. 니응 런 싸우 덴 르엇 안 주 더이.",
+   "ko": "부른 사람이 내죠. 대신 다음에는 그쪽이 부를 차례예요.",
+   "note": "",
+   "tags": [
+    "expr:rủ",
+    "expr:đến lượt"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Người",
+     "người",
+     "응어이"
+    ],
+    [
+     "rủ",
+     "rủ",
+     "주"
+    ],
+    [
+     "trả",
+     "trả",
+     "짜"
+    ],
+    [
+     "Nhưng",
+     "nhưng",
+     "니응"
+    ],
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "lượt",
+     "lượt",
+     "르엇"
+    ],
+    [
+     "rủ",
+     "rủ",
+     "주"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Người rủ trả. Nhưng lần sau đến lượt em rủ đấy.",
+   "rd_f": "응어이 주 짜. 니응 런 싸우 덴 르엇 엠 주 더이.",
+   "emoji": "😌"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Thế mai anh rủ liền.",
+   "rd": "테 마이 안 주 리엔.",
+   "ko": "그럼 내일 바로 부를게요.",
+   "note": "",
+   "tags": [
+    "expr:rủ"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "Thế mai",
+     "thế mai",
+     "테 마이"
+    ],
+    [
+     "rủ",
+     "rủ",
+     "주"
+    ],
+    [
+     "liền",
+     "liền",
+     "리엔"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Thế mai em rủ liền.",
+   "rd_f": "테 마이 엠 주 리엔."
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "요즘 자주 만나는 사람(남자)"
+ },
+ "b_gender_f": "male"
+}

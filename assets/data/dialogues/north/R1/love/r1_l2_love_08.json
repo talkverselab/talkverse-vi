@@ -1,0 +1,463 @@
+{
+ "id": "r1_l2_love_08",
+ "region": "R1",
+ "variant": "north",
+ "place": "연애",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "친구에게 좋아하는 사람 털어놓기",
+ "emoji": "💕",
+ "scene": "친구에게 좋아하는 사람 털어놓기. 함께 나오는 사람은 친한 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "친한 친구"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "đừng nói ai",
+  "hèn chi",
+  "riết",
+  "từ từ",
+  "kiểu này"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Này, tớ kể chuyện này, đừng nói ai nhé.",
+   "rd": "나이, 떠 께 쭈옌 나이, 등 노이 아이 녜.",
+   "ko": "있잖아, 내가 얘기를 하나 할 건데, 아무한테도 말하지 마.",
+   "note": "",
+   "tags": [
+    "expr:đừng nói ai"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "kể",
+     "kể",
+     "께"
+    ],
+    [
+     "chuyện",
+     "chuyện",
+     "쭈옌"
+    ],
+    [
+     "đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Rồi, kể đi. Chuyện gì mà bí mật thế?",
+   "rd": "조이, 께 디. 쭈옌 지 마 비 멋 테?",
+   "ko": "알았어, 말해 봐. 무슨 일인데 그렇게 비밀이야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "kể",
+     "kể",
+     "께"
+    ],
+    [
+     "Chuyện",
+     "chuyện",
+     "쭈옌"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ],
+    [
+     "bí mật",
+     "bí mật",
+     "비 멋"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Tớ thích một người rồi.",
+   "rd": "떠 틱 못 응어이 조이.",
+   "ko": "나 좋아하는 사람이 생겼어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thích",
+     "thích",
+     "틱"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Thật à? Ai thế? Tớ biết không?",
+   "rd": "텃 아? 아이 테? 떠 비엣 콩?",
+   "ko": "진짜? 누구야? 내가 아는 사람이야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thật",
+     "thật",
+     "텃"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😮"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Biết. Người làm ở quán cà phê đầu ngõ đấy.",
+   "rd": "비엣. 응어이 람 어 꽌 까 페 더우 응오 더이.",
+   "ko": "알아. 골목 어귀 카페에서 일하는 사람이야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "Người",
+     "người",
+     "응어이"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "quán",
+     "quán",
+     "꽌"
+    ],
+    [
+     "cà phê",
+     "cà phê",
+     "까 페"
+    ],
+    [
+     "đầu",
+     "đầu",
+     "더우"
+    ],
+    [
+     "ngõ",
+     "ngõ",
+     "응오"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "À, hèn gì hôm nào cậu cũng uống ba cốc cà phê.",
+   "rd": "아, 핸 지 홈 나오 꺼우 꿍 우옹 바 꼭 까 페.",
+   "ko": "아, 그래서 네가 맨날 커피를 세 잔씩 마셨구나.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hèn gì",
+     "hèn gì",
+     "핸 지"
+    ],
+    [
+     "hôm",
+     "hôm",
+     "홈"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "ba cốc",
+     "ba cốc",
+     "바 꼭"
+    ],
+    [
+     "cà phê",
+     "cà phê",
+     "까 페"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Ừ, uống mãi tối không ngủ được luôn.",
+   "rd": "으, 우옹 마이 또이 콩 응우 득 루온.",
+   "ko": "응, 하도 마셔서 밤에 잠을 못 자.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "mãi",
+     "mãi",
+     "마이"
+    ],
+    [
+     "tối",
+     "tối",
+     "또이"
+    ],
+    [
+     "ngủ",
+     "ngủ",
+     "응우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Thế đã nói chuyện với người ta chưa?",
+   "rd": "테 다 노이 쭈옌 버이 응어이 따 쯔어?",
+   "ko": "그래서 그 사람이랑 얘기는 해 봤어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói chuyện",
+     "nói chuyện",
+     "노이 쭈옌"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Rồi. Tớ nói \"cho một cốc cà phê sữa đá\".",
+   "rd": "조이. 떠 노이 \"쪼 못 꼭 까 페 스어 다\".",
+   "ko": "해 봤지. \"연유 커피 한 잔 주세요\"라고 했어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "cốc",
+     "cốc",
+     "꼭"
+    ],
+    [
+     "cà phê",
+     "cà phê",
+     "까 페"
+    ],
+    [
+     "sữa",
+     "sữa",
+     "스어"
+    ],
+    [
+     "đá",
+     "đá",
+     "다"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Trời đất, cái đấy là gọi nước mà!",
+   "rd": "쩌이 덧, 까이 더이 라 고이 느억 마!",
+   "ko": "세상에, 그건 주문이잖아!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đất",
+     "đất",
+     "덧"
+    ],
+    [
+     "gọi",
+     "gọi",
+     "고이"
+    ],
+    [
+     "nước",
+     "nước",
+     "느억"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Thì từ từ. Mai tớ tính nói thêm \"ít ngọt\".",
+   "rd": "티 뜨 뜨. 마이 떠 띤 노이 템 \"잇 응옷\".",
+   "ko": "천천히 하는 거지. 내일은 \"덜 달게\"도 말해 볼 거야.",
+   "note": "",
+   "tags": [
+    "expr:từ từ"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "từ từ",
+     "từ từ",
+     "뜨 뜨"
+    ],
+    [
+     "tớ tính",
+     "tớ tính",
+     "떠 띤"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "thêm",
+     "thêm",
+     "템"
+    ],
+    [
+     "ít",
+     "ít",
+     "잇"
+    ],
+    [
+     "ngọt",
+     "ngọt",
+     "응옷"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Kiểu này chắc sang năm mới xin được số điện thoại.",
+   "rd": "끼에우 나이 짝 쌍 남 머이 씬 득 쏘 디엔 토아이.",
+   "ko": "이러다가는 내년에나 번호를 받겠다.",
+   "note": "",
+   "tags": [
+    "expr:kiểu này"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "Kiểu",
+     "kiểu",
+     "끼에우"
+    ],
+    [
+     "chắc",
+     "chắc",
+     "짝"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "số",
+     "số",
+     "쏘"
+    ],
+    [
+     "điện thoại",
+     "điện thoại",
+     "디엔 토아이"
+    ]
+   ],
+   "emotion": "gentle"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

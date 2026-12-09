@@ -1,0 +1,361 @@
+{
+ "id": "r1_l2_work_08",
+ "region": "R1",
+ "variant": "north",
+ "place": "학교",
+ "purpose": [
+  "study"
+ ],
+ "domain": [
+  "study"
+ ],
+ "title": "시험이 끝난 날",
+ "emoji": "📚",
+ "scene": "시험이 끝난 날. 함께 나오는 사람은 같은 반 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "같은 반 친구"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "thi xong",
+  "khó khăn",
+  "chắc chắn",
+  "tại sao",
+  "kệ đi"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Thi xong rồi! Cậu làm bài được không?",
+   "rd": "티 쏭 조이! 꺼우 람 바이 득 콩?",
+   "ko": "시험 끝났다! 잘 봤어?",
+   "note": "",
+   "tags": [
+    "expr:thi xong"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "bài",
+     "bài",
+     "바이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Phần nghe khó khăn quá. Tớ nghe như nghe nhạc.",
+   "rd": "펀 응에 코 칸 꽈. 떠 응에 느 응에 낙.",
+   "ko": "듣기 부분이 너무 힘들었어. 노래를 듣는 줄 알았어.",
+   "note": "",
+   "tags": [
+    "expr:khó khăn"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Phần",
+     "phần",
+     "펀"
+    ],
+    [
+     "khó khăn",
+     "khó khăn",
+     "코 칸"
+    ],
+    [
+     "như",
+     "như",
+     "느"
+    ],
+    [
+     "nhạc",
+     "nhạc",
+     "낙"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Tớ cũng thế. Câu năm cậu chọn gì?",
+   "rd": "떠 꿍 테. 꺼우 남 꺼우 쫀 지?",
+   "ko": "나도 그래. 5번은 뭘 골랐어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Câu",
+     "câu",
+     "꺼우"
+    ],
+    [
+     "chọn",
+     "chọn",
+     "쫀"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Tớ chọn B.",
+   "rd": "떠 쫀 비.",
+   "ko": "B를 골랐어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chọn",
+     "chọn",
+     "쫀"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Tớ chọn C. Chắc chắn là C.",
+   "rd": "떠 쫀 씨. 짝 짠 라 씨.",
+   "ko": "나는 C를 골랐어. 틀림없이 C야.",
+   "note": "",
+   "tags": [
+    "expr:chắc chắn"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "chọn",
+     "chọn",
+     "쫀"
+    ],
+    [
+     "Chắc chắn",
+     "chắc chắn",
+     "짝 짠"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Tại sao?",
+   "rd": "따이 싸오?",
+   "ko": "왜?",
+   "note": "",
+   "tags": [
+    "expr:tại sao"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tại sao",
+     "tại sao",
+     "따이 싸오"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Tại ba câu trước tớ chọn B hết rồi.",
+   "rd": "따이 바 꺼우 쯔억 떠 쫀 비 헷 조이.",
+   "ko": "앞의 세 문제를 전부 B로 골랐거든.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "câu",
+     "câu",
+     "꺼우"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ],
+    [
+     "chọn",
+     "chọn",
+     "쫀"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Trời, cậu làm bài kiểu đấy à?",
+   "rd": "쩌이, 꺼우 람 바이 끼에우 더이 아?",
+   "ko": "아이고, 시험을 그렇게 봐?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "bài",
+     "bài",
+     "바이"
+    ],
+    [
+     "kiểu",
+     "kiểu",
+     "끼에우"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Thì không biết thì phải chọn cho đều.",
+   "rd": "티 콩 비엣 티 파이 쫀 쪼 데우.",
+   "ko": "모르면 골고루 골라야지.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "chọn",
+     "chọn",
+     "쫀"
+    ],
+    [
+     "đều",
+     "đều",
+     "데우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Thôi kệ đi, thi xong rồi. Đi ăn kem không?",
+   "rd": "토이 께 디, 티 쏭 조이. 디 안 껨 콩?",
+   "ko": "됐어, 이미 끝났잖아. 아이스크림 먹으러 갈래?",
+   "note": "",
+   "tags": [
+    "expr:thi xong",
+    "expr:kệ đi"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "kệ",
+     "kệ",
+     "께"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Đi. Ăn kem tớ không cần chọn B hay C.",
+   "rd": "디. 안 껨 떠 콩 껀 쫀 비 하이 씨.",
+   "ko": "가자. 아이스크림은 B냐 C냐 고를 필요가 없으니까.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "cần",
+     "cần",
+     "껀"
+    ],
+    [
+     "chọn",
+     "chọn",
+     "쫀"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Có đấy. Kem dừa hay kem sầu riêng?",
+   "rd": "꼬 더이. 껨 저어 하이 껨 써우 지엥?",
+   "ko": "있어. 코코넛 아이스크림이야, 두리안 아이스크림이야?",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "dừa",
+     "dừa",
+     "저어"
+    ],
+    [
+     "sầu riêng",
+     "sầu riêng",
+     "써우 지엥"
+    ]
+   ],
+   "emotion": "gentle"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

@@ -1,0 +1,359 @@
+{
+ "id": "r1_l2_shop_04",
+ "region": "R1",
+ "variant": "north",
+ "place": "쇼핑·맛집",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "길거리 음식 주문",
+ "emoji": "🛍️",
+ "scene": "길거리 음식 주문. 함께 나오는 사람은 길거리 음식 파는 아주머니.",
+ "speakers": {
+  "A": "{name}",
+  "B": "길거리 음식 파는 아주머니"
+ },
+ "register": "polite",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "cho con",
+  "ít cay",
+  "ăn liền",
+  "ngon bá cháy",
+  "thêm một phần"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Cô ơi, cho con một phần bánh tráng trộn.",
+   "rd": "꼬 어이, 쪼 꼰 못 펀 반 짱 쫀.",
+   "ko": "아주머니, 반짱쫀 하나 주세요.",
+   "note": "",
+   "tags": [
+    "expr:cho con"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "phần",
+     "phần",
+     "펀"
+    ],
+    [
+     "bánh tráng",
+     "bánh tráng",
+     "반 짱"
+    ],
+    [
+     "trộn",
+     "trộn",
+     "쫀"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Ăn cay được không con?",
+   "rd": "안 까이 득 콩 꼰?",
+   "ko": "매운 건 먹을 수 있어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ăn cay",
+     "ăn cay",
+     "안 까이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ, ít cay thôi cô.",
+   "rd": "자, 잇 까이 토이 꼬.",
+   "ko": "네, 조금만 맵게 해 주세요.",
+   "note": "",
+   "tags": [
+    "expr:ít cay"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "ít",
+     "ít",
+     "잇"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Rồi. Ăn luôn hay mang về?",
+   "rd": "조이. 안 루온 하이 망 베?",
+   "ko": "그래. 바로 먹어, 가져가?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ăn",
+     "ăn",
+     "안"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Dạ ăn luôn. Con đói lắm rồi.",
+   "rd": "자 안 루온. 꼰 도이 람 조이.",
+   "ko": "바로 먹을게요. 배가 많이 고파요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "đói",
+     "đói",
+     "도이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Này con. Ăn đi cho nóng… à, cho ngon.",
+   "rd": "나이 꼰. 안 디 쪼 농… 아, 쪼 응온.",
+   "ko": "자. 따뜻할 때… 아니, 맛있을 때 먹어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "nóng",
+     "nóng",
+     "농"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Dạ. Trời ơi, ngon bá cháy luôn cô!",
+   "rd": "자. 쩌이 어이, 응온 바 짜이 루온 꼬!",
+   "ko": "네. 와, 정말 끝내주게 맛있어요!",
+   "note": "",
+   "tags": [
+    "expr:ngon bá cháy"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "ngon bá",
+     "ngon bá",
+     "응온 바"
+    ],
+    [
+     "cháy",
+     "cháy",
+     "짜이"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ai dạy con nói \"bá cháy\" thế?",
+   "rd": "아이 자이 꼰 노이 \"바 짜이\" 테?",
+   "ko": "\"끝내준다\"는 말은 누가 가르쳐 줬어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "dạy",
+     "dạy",
+     "자이"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "bá",
+     "bá",
+     "바"
+    ],
+    [
+     "cháy",
+     "cháy",
+     "짜이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Dạ, mấy bạn ở nhà trọ. Con nói đúng không cô?",
+   "rd": "자, 머이 반 어 냐 쪼. 꼰 노이 둥 콩 꼬?",
+   "ko": "숙소 친구들이요. 제가 맞게 말했어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "nhà trọ",
+     "nhà trọ",
+     "냐 쪼"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "đúng",
+     "đúng",
+     "둥"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Đúng, mà nghe buồn cười quá.",
+   "rd": "둥, 마 응에 부온 끄어이 꽈.",
+   "ko": "맞아, 근데 듣기에 너무 웃겨.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đúng",
+     "đúng",
+     "둥"
+    ],
+    [
+     "buồn cười",
+     "buồn cười",
+     "부온 끄어이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Thế cho con thêm một phần nữa, cay hơn chút.",
+   "rd": "테 쪼 꼰 템 못 펀 느어, 까이 헌 쭛.",
+   "ko": "그럼 하나 더 주세요, 조금 더 맵게요.",
+   "note": "",
+   "tags": [
+    "expr:cho con",
+    "expr:thêm một phần"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "thêm",
+     "thêm",
+     "템"
+    ],
+    [
+     "phần",
+     "phần",
+     "펀"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ],
+    [
+     "chút",
+     "chút",
+     "쭛"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Rồi. Phần này cô làm \"bá cháy\" hơn cho con.",
+   "rd": "조이. 펀 나이 꼬 람 \"바 짜이\" 헌 쪼 꼰.",
+   "ko": "그래. 이번에는 더 \"끝내주게\" 만들어 줄게.",
+   "note": "",
+   "tags": [
+    "expr:cho con"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "Phần",
+     "phần",
+     "펀"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "bá",
+     "bá",
+     "바"
+    ],
+    [
+     "cháy",
+     "cháy",
+     "짜이"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ]
+   ],
+   "emotion": "gentle"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

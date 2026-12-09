@@ -1,0 +1,420 @@
+{
+ "id": "r1_l2_work_02",
+ "region": "R1",
+ "variant": "north",
+ "place": "학교",
+ "purpose": [
+  "study"
+ ],
+ "domain": [
+  "study"
+ ],
+ "title": "숙제 도와주기",
+ "emoji": "📚",
+ "scene": "숙제 도와주기. 함께 나오는 사람은 같이 공부하는 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "같이 공부하는 친구"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "kiểm tra",
+  "hoàn thành",
+  "làm sao",
+  "chép",
+  "tự làm"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Cậu làm bài tập xong chưa? Mai cô kiểm tra đấy.",
+   "rd": "꺼우 람 바이 떱 쏭 쯔어? 마이 꼬 끼엠 짜 더이.",
+   "ko": "숙제 다 했어? 내일 선생님이 검사하셔.",
+   "note": "",
+   "tags": [
+    "expr:kiểm tra"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "bài tập",
+     "bài tập",
+     "바이 떱"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "kiểm tra",
+     "kiểm tra",
+     "끼엠 짜"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Chưa. Tớ mới hoàn thành được một nửa.",
+   "rd": "쯔어. 떠 머이 환 탄 득 못 느어.",
+   "ko": "아직. 이제 절반을 끝냈어.",
+   "note": "",
+   "tags": [
+    "expr:hoàn thành"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "hoàn thành",
+     "hoàn thành",
+     "환 탄"
+    ],
+    [
+     "một nửa",
+     "một nửa",
+     "못 느어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Câu ba cậu làm sao?",
+   "rd": "꺼우 바 꺼우 람 싸오?",
+   "ko": "3번은 어떻게 했어?",
+   "note": "",
+   "tags": [
+    "expr:làm sao"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Câu",
+     "câu",
+     "꺼우"
+    ],
+    [
+     "làm sao",
+     "làm sao",
+     "람 싸오"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Câu ba tớ không hiểu gì hết.",
+   "rd": "꺼우 바 떠 콩 히에우 지 헷.",
+   "ko": "3번은 하나도 모르겠어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Câu",
+     "câu",
+     "꺼우"
+    ],
+    [
+     "hiểu",
+     "hiểu",
+     "히에우"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Tớ cũng thế. Còn câu bốn?",
+   "rd": "떠 꿍 테. 꼰 꺼우 본?",
+   "ko": "나도 그래. 4번은?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "câu",
+     "câu",
+     "꺼우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Câu bốn tớ tính hỏi cậu đấy.",
+   "rd": "꺼우 본 떠 띤 호이 꺼우 더이.",
+   "ko": "4번은 너한테 물어보려고 했는데.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Câu",
+     "câu",
+     "꺼우"
+    ],
+    [
+     "tớ tính",
+     "tớ tính",
+     "떠 띤"
+    ],
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ơ, thế cậu làm được câu nào?",
+   "rd": "어, 테 꺼우 람 득 꺼우 나오?",
+   "ko": "어, 그럼 너는 몇 번을 풀었어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "câu",
+     "câu",
+     "꺼우"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Câu một, viết tên với ngày tháng.",
+   "rd": "꺼우 못, 비엣 뗀 버이 응아이 탕.",
+   "ko": "1번, 이름이랑 날짜 쓰기.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Câu",
+     "câu",
+     "꺼우"
+    ],
+    [
+     "viết",
+     "viết",
+     "비엣"
+    ],
+    [
+     "tên",
+     "tên",
+     "뗀"
+    ],
+    [
+     "ngày tháng",
+     "ngày tháng",
+     "응아이 탕"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Trời đất. Thôi, cho tớ chép câu một đi.",
+   "rd": "쩌이 덧. 토이, 쪼 떠 쩹 꺼우 못 디.",
+   "ko": "세상에. 됐어, 1번을 베끼게 해 줘.",
+   "note": "",
+   "tags": [
+    "expr:chép"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Trời đất",
+     "trời đất",
+     "쩌이 덧"
+    ],
+    [
+     "chép",
+     "chép",
+     "쩹"
+    ],
+    [
+     "câu",
+     "câu",
+     "꺼우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Câu đấy cậu phải tự làm chứ, tên cậu mà.",
+   "rd": "꺼우 더이 꺼우 파이 뜨 람 쯔, 뗀 꺼우 마.",
+   "ko": "그건 네가 직접 써야지, 네 이름이잖아.",
+   "note": "",
+   "tags": [
+    "expr:tự làm"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Câu",
+     "câu",
+     "꺼우"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "tự",
+     "tự",
+     "뜨"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "tên",
+     "tên",
+     "뗀"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Ừ nhỉ. Thế mình ngồi làm chung, hai cái đầu chắc hơn một.",
+   "rd": "으 니. 테 민 응오이 람 쭝, 하이 까이 더우 짝 헌 못.",
+   "ko": "아 참. 그럼 같이 앉아서 하자, 머리 둘이 하나보다 낫겠지.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "đầu",
+     "đầu",
+     "더우"
+    ],
+    [
+     "chắc",
+     "chắc",
+     "짝"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Hai cái đầu của mình cộng lại chắc mới bằng một.",
+   "rd": "하이 까이 더우 꾸어 민 꽁 라이 짝 머이 방 못.",
+   "ko": "우리 머리 둘을 합쳐야 겨우 하나일걸.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "đầu",
+     "đầu",
+     "더우"
+    ],
+    [
+     "cộng",
+     "cộng",
+     "꽁"
+    ],
+    [
+     "chắc",
+     "chắc",
+     "짝"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "bằng",
+     "bằng",
+     "방"
+    ]
+   ],
+   "emotion": "gentle"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

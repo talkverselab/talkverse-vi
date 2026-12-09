@@ -1,0 +1,804 @@
+{
+ "id": "r1_l3_friend_05",
+ "region": "R1",
+ "variant": "north",
+ "place": "친구",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "고민 들어 주기",
+ "emoji": "🧑‍🤝‍🧑",
+ "scene": "고민 들어 주기. 함께 나오는 사람은 고민이 있는 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "고민이 있는 친구"
+ },
+ "register": "casual",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "tâm sự",
+  "áp lực",
+  "ước mơ",
+  "chấp nhận",
+  "thông cảm",
+  "tinh thần",
+  "hiện tại",
+  "tin tưởng"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Dạo này tớ ngủ không được, cứ nằm xuống là nghĩ đủ thứ chuyện.",
+   "rd": "자오 나이 떠 응우 콩 득, 끄 남 쑤옹 라 응이 두 트 쭈옌.",
+   "ko": "요즘 잠을 못 자. 눕기만 하면 온갖 생각이 들어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Dạo",
+     "dạo",
+     "자오"
+    ],
+    [
+     "ngủ",
+     "ngủ",
+     "응우"
+    ],
+    [
+     "cứ",
+     "cứ",
+     "끄"
+    ],
+    [
+     "nằm",
+     "nằm",
+     "남"
+    ],
+    [
+     "nghĩ",
+     "nghĩ",
+     "응이"
+    ],
+    [
+     "đủ",
+     "đủ",
+     "두"
+    ],
+    [
+     "thứ",
+     "thứ",
+     "트"
+    ],
+    [
+     "chuyện",
+     "chuyện",
+     "쭈옌"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Có chuyện gì thế? Muốn tâm sự thì tớ nghe đây.",
+   "rd": "꼬 쭈옌 지 테? 무온 땀 쓰 티 떠 응에 더이.",
+   "ko": "무슨 일이야? 털어놓고 싶으면 내가 들을게.",
+   "note": "",
+   "tags": [
+    "expr:tâm sự"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "chuyện",
+     "chuyện",
+     "쭈옌"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ],
+    [
+     "Muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "tâm sự",
+     "tâm sự",
+     "땀 쓰"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Bố mẹ muốn tớ về quê làm, mà tớ lại muốn ở lại Sài Gòn. Áp lực ghê.",
+   "rd": "보 메 무온 떠 베 꾸에 람, 마 떠 라이 무온 어 라이 싸이 곤. 압 륵 게.",
+   "ko": "부모님은 내가 고향에 내려와서 일하기를 바라시는데 나는 사이공에 남고 싶어. 부담이 정말 커.",
+   "note": "",
+   "tags": [
+    "expr:áp lực"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Bố mẹ",
+     "bố mẹ",
+     "보 메"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "quê",
+     "quê",
+     "꾸에"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "Sài Gòn",
+     "sài gòn",
+     "싸이 곤"
+    ],
+    [
+     "Áp lực",
+     "áp lực",
+     "압 륵"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Khó thật. Mà cậu ở lại đây để làm gì?",
+   "rd": "코 텃. 마 꺼우 어 라이 더이 데 람 지?",
+   "ko": "정말 어렵네. 그런데 너는 여기 남아서 뭘 하려고?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Khó",
+     "khó",
+     "코"
+    ],
+    [
+     "thật",
+     "thật",
+     "텃"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "làm gì",
+     "làm gì",
+     "람 지"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Tớ có ước mơ mở một quán cà phê nhỏ. Nói ra sợ bố mẹ cười.",
+   "rd": "떠 꼬 으억 머 머 못 꽌 까 페 뇨. 노이 자 써 보 메 끄어이.",
+   "ko": "작은 카페를 여는 게 꿈이야. 말하면 부모님이 웃으실까 봐 겁나.",
+   "note": "",
+   "tags": [
+    "expr:ước mơ"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "ước mơ",
+     "ước mơ",
+     "으억 머"
+    ],
+    [
+     "mở",
+     "mở",
+     "머"
+    ],
+    [
+     "quán",
+     "quán",
+     "꽌"
+    ],
+    [
+     "cà phê",
+     "cà phê",
+     "까 페"
+    ],
+    [
+     "nhỏ",
+     "nhỏ",
+     "뇨"
+    ],
+    [
+     "Nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "sợ",
+     "sợ",
+     "써"
+    ],
+    [
+     "bố mẹ",
+     "bố mẹ",
+     "보 메"
+    ],
+    [
+     "cười",
+     "cười",
+     "끄어이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Sao lại cười? Ước mơ đấy đàng hoàng mà. Cậu nói với bố mẹ chưa?",
+   "rd": "싸오 라이 끄어이? 으억 머 더이 당 황 마. 꺼우 노이 버이 보 메 쯔어?",
+   "ko": "왜 웃으셔? 그건 번듯한 꿈인데. 부모님께 말씀드렸어?",
+   "note": "",
+   "tags": [
+    "expr:ước mơ"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "cười",
+     "cười",
+     "끄어이"
+    ],
+    [
+     "Ước mơ",
+     "ước mơ",
+     "으억 머"
+    ],
+    [
+     "đàng hoàng",
+     "đàng hoàng",
+     "당 황"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "bố mẹ",
+     "bố mẹ",
+     "보 메"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Chưa dám. Tớ sợ bố mẹ không chấp nhận.",
+   "rd": "쯔어 잠. 떠 써 보 메 콩 쩝 년.",
+   "ko": "아직 엄두가 안 나. 부모님이 받아들이지 않으실까 봐 무서워.",
+   "note": "",
+   "tags": [
+    "expr:chấp nhận"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "dám",
+     "dám",
+     "잠"
+    ],
+    [
+     "Tớ sợ",
+     "tớ sợ",
+     "떠 써"
+    ],
+    [
+     "bố mẹ",
+     "bố mẹ",
+     "보 메"
+    ],
+    [
+     "chấp nhận",
+     "chấp nhận",
+     "쩝 년"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Tớ nghĩ bố mẹ cậu chỉ lo cho cậu thôi. Cậu giải thích kỹ thì chắc bố mẹ thông cảm.",
+   "rd": "떠 응이 보 메 꺼우 찌 로 쪼 꺼우 토이. 꺼우 자이 틱 끼 티 짝 보 메 통 깜.",
+   "ko": "내 생각에 부모님은 너를 걱정하시는 것뿐이야. 자세히 설명하면 아마 이해해 주실 거야.",
+   "note": "",
+   "tags": [
+    "expr:thông cảm"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "nghĩ",
+     "nghĩ",
+     "응이"
+    ],
+    [
+     "bố mẹ",
+     "bố mẹ",
+     "보 메"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "giải thích",
+     "giải thích",
+     "자이 틱"
+    ],
+    [
+     "kỹ",
+     "kỹ",
+     "끼"
+    ],
+    [
+     "chắc",
+     "chắc",
+     "짝"
+    ],
+    [
+     "bố mẹ",
+     "bố mẹ",
+     "보 메"
+    ],
+    [
+     "thông cảm",
+     "thông cảm",
+     "통 깜"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Cậu nghĩ thế thật à? Hiện tại tớ chưa có nhiều tiền, nói ra nghe như vớ vẩn.",
+   "rd": "꺼우 응이 테 텃 아? 히엔 따이 떠 쯔어 꼬 니에우 띠엔, 노이 자 응에 느 버 번.",
+   "ko": "정말 그렇게 생각해? 지금은 돈도 많지 않아서 말하면 헛소리처럼 들릴 것 같아.",
+   "note": "",
+   "tags": [
+    "expr:hiện tại"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "nghĩ",
+     "nghĩ",
+     "응이"
+    ],
+    [
+     "thật",
+     "thật",
+     "텃"
+    ],
+    [
+     "Hiện tại",
+     "hiện tại",
+     "히엔 따이"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "띠엔"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "như",
+     "như",
+     "느"
+    ],
+    [
+     "vớ vẩn",
+     "vớ vẩn",
+     "버 번"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Thì cậu viết kế hoạch ra giấy. Có con số thì người lớn dễ tin tưởng hơn.",
+   "rd": "티 꺼우 비엣 께 확 자 저이. 꼬 꼰 쏘 티 응어이 런 제 띤 뜨엉 헌.",
+   "ko": "그럼 계획을 종이에 적어 봐. 숫자가 있으면 어른들이 더 쉽게 믿어 주셔.",
+   "note": "",
+   "tags": [
+    "expr:tin tưởng"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "viết",
+     "viết",
+     "비엣"
+    ],
+    [
+     "kế hoạch",
+     "kế hoạch",
+     "께 확"
+    ],
+    [
+     "giấy",
+     "giấy",
+     "저이"
+    ],
+    [
+     "con số",
+     "con số",
+     "꼰 쏘"
+    ],
+    [
+     "người lớn",
+     "người lớn",
+     "응어이 런"
+    ],
+    [
+     "dễ",
+     "dễ",
+     "제"
+    ],
+    [
+     "tin tưởng",
+     "tin tưởng",
+     "띤 뜨엉"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Ừ nhỉ, tớ chưa nghĩ đến chuyện đấy.",
+   "rd": "으 니, 떠 쯔어 응이 덴 쭈옌 더이.",
+   "ko": "아 그렇네, 그건 생각을 못 했어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "nghĩ",
+     "nghĩ",
+     "응이"
+    ],
+    [
+     "chuyện",
+     "chuyện",
+     "쭈옌"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Tối nay tớ rảnh, mình ngồi viết chung. Hai cái đầu vẫn hơn một.",
+   "rd": "또이 나이 떠 잔, 민 응오이 비엣 쭝. 하이 까이 더우 번 헌 못.",
+   "ko": "오늘 저녁에 나는 한가하니까 같이 앉아서 쓰자. 머리 두 개가 하나보다 낫잖아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tối",
+     "tối",
+     "또이"
+    ],
+    [
+     "tớ rảnh",
+     "tớ rảnh",
+     "떠 잔"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "viết",
+     "viết",
+     "비엣"
+    ],
+    [
+     "đầu",
+     "đầu",
+     "더우"
+    ],
+    [
+     "vẫn",
+     "vẫn",
+     "번"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Cảm ơn cậu nhé. Nói ra được, tinh thần tớ nhẹ hẳn.",
+   "rd": "깜 언 꺼우 녜. 노이 자 득, 띤 턴 떠 녜 한.",
+   "ko": "고마워. 털어놓고 나니까 마음이 훨씬 가벼워졌어.",
+   "note": "",
+   "tags": [
+    "expr:tinh thần"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Cảm ơn",
+     "cảm ơn",
+     "깜 언"
+    ],
+    [
+     "Nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "tinh thần",
+     "tinh thần",
+     "띤 턴"
+    ],
+    [
+     "nhẹ",
+     "nhẹ",
+     "녜"
+    ],
+    [
+     "hẳn",
+     "hẳn",
+     "한"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Có gì đâu. Mà sau này quán mở rồi, tớ được uống miễn phí chứ?",
+   "rd": "꼬 지 더우. 마 싸우 나이 꽌 머 조이, 떠 득 우옹 미엔 피 쯔?",
+   "ko": "별말을. 그런데 나중에 가게를 열면 나는 공짜로 마실 수 있는 거지?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "gì",
+     "gì",
+     "지"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "quán",
+     "quán",
+     "꽌"
+    ],
+    [
+     "mở",
+     "mở",
+     "머"
+    ],
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "miễn phí",
+     "miễn phí",
+     "미엔 피"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Cốc đầu tiên thôi. Từ cốc thứ hai là tính tiền gấp đôi.",
+   "rd": "꼭 더우 띠엔 토이. 뜨 꼭 트 하이 라 띤 띠엔 갑 도이.",
+   "ko": "첫 잔만이야. 두 번째 잔부터는 값을 두 배로 받을 거야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Cốc",
+     "cốc",
+     "꼭"
+    ],
+    [
+     "đầu tiên",
+     "đầu tiên",
+     "더우 띠엔"
+    ],
+    [
+     "Từ cốc",
+     "từ cốc",
+     "뜨 꼭"
+    ],
+    [
+     "thứ",
+     "thứ",
+     "트"
+    ],
+    [
+     "tính",
+     "tính",
+     "띤"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "띠엔"
+    ],
+    [
+     "gấp",
+     "gấp",
+     "갑"
+    ],
+    [
+     "đôi",
+     "đôi",
+     "도이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Chưa mở quán mà đã biết buôn bán rồi, thế là tớ yên tâm!",
+   "rd": "쯔어 머 꽌 마 다 비엣 부온 반 조이, 테 라 떠 옌 땀!",
+   "ko": "가게를 열기도 전에 벌써 장사할 줄 아네. 그럼 나는 안심이다!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "mở",
+     "mở",
+     "머"
+    ],
+    [
+     "quán",
+     "quán",
+     "꽌"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "buôn bán",
+     "buôn bán",
+     "부온 반"
+    ],
+    [
+     "yên tâm",
+     "yên tâm",
+     "옌 땀"
+    ]
+   ],
+   "emotion": "cheerful"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c"
+}

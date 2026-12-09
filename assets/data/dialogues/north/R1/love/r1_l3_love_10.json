@@ -1,0 +1,675 @@
+{
+ "id": "r1_l3_love_10",
+ "region": "R1",
+ "variant": "north",
+ "place": "연애",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "떠나기 전날 인사",
+ "emoji": "💕",
+ "scene": "떠나기 전날 인사. 함께 나오는 사람은 정이 든 사람.",
+ "speakers": {
+  "A": "{name}",
+  "B": "정이 든 사람"
+ },
+ "register": "casual",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "kết thúc",
+  "quá khứ",
+  "hiện tại",
+  "tình yêu",
+  "ngôi sao",
+  "thề",
+  "cho dù"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Mai anh bay rồi nhỉ. Chuyến đi của anh kết thúc nhanh quá.",
+   "rd": "마이 안 바이 조이 니. 쭈옌 디 꾸어 안 껫 툭 냔 꽈.",
+   "ko": "내일 비행기 타시네요. 여행이 너무 빨리 끝나 버렸어요.",
+   "note": "",
+   "tags": [
+    "expr:kết thúc"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chuyến",
+     "chuyến",
+     "쭈옌"
+    ],
+    [
+     "kết thúc",
+     "kết thúc",
+     "껫 툭"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Mai em bay rồi nhỉ. Chuyến đi của em kết thúc nhanh quá.",
+   "rd_f": "마이 엠 바이 조이 니. 쭈옌 디 꾸어 엠 껫 툭 냔 꽈."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Ừ. Mới đấy mà một tháng rồi. Anh chưa muốn về chút nào.",
+   "rd": "으. 머이 더이 마 못 탕 조이. 안 쯔어 무온 베 쭛 나오.",
+   "ko": "네. 눈 깜짝할 사이에 한 달이 지났어요. 아직 조금도 돌아가고 싶지 않아요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "tháng",
+     "tháng",
+     "탕"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "chút",
+     "chút",
+     "쭛"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Ừ. Mới đấy mà một tháng rồi. Em chưa muốn về chút nào.",
+   "rd_f": "으. 머이 더이 마 못 탕 조이. 엠 쯔어 무온 베 쭛 나오."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Em cũng thế. Tối nay trời nhiều sao ghê, anh xem kìa.",
+   "rd": "엠 꿍 테. 또이 나이 쩌이 니에우 싸오 게, 안 쌤 끼어.",
+   "ko": "저도 그래요. 오늘 밤은 별이 정말 많네요. 저기 보세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tối",
+     "tối",
+     "또이"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Anh cũng thế. Tối nay trời nhiều sao ghê, em xem kìa.",
+   "rd_f": "안 꿍 테. 또이 나이 쩌이 니에우 싸오 게, 엠 쌤 끼어."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Đẹp thật. Ngôi sao sáng nhất kia tên gì thế em?",
+   "rd": "뎁 텃. 응오이 싸오 쌍 녓 끼어 뗀 지 테 엠?",
+   "ko": "정말 예뻐요. 저기 가장 밝은 별은 이름이 뭐예요?",
+   "note": "",
+   "tags": [
+    "expr:ngôi sao"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đẹp",
+     "đẹp",
+     "뎁"
+    ],
+    [
+     "thật",
+     "thật",
+     "텃"
+    ],
+    [
+     "Ngôi sao",
+     "ngôi sao",
+     "응오이 싸오"
+    ],
+    [
+     "sáng",
+     "sáng",
+     "쌍"
+    ],
+    [
+     "nhất",
+     "nhất",
+     "녓"
+    ],
+    [
+     "tên",
+     "tên",
+     "뗀"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Đẹp thật. Ngôi sao sáng nhất kia tên gì thế anh?",
+   "rd_f": "뎁 텃. 응오이 싸오 쌍 녓 끼어 뗀 지 테 안?"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Em không biết. Mà từ nay em gọi nó là sao của anh nhé.",
+   "rd": "엠 콩 비엣. 마 뜨 나이 엠 고이 노 라 싸오 꾸어 안 녜.",
+   "ko": "저도 몰라요. 그래도 이제부터 저 별을 당신 별이라고 부를게요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "từ",
+     "từ",
+     "뜨"
+    ],
+    [
+     "gọi",
+     "gọi",
+     "고이"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Anh không biết. Mà từ nay anh gọi nó là sao của em nhé.",
+   "rd_f": "안 콩 비엣. 마 뜨 나이 안 고이 노 라 싸오 꾸어 엠 녜.",
+   "emoji": "😄"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Thế mỗi lần nhìn lên là em nhớ đến anh à?",
+   "rd": "테 모이 런 년 렌 라 엠 녀 덴 안 아?",
+   "ko": "그럼 올려다볼 때마다 제 생각을 하는 거예요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mỗi",
+     "mỗi",
+     "모이"
+    ],
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "nhìn",
+     "nhìn",
+     "년"
+    ],
+    [
+     "nhớ",
+     "nhớ",
+     "녀"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Thế mỗi lần nhìn lên là anh nhớ đến em à?",
+   "rd_f": "테 모이 런 년 렌 라 안 녀 덴 엠 아?",
+   "emoji": "😌"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ừ. Cho dù anh ở xa, mình vẫn nhìn chung một bầu trời mà.",
+   "rd": "으. 쪼 주 안 어 싸, 민 번 년 쭝 못 버우 쩌이 마.",
+   "ko": "네. 멀리 계셔도 우리는 같은 하늘을 보고 있잖아요.",
+   "note": "",
+   "tags": [
+    "expr:cho dù"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Cho dù",
+     "cho dù",
+     "쪼 주"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "vẫn",
+     "vẫn",
+     "번"
+    ],
+    [
+     "nhìn chung",
+     "nhìn chung",
+     "년 쭝"
+    ],
+    [
+     "bầu",
+     "bầu",
+     "버우"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Ừ. Cho dù em ở xa, mình vẫn nhìn chung một bầu trời mà.",
+   "rd_f": "으. 쪼 주 엠 어 싸, 민 번 년 쭝 못 버우 쩌이 마.",
+   "emoji": "😌"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Em nói làm anh muốn khóc quá.",
+   "rd": "엠 노이 람 안 무온 콕 꽈.",
+   "ko": "그렇게 말하니까 눈물이 나려고 해요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "khóc",
+     "khóc",
+     "콕"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Anh nói làm em muốn khóc quá.",
+   "rd_f": "안 노이 람 엠 무온 콕 꽈."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Đừng khóc. Em không muốn mình thành chuyện quá khứ đâu.",
+   "rd": "등 콕. 엠 콩 무온 민 탄 쭈옌 꽈 크 더우.",
+   "ko": "울지 마세요. 저는 우리가 지나간 일이 되는 게 싫어요.",
+   "note": "",
+   "tags": [
+    "expr:quá khứ"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "khóc",
+     "khóc",
+     "콕"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "thành",
+     "thành",
+     "탄"
+    ],
+    [
+     "chuyện",
+     "chuyện",
+     "쭈옌"
+    ],
+    [
+     "quá khứ",
+     "quá khứ",
+     "꽈 크"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Đừng khóc. Anh không muốn mình thành chuyện quá khứ đâu.",
+   "rd_f": "등 콕. 안 콩 무온 민 탄 쭈옌 꽈 크 더우."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Anh cũng thế. Hiện tại anh chưa hứa được nhiều, nhưng anh thề là sẽ quay lại.",
+   "rd": "안 꿍 테. 히엔 따이 안 쯔어 흐어 득 니에우, 니응 안 테 라 쌔 꽈이 라이.",
+   "ko": "저도 그래요. 지금은 많은 걸 약속할 수 없지만 꼭 돌아오겠다고 맹세해요.",
+   "note": "",
+   "tags": [
+    "expr:hiện tại",
+    "expr:thề"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hiện tại",
+     "hiện tại",
+     "히엔 따이"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "hứa",
+     "hứa",
+     "흐어"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ],
+    [
+     "nhưng",
+     "nhưng",
+     "니응"
+    ],
+    [
+     "thề",
+     "thề",
+     "테"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Em cũng thế. Hiện tại em chưa hứa được nhiều, nhưng em thề là sẽ quay lại.",
+   "rd_f": "엠 꿍 테. 히엔 따이 엠 쯔어 흐어 득 니에우, 니응 엠 테 라 쌔 꽈이 라이."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Chừng nào anh quay lại?",
+   "rd": "쯩 나오 안 꽈이 라이?",
+   "ko": "언제 돌아오세요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chừng",
+     "chừng",
+     "쯩"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Chừng nào em quay lại?",
+   "rd_f": "쯩 나오 엠 꽈이 라이?"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Tết này. Anh đặt vé rồi, chỉ là chưa nói với em thôi.",
+   "rd": "뗏 나이. 안 닷 배 조이, 찌 라 쯔어 노이 버이 엠 토이.",
+   "ko": "이번 설에요. 표를 이미 예매했는데 아직 말을 안 했을 뿐이에요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tết",
+     "tết",
+     "뗏"
+    ],
+    [
+     "đặt",
+     "đặt",
+     "닷"
+    ],
+    [
+     "vé",
+     "vé",
+     "배"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Tết này. Em đặt vé rồi, chỉ là chưa nói với anh thôi.",
+   "rd_f": "뗏 나이. 엠 닷 배 조이, 찌 라 쯔어 노이 버이 안 토이."
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Thật à? Sao anh giấu em?",
+   "rd": "텃 아? 싸오 안 저우 엠?",
+   "ko": "정말요? 왜 저한테 숨기셨어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thật",
+     "thật",
+     "텃"
+    ],
+    [
+     "giấu",
+     "giấu",
+     "저우"
+    ]
+   ],
+   "emotion": "surprised",
+   "tl_f": "Thật à? Sao em giấu anh?",
+   "rd_f": "텃 아? 싸오 엠 저우 안?"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Tại anh muốn xem em có buồn không. Giờ thì anh biết rồi.",
+   "rd": "따이 안 무온 쌤 엠 꼬 부온 콩. 저 티 안 비엣 조이.",
+   "ko": "제가 가면 슬퍼하는지 보고 싶었어요. 이제는 알겠네요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "buồn",
+     "buồn",
+     "부온"
+    ],
+    [
+     "Giờ",
+     "giờ",
+     "저"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Tại em muốn xem anh có buồn không. Giờ thì em biết rồi.",
+   "rd_f": "따이 엠 무온 쌤 안 꼬 부온 콩. 저 티 엠 비엣 조이."
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Anh kỳ quá! Làm em buồn cả tuần nay.",
+   "rd": "안 끼 꽈! 람 엠 부온 까 뚜언 나이.",
+   "ko": "너무해요! 저는 이번 주 내내 슬펐단 말이에요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "kỳ",
+     "kỳ",
+     "끼"
+    ],
+    [
+     "Làm",
+     "làm",
+     "람"
+    ],
+    [
+     "buồn",
+     "buồn",
+     "부온"
+    ],
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "tuần",
+     "tuần",
+     "뚜언"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Em kỳ quá! Làm anh buồn cả tuần nay.",
+   "rd_f": "엠 끼 꽈! 람 안 부온 까 뚜언 나이."
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Xin lỗi em. Tình yêu mà, ai cũng có lúc hơi khờ. Tết anh đền cho em gấp đôi nhé!",
+   "rd": "씬 로이 엠. 띤 이에우 마, 아이 꿍 꼬 룩 허이 커. 뗏 안 덴 쪼 엠 갑 도이 녜!",
+   "ko": "미안해요. 사랑이잖아요, 누구나 조금 바보 같을 때가 있죠. 설에 두 배로 갚을게요!",
+   "note": "",
+   "tags": [
+    "expr:tình yêu"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "Xin lỗi",
+     "xin lỗi",
+     "씬 로이"
+    ],
+    [
+     "Tình yêu",
+     "tình yêu",
+     "띤 이에우"
+    ],
+    [
+     "lúc",
+     "lúc",
+     "룩"
+    ],
+    [
+     "hơi",
+     "hơi",
+     "허이"
+    ],
+    [
+     "khờ",
+     "khờ",
+     "커"
+    ],
+    [
+     "Tết",
+     "tết",
+     "뗏"
+    ],
+    [
+     "đền",
+     "đền",
+     "덴"
+    ],
+    [
+     "gấp",
+     "gấp",
+     "갑"
+    ],
+    [
+     "đôi",
+     "đôi",
+     "도이"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Xin lỗi anh. Tình yêu mà, ai cũng có lúc hơi khờ. Tết em đền cho anh gấp đôi nhé!",
+   "rd_f": "씬 로이 안. 띤 이에우 마, 아이 꿍 꼬 룩 허이 커. 뗏 엠 덴 쪼 안 갑 도이 녜!",
+   "emoji": "😄"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "정이 든 사람(남자)"
+ },
+ "b_gender_f": "male"
+}

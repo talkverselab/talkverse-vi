@@ -1,0 +1,434 @@
+{
+ "id": "r1_l2_work_01",
+ "region": "R1",
+ "variant": "north",
+ "place": "학교",
+ "purpose": [
+  "study"
+ ],
+ "domain": [
+  "study"
+ ],
+ "title": "어학원 첫 수업",
+ "emoji": "📚",
+ "scene": "어학원 첫 수업. 함께 나오는 사람은 같은 반 학생.",
+ "speakers": {
+  "A": "{name}",
+  "B": "같은 반 학생"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "lớp mình",
+  "như thế",
+  "thật sự",
+  "làm quen",
+  "cùng bàn"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Chào bạn. Chỗ này có ai ngồi chưa?",
+   "rd": "짜오 반. 쪼 나이 꼬 아이 응오이 쯔어?",
+   "ko": "안녕. 여기 자리 있어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chào",
+     "chào",
+     "짜오"
+    ],
+    [
+     "Chỗ",
+     "chỗ",
+     "쪼"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Chưa. Bạn mới vào lớp mình à?",
+   "rd": "쯔어. 반 머이 바오 럽 민 아?",
+   "ko": "아니. 우리 반에 새로 왔어?",
+   "note": "",
+   "tags": [
+    "expr:lớp mình"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "lớp",
+     "lớp",
+     "럽"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Ừ, hôm nay là buổi đầu tiên. Tôi hơi lo.",
+   "rd": "으, 홈 나이 라 부오이 더우 띠엔. 또이 허이 로.",
+   "ko": "응, 오늘이 첫날이야. 좀 걱정돼.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hôm nay",
+     "hôm nay",
+     "홈 나이"
+    ],
+    [
+     "buổi",
+     "buổi",
+     "부오이"
+    ],
+    [
+     "đầu tiên",
+     "đầu tiên",
+     "더우 띠엔"
+    ],
+    [
+     "hơi",
+     "hơi",
+     "허이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Lo gì. Cô giáo dễ lắm, mà bài tập thì nhiều.",
+   "rd": "로 지. 꼬 자오 제 람, 마 바이 떱 티 니에우.",
+   "ko": "걱정은 뭘. 선생님은 편한데 숙제가 많아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "gì",
+     "gì",
+     "지"
+    ],
+    [
+     "Cô giáo",
+     "cô giáo",
+     "꼬 자오"
+    ],
+    [
+     "dễ",
+     "dễ",
+     "제"
+    ],
+    [
+     "bài tập",
+     "bài tập",
+     "바이 떱"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Nhiều cỡ nào?",
+   "rd": "니에우 꺼 나오?",
+   "ko": "얼마나 많아?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Nhiều",
+     "nhiều",
+     "니에우"
+    ],
+    [
+     "cỡ",
+     "cỡ",
+     "꺼"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Mỗi ngày viết hai mươi câu.",
+   "rd": "모이 응아이 비엣 하이 므어이 꺼우.",
+   "ko": "매일 문장 스무 개를 써.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Mỗi",
+     "mỗi",
+     "모이"
+    ],
+    [
+     "ngày",
+     "ngày",
+     "응아이"
+    ],
+    [
+     "viết",
+     "viết",
+     "비엣"
+    ],
+    [
+     "mươi",
+     "mươi",
+     "므어이"
+    ],
+    [
+     "câu",
+     "câu",
+     "꺼우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Hai mươi câu? Thật sự tôi mới biết có mười câu.",
+   "rd": "하이 므어이 꺼우? 텃 쓰 또이 머이 비엣 꼬 므어이 꺼우.",
+   "ko": "스무 개? 솔직히 나는 문장을 열 개밖에 몰라.",
+   "note": "",
+   "tags": [
+    "expr:thật sự"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hai mươi",
+     "hai mươi",
+     "하이 므어이"
+    ],
+    [
+     "câu",
+     "câu",
+     "꺼우"
+    ],
+    [
+     "Thật sự",
+     "thật sự",
+     "텃 쓰"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "câu",
+     "câu",
+     "꺼우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Thế thì viết mười câu đấy hai lần.",
+   "rd": "테 티 비엣 므어이 꺼우 더이 하이 런.",
+   "ko": "그럼 그 열 개를 두 번 써.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "viết",
+     "viết",
+     "비엣"
+    ],
+    [
+     "câu",
+     "câu",
+     "꺼우"
+    ],
+    [
+     "lần",
+     "lần",
+     "런"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Ha ha, làm như thế cũng được à?",
+   "rd": "하 하, 람 느 테 꿍 득 아?",
+   "ko": "하하, 그렇게 해도 돼?",
+   "note": "",
+   "tags": [
+    "expr:như thế"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "như",
+     "như",
+     "느"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Tôi làm thế mãi, cô chưa nói gì.",
+   "rd": "또이 람 테 마이, 꼬 쯔어 노이 지.",
+   "ko": "나는 맨날 그렇게 해, 선생님이 아직 아무 말도 안 하셨어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "mãi",
+     "mãi",
+     "마이"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Thế mình làm quen nhé. Ngồi cùng bàn luôn.",
+   "rd": "테 민 람 꾸엔 녜. 응오이 꿍 반 루온.",
+   "ko": "그럼 우리 친하게 지내자. 짝이 되는 거야.",
+   "note": "",
+   "tags": [
+    "expr:làm quen",
+    "expr:cùng bàn"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "làm quen",
+     "làm quen",
+     "람 꾸엔"
+    ],
+    [
+     "Ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "cùng",
+     "cùng",
+     "꿍"
+    ],
+    [
+     "bàn",
+     "bàn",
+     "반"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Được. Mà nếu cô hỏi thì tôi không quen bạn đấy nhé.",
+   "rd": "득. 마 네우 꼬 호이 티 또이 콩 꾸엔 반 더이 녜.",
+   "ko": "좋아. 근데 선생님이 물으시면 나는 너를 모르는 거야.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "nếu",
+     "nếu",
+     "네우"
+    ],
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

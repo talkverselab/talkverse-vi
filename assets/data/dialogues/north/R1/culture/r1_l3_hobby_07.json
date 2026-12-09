@@ -1,0 +1,776 @@
+{
+ "id": "r1_l3_hobby_07",
+ "region": "R1",
+ "variant": "north",
+ "place": "취미",
+ "purpose": [
+  "culture"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "title": "기타를 배우는 친구",
+ "emoji": "🎧",
+ "scene": "기타를 배우는 친구. 함께 나오는 사람은 기타를 배우기 시작한 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "기타를 배우기 시작한 친구"
+ },
+ "register": "casual",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "nhịp",
+  "trình diễn",
+  "sân khấu",
+  "nghệ sĩ",
+  "tự hào",
+  "kiểm soát",
+  "sự kiện",
+  "sức mạnh"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Cậu ơi, xem này! Tớ mới mua cây đàn ghi-ta, học được hai tuần rồi.",
+   "rd": "꺼우 어이, 쌤 나이! 떠 머이 무어 꺼이 단 기따, 혹 득 하이 뚜언 조이.",
+   "ko": "이것 봐! 기타를 새로 샀어. 배운 지 두 주 됐어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "cây",
+     "cây",
+     "꺼이"
+    ],
+    [
+     "đàn",
+     "đàn",
+     "단"
+    ],
+    [
+     "ghi-ta",
+     "ghi-ta",
+     "기따"
+    ],
+    [
+     "học",
+     "học",
+     "혹"
+    ],
+    [
+     "tuần",
+     "tuần",
+     "뚜언"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Ghê thế. Đàn thử một bài cho tớ nghe đi.",
+   "rd": "게 테. 단 트 못 바이 쪼 떠 응에 디.",
+   "ko": "대단한데. 한 곡 쳐서 들려줘 봐.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đàn",
+     "đàn",
+     "단"
+    ],
+    [
+     "thử",
+     "thử",
+     "트"
+    ],
+    [
+     "bài",
+     "bài",
+     "바이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Khoan, để tớ cắt móng tay đã. Thầy nói móng dài bấm dây không được.",
+   "rd": "코안, 데 떠 깟 몽 따이 다. 터이 노이 몽 자이 밤 저이 콩 득.",
+   "ko": "잠깐, 손톱부터 깎을게. 선생님이 손톱이 길면 줄을 못 누른다고 하셨어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "cắt",
+     "cắt",
+     "깟"
+    ],
+    [
+     "móng",
+     "móng",
+     "몽"
+    ],
+    [
+     "Thầy",
+     "thầy",
+     "터이"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "móng",
+     "móng",
+     "몽"
+    ],
+    [
+     "dài",
+     "dài",
+     "자이"
+    ],
+    [
+     "bấm",
+     "bấm",
+     "밤"
+    ],
+    [
+     "dây",
+     "dây",
+     "저이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Chuyên nghiệp ghê. Rồi, nghệ sĩ bắt đầu đi.",
+   "rd": "쭈옌 응이엡 게. 조이, 응에 씨 밧 더우 디.",
+   "ko": "엄청 전문가 같네. 자, 예술가님, 시작해.",
+   "note": "",
+   "tags": [
+    "expr:nghệ sĩ"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chuyên nghiệp",
+     "chuyên nghiệp",
+     "쭈옌 응이엡"
+    ],
+    [
+     "nghệ sĩ",
+     "nghệ sĩ",
+     "응에 씨"
+    ],
+    [
+     "bắt đầu",
+     "bắt đầu",
+     "밧 더우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Bài này tớ tập mãi mà tay trái vẫn chưa kiểm soát được. Cậu đừng cười nhé.",
+   "rd": "바이 나이 떠 떱 마이 마 따이 짜이 번 쯔어 끼엠 쏘앗 득. 꺼우 등 끄어이 녜.",
+   "ko": "이 곡은 계속 연습했는데 왼손이 아직 마음대로 안 돼. 웃지 마.",
+   "note": "",
+   "tags": [
+    "expr:kiểm soát"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Bài",
+     "bài",
+     "바이"
+    ],
+    [
+     "tớ tập",
+     "tớ tập",
+     "떠 떱"
+    ],
+    [
+     "mãi",
+     "mãi",
+     "마이"
+    ],
+    [
+     "tay trái",
+     "tay trái",
+     "따이 짜이"
+    ],
+    [
+     "vẫn",
+     "vẫn",
+     "번"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "kiểm soát",
+     "kiểm soát",
+     "끼엠 쏘앗"
+    ],
+    [
+     "đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "cười",
+     "cười",
+     "끄어이"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Không cười. Ơ, bài gì mà nghe quen quen?",
+   "rd": "콩 끄어이. 어, 바이 지 마 응에 꾸엔 꾸엔?",
+   "ko": "안 웃어. 어, 무슨 곡인데 귀에 익어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "cười",
+     "cười",
+     "끄어이"
+    ],
+    [
+     "bài",
+     "bài",
+     "바이"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ],
+    [
+     "quen quen",
+     "quen quen",
+     "꾸엔 꾸엔"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "“Chúc mừng sinh nhật” đấy. Tại tớ đàn sai nhịp nên cậu nghe không ra.",
+   "rd": "“쭉 믕 씬 녓” 더이. 따이 떠 단 싸이 닙 넨 꺼우 응에 콩 자.",
+   "ko": "“생일 축하합니다”야. 내가 박자를 틀려서 네가 못 알아들은 거야.",
+   "note": "",
+   "tags": [
+    "expr:nhịp"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chúc mừng",
+     "chúc mừng",
+     "쭉 믕"
+    ],
+    [
+     "sinh nhật",
+     "sinh nhật",
+     "씬 녓"
+    ],
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "đàn",
+     "đàn",
+     "단"
+    ],
+    [
+     "nhịp",
+     "nhịp",
+     "닙"
+    ],
+    [
+     "nên",
+     "nên",
+     "넨"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "À, giờ mới nhận ra. Mà sao cậu muốn học đàn thế?",
+   "rd": "아, 저 머이 년 자. 마 싸오 꺼우 무온 혹 단 테?",
+   "ko": "아, 이제야 알겠다. 그런데 왜 기타를 배우고 싶어졌어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "giờ",
+     "giờ",
+     "저"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "nhận",
+     "nhận",
+     "년"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "học",
+     "học",
+     "혹"
+    ],
+    [
+     "đàn",
+     "đàn",
+     "단"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Tháng sau công ty tớ có sự kiện, ai cũng phải trình diễn một tiết mục trên sân khấu.",
+   "rd": "탕 싸우 꽁 띠 떠 꼬 쓰 끼엔, 아이 꿍 파이 찐 젠 못 띠엣 묵 쩬 썬 커우.",
+   "ko": "다음 달에 우리 회사에 행사가 있는데 누구나 무대에서 한 가지씩 공연해야 해.",
+   "note": "",
+   "tags": [
+    "expr:trình diễn",
+    "expr:sân khấu",
+    "expr:sự kiện"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tháng",
+     "tháng",
+     "탕"
+    ],
+    [
+     "công ty",
+     "công ty",
+     "꽁 띠"
+    ],
+    [
+     "sự kiện",
+     "sự kiện",
+     "쓰 끼엔"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "trình diễn",
+     "trình diễn",
+     "찐 젠"
+    ],
+    [
+     "tiết mục",
+     "tiết mục",
+     "띠엣 묵"
+    ],
+    [
+     "trên",
+     "trên",
+     "쩬"
+    ],
+    [
+     "sân khấu",
+     "sân khấu",
+     "썬 커우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Rồi cậu đăng ký đàn à? Gan ghê.",
+   "rd": "조이 꺼우 당 끼 단 아? 간 게.",
+   "ko": "그래서 기타를 치겠다고 신청했어? 배짱이 대단하네.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đăng ký",
+     "đăng ký",
+     "당 끼"
+    ],
+    [
+     "đàn",
+     "đàn",
+     "단"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Tại năm ngoái tớ hát, cả phòng im lặng luôn. Năm nay tớ đổi qua đàn, biết đâu chiến thắng.",
+   "rd": "따이 남 응오아이 떠 핫, 까 퐁 임 랑 루온. 남 나이 떠 도이 꽈 단, 비엣 더우 찌엔 탕.",
+   "ko": "작년에 내가 노래를 불렀는데 방 안이 온통 조용해졌거든. 올해는 기타로 바꿨어. 혹시 이길지도 모르잖아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "năm ngoái",
+     "năm ngoái",
+     "남 응오아이"
+    ],
+    [
+     "hát",
+     "hát",
+     "핫"
+    ],
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "phòng",
+     "phòng",
+     "퐁"
+    ],
+    [
+     "im lặng",
+     "im lặng",
+     "임 랑"
+    ],
+    [
+     "đổi",
+     "đổi",
+     "도이"
+    ],
+    [
+     "đàn",
+     "đàn",
+     "단"
+    ],
+    [
+     "biết đâu",
+     "biết đâu",
+     "비엣 더우"
+    ],
+    [
+     "chiến thắng",
+     "chiến thắng",
+     "찌엔 탕"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Còn một tháng, tập kịp mà. Tớ tin vào sức mạnh của sự chăm chỉ.",
+   "rd": "꼰 못 탕, 떱 낍 마. 떠 띤 바오 쓱 만 꾸어 쓰 짬 찌.",
+   "ko": "한 달 남았으니까 연습하면 돼. 나는 꾸준함의 힘을 믿어.",
+   "note": "",
+   "tags": [
+    "expr:sức mạnh"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "tháng",
+     "tháng",
+     "탕"
+    ],
+    [
+     "tập",
+     "tập",
+     "떱"
+    ],
+    [
+     "kịp",
+     "kịp",
+     "낍"
+    ],
+    [
+     "sức mạnh",
+     "sức mạnh",
+     "쓱 만"
+    ],
+    [
+     "sự",
+     "sự",
+     "쓰"
+    ],
+    [
+     "chăm chỉ",
+     "chăm chỉ",
+     "짬 찌"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Cảm ơn cậu. Mà chết, tớ vừa làm đứt một sợi dây rồi.",
+   "rd": "깜 언 꺼우. 마 쩻, 떠 브어 람 듯 못 써이 저이 조이.",
+   "ko": "고마워. 그런데 큰일이다, 방금 줄을 하나 끊어 먹었어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Cảm ơn",
+     "cảm ơn",
+     "깜 언"
+    ],
+    [
+     "chết",
+     "chết",
+     "쩻"
+    ],
+    [
+     "vừa",
+     "vừa",
+     "브어"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "đứt",
+     "đứt",
+     "듯"
+    ],
+    [
+     "sợi",
+     "sợi",
+     "써이"
+    ],
+    [
+     "dây",
+     "dây",
+     "저이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Không sao, còn năm sợi. Cậu cứ đàn tiếp, tớ vỗ tay giữ nhịp cho.",
+   "rd": "콩 싸오, 꼰 남 써이. 꺼우 끄 단 띠엡, 떠 보 따이 저 닙 쪼.",
+   "ko": "괜찮아, 다섯 줄이 남았어. 계속 쳐, 내가 손뼉으로 박자를 맞춰 줄게.",
+   "note": "",
+   "tags": [
+    "expr:nhịp"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "sợi",
+     "sợi",
+     "써이"
+    ],
+    [
+     "cứ",
+     "cứ",
+     "끄"
+    ],
+    [
+     "đàn",
+     "đàn",
+     "단"
+    ],
+    [
+     "tiếp",
+     "tiếp",
+     "띠엡"
+    ],
+    [
+     "vỗ tay",
+     "vỗ tay",
+     "보 따이"
+    ],
+    [
+     "giữ",
+     "giữ",
+     "저"
+    ],
+    [
+     "nhịp",
+     "nhịp",
+     "닙"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Hôm đấy cậu đến xem nhé. Lỡ tớ đàn dở thì cậu nhớ vỗ tay thật lớn.",
+   "rd": "홈 더이 꺼우 덴 쌤 녜. 러 떠 단 저 티 꺼우 녀 보 따이 텃 런.",
+   "ko": "그날 보러 와. 혹시 내가 못 치면 꼭 아주 크게 손뼉을 쳐 줘.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hôm",
+     "hôm",
+     "홈"
+    ],
+    [
+     "Lỡ",
+     "lỡ",
+     "러"
+    ],
+    [
+     "đàn",
+     "đàn",
+     "단"
+    ],
+    [
+     "dở",
+     "dở",
+     "저"
+    ],
+    [
+     "nhớ",
+     "nhớ",
+     "녀"
+    ],
+    [
+     "vỗ tay",
+     "vỗ tay",
+     "보 따이"
+    ],
+    [
+     "thật",
+     "thật",
+     "텃"
+    ],
+    [
+     "lớn",
+     "lớn",
+     "런"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Chắc chắn rồi. Cậu mà đàn được hết bài là tớ tự hào đến mức hét lên luôn!",
+   "rd": "짝 짠 조이. 꺼우 마 단 득 헷 바이 라 떠 뜨 하오 덴 믁 헷 렌 루온!",
+   "ko": "당연하지. 네가 한 곡을 끝까지 치기만 하면 나는 자랑스러워서 소리까지 지를 거야!",
+   "note": "",
+   "tags": [
+    "expr:tự hào"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "Chắc chắn",
+     "chắc chắn",
+     "짝 짠"
+    ],
+    [
+     "đàn",
+     "đàn",
+     "단"
+    ],
+    [
+     "bài",
+     "bài",
+     "바이"
+    ],
+    [
+     "tự hào",
+     "tự hào",
+     "뜨 하오"
+    ],
+    [
+     "mức",
+     "mức",
+     "믁"
+    ],
+    [
+     "hét",
+     "hét",
+     "헷"
+    ]
+   ],
+   "emotion": "cheerful"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c"
+}

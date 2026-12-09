@@ -1,0 +1,743 @@
+{
+ "id": "r1_l3_greet_05",
+ "region": "R1",
+ "variant": "north",
+ "place": "인사·만남",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "길을 묻다가 친해짐",
+ "emoji": "👋",
+ "scene": "길을 묻다가 친해짐. 함께 나오는 사람은 길을 알려 주는 동네 사람.",
+ "speakers": {
+  "A": "{name}",
+  "B": "길을 알려 주는 동네 사람"
+ },
+ "register": "polite",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "chùa",
+  "khu vực",
+  "lối",
+  "tầm",
+  "thân thiện",
+  "nhất là",
+  "mở cửa",
+  "lễ"
+ ],
+ "b_gender": "male",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Chú ơi, cho con hỏi, chùa Bà đi lối nào thế chú?",
+   "rd": "쭈 어이, 쪼 꼰 호이, 쭈어 바 디 로이 나오 테 쭈?",
+   "ko": "아저씨, 뭐 좀 여쭤볼게요. 바 사원은 어느 길로 가요?",
+   "note": "",
+   "tags": [
+    "expr:chùa",
+    "expr:lối"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ],
+    [
+     "chùa",
+     "chùa",
+     "쭈어"
+    ],
+    [
+     "lối",
+     "lối",
+     "로이"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Chùa Bà à? Con đi thẳng đến con sông, rẽ trái, tầm năm phút là đến.",
+   "rd": "쭈어 바 아? 꼰 디 탕 덴 꼰 쏭, 재 짜이, 떰 남 풋 라 덴.",
+   "ko": "바 사원? 강이 나올 때까지 곧장 가서 왼쪽으로 돌면 5분쯤 뒤에 도착해.",
+   "note": "",
+   "tags": [
+    "expr:chùa",
+    "expr:tầm"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chùa",
+     "chùa",
+     "쭈어"
+    ],
+    [
+     "thẳng",
+     "thẳng",
+     "탕"
+    ],
+    [
+     "sông",
+     "sông",
+     "쏭"
+    ],
+    [
+     "rẽ",
+     "rẽ",
+     "재"
+    ],
+    [
+     "trái",
+     "trái",
+     "짜이"
+    ],
+    [
+     "tầm",
+     "tầm",
+     "떰"
+    ],
+    [
+     "phút",
+     "phút",
+     "풋"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ con cảm ơn chú. Mà giờ này chùa mở cửa chưa chú?",
+   "rd": "자 꼰 깜 언 쭈. 마 저 나이 쭈어 머 끄어 쯔어 쭈?",
+   "ko": "감사합니다. 그런데 지금 사원이 문을 열었어요?",
+   "note": "",
+   "tags": [
+    "expr:chùa",
+    "expr:mở cửa"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "cảm ơn",
+     "cảm ơn",
+     "깜 언"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "저"
+    ],
+    [
+     "chùa",
+     "chùa",
+     "쭈어"
+    ],
+    [
+     "mở cửa",
+     "mở cửa",
+     "머 끄어"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Mở rồi. Hôm nay có lễ nên dân trong phường đi đông lắm.",
+   "rd": "머 조이. 홈 나이 꼬 레 넨 전 쫑 프엉 디 동 람.",
+   "ko": "열었어. 오늘은 행사가 있어서 동네 사람들이 아주 많이 가.",
+   "note": "",
+   "tags": [
+    "expr:lễ"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Mở",
+     "mở",
+     "머"
+    ],
+    [
+     "Hôm nay",
+     "hôm nay",
+     "홈 나이"
+    ],
+    [
+     "lễ",
+     "lễ",
+     "레"
+    ],
+    [
+     "nên",
+     "nên",
+     "넨"
+    ],
+    [
+     "dân",
+     "dân",
+     "전"
+    ],
+    [
+     "phường",
+     "phường",
+     "프엉"
+    ],
+    [
+     "đông",
+     "đông",
+     "동"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Lễ gì thế chú? Con là khách du lịch, vào xem có được không?",
+   "rd": "레 지 테 쭈? 꼰 라 칵 주 릭, 바오 쌤 꼬 득 콩?",
+   "ko": "무슨 행사예요? 저는 여행객인데 들어가서 구경해도 돼요?",
+   "note": "",
+   "tags": [
+    "expr:lễ"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Lễ",
+     "lễ",
+     "레"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ],
+    [
+     "khách",
+     "khách",
+     "칵"
+    ],
+    [
+     "du lịch",
+     "du lịch",
+     "주 릭"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Được chứ. Ai vào cũng được, miễn là con ăn mặc gọn gàng, đừng nói lớn tiếng.",
+   "rd": "득 쯔. 아이 바오 꿍 득, 미엔 라 꼰 안 막 곤 강, 등 노이 런 띠엥.",
+   "ko": "되고말고. 누구든지 들어가도 돼. 옷을 단정하게 입고 큰 소리로 말하지만 않으면 돼.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "miễn",
+     "miễn",
+     "미엔"
+    ],
+    [
+     "ăn mặc",
+     "ăn mặc",
+     "안 막"
+    ],
+    [
+     "gọn gàng",
+     "gọn gàng",
+     "곤 강"
+    ],
+    [
+     "đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "lớn tiếng",
+     "lớn tiếng",
+     "런 띠엥"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Dạ. Con thấy người ta cầm nhang đi vào. Con có cần mua không chú?",
+   "rd": "자. 꼰 터이 응어이 따 껌 낭 디 바오. 꼰 꼬 껀 무어 콩 쭈?",
+   "ko": "네. 사람들이 향을 들고 들어가던데 저도 사야 해요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "cầm",
+     "cầm",
+     "껌"
+    ],
+    [
+     "cần",
+     "cần",
+     "껀"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Khỏi mua, trong chùa có sẵn. Con thắp một cây nhang, lạy Phật ba cái là được.",
+   "rd": "코이 무어, 쫑 쭈어 꼬 산. 꼰 탑 못 꺼이 낭, 라이 펏 바 까이 라 득.",
+   "ko": "살 필요 없어, 사원 안에 준비돼 있어. 향을 하나 피우고 부처님께 세 번 절하면 돼.",
+   "note": "",
+   "tags": [
+    "expr:chùa"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Khỏi",
+     "khỏi",
+     "코이"
+    ],
+    [
+     "chùa",
+     "chùa",
+     "쭈어"
+    ],
+    [
+     "sẵn",
+     "sẵn",
+     "산"
+    ],
+    [
+     "thắp",
+     "thắp",
+     "탑"
+    ],
+    [
+     "cây",
+     "cây",
+     "꺼이"
+    ],
+    [
+     "lạy Phật",
+     "lạy phật",
+     "라이 펏"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Dạ. Khu vực này yên tĩnh ghê chú, khác hẳn trung tâm.",
+   "rd": "자. 쿠 븍 나이 옌 띤 게 쭈, 칵 한 쭝 땀.",
+   "ko": "네. 이 동네는 정말 조용하네요. 시내하고는 아주 달라요.",
+   "note": "",
+   "tags": [
+    "expr:khu vực"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Khu vực",
+     "khu vực",
+     "쿠 븍"
+    ],
+    [
+     "yên tĩnh",
+     "yên tĩnh",
+     "옌 띤"
+    ],
+    [
+     "khác",
+     "khác",
+     "칵"
+    ],
+    [
+     "hẳn",
+     "hẳn",
+     "한"
+    ],
+    [
+     "trung tâm",
+     "trung tâm",
+     "쭝 땀"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Ừ, ở đây toàn nhà vườn. Người vùng này thân thiện lắm, nhất là mấy cô chú lớn tuổi.",
+   "rd": "으, 어 더이 또안 냐 브언. 응어이 붕 나이 턴 티엔 람, 녓 라 머이 꼬 쭈 런 뚜오이.",
+   "ko": "응, 여기는 온통 마당 있는 집이야. 이 고장 사람들은 아주 친절해. 특히 나이 드신 어른들이 그래.",
+   "note": "",
+   "tags": [
+    "expr:thân thiện",
+    "expr:nhất là"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "toàn",
+     "toàn",
+     "또안"
+    ],
+    [
+     "nhà vườn",
+     "nhà vườn",
+     "냐 브언"
+    ],
+    [
+     "Người",
+     "người",
+     "응어이"
+    ],
+    [
+     "vùng",
+     "vùng",
+     "붕"
+    ],
+    [
+     "thân thiện",
+     "thân thiện",
+     "턴 티엔"
+    ],
+    [
+     "nhất",
+     "nhất",
+     "녓"
+    ],
+    [
+     "lớn tuổi",
+     "lớn tuổi",
+     "런 뚜오이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Dạ con thấy rồi. Con mới hỏi đường có một câu mà chú chỉ kỹ lắm.",
+   "rd": "자 꼰 터이 조이. 꼰 머이 호이 드엉 꼬 못 꺼우 마 쭈 찌 끼 람.",
+   "ko": "네, 알겠어요. 길을 한마디 여쭤봤을 뿐인데 정말 꼼꼼하게 알려 주시네요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ],
+    [
+     "đường",
+     "đường",
+     "드엉"
+    ],
+    [
+     "câu",
+     "câu",
+     "꺼우"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "kỹ",
+     "kỹ",
+     "끼"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Thôi để chú dẫn con đi luôn. Chú cũng đang tính qua chùa.",
+   "rd": "토이 데 쭈 전 꼰 디 루온. 쭈 꿍 당 띤 꽈 쭈어.",
+   "ko": "그냥 내가 데려다줄게. 나도 사원에 가려던 참이야.",
+   "note": "",
+   "tags": [
+    "expr:chùa"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "dẫn",
+     "dẫn",
+     "전"
+    ],
+    [
+     "tính",
+     "tính",
+     "띤"
+    ],
+    [
+     "chùa",
+     "chùa",
+     "쭈어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Thật à chú? Con có làm phiền chú không?",
+   "rd": "텃 아 쭈? 꼰 꼬 람 피엔 쭈 콩?",
+   "ko": "정말요? 제가 폐를 끼치는 거 아니에요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thật",
+     "thật",
+     "텃"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "phiền",
+     "phiền",
+     "피엔"
+    ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😲"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Phiền gì. Nhà chú thờ Phật, tuần nào chú cũng qua đấy quét sân.",
+   "rd": "피엔 지. 냐 쭈 터 펏, 뚜언 나오 쭈 꿍 꽈 더이 꾸엣 썬.",
+   "ko": "폐는 무슨. 우리 집은 부처님을 모셔서 나는 매주 거기 가서 마당을 쓸어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Phiền",
+     "phiền",
+     "피엔"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ],
+    [
+     "Nhà",
+     "nhà",
+     "냐"
+    ],
+    [
+     "thờ Phật",
+     "thờ phật",
+     "터 펏"
+    ],
+    [
+     "tuần",
+     "tuần",
+     "뚜언"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "quét",
+     "quét",
+     "꾸엣"
+    ],
+    [
+     "sân",
+     "sân",
+     "썬"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "Thế hôm nay con quét phụ chú nhé. Xem như con trả ơn chỉ đường.",
+   "rd": "테 홈 나이 꼰 꾸엣 푸 쭈 녜. 쌤 느 꼰 짜 언 찌 드엉.",
+   "ko": "그럼 오늘은 제가 쓰는 걸 도울게요. 길을 알려 주신 은혜를 갚는 셈 치고요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hôm nay",
+     "hôm nay",
+     "홈 나이"
+    ],
+    [
+     "quét",
+     "quét",
+     "꾸엣"
+    ],
+    [
+     "phụ",
+     "phụ",
+     "푸"
+    ],
+    [
+     "như",
+     "như",
+     "느"
+    ],
+    [
+     "trả ơn",
+     "trả ơn",
+     "짜 언"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "đường",
+     "đường",
+     "드엉"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "tl": "Được đấy. Mà sân chùa rộng lắm nghe con, quét xong chắc con hết muốn hỏi đường ai luôn!",
+   "rd": "득 더이. 마 썬 쭈어 종 람 응에 꼰, 꾸엣 쏭 짝 꼰 헷 무온 호이 드엉 아이 루온!",
+   "ko": "좋지. 그런데 사원 마당이 아주 넓어. 다 쓸고 나면 아마 다시는 누구한테도 길을 묻고 싶지 않을 거야!",
+   "note": "",
+   "tags": [
+    "expr:chùa"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "sân",
+     "sân",
+     "썬"
+    ],
+    [
+     "chùa",
+     "chùa",
+     "쭈어"
+    ],
+    [
+     "rộng",
+     "rộng",
+     "종"
+    ],
+    [
+     "quét",
+     "quét",
+     "꾸엣"
+    ],
+    [
+     "chắc",
+     "chắc",
+     "짝"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ],
+    [
+     "đường",
+     "đường",
+     "드엉"
+    ]
+   ],
+   "emotion": "cheerful"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c"
+}

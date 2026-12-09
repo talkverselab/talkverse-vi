@@ -1,0 +1,466 @@
+{
+ "id": "r1_l2_work_05",
+ "region": "R1",
+ "variant": "north",
+ "place": "직장",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "점심 메뉴 정하기",
+ "emoji": "💼",
+ "scene": "점심 메뉴 정하기. 함께 나오는 사람은 회사 동료.",
+ "speakers": {
+  "A": "{name}",
+  "B": "회사 동료"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "ăn gì",
+  "hoặc",
+  "nhà hàng",
+  "lương",
+  "cuối tháng"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Trưa nay mình ăn gì đây?",
+   "rd": "쯔어 나이 민 안 지 더이?",
+   "ko": "오늘 점심에 우리 뭘 먹지?",
+   "note": "",
+   "tags": [
+    "expr:ăn gì"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Trưa",
+     "trưa",
+     "쯔어"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Cơm tấm hoặc bún bò, bạn chọn đi.",
+   "rd": "껌 떰 확 분 보, 반 쫀 디.",
+   "ko": "껌땀이나 분보, 네가 골라.",
+   "note": "",
+   "tags": [
+    "expr:hoặc"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Cơm",
+     "cơm",
+     "껌"
+    ],
+    [
+     "tấm",
+     "tấm",
+     "떰"
+    ],
+    [
+     "hoặc",
+     "hoặc",
+     "확"
+    ],
+    [
+     "bún bò",
+     "bún bò",
+     "분 보"
+    ],
+    [
+     "chọn",
+     "chọn",
+     "쫀"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Hôm qua ăn cơm tấm rồi.",
+   "rd": "홈 꽈 안 껌 떰 조이.",
+   "ko": "어제 껌땀을 먹었잖아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hôm qua",
+     "hôm qua",
+     "홈 꽈"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "cơm",
+     "cơm",
+     "껌"
+    ],
+    [
+     "tấm",
+     "tấm",
+     "떰"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Thế bún bò.",
+   "rd": "테 분 보.",
+   "ko": "그럼 분보.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bún bò",
+     "bún bò",
+     "분 보"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Bún bò thì hôm kia ăn rồi.",
+   "rd": "분 보 티 홈 끼어 안 조이.",
+   "ko": "분보는 그저께 먹었고.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Bún",
+     "bún",
+     "분"
+    ],
+    [
+     "bò",
+     "bò",
+     "보"
+    ],
+    [
+     "hôm",
+     "hôm",
+     "홈"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Hay là ra nhà hàng mới mở bên cạnh?",
+   "rd": "하이 라 자 냐 항 머이 머 벤 깐?",
+   "ko": "아니면 옆에 새로 생긴 식당에 갈까?",
+   "note": "",
+   "tags": [
+    "expr:nhà hàng"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "nhà hàng",
+     "nhà hàng",
+     "냐 항"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "mở",
+     "mở",
+     "머"
+    ],
+    [
+     "bên",
+     "bên",
+     "벤"
+    ],
+    [
+     "cạnh",
+     "cạnh",
+     "깐"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Chỗ đấy đắt lắm. Cuối tháng rồi, tôi hết tiền.",
+   "rd": "쪼 더이 닷 람. 꾸오이 탕 조이, 또이 헷 띠엔.",
+   "ko": "거기는 너무 비싸. 월말이라 돈이 없어.",
+   "note": "",
+   "tags": [
+    "expr:cuối tháng"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chỗ",
+     "chỗ",
+     "쪼"
+    ],
+    [
+     "đắt",
+     "đắt",
+     "닷"
+    ],
+    [
+     "Cuối",
+     "cuối",
+     "꾸오이"
+    ],
+    [
+     "tháng",
+     "tháng",
+     "탕"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "띠엔"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Tôi cũng thế. Chưa có lương mà.",
+   "rd": "또이 꿍 테. 쯔어 꼬 르엉 마.",
+   "ko": "나도 그래. 아직 월급이 안 나왔잖아.",
+   "note": "",
+   "tags": [
+    "expr:lương"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "lương",
+     "lương",
+     "르엉"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Thế còn bao nhiêu tiền thì ăn bấy nhiêu.",
+   "rd": "테 꼰 바오 니에우 띠엔 티 안 버이 니에우.",
+   "ko": "그럼 남은 돈만큼만 먹자.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "bao nhiêu",
+     "bao nhiêu",
+     "바오 니에우"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "띠엔"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "bấy nhiêu",
+     "bấy nhiêu",
+     "버이 니에우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Tôi còn hai mươi nghìn.",
+   "rd": "또이 꼰 하이 므어이 응인.",
+   "ko": "나는 2만 동이 남았어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "mươi",
+     "mươi",
+     "므어이"
+    ],
+    [
+     "nghìn",
+     "nghìn",
+     "응인"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Tôi còn mười lăm. Cộng lại được một cái bánh mì với một cốc trà đá.",
+   "rd": "또이 꼰 므어이 람. 꽁 라이 득 못 까이 반 미 버이 못 꼭 짜 다.",
+   "ko": "나는 만 오천. 합치면 반미 하나에 냉차 한 잔이네.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "mười lăm",
+     "mười lăm",
+     "므어이 람"
+    ],
+    [
+     "Cộng",
+     "cộng",
+     "꽁"
+    ],
+    [
+     "bánh mì",
+     "bánh mì",
+     "반 미"
+    ],
+    [
+     "cốc",
+     "cốc",
+     "꼭"
+    ],
+    [
+     "trà",
+     "trà",
+     "짜"
+    ],
+    [
+     "đá",
+     "đá",
+     "다"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Rồi, mỗi người nửa ổ. Có lương rồi mình ra nhà hàng trả thù.",
+   "rd": "조이, 모이 응어이 느어 오. 꼬 르엉 조이 민 자 냐 항 짜 투.",
+   "ko": "좋아, 반씩 먹자. 월급이 나오면 식당에 가서 복수하는 거야.",
+   "note": "",
+   "tags": [
+    "expr:nhà hàng",
+    "expr:lương"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "mỗi",
+     "mỗi",
+     "모이"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "nửa",
+     "nửa",
+     "느어"
+    ],
+    [
+     "ổ",
+     "ổ",
+     "오"
+    ],
+    [
+     "lương",
+     "lương",
+     "르엉"
+    ],
+    [
+     "nhà hàng",
+     "nhà hàng",
+     "냐 항"
+    ],
+    [
+     "trả thù",
+     "trả thù",
+     "짜 투"
+    ]
+   ],
+   "emotion": "gentle"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

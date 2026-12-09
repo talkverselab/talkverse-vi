@@ -1,0 +1,686 @@
+{
+ "id": "r1_l3_hobby_02",
+ "region": "R1",
+ "variant": "north",
+ "place": "취미",
+ "purpose": [
+  "culture"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "title": "드라마 추천",
+ "emoji": "🎧",
+ "scene": "드라마 추천. 함께 나오는 사람은 드라마를 많이 보는 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "드라마를 많이 보는 친구"
+ },
+ "register": "casual",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "đạo diễn",
+  "nạn nhân",
+  "hung thủ",
+  "manh mối",
+  "kết thúc",
+  "bất ngờ",
+  "theo dõi",
+  "xem chừng"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Tối qua cậu xem tập mới chưa? Tớ xem xong mà ngủ không được.",
+   "rd": "또이 꽈 꺼우 쌤 떱 머이 쯔어? 떠 쌤 쏭 마 응우 콩 득.",
+   "ko": "어젯밤에 새 회를 봤어? 나는 다 보고 나서 잠을 못 잤어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tối qua",
+     "tối qua",
+     "또이 꽈"
+    ],
+    [
+     "tập",
+     "tập",
+     "떱"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "ngủ",
+     "ngủ",
+     "응우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Chưa. Đừng kể nhé, tớ đang theo dõi đến tập năm thôi.",
+   "rd": "쯔어. 등 께 녜, 떠 당 테오 조이 덴 떱 남 토이.",
+   "ko": "아직. 말하지 마, 나는 이제 5회까지밖에 못 봤어.",
+   "note": "",
+   "tags": [
+    "expr:theo dõi"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "Đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "kể",
+     "kể",
+     "께"
+    ],
+    [
+     "theo dõi",
+     "theo dõi",
+     "테오 조이"
+    ],
+    [
+     "tập",
+     "tập",
+     "떱"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Tập năm à? Thế là cậu chưa biết ai là hung thủ rồi.",
+   "rd": "떱 남 아? 테 라 꺼우 쯔어 비엣 아이 라 훙 투 조이.",
+   "ko": "5회? 그럼 누가 범인인지 아직 모르겠네.",
+   "note": "",
+   "tags": [
+    "expr:hung thủ"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tập",
+     "tập",
+     "떱"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "hung thủ",
+     "hung thủ",
+     "훙 투"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Chưa. Tớ đoán là ông chủ hiệu vàng, tại ông ấy có nhiều manh mối lạ lắm.",
+   "rd": "쯔어. 떠 도안 라 옹 쭈 히에우 방, 따이 옹 어이 꼬 니에우 만 모이 라 람.",
+   "ko": "아직 몰라. 나는 금은방 주인이라고 짐작해. 그 사람한테 이상한 단서가 많거든.",
+   "note": "",
+   "tags": [
+    "expr:manh mối"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "Tớ đoán",
+     "tớ đoán",
+     "떠 도안"
+    ],
+    [
+     "chủ hiệu",
+     "chủ hiệu",
+     "쭈 히에우"
+    ],
+    [
+     "vàng",
+     "vàng",
+     "방"
+    ],
+    [
+     "tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "ấy",
+     "ấy",
+     "어이"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ],
+    [
+     "manh mối",
+     "manh mối",
+     "만 모이"
+    ],
+    [
+     "lạ",
+     "lạ",
+     "라"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Ha ha, ai mới xem cũng đoán thế hết.",
+   "rd": "하 하, 아이 머이 쌤 꿍 도안 테 헷.",
+   "ko": "하하, 처음 보는 사람은 다 그렇게 짐작해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "đoán",
+     "đoán",
+     "도안"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Thế là không phải à? Khoan, đừng nói!",
+   "rd": "테 라 콩 파이 아? 코안, 등 노이!",
+   "ko": "그럼 아니라는 거야? 잠깐, 말하지 마!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Tớ đâu có nói gì. Tớ chỉ nói là đạo diễn phim này giỏi lừa người xem lắm.",
+   "rd": "떠 더우 꼬 노이 지. 떠 찌 노이 라 다오 젠 핌 나이 조이 르어 응어이 쌤 람.",
+   "ko": "나는 아무 말도 안 했어. 이 드라마 감독이 보는 사람을 아주 잘 속인다고만 했어.",
+   "note": "",
+   "tags": [
+    "expr:đạo diễn"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "đạo diễn",
+     "đạo diễn",
+     "다오 젠"
+    ],
+    [
+     "giỏi",
+     "giỏi",
+     "조이"
+    ],
+    [
+     "lừa",
+     "lừa",
+     "르어"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Còn nạn nhân thì sao? Tớ thấy cô đấy cũng có gì đấy đáng nghi.",
+   "rd": "꼰 난 년 티 싸오? 떠 터이 꼬 더이 꿍 꼬 지 더이 당 응이.",
+   "ko": "피해자는 어때? 나는 그 여자도 뭔가 수상해 보였어.",
+   "note": "",
+   "tags": [
+    "expr:nạn nhân"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "nạn nhân",
+     "nạn nhân",
+     "난 년"
+    ],
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ],
+    [
+     "đáng",
+     "đáng",
+     "당"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Cậu để ý kỹ ghê. Đến tập tám cậu sẽ thấy.",
+   "rd": "꺼우 데 이 끼 게. 덴 떱 땀 꺼우 쌔 터이.",
+   "ko": "꼼꼼하게 봤네. 8회가 되면 알게 될 거야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "để ý",
+     "để ý",
+     "데 이"
+    ],
+    [
+     "kỹ",
+     "kỹ",
+     "끼"
+    ],
+    [
+     "tập",
+     "tập",
+     "떱"
+    ],
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Thấy cái gì? Nói một chút thôi, đừng nói hết.",
+   "rd": "터이 까이 지? 노이 못 쭛 토이, 등 노이 헷.",
+   "ko": "뭘 알게 돼? 조금만 말해 줘, 다 말하지는 말고.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ],
+    [
+     "Nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "một chút",
+     "một chút",
+     "못 쭛"
+    ],
+    [
+     "đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Thôi, nói một chút là cậu giận tớ ngay.",
+   "rd": "토이, 노이 못 쭛 라 꺼우 전 떠 응아이.",
+   "ko": "관둘래. 조금만 말해도 너는 바로 나한테 화낼 거야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "một chút",
+     "một chút",
+     "못 쭛"
+    ],
+    [
+     "giận",
+     "giận",
+     "전"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Ừ nhỉ. Thế cuối tuần tớ xem một mạch cho đến tập cuối.",
+   "rd": "으 니. 테 꾸오이 뚜언 떠 쌤 못 맛 쪼 덴 떱 꾸오이.",
+   "ko": "그렇겠다. 그럼 주말에 마지막 회까지 한 번에 다 볼게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "cuối",
+     "cuối",
+     "꾸오이"
+    ],
+    [
+     "tuần",
+     "tuần",
+     "뚜언"
+    ],
+    [
+     "một mạch",
+     "một mạch",
+     "못 맛"
+    ],
+    [
+     "tập",
+     "tập",
+     "떱"
+    ],
+    [
+     "cuối",
+     "cuối",
+     "꾸오이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Cẩn thận thức trắng đêm đấy. Phim này càng về sau càng bất ngờ.",
+   "rd": "껀 턴 특 짱 뎀 더이. 핌 나이 깡 베 싸우 깡 벗 응어.",
+   "ko": "밤을 꼬박 새울 수도 있으니까 조심해. 이 드라마는 뒤로 갈수록 반전이 많아.",
+   "note": "",
+   "tags": [
+    "expr:bất ngờ"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Cẩn",
+     "cẩn",
+     "껀"
+    ],
+    [
+     "thận",
+     "thận",
+     "턴"
+    ],
+    [
+     "thức",
+     "thức",
+     "특"
+    ],
+    [
+     "trắng",
+     "trắng",
+     "짱"
+    ],
+    [
+     "đêm",
+     "đêm",
+     "뎀"
+    ],
+    [
+     "càng",
+     "càng",
+     "깡"
+    ],
+    [
+     "càng",
+     "càng",
+     "깡"
+    ],
+    [
+     "bất ngờ",
+     "bất ngờ",
+     "벗 응어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Kết thúc có buồn không? Tớ sợ mấy phim kết buồn lắm.",
+   "rd": "껫 툭 꼬 부온 콩? 떠 써 머이 핌 껫 부온 람.",
+   "ko": "결말이 슬퍼? 나는 슬프게 끝나는 드라마가 정말 싫어.",
+   "note": "",
+   "tags": [
+    "expr:kết thúc"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Kết thúc",
+     "kết thúc",
+     "껫 툭"
+    ],
+    [
+     "buồn",
+     "buồn",
+     "부온"
+    ],
+    [
+     "sợ",
+     "sợ",
+     "써"
+    ],
+    [
+     "phim kết",
+     "phim kết",
+     "핌 껫"
+    ],
+    [
+     "buồn",
+     "buồn",
+     "부온"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Không buồn, mà cậu sẽ muốn xem lại từ đầu.",
+   "rd": "콩 부온, 마 꺼우 쌔 무온 쌤 라이 뜨 더우.",
+   "ko": "슬프지는 않아. 그런데 처음부터 다시 보고 싶어질 거야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "buồn",
+     "buồn",
+     "부온"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "từ",
+     "từ",
+     "뜨"
+    ],
+    [
+     "đầu",
+     "đầu",
+     "더우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Trời, thế là ông chủ hiệu vàng vô tội thật rồi. Cậu vừa kể hết còn gì!",
+   "rd": "쩌이, 테 라 옹 쭈 히에우 방 보 또이 텃 조이. 꺼우 브어 께 헷 꼰 지!",
+   "ko": "세상에, 그럼 금은방 주인은 정말 죄가 없는 거네. 네가 방금 다 말해 버렸잖아!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "chủ hiệu",
+     "chủ hiệu",
+     "쭈 히에우"
+    ],
+    [
+     "vàng",
+     "vàng",
+     "방"
+    ],
+    [
+     "vô tội",
+     "vô tội",
+     "보 또이"
+    ],
+    [
+     "thật",
+     "thật",
+     "텃"
+    ],
+    [
+     "vừa",
+     "vừa",
+     "브어"
+    ],
+    [
+     "kể",
+     "kể",
+     "께"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ]
+   ],
+   "emotion": "cheerful"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c"
+}

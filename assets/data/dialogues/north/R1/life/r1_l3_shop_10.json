@@ -1,0 +1,693 @@
+{
+ "id": "r1_l3_shop_10",
+ "region": "R1",
+ "variant": "north",
+ "place": "쇼핑·맛집",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "밥값 나눠 내기",
+ "emoji": "🛍️",
+ "scene": "밥값 나눠 내기. 함께 나오는 사람은 같이 밥 먹은 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "같이 밥 먹은 친구"
+ },
+ "register": "casual",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "tiền bạc",
+  "chính xác",
+  "phức tạp",
+  "giải quyết",
+  "tức là",
+  "bạn bè",
+  "sòng phẳng",
+  "lâu lâu"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "No quá. Tính tiền đi cậu, hôm nay hết bao nhiêu?",
+   "rd": "노 꽈. 띤 띠엔 디 꺼우, 홈 나이 헷 바오 니에우?",
+   "ko": "배부르다. 계산하자, 오늘은 모두 얼마야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tính",
+     "tính",
+     "띤"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "띠엔"
+    ],
+    [
+     "hôm nay",
+     "hôm nay",
+     "홈 나이"
+    ],
+    [
+     "bao nhiêu",
+     "bao nhiêu",
+     "바오 니에우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Chính xác là năm trăm sáu chục nghìn. Mình chia đôi à?",
+   "rd": "찐 싹 라 남 짬 싸우 쭉 응인. 민 찌어 도이 아?",
+   "ko": "정확히 56만 동이야. 우리 반씩 낼까?",
+   "note": "",
+   "tags": [
+    "expr:chính xác"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chính xác",
+     "chính xác",
+     "찐 싹"
+    ],
+    [
+     "trăm",
+     "trăm",
+     "짬"
+    ],
+    [
+     "chục",
+     "chục",
+     "쭉"
+    ],
+    [
+     "nghìn",
+     "nghìn",
+     "응인"
+    ],
+    [
+     "đôi",
+     "đôi",
+     "도이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Khoan, chia đôi sao được. Cậu ăn có một bát, tớ ăn hai bát cơ.",
+   "rd": "코안, 찌어 도이 싸오 득. 꺼우 안 꼬 못 밧, 떠 안 하이 밧 꺼.",
+   "ko": "잠깐, 어떻게 반씩 내. 너는 한 그릇만 먹었고 나는 두 그릇이나 먹었잖아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đôi",
+     "đôi",
+     "도이"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "bát",
+     "bát",
+     "밧"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "bát cơ",
+     "bát cơ",
+     "밧 꺼"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Có sao đâu, bạn bè mà. Tính kỹ chi cho phức tạp.",
+   "rd": "꼬 싸오 더우, 반 베 마. 띤 끼 찌 쪼 픅 땁.",
+   "ko": "뭐 어때, 친구 사이인데. 뭘 복잡하게 꼼꼼히 따져.",
+   "note": "",
+   "tags": [
+    "expr:phức tạp",
+    "expr:bạn bè"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "bạn bè",
+     "bạn bè",
+     "반 베"
+    ],
+    [
+     "Tính",
+     "tính",
+     "띤"
+    ],
+    [
+     "kỹ chi",
+     "kỹ chi",
+     "끼 찌"
+    ],
+    [
+     "phức tạp",
+     "phức tạp",
+     "픅 땁"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Không được. Chuyện tiền bạc phải sòng phẳng thì chơi với nhau mới lâu.",
+   "rd": "콩 득. 쭈옌 띠엔 박 파이 쏭 팡 티 쩌이 버이 냐우 머이 러우.",
+   "ko": "안 돼. 돈 문제는 깔끔해야 오래 사귈 수 있어.",
+   "note": "",
+   "tags": [
+    "expr:tiền bạc",
+    "expr:sòng phẳng"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chuyện",
+     "chuyện",
+     "쭈옌"
+    ],
+    [
+     "tiền bạc",
+     "tiền bạc",
+     "띠엔 박"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "sòng phẳng",
+     "sòng phẳng",
+     "쏭 팡"
+    ],
+    [
+     "chơi",
+     "chơi",
+     "쩌이"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "lâu",
+     "lâu",
+     "러우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Thế cậu muốn giải quyết sao?",
+   "rd": "테 꺼우 무온 자이 꾸엣 싸오?",
+   "ko": "그럼 어떻게 해결하고 싶어?",
+   "note": "",
+   "tags": [
+    "expr:giải quyết"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "giải quyết",
+     "giải quyết",
+     "자이 꾸엣"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ai ăn gì trả nấy. Tức là tớ trả hai bát với ly nước mía.",
+   "rd": "아이 안 지 짜 너이. 뜩 라 떠 짜 하이 밧 버이 리 느억 미어.",
+   "ko": "각자 먹은 만큼 내자. 그러니까 나는 두 그릇이랑 사탕수수 주스 한 잔 값을 낼게.",
+   "note": "",
+   "tags": [
+    "expr:tức là"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ],
+    [
+     "trả",
+     "trả",
+     "짜"
+    ],
+    [
+     "nấy",
+     "nấy",
+     "너이"
+    ],
+    [
+     "Tức",
+     "tức",
+     "뜩"
+    ],
+    [
+     "trả",
+     "trả",
+     "짜"
+    ],
+    [
+     "bát",
+     "bát",
+     "밧"
+    ],
+    [
+     "nước",
+     "nước",
+     "느억"
+    ],
+    [
+     "mía",
+     "mía",
+     "미어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Còn đĩa gỏi cuốn mình ăn chung thì sao?",
+   "rd": "꼰 디어 고이 꾸온 민 안 쭝 티 싸오?",
+   "ko": "우리가 같이 먹은 고이꾸온 한 접시는?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "đĩa",
+     "đĩa",
+     "디어"
+    ],
+    [
+     "gỏi",
+     "gỏi",
+     "고이"
+    ],
+    [
+     "cuốn",
+     "cuốn",
+     "꾸온"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Đĩa đấy sáu cuốn. Cậu ăn hai, tớ ăn bốn.",
+   "rd": "디어 더이 싸우 꾸온. 꺼우 안 하이, 떠 안 본.",
+   "ko": "그건 여섯 개였어. 네가 두 개를 먹고 내가 네 개를 먹었어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đĩa",
+     "đĩa",
+     "디어"
+    ],
+    [
+     "cuốn",
+     "cuốn",
+     "꾸온"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Trời, cậu đếm luôn à? Thế còn bát nước chấm?",
+   "rd": "쩌이, 꺼우 뎀 루온 아? 테 꼰 밧 느억 쩜?",
+   "ko": "세상에, 그걸 다 셌어? 그럼 소스 종지는?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đếm",
+     "đếm",
+     "뎀"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "bát",
+     "bát",
+     "밧"
+    ],
+    [
+     "nước",
+     "nước",
+     "느억"
+    ],
+    [
+     "chấm",
+     "chấm",
+     "쩜"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Nước chấm thì quán cho, khỏi tính.",
+   "rd": "느억 쩜 티 꽌 쪼, 코이 띤.",
+   "ko": "소스는 가게에서 그냥 주는 거니까 안 따져도 돼.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Nước",
+     "nước",
+     "느억"
+    ],
+    [
+     "chấm",
+     "chấm",
+     "쩜"
+    ],
+    [
+     "quán",
+     "quán",
+     "꽌"
+    ],
+    [
+     "khỏi",
+     "khỏi",
+     "코이"
+    ],
+    [
+     "tính",
+     "tính",
+     "띤"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Tính thế này tớ đau đầu quá. Thôi hôm nay tớ trả hết, lần sau đến lượt cậu.",
+   "rd": "띤 테 나이 떠 다우 더우 꽈. 토이 홈 나이 떠 짜 헷, 런 싸우 덴 르엇 꺼우.",
+   "ko": "이렇게 따지니까 머리가 아프다. 그냥 오늘은 내가 다 내고 다음에는 네가 내.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tính",
+     "tính",
+     "띤"
+    ],
+    [
+     "đau đầu",
+     "đau đầu",
+     "다우 더우"
+    ],
+    [
+     "hôm nay",
+     "hôm nay",
+     "홈 나이"
+    ],
+    [
+     "trả",
+     "trả",
+     "짜"
+    ],
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "lượt",
+     "lượt",
+     "르엇"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Cũng được. Nhưng lần sau là thỉnh thoảng mới có, lỡ tớ quên thì sao?",
+   "rd": "꿍 득. 니응 런 싸우 라 틴 토앙 머이 꼬, 러 떠 꾸엔 티 싸오?",
+   "ko": "그것도 괜찮지. 그런데 다음이 언제 올지 모르는데 내가 잊어버리면 어떡해?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Nhưng",
+     "nhưng",
+     "니응"
+    ],
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "thỉnh thoảng",
+     "thỉnh thoảng",
+     "틴 토앙"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "lỡ",
+     "lỡ",
+     "러"
+    ],
+    [
+     "quên",
+     "quên",
+     "꾸엔"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Tớ ghi vào điện thoại. Cậu mà quên là tớ gửi ảnh hóa đơn ngay.",
+   "rd": "떠 기 바오 디엔 토아이. 꺼우 마 꾸엔 라 떠 그이 안 화 던 응아이.",
+   "ko": "내가 휴대폰에 적어 둘게. 네가 잊어버리면 바로 영수증 사진을 보낼 거야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "điện thoại",
+     "điện thoại",
+     "디엔 토아이"
+    ],
+    [
+     "quên",
+     "quên",
+     "꾸엔"
+    ],
+    [
+     "gửi",
+     "gửi",
+     "그이"
+    ],
+    [
+     "ảnh",
+     "ảnh",
+     "안"
+    ],
+    [
+     "hóa",
+     "hóa",
+     "화"
+    ],
+    [
+     "đơn",
+     "đơn",
+     "던"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Chốt. Thế lần sau mình ăn quán nào rẻ rẻ thôi nhé.",
+   "rd": "쫏. 테 런 싸우 민 안 꽌 나오 재 재 토이 녜.",
+   "ko": "좋아, 정했어. 그럼 다음에는 좀 싼 가게에서 먹자.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chốt",
+     "chốt",
+     "쫏"
+    ],
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "ăn quán",
+     "ăn quán",
+     "안 꽌"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "rẻ",
+     "rẻ",
+     "재"
+    ],
+    [
+     "rẻ",
+     "rẻ",
+     "재"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Không được, lần sau tớ chọn quán. Tớ cũng sẽ ăn hai bát cho sòng phẳng!",
+   "rd": "콩 득, 런 싸우 떠 쫀 꽌. 떠 꿍 쌔 안 하이 밧 쪼 쏭 팡!",
+   "ko": "안 돼, 다음에는 내가 가게를 고를 거야. 깔끔하게 나도 두 그릇을 먹을 거야!",
+   "note": "",
+   "tags": [
+    "expr:sòng phẳng"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "chọn",
+     "chọn",
+     "쫀"
+    ],
+    [
+     "quán",
+     "quán",
+     "꽌"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "bát",
+     "bát",
+     "밧"
+    ],
+    [
+     "sòng phẳng",
+     "sòng phẳng",
+     "쏭 팡"
+    ]
+   ],
+   "emotion": "cheerful"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c"
+}

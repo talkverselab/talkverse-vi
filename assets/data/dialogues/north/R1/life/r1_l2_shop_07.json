@@ -1,0 +1,443 @@
+{
+ "id": "r1_l2_shop_07",
+ "region": "R1",
+ "variant": "north",
+ "place": "쇼핑·맛집",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "배달 음식 시키기",
+ "emoji": "🛍️",
+ "scene": "배달 음식 시키기. 함께 나오는 사람은 같이 사는 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "같이 사는 친구"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "đặt đồ ăn",
+  "phí giao",
+  "đến chưa",
+  "lạc đường",
+  "nguội"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Đói quá. Mình đặt đồ ăn đi.",
+   "rd": "도이 꽈. 민 닷 도 안 디.",
+   "ko": "배고파. 우리 배달시키자.",
+   "note": "",
+   "tags": [
+    "expr:đặt đồ ăn"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đói",
+     "đói",
+     "도이"
+    ],
+    [
+     "đặt",
+     "đặt",
+     "닷"
+    ],
+    [
+     "đồ ăn",
+     "đồ ăn",
+     "도 안"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Đặt gì?",
+   "rd": "닷 지?",
+   "ko": "뭘 시켜?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đặt",
+     "đặt",
+     "닷"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Cơm gà. Quán này phí giao có mười nghìn.",
+   "rd": "껌 가. 꽌 나이 피 자오 꼬 므어이 응인.",
+   "ko": "치킨 라이스. 이 가게는 배달비가 만 동밖에 안 해.",
+   "note": "",
+   "tags": [
+    "expr:phí giao"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Cơm",
+     "cơm",
+     "껌"
+    ],
+    [
+     "gà",
+     "gà",
+     "가"
+    ],
+    [
+     "Quán",
+     "quán",
+     "꽌"
+    ],
+    [
+     "phí",
+     "phí",
+     "피"
+    ],
+    [
+     "mười nghìn",
+     "mười nghìn",
+     "므어이 응인"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Được. Đặt hai phần nhé.",
+   "rd": "득. 닷 하이 펀 녜.",
+   "ko": "좋아. 두 개 시켜.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đặt",
+     "đặt",
+     "닷"
+    ],
+    [
+     "phần",
+     "phần",
+     "펀"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Rồi. Ba mươi phút nữa đến.",
+   "rd": "조이. 바 므어이 풋 느어 덴.",
+   "ko": "됐어. 30분 뒤에 온대.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ba mươi",
+     "ba mươi",
+     "바 므어이"
+    ],
+    [
+     "phút",
+     "phút",
+     "풋"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Một tiếng rồi đấy. Đến chưa?",
+   "rd": "못 띠엥 조이 더이. 덴 쯔어?",
+   "ko": "벌써 한 시간이야. 아직이야?",
+   "note": "",
+   "tags": [
+    "expr:đến chưa"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Để tớ xem… Ơ, anh giao hàng đang chạy ra hướng sân bay.",
+   "rd": "데 떠 쌤… 어, 안 자오 항 당 짜이 자 흐엉 썬 바이.",
+   "ko": "어디 보자… 어, 배달 기사님이 공항 쪽으로 가고 있어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Để",
+     "để",
+     "데"
+    ],
+    [
+     "hàng",
+     "hàng",
+     "항"
+    ],
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ],
+    [
+     "hướng",
+     "hướng",
+     "흐엉"
+    ],
+    [
+     "sân bay",
+     "sân bay",
+     "썬 바이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Sân bay? Nhà mình đâu có gần sân bay.",
+   "rd": "썬 바이? 냐 민 더우 꼬 건 썬 바이.",
+   "ko": "공항? 우리 집은 공항 근처가 아니잖아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Sân bay",
+     "sân bay",
+     "썬 바이"
+    ],
+    [
+     "Nhà",
+     "nhà",
+     "냐"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "gần",
+     "gần",
+     "건"
+    ],
+    [
+     "sân bay",
+     "sân bay",
+     "썬 바이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Chắc anh ấy lạc đường rồi. Để tớ gọi.",
+   "rd": "짝 안 어이 락 드엉 조이. 데 떠 고이.",
+   "ko": "길을 잃으셨나 봐. 전화해 볼게.",
+   "note": "",
+   "tags": [
+    "expr:lạc đường"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chắc",
+     "chắc",
+     "짝"
+    ],
+    [
+     "ấy",
+     "ấy",
+     "어이"
+    ],
+    [
+     "lạc",
+     "lạc",
+     "락"
+    ],
+    [
+     "đường",
+     "đường",
+     "드엉"
+    ],
+    [
+     "Để",
+     "để",
+     "데"
+    ],
+    [
+     "gọi",
+     "gọi",
+     "고이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Anh ấy nói sao?",
+   "rd": "안 어이 노이 싸오?",
+   "ko": "뭐라고 하셔?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ấy",
+     "ấy",
+     "어이"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Anh ấy nói xin lỗi, anh ấy mới làm hôm đầu. Mười phút nữa đến.",
+   "rd": "안 어이 노이 씬 로이, 안 어이 머이 람 홈 더우. 므어이 풋 느어 덴.",
+   "ko": "죄송하대, 오늘이 일 시작한 첫날이래. 10분 뒤에 온대.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ấy",
+     "ấy",
+     "어이"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "xin lỗi",
+     "xin lỗi",
+     "씬 로이"
+    ],
+    [
+     "ấy",
+     "ấy",
+     "어이"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "hôm",
+     "hôm",
+     "홈"
+    ],
+    [
+     "đầu",
+     "đầu",
+     "더우"
+    ],
+    [
+     "Mười phút",
+     "mười phút",
+     "므어이 풋"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Thôi kệ. Cơm nguội cũng được, miễn là cơm đến.",
+   "rd": "토이 께. 껌 응우오이 꿍 득, 미엔 라 껌 덴.",
+   "ko": "됐어. 식은 밥도 괜찮아, 오기만 하면 돼.",
+   "note": "",
+   "tags": [
+    "expr:nguội"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "kệ",
+     "kệ",
+     "께"
+    ],
+    [
+     "Cơm",
+     "cơm",
+     "껌"
+    ],
+    [
+     "nguội",
+     "nguội",
+     "응우오이"
+    ],
+    [
+     "miễn",
+     "miễn",
+     "미엔"
+    ],
+    [
+     "cơm",
+     "cơm",
+     "껌"
+    ]
+   ],
+   "emotion": "gentle"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

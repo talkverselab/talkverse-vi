@@ -1,0 +1,725 @@
+{
+ "id": "r1_l3_work_05",
+ "region": "R1",
+ "variant": "north",
+ "place": "직장",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "점심 메뉴 정하기",
+ "emoji": "💼",
+ "scene": "점심 메뉴 정하기. 함께 나오는 사람은 회사 동료.",
+ "speakers": {
+  "A": "{name}",
+  "B": "회사 동료"
+ },
+ "register": "casual",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "tùy",
+  "cháo",
+  "bánh xèo",
+  "hợp lý",
+  "lâu lâu",
+  "tranh thủ",
+  "công nhận",
+  "no"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Mười hai giờ rồi. Trưa nay bạn muốn ăn gì?",
+   "rd": "므어이 하이 저 조이. 쯔어 나이 반 무온 안 지?",
+   "ko": "벌써 12시네. 오늘 점심에는 뭘 먹고 싶어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "giờ",
+     "giờ",
+     "저"
+    ],
+    [
+     "Trưa",
+     "trưa",
+     "쯔어"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Tùy bạn. Tôi ăn gì cũng được.",
+   "rd": "뛰 반. 또이 안 지 꿍 득.",
+   "ko": "너 좋을 대로 해. 나는 뭘 먹어도 돼.",
+   "note": "",
+   "tags": [
+    "expr:tùy"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tùy",
+     "tùy",
+     "뛰"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Đừng nói “tùy” nhé, câu đấy khó nhất luôn. Bạn chọn đi.",
+   "rd": "등 노이 “뛰” 녜, 꺼우 더이 코 녓 루온. 반 쫀 디.",
+   "ko": "“좋을 대로”라고 하지 마, 그 말이 제일 어려워. 네가 골라.",
+   "note": "",
+   "tags": [
+    "expr:tùy"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "tùy",
+     "tùy",
+     "뛰"
+    ],
+    [
+     "câu",
+     "câu",
+     "꺼우"
+    ],
+    [
+     "khó",
+     "khó",
+     "코"
+    ],
+    [
+     "nhất",
+     "nhất",
+     "녓"
+    ],
+    [
+     "chọn",
+     "chọn",
+     "쫀"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Thế… cơm tấm không? Hôm qua ăn rồi mà tôi vẫn thèm.",
+   "rd": "테… 껌 떰 콩? 홈 꽈 안 조이 마 또이 번 탬.",
+   "ko": "그럼… 껌떰 어때? 어제 먹었는데도 또 먹고 싶어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "cơm",
+     "cơm",
+     "껌"
+    ],
+    [
+     "tấm",
+     "tấm",
+     "떰"
+    ],
+    [
+     "Hôm qua",
+     "hôm qua",
+     "홈 꽈"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "vẫn",
+     "vẫn",
+     "번"
+    ],
+    [
+     "thèm",
+     "thèm",
+     "탬"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Hôm qua ăn rồi thì đổi món đi. Thỉnh thoảng mình ăn bánh xèo cho lạ miệng.",
+   "rd": "홈 꽈 안 조이 티 도이 먼 디. 틴 토앙 민 안 반 쌔오 쪼 라 미엥.",
+   "ko": "어제 먹었으면 다른 걸 먹자. 어쩌다 한 번은 색다르게 반쌔오를 먹자.",
+   "note": "",
+   "tags": [
+    "expr:bánh xèo"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hôm qua",
+     "hôm qua",
+     "홈 꽈"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "đổi",
+     "đổi",
+     "도이"
+    ],
+    [
+     "món",
+     "món",
+     "먼"
+    ],
+    [
+     "Thỉnh thoảng",
+     "thỉnh thoảng",
+     "틴 토앙"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "bánh xèo",
+     "bánh xèo",
+     "반 쌔오"
+    ],
+    [
+     "lạ miệng",
+     "lạ miệng",
+     "라 미엥"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Bánh xèo thì ngon, mà quán đấy xa, đi về không kịp giờ làm.",
+   "rd": "반 쌔오 티 응온, 마 꽌 더이 싸, 디 베 콩 낍 저 람.",
+   "ko": "반쌔오는 맛있지만 그 가게는 멀어서 다녀오면 근무 시간에 못 맞춰.",
+   "note": "",
+   "tags": [
+    "expr:bánh xèo"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Bánh xèo",
+     "bánh xèo",
+     "반 쌔오"
+    ],
+    [
+     "quán",
+     "quán",
+     "꽌"
+    ],
+    [
+     "kịp",
+     "kịp",
+     "낍"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "저"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ừ nhỉ. Thế ăn cháo ở đầu ngõ, gần mà nhanh.",
+   "rd": "으 니. 테 안 짜오 어 더우 응오, 건 마 냔.",
+   "ko": "그렇네. 그럼 골목 어귀에서 죽을 먹자. 가깝고 빨라.",
+   "note": "",
+   "tags": [
+    "expr:cháo"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thế ăn",
+     "thế ăn",
+     "테 안"
+    ],
+    [
+     "cháo",
+     "cháo",
+     "짜오"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đầu ngõ",
+     "đầu ngõ",
+     "더우 응오"
+    ],
+    [
+     "gần",
+     "gần",
+     "건"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Cháo à? Trời nóng thế này mà ăn cháo nóng thì đổ mồ hôi chết.",
+   "rd": "짜오 아? 쩌이 농 테 나이 마 안 짜오 농 티 도 모 호이 쩻.",
+   "ko": "죽? 이렇게 더운 날 뜨거운 죽을 먹으면 땀이 엄청 날 텐데.",
+   "note": "",
+   "tags": [
+    "expr:cháo"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Cháo",
+     "cháo",
+     "짜오"
+    ],
+    [
+     "nóng",
+     "nóng",
+     "농"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "cháo",
+     "cháo",
+     "짜오"
+    ],
+    [
+     "nóng",
+     "nóng",
+     "농"
+    ],
+    [
+     "đổ",
+     "đổ",
+     "도"
+    ],
+    [
+     "mồ hôi",
+     "mồ hôi",
+     "모 호이"
+    ],
+    [
+     "chết",
+     "chết",
+     "쩻"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Bạn nói “tùy” mà món nào cũng chê hết thế?",
+   "rd": "반 노이 “뛰” 마 먼 나오 꿍 쩨 헷 테?",
+   "ko": "“좋을 대로”라고 해 놓고 왜 메뉴마다 다 싫다고 해?",
+   "note": "",
+   "tags": [
+    "expr:tùy"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "tùy",
+     "tùy",
+     "뛰"
+    ],
+    [
+     "món",
+     "món",
+     "먼"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "chê",
+     "chê",
+     "쩨"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Xin lỗi. Tôi không chê, tôi chỉ nói lý do thôi mà.",
+   "rd": "씬 로이. 또이 콩 쩨, 또이 찌 노이 리 조 토이 마.",
+   "ko": "미안. 싫다는 게 아니라 까닭을 말한 것뿐이야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Xin lỗi",
+     "xin lỗi",
+     "씬 로이"
+    ],
+    [
+     "chê",
+     "chê",
+     "쩨"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "lý do",
+     "lý do",
+     "리 조"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Thôi thế này đi, mình ăn bún thịt nướng. Mát, nhanh, lại gần.",
+   "rd": "토이 테 나이 디, 민 안 분 팃 느엉. 맛, 냔, 라이 건.",
+   "ko": "그럼 이렇게 하자. 분팃느엉을 먹자. 시원하고 빠르고 가깝기까지 해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ăn bún",
+     "ăn bún",
+     "안 분"
+    ],
+    [
+     "thịt",
+     "thịt",
+     "팃"
+    ],
+    [
+     "nướng",
+     "nướng",
+     "느엉"
+    ],
+    [
+     "Mát",
+     "mát",
+     "맛"
+    ],
+    [
+     "gần",
+     "gần",
+     "건"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Hợp lý. Công nhận bạn chọn giỏi thật.",
+   "rd": "헙 리. 꽁 년 반 쫀 조이 텃.",
+   "ko": "그게 좋겠다. 네가 정말 잘 고른다는 건 인정해.",
+   "note": "",
+   "tags": [
+    "expr:hợp lý",
+    "expr:công nhận"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hợp lý",
+     "hợp lý",
+     "헙 리"
+    ],
+    [
+     "Công nhận",
+     "công nhận",
+     "꽁 년"
+    ],
+    [
+     "chọn",
+     "chọn",
+     "쫀"
+    ],
+    [
+     "giỏi",
+     "giỏi",
+     "조이"
+    ],
+    [
+     "thật",
+     "thật",
+     "텃"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Chứ sao. Ăn xong còn tranh thủ uống ly cà phê nữa.",
+   "rd": "쯔 싸오. 안 쏭 꼰 짠 투 우옹 리 까 페 느어.",
+   "ko": "당연하지. 다 먹고 나서 짬을 내서 커피도 한 잔 마시자.",
+   "note": "",
+   "tags": [
+    "expr:tranh thủ"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chứ sao",
+     "chứ sao",
+     "쯔 싸오"
+    ],
+    [
+     "Ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "tranh thủ",
+     "tranh thủ",
+     "짠 투"
+    ],
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "cà phê",
+     "cà phê",
+     "까 페"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Được. Mà hôm nay đến lượt ai trả tiền?",
+   "rd": "득. 마 홈 나이 덴 르엇 아이 짜 띠엔?",
+   "ko": "좋아. 그런데 오늘은 누가 낼 차례야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hôm nay",
+     "hôm nay",
+     "홈 나이"
+    ],
+    [
+     "lượt",
+     "lượt",
+     "르엇"
+    ],
+    [
+     "trả",
+     "trả",
+     "짜"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "띠엔"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Lượt bạn. Hôm qua tôi trả cơm tấm rồi.",
+   "rd": "르엇 반. 홈 꽈 또이 짜 껌 떰 조이.",
+   "ko": "네 차례야. 어제 껌떰은 내가 냈어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Lượt",
+     "lượt",
+     "르엇"
+    ],
+    [
+     "Hôm qua",
+     "hôm qua",
+     "홈 꽈"
+    ],
+    [
+     "trả",
+     "trả",
+     "짜"
+    ],
+    [
+     "cơm",
+     "cơm",
+     "껌"
+    ],
+    [
+     "tấm",
+     "tấm",
+     "떰"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Thảo nào hôm qua bạn gọi thêm sườn. Thế hôm nay tôi cũng gọi thêm cho no!",
+   "rd": "타오 나오 홈 꽈 반 고이 템 쓰언. 테 홈 나이 또이 꿍 고이 템 쪼 노!",
+   "ko": "어쩐지 어제 네가 갈비를 더 시키더라. 그럼 오늘은 나도 배부르게 더 시킬 거야!",
+   "note": "",
+   "tags": [
+    "expr:no"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "Thảo",
+     "thảo",
+     "타오"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "hôm qua",
+     "hôm qua",
+     "홈 꽈"
+    ],
+    [
+     "gọi",
+     "gọi",
+     "고이"
+    ],
+    [
+     "thêm",
+     "thêm",
+     "템"
+    ],
+    [
+     "sườn",
+     "sườn",
+     "쓰언"
+    ],
+    [
+     "hôm nay",
+     "hôm nay",
+     "홈 나이"
+    ],
+    [
+     "gọi",
+     "gọi",
+     "고이"
+    ],
+    [
+     "thêm",
+     "thêm",
+     "템"
+    ]
+   ],
+   "emotion": "cheerful"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c"
+}

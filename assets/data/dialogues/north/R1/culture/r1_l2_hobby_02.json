@@ -1,0 +1,408 @@
+{
+ "id": "r1_l2_hobby_02",
+ "region": "R1",
+ "variant": "north",
+ "place": "취미",
+ "purpose": [
+  "culture"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "title": "드라마 추천",
+ "emoji": "🎧",
+ "scene": "드라마 추천. 함께 나오는 사람은 드라마를 많이 보는 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "드라마를 많이 보는 친구"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "thức đến sáng",
+  "thú vị",
+  "cuối cùng",
+  "đừng kể",
+  "chắc chắn"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Sao mắt cậu đỏ thế? Khóc à?",
+   "rd": "싸오 맛 꺼우 도 테? 콕 아?",
+   "ko": "눈이 왜 그렇게 빨개? 울었어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mắt",
+     "mắt",
+     "맛"
+    ],
+    [
+     "đỏ",
+     "đỏ",
+     "도"
+    ],
+    [
+     "Khóc",
+     "khóc",
+     "콕"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Đâu có. Tối qua tớ xem phim, thức đến sáng.",
+   "rd": "더우 꼬. 또이 꽈 떠 쌤 핌, 특 덴 쌍.",
+   "ko": "아니야. 어젯밤에 드라마를 보느라 아침까지 안 잤어.",
+   "note": "",
+   "tags": [
+    "expr:thức đến sáng"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "Tối qua",
+     "tối qua",
+     "또이 꽈"
+    ],
+    [
+     "thức",
+     "thức",
+     "특"
+    ],
+    [
+     "sáng",
+     "sáng",
+     "쌍"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Phim gì mà hay thế?",
+   "rd": "핌 지 마 하이 테?",
+   "ko": "무슨 드라마인데 그렇게 재미있어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "gì",
+     "gì",
+     "지"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Phim bác sĩ. Xem một tập là không ngừng được.",
+   "rd": "핌 박 씨. 쌤 못 떱 라 콩 응응 득.",
+   "ko": "의사 드라마. 한 편을 보면 멈출 수가 없어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bác sĩ",
+     "bác sĩ",
+     "박 씨"
+    ],
+    [
+     "tập",
+     "tập",
+     "떱"
+    ],
+    [
+     "ngừng",
+     "ngừng",
+     "응응"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Thế cuối cùng hai người chính có thương nhau không?",
+   "rd": "테 꾸오이 꿍 하이 응어이 찐 꼬 트엉 냐우 콩?",
+   "ko": "그래서 결국 주인공 둘은 서로 좋아하게 돼?",
+   "note": "",
+   "tags": [
+    "expr:cuối cùng"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "cuối cùng",
+     "cuối cùng",
+     "꾸오이 꿍"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "chính",
+     "chính",
+     "찐"
+    ],
+    [
+     "thương",
+     "thương",
+     "트엉"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ơ, cậu cũng xem phim đấy à?",
+   "rd": "어, 꺼우 꿍 쌤 핌 더이 아?",
+   "ko": "어, 너도 그 드라마를 봐?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [],
+   "emotion": "surprised",
+   "emoji": "😮"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Tớ xem đến tập năm rồi.",
+   "rd": "떠 쌤 덴 떱 남 조이.",
+   "ko": "나는 5화까지 봤어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tập",
+     "tập",
+     "떱"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Thế đừng kể nhé, tớ mới xem đến tập mười.",
+   "rd": "테 등 께 녜, 떠 머이 쌤 덴 떱 므어이.",
+   "ko": "그럼 말하지 마, 나는 이제 10화까지 봤어.",
+   "note": "",
+   "tags": [
+    "expr:đừng kể"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "kể",
+     "kể",
+     "께"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "tập",
+     "tập",
+     "떱"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Ơ, cậu xem nhiều hơn tớ mà. Cậu mới là người đừng kể.",
+   "rd": "어, 꺼우 쌤 니에우 헌 떠 마. 꺼우 머이 라 응어이 등 께.",
+   "ko": "어, 네가 나보다 많이 봤잖아. 말하면 안 되는 사람은 너지.",
+   "note": "",
+   "tags": [
+    "expr:đừng kể"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "kể",
+     "kể",
+     "께"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Ừ nhỉ. Mà tập tám chắc chắn cậu sẽ khóc.",
+   "rd": "으 니. 마 떱 땀 짝 짠 꺼우 쌔 콕.",
+   "ko": "아 참. 근데 8화에서는 너 틀림없이 울 거야.",
+   "note": "",
+   "tags": [
+    "expr:chắc chắn"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "tập",
+     "tập",
+     "떱"
+    ],
+    [
+     "chắc chắn",
+     "chắc chắn",
+     "짝 짠"
+    ],
+    [
+     "khóc",
+     "khóc",
+     "콕"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Trời ơi, đã nói đừng kể mà!",
+   "rd": "쩌이 어이, 다 노이 등 께 마!",
+   "ko": "아이고, 말하지 말라니까!",
+   "note": "",
+   "tags": [
+    "expr:đừng kể"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "kể",
+     "kể",
+     "께"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Tớ đâu có kể. Tớ chỉ nói cậu nhớ chuẩn bị khăn giấy thôi.",
+   "rd": "떠 더우 꼬 께. 떠 찌 노이 꺼우 녀 쭈언 비 칸 저이 토이.",
+   "ko": "말한 게 아니야. 휴지를 준비하라고만 한 거지.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "kể",
+     "kể",
+     "께"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "nhớ",
+     "nhớ",
+     "녀"
+    ],
+    [
+     "chuẩn bị",
+     "chuẩn bị",
+     "쭈언 비"
+    ],
+    [
+     "khăn",
+     "khăn",
+     "칸"
+    ],
+    [
+     "giấy",
+     "giấy",
+     "저이"
+    ]
+   ],
+   "emotion": "gentle"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

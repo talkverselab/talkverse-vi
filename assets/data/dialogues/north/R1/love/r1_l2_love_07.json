@@ -1,0 +1,419 @@
+{
+ "id": "r1_l2_love_07",
+ "region": "R1",
+ "variant": "north",
+ "place": "연애",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "문자 답이 늦은 까닭",
+ "emoji": "💕",
+ "scene": "문자 답이 늦은 까닭. 함께 나오는 사람은 좋아하는 사람.",
+ "speakers": {
+  "A": "{name}",
+  "B": "좋아하는 사람"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "mất tiêu",
+  "cơ",
+  "to chảng",
+  "nói thật",
+  "mãi"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Tối qua sao em không trả lời tin nhắn của anh?",
+   "rd": "또이 꽈 싸오 엠 콩 짜 러이 띤 냑 꾸어 안?",
+   "ko": "어젯밤에 왜 내 문자에 답을 안 했어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tối qua",
+     "tối qua",
+     "또이 꽈"
+    ],
+    [
+     "trả lời",
+     "trả lời",
+     "짜 러이"
+    ],
+    [
+     "tin nhắn",
+     "tin nhắn",
+     "띤 냑"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Tối qua sao anh không trả lời tin nhắn của em?",
+   "rd_f": "또이 꽈 싸오 안 콩 짜 러이 띤 냑 꾸어 엠?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Xin lỗi anh, em ngủ quên mất tiêu.",
+   "rd": "씬 로이 안, 엠 응우 꾸엔 멋 띠에우.",
+   "ko": "미안해요, 깜빡 잠들어 버렸어요.",
+   "note": "",
+   "tags": [
+    "expr:mất tiêu"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Xin lỗi",
+     "xin lỗi",
+     "씬 로이"
+    ],
+    [
+     "ngủ",
+     "ngủ",
+     "응우"
+    ],
+    [
+     "quên",
+     "quên",
+     "꾸엔"
+    ],
+    [
+     "mất tiêu",
+     "mất tiêu",
+     "멋 띠에우"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Xin lỗi em, anh ngủ quên mất tiêu.",
+   "rd_f": "씬 로이 엠, 안 응우 꾸엔 멋 띠에우."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Anh chờ đến mười hai giờ cơ đấy.",
+   "rd": "안 쩌 덴 므어이 하이 저 꺼 더이.",
+   "ko": "12시까지나 기다렸어요.",
+   "note": "",
+   "tags": [
+    "expr:cơ"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "chờ",
+     "chờ",
+     "쩌"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "저"
+    ],
+    [
+     "cơ",
+     "cơ",
+     "꺼"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Em chờ đến mười hai giờ cơ đấy.",
+   "rd_f": "엠 쩌 덴 므어이 하이 저 꺼 더이.",
+   "emoji": "😌"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Thật à? Tội anh quá.",
+   "rd": "텃 아? 또이 안 꽈.",
+   "ko": "정말요? 미안해서 어떡해요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thật",
+     "thật",
+     "텃"
+    ],
+    [
+     "Tội",
+     "tội",
+     "또이"
+    ]
+   ],
+   "emotion": "surprised",
+   "tl_f": "Thật à? Tội em quá.",
+   "rd_f": "텃 아? 또이 엠 꽈."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Mà anh thấy em còn đăng ảnh lúc mười một giờ.",
+   "rd": "마 안 터이 엠 꼰 당 안 룩 므어이 못 저.",
+   "ko": "그런데 11시에 사진을 올린 걸 봤는데요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "đăng ảnh",
+     "đăng ảnh",
+     "당 안"
+    ],
+    [
+     "lúc",
+     "lúc",
+     "룩"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "저"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Mà em thấy anh còn đăng ảnh lúc mười một giờ.",
+   "rd_f": "마 엠 터이 안 꼰 당 안 룩 므어이 못 저."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ơ… anh thấy à?",
+   "rd": "어… 안 터이 아?",
+   "ko": "어… 봤어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ]
+   ],
+   "emotion": "surprised",
+   "tl_f": "Ơ… em thấy à?",
+   "rd_f": "어… 엠 터이 아?",
+   "emoji": "😮"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Thấy chứ. Ảnh bát phở to chảng.",
+   "rd": "터이 쯔. 안 밧 퍼 또 짱.",
+   "ko": "봤죠. 엄청 큰 쌀국수 사진을요.",
+   "note": "",
+   "tags": [
+    "expr:to chảng"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "Ảnh",
+     "ảnh",
+     "안"
+    ],
+    [
+     "bát",
+     "bát",
+     "밧"
+    ],
+    [
+     "phở",
+     "phở",
+     "퍼"
+    ],
+    [
+     "to chảng",
+     "to chảng",
+     "또 짱"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Thôi được rồi, em nói thật nhé.",
+   "rd": "토이 득 조이, 엠 노이 텃 녜.",
+   "ko": "알았어요, 솔직히 말할게요.",
+   "note": "",
+   "tags": [
+    "expr:nói thật"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "thật",
+     "thật",
+     "텃"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Thôi được rồi, anh nói thật nhé.",
+   "rd_f": "토이 득 조이, 안 노이 텃 녜.",
+   "emoji": "😄"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Ừ, nói đi.",
+   "rd": "으, 노이 디.",
+   "ko": "네, 말해 봐요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Em viết đi viết lại mãi, mà không biết trả lời sao cho hay.",
+   "rd": "엠 비엣 디 비엣 라이 마이, 마 콩 비엣 짜 러이 싸오 쪼 하이.",
+   "ko": "썼다 지웠다를 계속했는데, 어떻게 답해야 좋을지 모르겠더라고요.",
+   "note": "",
+   "tags": [
+    "expr:mãi"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "viết",
+     "viết",
+     "비엣"
+    ],
+    [
+     "viết",
+     "viết",
+     "비엣"
+    ],
+    [
+     "mãi",
+     "mãi",
+     "마이"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "trả lời",
+     "trả lời",
+     "짜 러이"
+    ],
+    [
+     "cho hay",
+     "cho hay",
+     "쪼 하이"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Anh viết đi viết lại mãi, mà không biết trả lời sao cho hay.",
+   "rd_f": "안 비엣 디 비엣 라이 마이, 마 콩 비엣 짜 러이 싸오 쪼 하이."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Trời, thế mà anh tưởng em không thích anh.",
+   "rd": "쩌이, 테 마 안 뜨엉 엠 콩 틱 안.",
+   "ko": "아이고, 나는 나를 안 좋아하는 줄 알았잖아요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tưởng",
+     "tưởng",
+     "뜨엉"
+    ],
+    [
+     "thích",
+     "thích",
+     "틱"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Trời, thế mà em tưởng anh không thích em.",
+   "rd_f": "쩌이, 테 마 엠 뜨엉 안 콩 틱 엠."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Thích mới khó trả lời đấy.",
+   "rd": "틱 머이 코 짜 러이 더이.",
+   "ko": "좋아하니까 답하기가 어려운 거예요.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Thích",
+     "thích",
+     "틱"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "khó",
+     "khó",
+     "코"
+    ],
+    [
+     "trả lời",
+     "trả lời",
+     "짜 러이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c",
+ "speakers_f": {
+  "A": "{name}",
+  "B": "좋아하는 사람(남자)"
+ },
+ "b_gender_f": "male"
+}

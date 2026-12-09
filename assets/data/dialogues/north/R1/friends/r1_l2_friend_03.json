@@ -1,0 +1,415 @@
+{
+ "id": "r1_l2_friend_03",
+ "region": "R1",
+ "variant": "north",
+ "place": "친구",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "생일 깜짝 준비",
+ "emoji": "🧑‍🤝‍🧑",
+ "scene": "생일 깜짝 준비. 함께 나오는 사람은 같이 준비하는 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "같이 준비하는 친구"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "bí mật",
+  "lỡ miệng",
+  "giả bộ",
+  "lộ hết sạch",
+  "xem như"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Này, mai sinh nhật Lan đấy. Mình làm bí mật nhé.",
+   "rd": "나이, 마이 씬 녓 란 더이. 민 람 비 멋 녜.",
+   "ko": "있잖아, 내일이 란 생일이야. 우리 몰래 준비하자.",
+   "note": "",
+   "tags": [
+    "expr:bí mật"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "mai sinh nhật",
+     "mai sinh nhật",
+     "마이 씬 녓"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "bí mật",
+     "bí mật",
+     "비 멋"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Được. Tớ mua bánh kem, cậu mua bong bóng.",
+   "rd": "득. 떠 무어 반 껨, 꺼우 무어 봉 봉.",
+   "ko": "좋아. 내가 케이크를 살게, 너는 풍선을 사.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bánh",
+     "bánh",
+     "반"
+    ],
+    [
+     "bong bóng",
+     "bong bóng",
+     "봉 봉"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Rồi. Mà đừng có lỡ miệng nói với Lan nhé.",
+   "rd": "조이. 마 등 꼬 러 미엥 노이 버이 란 녜.",
+   "ko": "알았어. 근데 란한테 말실수하지 마.",
+   "note": "",
+   "tags": [
+    "expr:lỡ miệng"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "lỡ",
+     "lỡ",
+     "러"
+    ],
+    [
+     "miệng",
+     "miệng",
+     "미엥"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Yên tâm, tớ kín miệng lắm.",
+   "rd": "옌 땀, 떠 낀 미엥 람.",
+   "ko": "걱정 마, 나 입 무거워.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Yên tâm",
+     "yên tâm",
+     "옌 땀"
+    ],
+    [
+     "kín",
+     "kín",
+     "낀"
+    ],
+    [
+     "miệng",
+     "miệng",
+     "미엥"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Hôm trước cậu cũng nói thế đấy.",
+   "rd": "홈 쯔억 꺼우 꿍 노이 테 더이.",
+   "ko": "저번에도 그렇게 말했잖아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hôm",
+     "hôm",
+     "홈"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Lần đấy là tại Lan hỏi nhiều quá.",
+   "rd": "런 더이 라 따이 란 호이 니에우 꽈.",
+   "ko": "그때는 란이 자꾸 물어봐서 그런 거야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Lần",
+     "lần",
+     "런"
+    ],
+    [
+     "tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "Lan hỏi",
+     "lan hỏi",
+     "란 호이"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Lần này Lan hỏi gì cũng giả bộ không biết nhé.",
+   "rd": "런 나이 란 호이 지 꿍 자 보 콩 비엣 녜.",
+   "ko": "이번에는 란이 뭘 물어도 모르는 척해.",
+   "note": "",
+   "tags": [
+    "expr:giả bộ"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Lần",
+     "lần",
+     "런"
+    ],
+    [
+     "Lan hỏi",
+     "lan hỏi",
+     "란 호이"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ],
+    [
+     "giả bộ",
+     "giả bộ",
+     "자 보"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Ơ, Lan nhắn tin đây: \"Mai mấy giờ đến?\"",
+   "rd": "어, 란 냑 띤 더이: \"마이 머이 저 덴?\"",
+   "ko": "어, 란이 문자를 보냈네. \"내일 몇 시에 와?\"",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Lan nhắn",
+     "lan nhắn",
+     "란 냑"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "저"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "À? Sao Lan biết?",
+   "rd": "아? 싸오 란 비엣?",
+   "ko": "뭐? 란이 어떻게 알아?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Sao Lan",
+     "sao lan",
+     "싸오 란"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Chết… lúc nãy tớ gửi nhầm ảnh bánh kem cho Lan.",
+   "rd": "쩻… 룩 나이 떠 그이 념 안 반 껨 쪼 란.",
+   "ko": "아이고… 아까 케이크 사진을 란한테 잘못 보냈어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chết",
+     "chết",
+     "쩻"
+    ],
+    [
+     "lúc",
+     "lúc",
+     "룩"
+    ],
+    [
+     "nãy",
+     "nãy",
+     "나이"
+    ],
+    [
+     "gửi",
+     "gửi",
+     "그이"
+    ],
+    [
+     "nhầm",
+     "nhầm",
+     "념"
+    ],
+    [
+     "ảnh",
+     "ảnh",
+     "안"
+    ],
+    [
+     "bánh kem",
+     "bánh kem",
+     "반 껨"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Trời đất ơi, lộ hết rồi!",
+   "rd": "쩌이 덧 어이, 로 헷 조이!",
+   "ko": "세상에, 다 들켰잖아!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đất",
+     "đất",
+     "덧"
+    ],
+    [
+     "lộ",
+     "lộ",
+     "로"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Thôi, xem như tiệc bí mật mà ai cũng biết đi.",
+   "rd": "토이, 쌤 느 띠엑 비 멋 마 아이 꿍 비엣 디.",
+   "ko": "됐어, 모두가 아는 비밀 파티인 걸로 하자.",
+   "note": "",
+   "tags": [
+    "expr:bí mật",
+    "expr:xem như"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "như",
+     "như",
+     "느"
+    ],
+    [
+     "tiệc",
+     "tiệc",
+     "띠엑"
+    ],
+    [
+     "bí mật",
+     "bí mật",
+     "비 멋"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ]
+   ],
+   "emotion": "gentle"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

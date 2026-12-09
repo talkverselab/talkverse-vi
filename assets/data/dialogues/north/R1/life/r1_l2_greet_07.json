@@ -1,0 +1,430 @@
+{
+ "id": "r1_l2_greet_07",
+ "region": "R1",
+ "variant": "north",
+ "place": "인사·만남",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "단골이 된 반미 가게",
+ "emoji": "👋",
+ "scene": "단골이 된 반미 가게. 함께 나오는 사람은 반미 가게 주인 아주머니.",
+ "speakers": {
+  "A": "{name}",
+  "B": "반미 가게 주인 아주머니"
+ },
+ "register": "polite",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "như cũ",
+  "ăn mãi",
+  "miệng dẻo",
+  "khách quen",
+  "thiếu gì"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Ơ, con lại đến nữa à? Hôm nay ăn gì?",
+   "rd": "어, 꼰 라이 덴 느어 아? 홈 나이 안 지?",
+   "ko": "어, 또 왔어? 오늘은 뭘 먹을래?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hôm nay",
+     "hôm nay",
+     "홈 나이"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Dạ, như cũ nhé cô. Một cái bánh mì thịt, không ớt.",
+   "rd": "자, 느 꾸 녜 꼬. 못 까이 반 미 팃, 콩 엇.",
+   "ko": "네, 늘 먹던 걸로요. 고기 반미 하나, 고추는 빼고요.",
+   "note": "",
+   "tags": [
+    "expr:như cũ"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "như",
+     "như",
+     "느"
+    ],
+    [
+     "cũ",
+     "cũ",
+     "꾸"
+    ],
+    [
+     "bánh mì",
+     "bánh mì",
+     "반 미"
+    ],
+    [
+     "thịt",
+     "thịt",
+     "팃"
+    ],
+    [
+     "ớt",
+     "ớt",
+     "엇"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Ăn mãi không chán à con?",
+   "rd": "안 마이 콩 짠 아 꼰?",
+   "ko": "맨날 먹어도 안 질리니?",
+   "note": "",
+   "tags": [
+    "expr:ăn mãi"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "mãi",
+     "mãi",
+     "마이"
+    ],
+    [
+     "chán",
+     "chán",
+     "짠"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Không ạ. Bánh mì cô ngon nhất xóm mà.",
+   "rd": "콩 아. 반 미 꼬 응온 녓 쏨 마.",
+   "ko": "아니요. 아주머니 반미가 동네에서 제일 맛있잖아요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Bánh mì",
+     "bánh mì",
+     "반 미"
+    ],
+    [
+     "nhất",
+     "nhất",
+     "녓"
+    ],
+    [
+     "xóm",
+     "xóm",
+     "쏨"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Cái miệng dẻo ghê. Rồi, thêm chả cho con đây.",
+   "rd": "까이 미엥 재오 게. 조이, 템 짜 쪼 꼰 더이.",
+   "ko": "말도 예쁘게 하네. 자, 햄을 더 넣어 줄게.",
+   "note": "",
+   "tags": [
+    "expr:miệng dẻo"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "miệng",
+     "miệng",
+     "미엥"
+    ],
+    [
+     "dẻo",
+     "dẻo",
+     "재오"
+    ],
+    [
+     "thêm",
+     "thêm",
+     "템"
+    ],
+    [
+     "chả",
+     "chả",
+     "짜"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Con cảm ơn cô. Bao nhiêu thế cô?",
+   "rd": "꼰 깜 언 꼬. 바오 니에우 테 꼬?",
+   "ko": "감사합니다. 얼마예요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "cảm ơn",
+     "cảm ơn",
+     "깜 언"
+    ],
+    [
+     "Bao nhiêu",
+     "bao nhiêu",
+     "바오 니에우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Hai chục nghìn. Khách quen, cô không lấy thêm.",
+   "rd": "하이 쭉 응인. 칵 꾸엔, 꼬 콩 러이 템.",
+   "ko": "2만 동. 단골이라 더 안 받아.",
+   "note": "",
+   "tags": [
+    "expr:khách quen"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "chục",
+     "chục",
+     "쭉"
+    ],
+    [
+     "nghìn",
+     "nghìn",
+     "응인"
+    ],
+    [
+     "Khách",
+     "khách",
+     "칵"
+    ],
+    [
+     "lấy",
+     "lấy",
+     "러이"
+    ],
+    [
+     "thêm",
+     "thêm",
+     "템"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Dạ, con gửi cô. Mai con qua nữa nhé.",
+   "rd": "자, 꼰 그이 꼬. 마이 꼰 꽈 느어 녜.",
+   "ko": "네, 여기요. 내일 또 올게요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "gửi",
+     "gửi",
+     "그이"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Mai cô nghỉ bán rồi con ơi.",
+   "rd": "마이 꼬 응이 반 조이 꼰 어이.",
+   "ko": "내일은 장사를 쉬는데.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nghỉ",
+     "nghỉ",
+     "응이"
+    ],
+    [
+     "bán",
+     "bán",
+     "반"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "À? Thế mai con ăn gì bây giờ?",
+   "rd": "아? 테 마이 꼰 안 지 버이 저?",
+   "ko": "네? 그럼 저는 내일 뭘 먹어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thế mai",
+     "thế mai",
+     "테 마이"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ],
+    [
+     "bây giờ",
+     "bây giờ",
+     "버이 저"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Thì ăn phở, ăn cơm tấm. Sài Gòn thiếu gì đồ ăn.",
+   "rd": "티 안 퍼, 안 껌 떰. 싸이 곤 티에우 지 도 안.",
+   "ko": "쌀국수도 먹고 껌땀도 먹고. 사이공에 먹을 게 얼마나 많은데.",
+   "note": "",
+   "tags": [
+    "expr:thiếu gì"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "phở",
+     "phở",
+     "퍼"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "cơm",
+     "cơm",
+     "껌"
+    ],
+    [
+     "tấm",
+     "tấm",
+     "떰"
+    ],
+    [
+     "Sài Gòn",
+     "sài gòn",
+     "싸이 곤"
+    ],
+    [
+     "thiếu gì",
+     "thiếu gì",
+     "티에우 지"
+    ],
+    [
+     "đồ ăn",
+     "đồ ăn",
+     "도 안"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Dạ… mà con chỉ biết nói \"một cái bánh mì\" thôi cô ơi.",
+   "rd": "자… 마 꼰 찌 비엣 노이 \"못 까이 반 미\" 토이 꼬 어이.",
+   "ko": "네… 그런데 저는 \"반미 하나요\"밖에 말할 줄 몰라요.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "bánh mì",
+     "bánh mì",
+     "반 미"
+    ]
+   ],
+   "emotion": "gentle"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

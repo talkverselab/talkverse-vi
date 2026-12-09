@@ -1,0 +1,732 @@
+{
+ "id": "r1_l3_friend_01",
+ "region": "R1",
+ "variant": "north",
+ "place": "친구",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "주말 계획 짜기",
+ "emoji": "🧑‍🤝‍🧑",
+ "scene": "주말 계획 짜기. 함께 나오는 사람은 친한 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "친한 친구"
+ },
+ "register": "casual",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "kế hoạch",
+  "tranh thủ",
+  "hợp lý",
+  "biết đâu",
+  "xem chừng",
+  "tùy bạn",
+  "khắp nơi",
+  "công nhận"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Tháng sau tớ được nghỉ ba ngày. Mình lên kế hoạch đi đâu đấy đi.",
+   "rd": "탕 싸우 떠 득 응이 바 응아이. 민 렌 께 확 디 더우 더이 디.",
+   "ko": "다음 달에 사흘을 쉬어. 우리 어디 갈지 계획을 세우자.",
+   "note": "",
+   "tags": [
+    "expr:kế hoạch"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tháng",
+     "tháng",
+     "탕"
+    ],
+    [
+     "nghỉ",
+     "nghỉ",
+     "응이"
+    ],
+    [
+     "ngày",
+     "ngày",
+     "응아이"
+    ],
+    [
+     "kế hoạch",
+     "kế hoạch",
+     "께 확"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Ba ngày thì tranh thủ đi Đà Lạt được đấy. Tớ nghe nói trên đấy mát lắm.",
+   "rd": "바 응아이 티 짠 투 디 다 랏 득 더이. 떠 응에 노이 쩬 더이 맛 람.",
+   "ko": "사흘이면 짬을 내서 달랏에 갈 수 있어. 거기는 엄청 시원하다고 들었어.",
+   "note": "",
+   "tags": [
+    "expr:tranh thủ"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "ngày",
+     "ngày",
+     "응아이"
+    ],
+    [
+     "tranh thủ",
+     "tranh thủ",
+     "짠 투"
+    ],
+    [
+     "Đà Lạt",
+     "đà lạt",
+     "다 랏"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "trên",
+     "trên",
+     "쩬"
+    ],
+    [
+     "mát",
+     "mát",
+     "맛"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Hợp lý. Mà đi xe khách hay bay? Bay thì nhanh nhưng đắt hơn.",
+   "rd": "헙 리. 마 디 쎄 칵 하이 바이? 바이 티 냔 니응 닷 헌.",
+   "ko": "괜찮네. 그런데 버스로 갈까, 비행기로 갈까? 비행기는 빠르지만 더 비싸.",
+   "note": "",
+   "tags": [
+    "expr:hợp lý"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hợp lý",
+     "hợp lý",
+     "헙 리"
+    ],
+    [
+     "xe khách",
+     "xe khách",
+     "쎄 칵"
+    ],
+    [
+     "nhưng",
+     "nhưng",
+     "니응"
+    ],
+    [
+     "đắt",
+     "đắt",
+     "닷"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Đi xe khách ban đêm đi. Ngủ một giấc là đến, khỏi tốn tiền khách sạn một đêm.",
+   "rd": "디 쎄 칵 반 뎀 디. 응우 못 적 라 덴, 코이 똔 띠엔 칵 산 못 뎀.",
+   "ko": "밤 버스로 가자. 한숨 자면 도착하니까 하룻밤 숙박비도 아낄 수 있어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "xe khách",
+     "xe khách",
+     "쎄 칵"
+    ],
+    [
+     "ban đêm",
+     "ban đêm",
+     "반 뎀"
+    ],
+    [
+     "Ngủ",
+     "ngủ",
+     "응우"
+    ],
+    [
+     "giấc",
+     "giấc",
+     "적"
+    ],
+    [
+     "khỏi",
+     "khỏi",
+     "코이"
+    ],
+    [
+     "tốn",
+     "tốn",
+     "똔"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "띠엔"
+    ],
+    [
+     "khách sạn",
+     "khách sạn",
+     "칵 산"
+    ],
+    [
+     "đêm",
+     "đêm",
+     "뎀"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Công nhận cậu tính giỏi ghê. Thế trên đấy mình ở đâu?",
+   "rd": "꽁 년 꺼우 띤 조이 게. 테 쩬 더이 민 어 더우?",
+   "ko": "너 계산 잘한다는 건 인정해. 그럼 거기서는 어디서 자?",
+   "note": "",
+   "tags": [
+    "expr:công nhận"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Công nhận",
+     "công nhận",
+     "꽁 년"
+    ],
+    [
+     "tính",
+     "tính",
+     "띤"
+    ],
+    [
+     "giỏi",
+     "giỏi",
+     "조이"
+    ],
+    [
+     "trên",
+     "trên",
+     "쩬"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Tớ thấy có mấy chỗ homestay nhỏ nhỏ, nhìn ra đồi thông. Giá cũng mềm.",
+   "rd": "떠 터이 꼬 머이 쪼 홈스테이 뇨 뇨, 년 자 도이 통. 자 꿍 멤.",
+   "ko": "작은 홈스테이가 몇 군데 있더라. 소나무 언덕이 보이고 값도 싸.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "chỗ",
+     "chỗ",
+     "쪼"
+    ],
+    [
+     "nhỏ nhỏ",
+     "nhỏ nhỏ",
+     "뇨 뇨"
+    ],
+    [
+     "nhìn",
+     "nhìn",
+     "년"
+    ],
+    [
+     "đồi",
+     "đồi",
+     "도이"
+    ],
+    [
+     "thông",
+     "thông",
+     "통"
+    ],
+    [
+     "Giá",
+     "giá",
+     "자"
+    ],
+    [
+     "mềm",
+     "mềm",
+     "멤"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Nghe thích quá. Mà cẩn thận mùa này hay mưa đấy nhé.",
+   "rd": "응에 틱 꽈. 마 껀 턴 무어 나이 하이 므어 더이 녜.",
+   "ko": "듣기만 해도 좋다. 그런데 이맘때는 비가 자주 오니까 조심해야 해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thích",
+     "thích",
+     "틱"
+    ],
+    [
+     "cẩn thận",
+     "cẩn thận",
+     "껀 턴"
+    ],
+    [
+     "mùa",
+     "mùa",
+     "무어"
+    ],
+    [
+     "mưa",
+     "mưa",
+     "므어"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Mưa thì mình ngồi quán cà phê, biết đâu lại vui hơn đi khắp nơi.",
+   "rd": "므어 티 민 응오이 꽌 까 페, 비엣 더우 라이 부이 헌 디 캅 너이.",
+   "ko": "비가 오면 카페에 앉아 있지 뭐. 여기저기 돌아다니는 것보다 더 재미있을지도 몰라.",
+   "note": "",
+   "tags": [
+    "expr:biết đâu",
+    "expr:khắp nơi"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Mưa",
+     "mưa",
+     "므어"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "quán",
+     "quán",
+     "꽌"
+    ],
+    [
+     "cà phê",
+     "cà phê",
+     "까 페"
+    ],
+    [
+     "biết đâu",
+     "biết đâu",
+     "비엣 더우"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ],
+    [
+     "khắp nơi",
+     "khắp nơi",
+     "캅 너이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Cậu lúc nào cũng nghĩ ra được cách hết. Thế ai đặt vé?",
+   "rd": "꺼우 룩 나오 꿍 응이 자 득 깍 헷. 테 아이 닷 배?",
+   "ko": "너는 언제나 방법을 생각해 내는구나. 그럼 표는 누가 예매해?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "lúc nào",
+     "lúc nào",
+     "룩 나오"
+    ],
+    [
+     "nghĩ",
+     "nghĩ",
+     "응이"
+    ],
+    [
+     "cách",
+     "cách",
+     "깍"
+    ],
+    [
+     "đặt",
+     "đặt",
+     "닷"
+    ],
+    [
+     "vé",
+     "vé",
+     "배"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Tùy cậu. Cậu đặt vé thì tớ đặt phòng, chia ra cho đều.",
+   "rd": "뛰 꺼우. 꺼우 닷 배 티 떠 닷 퐁, 찌어 자 쪼 데우.",
+   "ko": "네 마음대로 해. 네가 표를 예매하면 내가 방을 예약할게. 공평하게 나누자.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tùy",
+     "tùy",
+     "뛰"
+    ],
+    [
+     "đặt",
+     "đặt",
+     "닷"
+    ],
+    [
+     "vé",
+     "vé",
+     "배"
+    ],
+    [
+     "đặt",
+     "đặt",
+     "닷"
+    ],
+    [
+     "phòng",
+     "phòng",
+     "퐁"
+    ],
+    [
+     "đều",
+     "đều",
+     "데우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Được. Mà tớ nói trước, tớ hay ngủ quên lắm, cậu phải gọi tớ đấy.",
+   "rd": "득. 마 떠 노이 쯔억, 떠 하이 응우 꾸엔 람, 꺼우 파이 고이 떠 더이.",
+   "ko": "좋아. 그런데 미리 말해 두는데, 나는 자주 늦잠을 자니까 네가 깨워 줘야 해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ],
+    [
+     "ngủ",
+     "ngủ",
+     "응우"
+    ],
+    [
+     "quên",
+     "quên",
+     "꾸엔"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "gọi",
+     "gọi",
+     "고이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Xe chạy mười giờ đêm mà cậu cũng ngủ quên được à?",
+   "rd": "쎄 짜이 므어이 저 뎀 마 꺼우 꿍 응우 꾸엔 득 아?",
+   "ko": "버스가 밤 10시에 출발하는데도 늦잠을 잘 수 있어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "저"
+    ],
+    [
+     "đêm",
+     "đêm",
+     "뎀"
+    ],
+    [
+     "ngủ",
+     "ngủ",
+     "응우"
+    ],
+    [
+     "quên",
+     "quên",
+     "꾸엔"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Được chứ. Lần trước tớ ngủ trưa, dậy thì trời tối om luôn.",
+   "rd": "득 쯔. 런 쯔억 떠 응우 쯔어, 저이 티 쩌이 또이 옴 루온.",
+   "ko": "그럼. 지난번에는 낮잠을 잤는데 일어나 보니 완전히 깜깜했어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Lần",
+     "lần",
+     "런"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ],
+    [
+     "ngủ",
+     "ngủ",
+     "응우"
+    ],
+    [
+     "trưa",
+     "trưa",
+     "쯔어"
+    ],
+    [
+     "dậy",
+     "dậy",
+     "저이"
+    ],
+    [
+     "tối om",
+     "tối om",
+     "또이 옴"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Trời đất. Thế hôm đấy tớ qua nhà cậu trước một tiếng cho chắc.",
+   "rd": "쩌이 덧. 테 홈 더이 떠 꽈 냐 꺼우 쯔억 못 띠엥 쪼 짝.",
+   "ko": "세상에. 그럼 그날은 확실하게 하려고 내가 한 시간 일찍 너희 집에 갈게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đất",
+     "đất",
+     "덧"
+    ],
+    [
+     "Thế hôm",
+     "thế hôm",
+     "테 홈"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "chắc",
+     "chắc",
+     "짝"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Thế thì tốt quá. Tiện thể xách ba lô giúp tớ luôn nhé.",
+   "rd": "테 티 똣 꽈. 띠엔 테 싹 바 로 줍 떠 루온 녜.",
+   "ko": "그러면 정말 좋지. 가는 김에 내 배낭도 좀 들어 줘.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tốt",
+     "tốt",
+     "똣"
+    ],
+    [
+     "Tiện thể",
+     "tiện thể",
+     "띠엔 테"
+    ],
+    [
+     "xách",
+     "xách",
+     "싹"
+    ],
+    [
+     "lô",
+     "lô",
+     "로"
+    ],
+    [
+     "giúp",
+     "giúp",
+     "줍"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Thôi đi, tớ là bạn của cậu chứ đâu phải người xách đồ!",
+   "rd": "토이 디, 떠 라 반 꾸어 꺼우 쯔 더우 파이 응어이 싹 도!",
+   "ko": "됐거든, 나는 네 친구지 짐꾼이 아니야!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "xách",
+     "xách",
+     "싹"
+    ],
+    [
+     "đồ",
+     "đồ",
+     "도"
+    ]
+   ],
+   "emotion": "cheerful"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c"
+}

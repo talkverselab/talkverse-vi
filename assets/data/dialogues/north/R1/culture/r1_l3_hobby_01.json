@@ -1,0 +1,673 @@
+{
+ "id": "r1_l3_hobby_01",
+ "region": "R1",
+ "variant": "north",
+ "place": "취미",
+ "purpose": [
+  "culture"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "title": "요즘 듣는 음악",
+ "emoji": "🎧",
+ "scene": "요즘 듣는 음악. 함께 나오는 사람은 음악을 좋아하는 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "음악을 좋아하는 친구"
+ },
+ "register": "casual",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "âm nhạc",
+  "sôi động",
+  "sến",
+  "ca sĩ",
+  "biểu diễn",
+  "cảm nhận",
+  "tâm trạng",
+  "lẫn"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Cậu đang nghe gì thế? Tớ thấy cậu gật gù nãy giờ.",
+   "rd": "꺼우 당 응에 지 테? 떠 터이 꺼우 것 구 나이 저.",
+   "ko": "뭘 듣고 있어? 아까부터 고개를 끄덕이고 있던데.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "gì",
+     "gì",
+     "지"
+    ],
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "gật gù",
+     "gật gù",
+     "것 구"
+    ],
+    [
+     "nãy giờ",
+     "nãy giờ",
+     "나이 저"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Nhạc Việt đấy. Tớ mới tìm được một ca sĩ hát hay lắm.",
+   "rd": "낙 비엣 더이. 떠 머이 띰 득 못 까 씨 핫 하이 람.",
+   "ko": "베트남 노래야. 노래를 정말 잘하는 가수를 방금 찾았어.",
+   "note": "",
+   "tags": [
+    "expr:ca sĩ"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Nhạc",
+     "nhạc",
+     "낙"
+    ],
+    [
+     "Việt",
+     "việt",
+     "비엣"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "tìm",
+     "tìm",
+     "띰"
+    ],
+    [
+     "ca sĩ",
+     "ca sĩ",
+     "까 씨"
+    ],
+    [
+     "hát",
+     "hát",
+     "핫"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Cho tớ nghe với. Ơ, bài này sến quá thế?",
+   "rd": "쪼 떠 응에 버이. 어, 바이 나이 쎈 꽈 테?",
+   "ko": "나도 좀 들려줘. 어, 이 노래 왜 이렇게 구슬프고 촌스러워?",
+   "note": "",
+   "tags": [
+    "expr:sến"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "bài",
+     "bài",
+     "바이"
+    ],
+    [
+     "sến",
+     "sến",
+     "쎈"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Sến là sao? Tớ thấy âm nhạc kiểu này dễ nghe mà.",
+   "rd": "쎈 라 싸오? 떠 터이 엄 낙 끼에우 나이 제 응에 마.",
+   "ko": "촌스럽다는 게 무슨 뜻이야? 나는 이런 음악이 듣기 편한데.",
+   "note": "",
+   "tags": [
+    "expr:âm nhạc",
+    "expr:sến"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Sến",
+     "sến",
+     "쎈"
+    ],
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "âm nhạc",
+     "âm nhạc",
+     "엄 낙"
+    ],
+    [
+     "kiểu",
+     "kiểu",
+     "끼에우"
+    ],
+    [
+     "dễ",
+     "dễ",
+     "제"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Sến là nhạc buồn buồn, toàn chuyện chia tay. Ông bà tớ hay nghe lắm.",
+   "rd": "쎈 라 낙 부온 부온, 또안 쭈옌 찌어 따이. 옹 바 떠 하이 응에 람.",
+   "ko": "슬프고 온통 헤어지는 이야기뿐인 노래를 그렇게 불러. 우리 할아버지 할머니가 자주 들으셔.",
+   "note": "",
+   "tags": [
+    "expr:sến"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Sến",
+     "sến",
+     "쎈"
+    ],
+    [
+     "nhạc",
+     "nhạc",
+     "낙"
+    ],
+    [
+     "buồn buồn",
+     "buồn buồn",
+     "부온 부온"
+    ],
+    [
+     "toàn",
+     "toàn",
+     "또안"
+    ],
+    [
+     "chuyện",
+     "chuyện",
+     "쭈옌"
+    ],
+    [
+     "chia tay",
+     "chia tay",
+     "찌어 따이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Thế à? Tớ đâu có hiểu hết lời, chỉ cảm nhận được là giọng ấm.",
+   "rd": "테 아? 떠 더우 꼬 히에우 헷 러이, 찌 깜 년 득 라 정 엄.",
+   "ko": "그래? 나는 가사를 다 알아듣지 못하고 목소리가 따뜻하다는 것만 느꼈어.",
+   "note": "",
+   "tags": [
+    "expr:cảm nhận"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "hiểu",
+     "hiểu",
+     "히에우"
+    ],
+    [
+     "lời",
+     "lời",
+     "러이"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "cảm nhận",
+     "cảm nhận",
+     "깜 년"
+    ],
+    [
+     "giọng",
+     "giọng",
+     "정"
+    ],
+    [
+     "ấm",
+     "ấm",
+     "엄"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Thì cũng hay. Mà cậu thử nghe nhạc sôi động hơn đi, tớ gửi cho vài bài.",
+   "rd": "티 꿍 하이. 마 꺼우 트 응에 낙 쏘이 동 헌 디, 떠 그이 쪼 바이 바이.",
+   "ko": "그것도 좋지. 그런데 좀 더 신나는 음악도 들어 봐. 내가 몇 곡 보내 줄게.",
+   "note": "",
+   "tags": [
+    "expr:sôi động"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "thử",
+     "thử",
+     "트"
+    ],
+    [
+     "nhạc",
+     "nhạc",
+     "낙"
+    ],
+    [
+     "sôi động",
+     "sôi động",
+     "쏘이 동"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ],
+    [
+     "gửi",
+     "gửi",
+     "그이"
+    ],
+    [
+     "vài",
+     "vài",
+     "바이"
+    ],
+    [
+     "bài",
+     "bài",
+     "바이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Được. Cậu hay nghe nhạc lúc nào?",
+   "rd": "득. 꺼우 하이 응에 낙 룩 나오?",
+   "ko": "좋아. 너는 주로 언제 음악을 들어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nhạc",
+     "nhạc",
+     "낙"
+    ],
+    [
+     "lúc nào",
+     "lúc nào",
+     "룩 나오"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Lúc đi xe. Tâm trạng vui thì nghe nhạc nhanh, buồn thì nghe nhạc chậm.",
+   "rd": "룩 디 쎄. 땀 짱 부이 티 응에 낙 냔, 부온 티 응에 낙 쩜.",
+   "ko": "오토바이를 탈 때. 기분이 좋으면 빠른 노래를 듣고 우울하면 느린 노래를 들어.",
+   "note": "",
+   "tags": [
+    "expr:tâm trạng"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Lúc",
+     "lúc",
+     "룩"
+    ],
+    [
+     "Tâm trạng",
+     "tâm trạng",
+     "땀 짱"
+    ],
+    [
+     "nhạc",
+     "nhạc",
+     "낙"
+    ],
+    [
+     "buồn",
+     "buồn",
+     "부온"
+    ],
+    [
+     "nhạc",
+     "nhạc",
+     "낙"
+    ],
+    [
+     "chậm",
+     "chậm",
+     "쩜"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Tớ thì nghe lẫn lộn hết, miễn là giọng hay.",
+   "rd": "떠 티 응에 런 롱 헷, 미엔 라 정 하이.",
+   "ko": "나는 이것저것 섞어서 다 들어. 목소리만 좋으면 돼.",
+   "note": "",
+   "tags": [
+    "expr:lẫn"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "lẫn lộn",
+     "lẫn lộn",
+     "런 롱"
+    ],
+    [
+     "miễn",
+     "miễn",
+     "미엔"
+    ],
+    [
+     "giọng",
+     "giọng",
+     "정"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Cuối tuần này có buổi biểu diễn ngoài trời ở phố đi bộ đấy. Đi không?",
+   "rd": "꾸오이 뚜언 나이 꼬 부오이 비에우 젠 응오아이 쩌이 어 포 디 보 더이. 디 콩?",
+   "ko": "이번 주말에 보행자 거리에서 야외 공연이 있어. 갈래?",
+   "note": "",
+   "tags": [
+    "expr:biểu diễn"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Cuối",
+     "cuối",
+     "꾸오이"
+    ],
+    [
+     "tuần",
+     "tuần",
+     "뚜언"
+    ],
+    [
+     "buổi",
+     "buổi",
+     "부오이"
+    ],
+    [
+     "biểu diễn",
+     "biểu diễn",
+     "비에우 젠"
+    ],
+    [
+     "ngoài",
+     "ngoài",
+     "응오아이"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "phố",
+     "phố",
+     "포"
+    ],
+    [
+     "bộ",
+     "bộ",
+     "보"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Đi chứ. Có ca sĩ nào nổi tiếng không?",
+   "rd": "디 쯔. 꼬 까 씨 나오 노이 띠엥 콩?",
+   "ko": "가야지. 유명한 가수가 나와?",
+   "note": "",
+   "tags": [
+    "expr:ca sĩ"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "ca sĩ",
+     "ca sĩ",
+     "까 씨"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "nổi tiếng",
+     "nổi tiếng",
+     "노이 띠엥"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Toàn mấy bạn sinh viên thôi, mà hát hay không thua ai đâu.",
+   "rd": "또안 머이 반 씬 비엔 토이, 마 핫 하이 콩 투어 아이 더우.",
+   "ko": "다 대학생들이야. 그래도 노래는 누구한테도 안 져.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Toàn",
+     "toàn",
+     "또안"
+    ],
+    [
+     "sinh viên",
+     "sinh viên",
+     "씬 비엔"
+    ],
+    [
+     "hát",
+     "hát",
+     "핫"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Thế càng thích. Mà họ có hát nhạc sến không?",
+   "rd": "테 깡 틱. 마 호 꼬 핫 낙 쎈 콩?",
+   "ko": "그럼 더 좋지. 그런데 구슬픈 옛 노래도 불러?",
+   "note": "",
+   "tags": [
+    "expr:sến"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "càng",
+     "càng",
+     "깡"
+    ],
+    [
+     "thích",
+     "thích",
+     "틱"
+    ],
+    [
+     "hát",
+     "hát",
+     "핫"
+    ],
+    [
+     "nhạc sến",
+     "nhạc sến",
+     "낙 쎈"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Chắc là không. Cậu thích nhạc sến thật à?",
+   "rd": "짝 라 콩. 꺼우 틱 낙 쎈 텃 아?",
+   "ko": "아마 안 부를걸. 너 정말 그런 노래를 좋아해?",
+   "note": "",
+   "tags": [
+    "expr:sến"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chắc",
+     "chắc",
+     "짝"
+    ],
+    [
+     "thích",
+     "thích",
+     "틱"
+    ],
+    [
+     "nhạc sến",
+     "nhạc sến",
+     "낙 쎈"
+    ],
+    [
+     "thật",
+     "thật",
+     "텃"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Thích. Tớ tính học thuộc một bài để hát tặng ông bà cậu!",
+   "rd": "틱. 떠 띤 혹 투옥 못 바이 데 핫 땅 옹 바 꺼우!",
+   "ko": "좋아해. 한 곡을 외워서 너희 할아버지 할머니께 불러 드릴 생각이야!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Thích",
+     "thích",
+     "틱"
+    ],
+    [
+     "Tớ tính",
+     "tớ tính",
+     "떠 띤"
+    ],
+    [
+     "học",
+     "học",
+     "혹"
+    ],
+    [
+     "thuộc",
+     "thuộc",
+     "투옥"
+    ],
+    [
+     "bài",
+     "bài",
+     "바이"
+    ],
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "hát",
+     "hát",
+     "핫"
+    ],
+    [
+     "tặng",
+     "tặng",
+     "땅"
+    ]
+   ],
+   "emotion": "cheerful"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c"
+}

@@ -1,0 +1,432 @@
+{
+ "id": "r1_l2_hobby_05",
+ "region": "R1",
+ "variant": "north",
+ "place": "취미",
+ "purpose": [
+  "culture"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "title": "사진 찍기 좋은 곳",
+ "emoji": "🎧",
+ "scene": "사진 찍기 좋은 곳. 함께 나오는 사람은 사진이 취미인 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "사진이 취미인 친구"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "lựa chọn",
+  "tập trung",
+  "đứng yên",
+  "có lẽ",
+  "sáng tạo"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Cậu biết chỗ nào chụp ảnh đẹp không?",
+   "rd": "꺼우 비엣 쪼 나오 쭙 안 뎁 콩?",
+   "ko": "사진 찍기 좋은 곳을 알아?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "chỗ",
+     "chỗ",
+     "쪼"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "chụp",
+     "chụp",
+     "쭙"
+    ],
+    [
+     "ảnh",
+     "ảnh",
+     "안"
+    ],
+    [
+     "đẹp",
+     "đẹp",
+     "뎁"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Nhiều lắm. Cậu thích chụp gì?",
+   "rd": "니에우 람. 꺼우 틱 쭙 지?",
+   "ko": "많지. 뭘 찍는 걸 좋아해?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Nhiều",
+     "nhiều",
+     "니에우"
+    ],
+    [
+     "thích",
+     "thích",
+     "틱"
+    ],
+    [
+     "chụp",
+     "chụp",
+     "쭙"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Tớ thích chụp người đi đường.",
+   "rd": "떠 틱 쭙 응어이 디 드엉.",
+   "ko": "나는 길 가는 사람들을 찍는 게 좋아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thích",
+     "thích",
+     "틱"
+    ],
+    [
+     "chụp",
+     "chụp",
+     "쭙"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "đường",
+     "đường",
+     "드엉"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Thế ra chợ là chọn chọn số một.",
+   "rd": "테 자 쩌 라 쫀 쫀 쏘 못.",
+   "ko": "그럼 시장이 첫 번째 선택이지.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chợ",
+     "chợ",
+     "쩌"
+    ],
+    [
+     "chọn",
+     "chọn",
+     "쫀"
+    ],
+    [
+     "chọn",
+     "chọn",
+     "쫀"
+    ],
+    [
+     "số",
+     "số",
+     "쏘"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Mà ở chợ đông quá, tớ không tập trung được.",
+   "rd": "마 어 쩌 동 꽈, 떠 콩 떱 쭝 득.",
+   "ko": "근데 시장은 사람이 너무 많아서 집중이 안 돼.",
+   "note": "",
+   "tags": [
+    "expr:tập trung"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "chợ",
+     "chợ",
+     "쩌"
+    ],
+    [
+     "đông",
+     "đông",
+     "동"
+    ],
+    [
+     "tập trung",
+     "tập trung",
+     "떱 쭝"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Thế thì đứng yên một chỗ, chờ người ta đi qua.",
+   "rd": "테 티 등 옌 못 쪼, 쩌 응어이 따 디 꽈.",
+   "ko": "그럼 한자리에 가만히 서서 사람들이 지나가기를 기다려.",
+   "note": "",
+   "tags": [
+    "expr:đứng yên"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "đứng",
+     "đứng",
+     "등"
+    ],
+    [
+     "yên",
+     "yên",
+     "옌"
+    ],
+    [
+     "chỗ",
+     "chỗ",
+     "쪼"
+    ],
+    [
+     "chờ",
+     "chờ",
+     "쩌"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Hay đấy. Cậu chụp lâu chưa?",
+   "rd": "하이 더이. 꺼우 쭙 러우 쯔어?",
+   "ko": "좋은 생각이다. 너는 사진 찍은 지 오래됐어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chụp",
+     "chụp",
+     "쭙"
+    ],
+    [
+     "lâu",
+     "lâu",
+     "러우"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Năm năm rồi. Mà có lẽ tớ chụp con mèo nhiều hơn người.",
+   "rd": "남 남 조이. 마 꼬 레 떠 쭙 꼰 매오 니에우 헌 응어이.",
+   "ko": "5년 됐어. 근데 아마 사람보다 고양이를 더 많이 찍었을걸.",
+   "note": "",
+   "tags": [
+    "expr:có lẽ"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "có lẽ",
+     "có lẽ",
+     "꼬 레"
+    ],
+    [
+     "chụp",
+     "chụp",
+     "쭙"
+    ],
+    [
+     "mèo",
+     "mèo",
+     "매오"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Sao thế?",
+   "rd": "싸오 테?",
+   "ko": "왜?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Tại con mèo không đòi xem lại ảnh.",
+   "rd": "따이 꼰 매오 콩 더이 쌤 라이 안.",
+   "ko": "고양이는 사진을 다시 보여 달라고 안 하니까.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "mèo",
+     "mèo",
+     "매오"
+    ],
+    [
+     "đòi",
+     "đòi",
+     "더이"
+    ],
+    [
+     "ảnh",
+     "ảnh",
+     "안"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Ha ha, thế tớ chụp cậu, cậu đừng đòi xem lại nhé.",
+   "rd": "하 하, 테 떠 쭙 꺼우, 꺼우 등 더이 쌤 라이 녜.",
+   "ko": "하하, 그럼 내가 너를 찍을 테니까 다시 보여 달라고 하지 마.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chụp",
+     "chụp",
+     "쭙"
+    ],
+    [
+     "đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "đòi",
+     "đòi",
+     "더이"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Thôi khỏi. Cậu sáng tạo quá, tớ sợ.",
+   "rd": "토이 코이. 꺼우 쌍 따오 꽈, 떠 써.",
+   "ko": "됐어. 네가 너무 창의적이라 겁나.",
+   "note": "",
+   "tags": [
+    "expr:sáng tạo"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "khỏi",
+     "khỏi",
+     "코이"
+    ],
+    [
+     "sáng tạo",
+     "sáng tạo",
+     "쌍 따오"
+    ],
+    [
+     "tớ sợ",
+     "tớ sợ",
+     "떠 써"
+    ]
+   ],
+   "emotion": "gentle"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

@@ -1,0 +1,763 @@
+{
+ "id": "r1_l3_work_02",
+ "region": "R1",
+ "variant": "north",
+ "place": "학교",
+ "purpose": [
+  "study"
+ ],
+ "domain": [
+  "study"
+ ],
+ "title": "숙제 도와주기",
+ "emoji": "📚",
+ "scene": "숙제 도와주기. 함께 나오는 사람은 같이 공부하는 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "같이 공부하는 친구"
+ },
+ "register": "casual",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "giải thích",
+  "tức là",
+  "sử dụng",
+  "phức tạp",
+  "thông minh",
+  "dễ dàng",
+  "hoàn toàn",
+  "thắc đắt"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Cậu làm bài tập ngữ pháp chưa? Tớ có một thắc mắc mà nghĩ mãi không ra.",
+   "rd": "꺼우 람 바이 떱 응으 팝 쯔어? 떠 꼬 못 탁 막 마 응이 마이 콩 자.",
+   "ko": "문법 숙제 했어? 궁금한 게 하나 있는데 아무리 생각해도 모르겠어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "bài",
+     "bài",
+     "바이"
+    ],
+    [
+     "tập ngữ",
+     "tập ngữ",
+     "떱 응으"
+    ],
+    [
+     "pháp",
+     "pháp",
+     "팝"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "thắc mắc",
+     "thắc mắc",
+     "탁 막"
+    ],
+    [
+     "nghĩ",
+     "nghĩ",
+     "응이"
+    ],
+    [
+     "mãi",
+     "mãi",
+     "마이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Tớ làm xong rồi. Cậu vướng chỗ nào, tớ giải thích cho.",
+   "rd": "떠 람 쏭 조이. 꺼우 브엉 쪼 나오, 떠 자이 틱 쪼.",
+   "ko": "나는 다 했어. 어디서 막혔어? 내가 설명해 줄게.",
+   "note": "",
+   "tags": [
+    "expr:giải thích"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "vướng",
+     "vướng",
+     "브엉"
+    ],
+    [
+     "chỗ",
+     "chỗ",
+     "쪼"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "giải thích",
+     "giải thích",
+     "자이 틱"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Câu số ba đấy. Sao chỗ này sử dụng “được” mà không phải “bị”?",
+   "rd": "꺼우 쏘 바 더이. 싸오 쪼 나이 쓰 중 “득” 마 콩 파이 “비”?",
+   "ko": "3번 문제야. 여기는 왜 “bị”가 아니라 “được”을 쓰는 거야?",
+   "note": "",
+   "tags": [
+    "expr:sử dụng"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Câu",
+     "câu",
+     "꺼우"
+    ],
+    [
+     "số",
+     "số",
+     "쏘"
+    ],
+    [
+     "chỗ",
+     "chỗ",
+     "쪼"
+    ],
+    [
+     "sử dụng",
+     "sử dụng",
+     "쓰 중"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "bị",
+     "bị",
+     "비"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "À, “được” là chuyện tốt, “bị” là chuyện xấu. Tức là được khen, bị la.",
+   "rd": "아, “득” 라 쭈옌 똣, “비” 라 쭈옌 써우. 뜩 라 득 캔, 비 라.",
+   "ko": "아, “được”은 좋은 일이고 “bị”는 나쁜 일이야. 그러니까 칭찬은 “được”, 꾸중은 “bị”야.",
+   "note": "",
+   "tags": [
+    "expr:tức là"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "chuyện",
+     "chuyện",
+     "쭈옌"
+    ],
+    [
+     "tốt",
+     "tốt",
+     "똣"
+    ],
+    [
+     "bị",
+     "bị",
+     "비"
+    ],
+    [
+     "chuyện",
+     "chuyện",
+     "쭈옌"
+    ],
+    [
+     "xấu",
+     "xấu",
+     "써우"
+    ],
+    [
+     "Tức",
+     "tức",
+     "뜩"
+    ],
+    [
+     "bị",
+     "bị",
+     "비"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Ơ, cậu là người nước ngoài mà giải thích còn dễ hiểu hơn cô giáo.",
+   "rd": "어, 꺼우 라 응어이 느억 응오아이 마 자이 틱 꼰 제 히에우 헌 꼬 자오.",
+   "ko": "어, 너는 외국 사람인데 선생님보다 더 알기 쉽게 설명하네.",
+   "note": "",
+   "tags": [
+    "expr:giải thích"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "nước ngoài",
+     "nước ngoài",
+     "느억 응오아이"
+    ],
+    [
+     "giải thích",
+     "giải thích",
+     "자이 틱"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "dễ",
+     "dễ",
+     "제"
+    ],
+    [
+     "hiểu",
+     "hiểu",
+     "히에우"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ],
+    [
+     "cô giáo",
+     "cô giáo",
+     "꼬 자오"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Tại tớ cũng từng sai y như vậy. Sai nhiều thì nhớ lâu.",
+   "rd": "따이 떠 꿍 뜽 싸이 이 느 버이. 싸이 니에우 티 녀 러우.",
+   "ko": "나도 똑같이 틀린 적이 있어서 그래. 많이 틀리면 오래 기억해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "từng",
+     "từng",
+     "뜽"
+    ],
+    [
+     "sai y",
+     "sai y",
+     "싸이 이"
+    ],
+    [
+     "như",
+     "như",
+     "느"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ],
+    [
+     "nhớ",
+     "nhớ",
+     "녀"
+    ],
+    [
+     "lâu",
+     "lâu",
+     "러우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Thông minh ghê. Thế câu số năm thì sao? Câu này phức tạp quá.",
+   "rd": "통 민 게. 테 꺼우 쏘 남 티 싸오? 꺼우 나이 픅 땁 꽈.",
+   "ko": "똑똑하다. 그럼 5번은? 이 문제는 너무 복잡해.",
+   "note": "",
+   "tags": [
+    "expr:phức tạp",
+    "expr:thông minh"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thông minh",
+     "thông minh",
+     "통 민"
+    ],
+    [
+     "Thế câu",
+     "thế câu",
+     "테 꺼우"
+    ],
+    [
+     "số",
+     "số",
+     "쏘"
+    ],
+    [
+     "Câu",
+     "câu",
+     "꺼우"
+    ],
+    [
+     "phức tạp",
+     "phức tạp",
+     "픅 땁"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Câu này dài thôi chứ không khó. Cậu chia ra làm hai phần là dễ dàng ngay.",
+   "rd": "꺼우 나이 자이 토이 쯔 콩 코. 꺼우 찌어 자 람 하이 펀 라 제 장 응아이.",
+   "ko": "이건 길기만 하고 어렵지는 않아. 두 부분으로 나누면 금방 쉬워져.",
+   "note": "",
+   "tags": [
+    "expr:dễ dàng"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Câu",
+     "câu",
+     "꺼우"
+    ],
+    [
+     "dài",
+     "dài",
+     "자이"
+    ],
+    [
+     "khó",
+     "khó",
+     "코"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "phần",
+     "phần",
+     "펀"
+    ],
+    [
+     "dễ dàng",
+     "dễ dàng",
+     "제 장"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Chia ở đâu?",
+   "rd": "찌어 어 더우?",
+   "ko": "어디서 나눠?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Ở chữ “nhưng”. Phần trước nói lý do, phần sau nói kết quả.",
+   "rd": "어 쯔 “니응”. 펀 쯔억 노이 리 조, 펀 싸우 노이 껫 꾸아.",
+   "ko": "“nhưng”에서. 앞부분은 까닭을 말하고 뒷부분은 결과를 말해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ở",
+     "ở",
+     "어"
+    ],
+    [
+     "chữ",
+     "chữ",
+     "쯔"
+    ],
+    [
+     "nhưng",
+     "nhưng",
+     "니응"
+    ],
+    [
+     "Phần",
+     "phần",
+     "펀"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "lý do",
+     "lý do",
+     "리 조"
+    ],
+    [
+     "phần",
+     "phần",
+     "펀"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "kết quả",
+     "kết quả",
+     "껫 꾸아"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "À, tớ hiểu rồi! Hoàn toàn khác với cách tớ nghĩ.",
+   "rd": "아, 떠 히에우 조이! 환 또안 칵 버이 깍 떠 응이.",
+   "ko": "아, 알았다! 내가 생각한 방식이랑 완전히 다르네.",
+   "note": "",
+   "tags": [
+    "expr:hoàn toàn"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "hiểu",
+     "hiểu",
+     "히에우"
+    ],
+    [
+     "Hoàn toàn",
+     "hoàn toàn",
+     "환 또안"
+    ],
+    [
+     "khác",
+     "khác",
+     "칵"
+    ],
+    [
+     "cách",
+     "cách",
+     "깍"
+    ],
+    [
+     "tớ nghĩ",
+     "tớ nghĩ",
+     "떠 응이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Giờ đến lượt cậu giúp tớ. Tớ nghe người ta nói nhanh là không hiểu gì hết.",
+   "rd": "저 덴 르엇 꺼우 줍 떠. 떠 응에 응어이 따 노이 냔 라 콩 히에우 지 헷.",
+   "ko": "이제 네가 나를 도와줄 차례야. 나는 사람들이 빨리 말하면 하나도 못 알아들어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Giờ",
+     "giờ",
+     "저"
+    ],
+    [
+     "lượt",
+     "lượt",
+     "르엇"
+    ],
+    [
+     "giúp",
+     "giúp",
+     "줍"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "hiểu",
+     "hiểu",
+     "히에우"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Cái đấy dễ. Cậu cứ nói “nói chậm lại giúp tớ” là xong.",
+   "rd": "까이 더이 제. 꺼우 끄 노이 “노이 쩜 라이 줍 떠” 라 쏭.",
+   "ko": "그건 쉬워. “천천히 좀 말해 주세요”라고만 하면 끝이야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "dễ",
+     "dễ",
+     "제"
+    ],
+    [
+     "cứ",
+     "cứ",
+     "끄"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "chậm",
+     "chậm",
+     "쩜"
+    ],
+    [
+     "giúp",
+     "giúp",
+     "줍"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Tớ nói rồi, mà người ta lại nói lớn hơn chứ không chậm hơn.",
+   "rd": "떠 노이 조이, 마 응어이 따 라이 노이 런 헌 쯔 콩 쩜 헌.",
+   "ko": "말해 봤는데, 사람들이 더 천천히가 아니라 더 크게 말해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "lớn",
+     "lớn",
+     "런"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ],
+    [
+     "chậm",
+     "chậm",
+     "쩜"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Ha ha, ở đây ai cũng thế đấy. Thế mỗi ngày tớ nói chuyện với cậu mười phút nhé.",
+   "rd": "하 하, 어 더이 아이 꿍 테 더이. 테 모이 응아이 떠 노이 쭈옌 버이 꺼우 므어이 풋 녜.",
+   "ko": "하하, 여기 사람들은 다 그래. 그럼 내가 날마다 10분씩 너랑 이야기해 줄게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "mỗi",
+     "mỗi",
+     "모이"
+    ],
+    [
+     "ngày",
+     "ngày",
+     "응아이"
+    ],
+    [
+     "nói chuyện",
+     "nói chuyện",
+     "노이 쭈옌"
+    ],
+    [
+     "phút",
+     "phút",
+     "풋"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Chốt. Cậu dạy tớ nghe, tớ dạy cậu ngữ pháp tiếng của cậu!",
+   "rd": "쫏. 꺼우 자이 떠 응에, 떠 자이 꺼우 응으 팝 띠엥 꾸어 꺼우!",
+   "ko": "좋아, 정했어. 너는 나한테 듣기를 가르치고 나는 너한테 네 나라 말 문법을 가르칠게!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Chốt",
+     "chốt",
+     "쫏"
+    ],
+    [
+     "dạy",
+     "dạy",
+     "자이"
+    ],
+    [
+     "dạy",
+     "dạy",
+     "자이"
+    ],
+    [
+     "cậu ngữ",
+     "cậu ngữ",
+     "꺼우 응으"
+    ],
+    [
+     "pháp tiếng",
+     "pháp tiếng",
+     "팝 띠엥"
+    ]
+   ],
+   "emotion": "cheerful"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c"
+}

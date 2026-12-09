@@ -1,0 +1,435 @@
+{
+ "id": "r1_l2_friend_04",
+ "region": "R1",
+ "variant": "north",
+ "place": "친구",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "빌린 물건 돌려주기",
+ "emoji": "🧑‍🤝‍🧑",
+ "scene": "빌린 물건 돌려주기. 함께 나오는 사람은 물건을 빌려준 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "물건을 빌려준 친구"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "trả lại",
+  "để quên",
+  "không sao đâu",
+  "dùng đỡ",
+  "huề"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Này, tớ trả lại cây dù cho cậu.",
+   "rd": "나이, 떠 짜 라이 꺼이 주 쪼 꺼우.",
+   "ko": "자, 우산 돌려줄게.",
+   "note": "",
+   "tags": [
+    "expr:trả lại"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "trả",
+     "trả",
+     "짜"
+    ],
+    [
+     "cây",
+     "cây",
+     "꺼이"
+    ],
+    [
+     "dù",
+     "dù",
+     "주"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Ơ, tớ cho cậu mượn lúc nào thế?",
+   "rd": "어, 떠 쪼 꺼우 므언 룩 나오 테?",
+   "ko": "어, 내가 언제 빌려줬지?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mượn",
+     "mượn",
+     "므언"
+    ],
+    [
+     "lúc nào",
+     "lúc nào",
+     "룩 나오"
+    ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😮"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Tháng trước, hôm mưa to đấy.",
+   "rd": "탕 쯔억, 홈 므어 또 더이.",
+   "ko": "지난달, 비가 엄청 온 날.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tháng",
+     "tháng",
+     "탕"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ],
+    [
+     "hôm",
+     "hôm",
+     "홈"
+    ],
+    [
+     "mưa",
+     "mưa",
+     "므어"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "À nhớ rồi. Tớ tưởng tớ để quên ở quán cà phê.",
+   "rd": "아 녀 조이. 떠 뜨엉 떠 데 꾸엔 어 꽌 까 페.",
+   "ko": "아, 기억났다. 카페에 두고 온 줄 알았어.",
+   "note": "",
+   "tags": [
+    "expr:để quên"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "nhớ",
+     "nhớ",
+     "녀"
+    ],
+    [
+     "Tớ tưởng",
+     "tớ tưởng",
+     "떠 뜨엉"
+    ],
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "quên",
+     "quên",
+     "꾸엔"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "quán",
+     "quán",
+     "꽌"
+    ],
+    [
+     "cà phê",
+     "cà phê",
+     "까 페"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Xin lỗi nhé, tớ giữ lâu quá.",
+   "rd": "씬 로이 녜, 떠 저 러우 꽈.",
+   "ko": "미안해, 너무 오래 갖고 있었네.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Xin lỗi",
+     "xin lỗi",
+     "씬 로이"
+    ],
+    [
+     "tớ giữ",
+     "tớ giữ",
+     "떠 저"
+    ],
+    [
+     "lâu",
+     "lâu",
+     "러우"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Không sao đâu. Mà sao cây dù ngắn hơn thế?",
+   "rd": "콩 싸오 더우. 마 싸오 꺼이 주 응안 헌 테?",
+   "ko": "괜찮아. 근데 우산이 왜 더 짧아졌어?",
+   "note": "",
+   "tags": [
+    "expr:không sao đâu"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "cây",
+     "cây",
+     "꺼이"
+    ],
+    [
+     "dù",
+     "dù",
+     "주"
+    ],
+    [
+     "ngắn",
+     "ngắn",
+     "응안"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Ờ… tại gió to quá, nó gãy một khúc.",
+   "rd": "어… 따이 저 또 꽈, 노 가이 못 쿡.",
+   "ko": "어… 바람이 너무 세서 한 토막이 부러졌어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "gió",
+     "gió",
+     "저"
+    ],
+    [
+     "gãy",
+     "gãy",
+     "가이"
+    ],
+    [
+     "khúc",
+     "khúc",
+     "쿡"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Gãy rồi mà còn đem trả à?",
+   "rd": "가이 조이 마 꼰 뎀 짜 아?",
+   "ko": "부러졌는데 그걸 돌려주는 거야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Gãy",
+     "gãy",
+     "가이"
+    ],
+    [
+     "mà còn",
+     "mà còn",
+     "마 꼰"
+    ],
+    [
+     "đem",
+     "đem",
+     "뎀"
+    ],
+    [
+     "trả",
+     "trả",
+     "짜"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Thì tớ dán băng dính lại rồi. Dùng đỡ được mà.",
+   "rd": "티 떠 잔 방 진 라이 조이. 중 더 득 마.",
+   "ko": "테이프로 붙였어. 그럭저럭 쓸 수 있어.",
+   "note": "",
+   "tags": [
+    "expr:dùng đỡ"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "dán",
+     "dán",
+     "잔"
+    ],
+    [
+     "băng",
+     "băng",
+     "방"
+    ],
+    [
+     "dính",
+     "dính",
+     "진"
+    ],
+    [
+     "Dùng",
+     "dùng",
+     "중"
+    ],
+    [
+     "đỡ",
+     "đỡ",
+     "더"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Thôi, cậu giữ luôn đi.",
+   "rd": "토이, 꺼우 저 루온 디.",
+   "ko": "됐어, 그냥 네가 가져.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "giữ",
+     "giữ",
+     "저"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Thế để tớ mua cây mới cho cậu.",
+   "rd": "테 데 떠 무어 꺼이 머이 쪼 꺼우.",
+   "ko": "그럼 내가 새것을 사 줄게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "cây",
+     "cây",
+     "꺼이"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Khỏi. Bao tớ cốc trà sữa là hòa.",
+   "rd": "코이. 바오 떠 꼭 짜 스어 라 화.",
+   "ko": "됐어. 밀크티 한 잔 사면 퉁치는 거야.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Khỏi",
+     "khỏi",
+     "코이"
+    ],
+    [
+     "tớ cốc",
+     "tớ cốc",
+     "떠 꼭"
+    ],
+    [
+     "trà",
+     "trà",
+     "짜"
+    ],
+    [
+     "sữa",
+     "sữa",
+     "스어"
+    ],
+    [
+     "hòa",
+     "hòa",
+     "화"
+    ]
+   ],
+   "emotion": "gentle"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

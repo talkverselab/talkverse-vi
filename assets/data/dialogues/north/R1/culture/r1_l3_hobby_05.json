@@ -1,0 +1,741 @@
+{
+ "id": "r1_l3_hobby_05",
+ "region": "R1",
+ "variant": "north",
+ "place": "취미",
+ "purpose": [
+  "culture"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "title": "사진 찍기 좋은 곳",
+ "emoji": "🎧",
+ "scene": "사진 찍기 좋은 곳. 함께 나오는 사람은 사진이 취미인 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "사진이 취미인 친구"
+ },
+ "register": "casual",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "ánh sáng",
+  "thời điểm",
+  "mây",
+  "suối",
+  "di chuyển",
+  "tìm kiếm",
+  "xứng đáng",
+  "chạm"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Cậu muốn chụp ảnh đẹp à? Thế phải dậy sớm, thời điểm đẹp nhất là lúc mặt trời mới lên.",
+   "rd": "꺼우 무온 쭙 안 뎁 아? 테 파이 저이 썸, 터이 디엠 뎁 녓 라 룩 맛 쩌이 머이 렌.",
+   "ko": "예쁜 사진을 찍고 싶어? 그럼 일찍 일어나야 해. 가장 좋은 때는 해가 막 뜰 때야.",
+   "note": "",
+   "tags": [
+    "expr:thời điểm"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "chụp",
+     "chụp",
+     "쭙"
+    ],
+    [
+     "ảnh",
+     "ảnh",
+     "안"
+    ],
+    [
+     "đẹp",
+     "đẹp",
+     "뎁"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "dậy",
+     "dậy",
+     "저이"
+    ],
+    [
+     "sớm",
+     "sớm",
+     "썸"
+    ],
+    [
+     "thời điểm",
+     "thời điểm",
+     "터이 디엠"
+    ],
+    [
+     "đẹp",
+     "đẹp",
+     "뎁"
+    ],
+    [
+     "nhất",
+     "nhất",
+     "녓"
+    ],
+    [
+     "lúc",
+     "lúc",
+     "룩"
+    ],
+    [
+     "mặt",
+     "mặt",
+     "맛"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Mấy giờ cơ? Tớ dậy sớm dở lắm.",
+   "rd": "머이 저 꺼? 떠 저이 썸 저 람.",
+   "ko": "도대체 몇 시야? 나는 일찍 일어나는 걸 정말 못해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "giờ",
+     "giờ",
+     "저"
+    ],
+    [
+     "cơ",
+     "cơ",
+     "꺼"
+    ],
+    [
+     "dậy",
+     "dậy",
+     "저이"
+    ],
+    [
+     "sớm",
+     "sớm",
+     "썸"
+    ],
+    [
+     "dở",
+     "dở",
+     "저"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Năm giờ. Lúc đấy ánh sáng mềm, mây lại có màu hồng.",
+   "rd": "남 저. 룩 더이 안 쌍 멤, 머이 라이 꼬 마우 홍.",
+   "ko": "5시. 그때는 빛이 부드럽고 구름도 분홍빛이야.",
+   "note": "",
+   "tags": [
+    "expr:ánh sáng",
+    "expr:mây"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "giờ",
+     "giờ",
+     "저"
+    ],
+    [
+     "Lúc",
+     "lúc",
+     "룩"
+    ],
+    [
+     "ánh sáng",
+     "ánh sáng",
+     "안 쌍"
+    ],
+    [
+     "mềm",
+     "mềm",
+     "멤"
+    ],
+    [
+     "mây",
+     "mây",
+     "머이"
+    ],
+    [
+     "màu",
+     "màu",
+     "마우"
+    ],
+    [
+     "hồng",
+     "hồng",
+     "홍"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Nghe hấp dẫn đấy. Mà chụp ở đâu?",
+   "rd": "응에 헙 전 더이. 마 쭙 어 더우?",
+   "ko": "솔깃하네. 그런데 어디서 찍어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hấp dẫn",
+     "hấp dẫn",
+     "헙 전"
+    ],
+    [
+     "chụp",
+     "chụp",
+     "쭙"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Ngoài thành phố có một con suối nhỏ, ít người biết lắm.",
+   "rd": "응오아이 탄 포 꼬 못 꼰 쑤오이 뇨, 잇 응어이 비엣 람.",
+   "ko": "도시 밖에 작은 개울이 하나 있는데 아는 사람이 거의 없어.",
+   "note": "",
+   "tags": [
+    "expr:suối"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ngoài",
+     "ngoài",
+     "응오아이"
+    ],
+    [
+     "thành phố",
+     "thành phố",
+     "탄 포"
+    ],
+    [
+     "suối",
+     "suối",
+     "쑤오이"
+    ],
+    [
+     "nhỏ",
+     "nhỏ",
+     "뇨"
+    ],
+    [
+     "ít",
+     "ít",
+     "잇"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Xa không? Di chuyển bằng gì?",
+   "rd": "싸 콩? 지 쭈옌 방 지?",
+   "ko": "멀어? 뭘 타고 가?",
+   "note": "",
+   "tags": [
+    "expr:di chuyển"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Di chuyển",
+     "di chuyển",
+     "지 쭈옌"
+    ],
+    [
+     "bằng",
+     "bằng",
+     "방"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Đi xe máy chừng một tiếng. Đường hơi xấu nhưng đến nơi là thấy xứng đáng ngay.",
+   "rd": "디 쎄 마이 쯩 못 띠엥. 드엉 허이 써우 니응 덴 너이 라 터이 씅 당 응아이.",
+   "ko": "오토바이로 한 시간쯤 걸려. 길은 좀 나쁘지만 도착하면 바로 올 만했다는 생각이 들어.",
+   "note": "",
+   "tags": [
+    "expr:xứng đáng"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "xe máy",
+     "xe máy",
+     "쎄 마이"
+    ],
+    [
+     "chừng",
+     "chừng",
+     "쯩"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "Đường hơi",
+     "đường hơi",
+     "드엉 허이"
+    ],
+    [
+     "xấu",
+     "xấu",
+     "써우"
+    ],
+    [
+     "nhưng",
+     "nhưng",
+     "니응"
+    ],
+    [
+     "đến nơi",
+     "đến nơi",
+     "덴 너이"
+    ],
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "xứng đáng",
+     "xứng đáng",
+     "씅 당"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Cậu tìm kiếm mấy chỗ này ở đâu thế?",
+   "rd": "꺼우 띰 끼엠 머이 쪼 나이 어 더우 테?",
+   "ko": "이런 곳은 어디서 찾아?",
+   "note": "",
+   "tags": [
+    "expr:tìm kiếm"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "tìm kiếm",
+     "tìm kiếm",
+     "띰 끼엠"
+    ],
+    [
+     "chỗ",
+     "chỗ",
+     "쪼"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Tớ hỏi mấy chú xe ôm. Mấy chú biết hết, còn rành hơn trên mạng nữa.",
+   "rd": "떠 호이 머이 쭈 쎄 옴. 머이 쭈 비엣 헷, 꼰 잔 헌 쩬 망 느어.",
+   "ko": "오토바이 택시 아저씨들한테 물어봐. 아저씨들은 다 아셔. 인터넷보다 더 잘 아셔.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ],
+    [
+     "xe ôm",
+     "xe ôm",
+     "쎄 옴"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "rành",
+     "rành",
+     "잔"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ],
+    [
+     "trên",
+     "trên",
+     "쩬"
+    ],
+    [
+     "mạng",
+     "mạng",
+     "망"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Hay ghê. Đến đấy rồi tớ nên chụp cái gì trước?",
+   "rd": "하이 게. 덴 더이 조이 떠 넨 쭙 까이 지 쯔억?",
+   "ko": "대단하다. 거기 가면 뭘 먼저 찍어야 해?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nên",
+     "nên",
+     "넨"
+    ],
+    [
+     "chụp",
+     "chụp",
+     "쭙"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Chụp nước chảy qua đá. Cậu để máy thật thấp, gần chạm mặt nước luôn.",
+   "rd": "쭙 느억 짜이 꽈 다. 꺼우 데 마이 텃 텁, 건 짬 맛 느억 루온.",
+   "ko": "바위 위로 흐르는 물을 찍어. 카메라를 아주 낮게, 수면에 거의 닿을 만큼 내려.",
+   "note": "",
+   "tags": [
+    "expr:chạm"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chụp",
+     "chụp",
+     "쭙"
+    ],
+    [
+     "nước",
+     "nước",
+     "느억"
+    ],
+    [
+     "chảy",
+     "chảy",
+     "짜이"
+    ],
+    [
+     "đá",
+     "đá",
+     "다"
+    ],
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "máy",
+     "máy",
+     "마이"
+    ],
+    [
+     "thật",
+     "thật",
+     "텃"
+    ],
+    [
+     "thấp",
+     "thấp",
+     "텁"
+    ],
+    [
+     "gần",
+     "gần",
+     "건"
+    ],
+    [
+     "chạm",
+     "chạm",
+     "짬"
+    ],
+    [
+     "mặt nước",
+     "mặt nước",
+     "맛 느억"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Lỡ đánh rơi điện thoại xuống suối thì sao?",
+   "rd": "러 단 저이 디엔 토아이 쑤옹 쑤오이 티 싸오?",
+   "ko": "휴대폰을 개울에 빠뜨리면 어떡해?",
+   "note": "",
+   "tags": [
+    "expr:suối"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Lỡ",
+     "lỡ",
+     "러"
+    ],
+    [
+     "đánh rơi",
+     "đánh rơi",
+     "단 저이"
+    ],
+    [
+     "điện thoại",
+     "điện thoại",
+     "디엔 토아이"
+    ],
+    [
+     "suối",
+     "suối",
+     "쑤오이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Thì có thêm một câu chuyện để kể. Tớ đánh rơi hai cái rồi đấy.",
+   "rd": "티 꼬 템 못 꺼우 쭈옌 데 께. 떠 단 저이 하이 까이 조이 더이.",
+   "ko": "그러면 들려줄 이야기가 하나 더 생기는 거지. 나는 벌써 두 대를 빠뜨렸어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "thêm",
+     "thêm",
+     "템"
+    ],
+    [
+     "câu chuyện",
+     "câu chuyện",
+     "꺼우 쭈옌"
+    ],
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "kể",
+     "kể",
+     "께"
+    ],
+    [
+     "đánh rơi",
+     "đánh rơi",
+     "단 저이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Trời, thế mà cậu còn rủ tớ đi.",
+   "rd": "쩌이, 테 마 꺼우 꼰 주 떠 디.",
+   "ko": "세상에, 그런데도 나한테 가자고 하는 거야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "rủ",
+     "rủ",
+     "주"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Tại ảnh đẹp lắm, mất hai cái điện thoại cũng đáng.",
+   "rd": "따이 안 뎁 람, 멋 하이 까이 디엔 토아이 꿍 당.",
+   "ko": "사진이 정말 예쁘거든. 휴대폰 두 대를 잃어도 아깝지 않아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "ảnh",
+     "ảnh",
+     "안"
+    ],
+    [
+     "đẹp",
+     "đẹp",
+     "뎁"
+    ],
+    [
+     "mất",
+     "mất",
+     "멋"
+    ],
+    [
+     "điện thoại",
+     "điện thoại",
+     "디엔 토아이"
+    ],
+    [
+     "đáng",
+     "đáng",
+     "당"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Thế tớ đi. Mà tớ sẽ buộc điện thoại vào tay cho chắc ăn!",
+   "rd": "테 떠 디. 마 떠 쌔 부옥 디엔 토아이 바오 따이 쪼 짝 안!",
+   "ko": "그럼 갈게. 대신 나는 확실하게 휴대폰을 손에 묶고 갈 거야!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "buộc",
+     "buộc",
+     "부옥"
+    ],
+    [
+     "điện thoại",
+     "điện thoại",
+     "디엔 토아이"
+    ],
+    [
+     "chắc ăn",
+     "chắc ăn",
+     "짝 안"
+    ]
+   ],
+   "emotion": "cheerful"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c"
+}

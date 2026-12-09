@@ -1,0 +1,453 @@
+{
+ "id": "r1_l2_work_06",
+ "region": "R1",
+ "variant": "north",
+ "place": "직장",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "새 동료와 인사",
+ "emoji": "💼",
+ "scene": "새 동료와 인사. 함께 나오는 사람은 오늘 처음 온 동료.",
+ "speakers": {
+  "A": "{name}",
+  "B": "오늘 처음 온 동료"
+ },
+ "register": "polite",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "làm việc",
+  "vị trí",
+  "có gì cứ hỏi",
+  "nghề",
+  "anh chị"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Chào anh, em là Minh, mới vào làm việc hôm nay.",
+   "rd": "짜오 안, 엠 라 민, 머이 바오 람 비엑 홈 나이.",
+   "ko": "안녕하세요, 저는 민이고 오늘 처음 출근했어요.",
+   "note": "",
+   "tags": [
+    "expr:làm việc"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chào",
+     "chào",
+     "짜오"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "làm việc",
+     "làm việc",
+     "람 비엑"
+    ],
+    [
+     "hôm nay",
+     "hôm nay",
+     "홈 나이"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Chào chị, em là Minh, mới vào làm việc hôm nay.",
+   "rd_f": "짜오 찌, 엠 라 민, 머이 바오 람 비엑 홈 나이."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Chào em. Em làm ở vị trí nào?",
+   "rd": "짜오 엠. 엠 람 어 비 찌 나오?",
+   "ko": "반가워. 무슨 일을 맡았어?",
+   "note": "",
+   "tags": [
+    "expr:vị trí"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chào",
+     "chào",
+     "짜오"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "vị trí",
+     "vị trí",
+     "비 찌"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Dạ, em làm bên thiết kế.",
+   "rd": "자, 엠 람 벤 티엣 께.",
+   "ko": "네, 디자인 쪽에서 일해요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "bên",
+     "bên",
+     "벤"
+    ],
+    [
+     "thiết kế",
+     "thiết kế",
+     "티엣 께"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Thế ngồi cạnh anh rồi. Có gì cứ hỏi nhé.",
+   "rd": "테 응오이 깐 안 조이. 꼬 지 끄 호이 녜.",
+   "ko": "그럼 내 옆자리네. 뭐든 편하게 물어봐.",
+   "note": "",
+   "tags": [
+    "expr:có gì cứ hỏi"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "cạnh",
+     "cạnh",
+     "깐"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ],
+    [
+     "cứ",
+     "cứ",
+     "끄"
+    ],
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ]
+   ],
+   "emotion": "cheerful",
+   "tl_f": "Thế ngồi cạnh chị rồi. Có gì cứ hỏi nhé.",
+   "rd_f": "테 응오이 깐 찌 조이. 꼬 지 끄 호이 녜.",
+   "emoji": "😊"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Dạ. Anh ơi, máy pha cà phê ở đâu?",
+   "rd": "자. 안 어이, 마이 파 까 페 어 더우?",
+   "ko": "네. 저기, 커피 기계는 어디에 있어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "máy",
+     "máy",
+     "마이"
+    ],
+    [
+     "cà phê",
+     "cà phê",
+     "까 페"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Dạ. Chị ơi, máy pha cà phê ở đâu?",
+   "rd_f": "자. 찌 어이, 마이 파 까 페 어 더우?"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Cuối phòng. Mà nó hỏng ba tháng rồi.",
+   "rd": "꾸오이 퐁. 마 노 홍 바 탕 조이.",
+   "ko": "사무실 끝에. 근데 석 달째 고장이야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Cuối",
+     "cuối",
+     "꾸오이"
+    ],
+    [
+     "phòng",
+     "phòng",
+     "퐁"
+    ],
+    [
+     "hỏng",
+     "hỏng",
+     "홍"
+    ],
+    [
+     "tháng",
+     "tháng",
+     "탕"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Dạ. Thế còn máy in?",
+   "rd": "자. 테 꼰 마이 인?",
+   "ko": "네. 그럼 프린터는요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "máy in",
+     "máy in",
+     "마이 인"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Cũng hỏng luôn.",
+   "rd": "꿍 홍 루온.",
+   "ko": "그것도 고장이야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hỏng",
+     "hỏng",
+     "홍"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Ơ, thế ở đây cái gì còn chạy thế anh?",
+   "rd": "어, 테 어 더이 까이 지 꼰 짜이 테 안?",
+   "ko": "어, 그럼 여기서 되는 게 뭐예요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ]
+   ],
+   "emotion": "surprised",
+   "tl_f": "Ơ, thế ở đây cái gì còn chạy thế chị?",
+   "rd_f": "어, 테 어 더이 까이 지 꼰 짜이 테 찌?"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Điều hòa. Chạy mạnh lắm, mai em nhớ mang áo khoác.",
+   "rd": "디에우 화. 짜이 만 람, 마이 엠 녀 망 아오 코악.",
+   "ko": "에어컨. 아주 세게 돼, 내일은 겉옷을 꼭 챙겨 와.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Điều",
+     "điều",
+     "디에우"
+    ],
+    [
+     "hòa",
+     "hòa",
+     "화"
+    ],
+    [
+     "Chạy",
+     "chạy",
+     "짜이"
+    ],
+    [
+     "mạnh",
+     "mạnh",
+     "만"
+    ],
+    [
+     "nhớ",
+     "nhớ",
+     "녀"
+    ],
+    [
+     "áo khoác",
+     "áo khoác",
+     "아오 코악"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Dạ. Nghề này có vẻ cần sức khỏe nhỉ anh.",
+   "rd": "자. 응에 나이 꼬 배 껀 쓱 코에 니 안.",
+   "ko": "네. 이 일은 체력이 필요한 것 같네요.",
+   "note": "",
+   "tags": [
+    "expr:nghề"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Nghề",
+     "nghề",
+     "응에"
+    ],
+    [
+     "có vẻ",
+     "có vẻ",
+     "꼬 배"
+    ],
+    [
+     "cần",
+     "cần",
+     "껀"
+    ],
+    [
+     "sức",
+     "sức",
+     "쓱"
+    ],
+    [
+     "khỏe",
+     "khỏe",
+     "코에"
+    ]
+   ],
+   "emotion": "gentle",
+   "tl_f": "Dạ. Nghề này có vẻ cần sức khỏe ha chị.",
+   "rd_f": "자. 응에 나이 꼬 배 껀 쓱 코에 하 찌."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Ừ. Chào mừng em đến công ty. Mấy anh chị ở đây vui lắm.",
+   "rd": "으. 짜오 믕 엠 덴 꽁 띠. 머이 안 찌 어 더이 부이 람.",
+   "ko": "응. 입사를 환영해. 여기 선배들은 다 재미있어.",
+   "note": "",
+   "tags": [
+    "expr:anh chị"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "Chào mừng",
+     "chào mừng",
+     "짜오 믕"
+    ],
+    [
+     "công ty",
+     "công ty",
+     "꽁 띠"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ]
+   ],
+   "emotion": "gentle"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

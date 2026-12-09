@@ -1,0 +1,718 @@
+{
+ "id": "r1_l3_friend_08",
+ "region": "R1",
+ "variant": "north",
+ "place": "친구",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "비가 와서 바뀐 계획",
+ "emoji": "🧑‍🤝‍🧑",
+ "scene": "비가 와서 바뀐 계획. 함께 나오는 사람은 약속한 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "약속한 친구"
+ },
+ "register": "casual",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "thông báo",
+  "kết thúc",
+  "giải quyết",
+  "di chuyển",
+  "chờ đợi",
+  "vì thế",
+  "tùy",
+  "dễ dàng"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Alo, cậu xem tin nhắn chưa? Người ta mới thông báo là chiều nay mưa lớn.",
+   "rd": "알로, 꺼우 쌤 띤 냑 쯔어? 응어이 따 머이 통 바오 라 찌에우 나이 므어 런.",
+   "ko": "여보세요, 문자 봤어? 방금 오늘 오후에 큰비가 온다고 알림이 왔어.",
+   "note": "",
+   "tags": [
+    "expr:thông báo"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "nhắn",
+     "nhắn",
+     "냑"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "Người ta",
+     "người ta",
+     "응어이 따"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "thông báo",
+     "thông báo",
+     "통 바오"
+    ],
+    [
+     "chiều",
+     "chiều",
+     "찌에우"
+    ],
+    [
+     "mưa",
+     "mưa",
+     "므어"
+    ],
+    [
+     "lớn",
+     "lớn",
+     "런"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Xem rồi. Thế buổi đi chơi ngoài trời của mình kết thúc trước khi bắt đầu à?",
+   "rd": "쌤 조이. 테 부오이 디 쩌이 응오아이 쩌이 꾸어 민 껫 툭 쯔억 키 밧 더우 아?",
+   "ko": "봤어. 그럼 우리 야외 나들이는 시작하기도 전에 끝난 거야?",
+   "note": "",
+   "tags": [
+    "expr:kết thúc"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thế buổi",
+     "thế buổi",
+     "테 부오이"
+    ],
+    [
+     "chơi",
+     "chơi",
+     "쩌이"
+    ],
+    [
+     "ngoài",
+     "ngoài",
+     "응오아이"
+    ],
+    [
+     "kết thúc",
+     "kết thúc",
+     "껫 툭"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ],
+    [
+     "bắt đầu",
+     "bắt đầu",
+     "밧 더우"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Chưa đâu. Mình giải quyết được mà, chỉ cần đổi chỗ thôi.",
+   "rd": "쯔어 더우. 민 자이 꾸엣 득 마, 찌 껀 도이 쪼 토이.",
+   "ko": "아직 아니야. 우리가 해결할 수 있어, 장소만 바꾸면 돼.",
+   "note": "",
+   "tags": [
+    "expr:giải quyết"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "giải quyết",
+     "giải quyết",
+     "자이 꾸엣"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "cần",
+     "cần",
+     "껀"
+    ],
+    [
+     "đổi",
+     "đổi",
+     "도이"
+    ],
+    [
+     "chỗ",
+     "chỗ",
+     "쪼"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Đổi đi đâu? Trời mưa thì di chuyển cũng khó.",
+   "rd": "도이 디 더우? 쩌이 므어 티 지 쭈옌 꿍 코.",
+   "ko": "어디로 바꿔? 비가 오면 이동하기도 힘들어.",
+   "note": "",
+   "tags": [
+    "expr:di chuyển"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đổi",
+     "đổi",
+     "도이"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "mưa",
+     "mưa",
+     "므어"
+    ],
+    [
+     "di chuyển",
+     "di chuyển",
+     "지 쭈옌"
+    ],
+    [
+     "khó",
+     "khó",
+     "코"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Gần nhà cậu có trung tâm thương mại mà. Trong đấy có chỗ chơi, có chỗ ăn.",
+   "rd": "건 냐 꺼우 꼬 쭝 땀 트엉 마이 마. 쫑 더이 꼬 쪼 쩌이, 꼬 쪼 안.",
+   "ko": "너희 집 근처에 쇼핑몰이 있잖아. 그 안에 놀 데도 있고 먹을 데도 있어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Gần",
+     "gần",
+     "건"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ],
+    [
+     "trung tâm",
+     "trung tâm",
+     "쭝 땀"
+    ],
+    [
+     "thương mại",
+     "thương mại",
+     "트엉 마이"
+    ],
+    [
+     "chỗ",
+     "chỗ",
+     "쪼"
+    ],
+    [
+     "chơi",
+     "chơi",
+     "쩌이"
+    ],
+    [
+     "chỗ",
+     "chỗ",
+     "쪼"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Ừ nhỉ. Vì thế mà cuối tuần chỗ đấy lúc nào cũng đông.",
+   "rd": "으 니. 비 테 마 꾸오이 뚜언 쪼 더이 룩 나오 꿍 동.",
+   "ko": "그렇네. 그래서 주말이면 거기가 늘 붐비는구나.",
+   "note": "",
+   "tags": [
+    "expr:vì thế"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Vì",
+     "vì",
+     "비"
+    ],
+    [
+     "cuối",
+     "cuối",
+     "꾸오이"
+    ],
+    [
+     "tuần",
+     "tuần",
+     "뚜언"
+    ],
+    [
+     "chỗ",
+     "chỗ",
+     "쪼"
+    ],
+    [
+     "lúc nào",
+     "lúc nào",
+     "룩 나오"
+    ],
+    [
+     "đông",
+     "đông",
+     "동"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Đông cũng được, còn hơn ngồi nhà chờ đợi trời tạnh.",
+   "rd": "동 꿍 득, 꼰 헌 응오이 냐 쩌 더이 쩌이 딴.",
+   "ko": "붐벼도 괜찮아. 집에 앉아서 비가 그치기를 기다리는 것보다는 나아.",
+   "note": "",
+   "tags": [
+    "expr:chờ đợi"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đông",
+     "đông",
+     "동"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ],
+    [
+     "chờ đợi",
+     "chờ đợi",
+     "쩌 더이"
+    ],
+    [
+     "tạnh",
+     "tạnh",
+     "딴"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Thế mấy giờ gặp? Cậu đi bằng gì đến?",
+   "rd": "테 머이 저 갑? 꺼우 디 방 지 덴?",
+   "ko": "그럼 몇 시에 만나? 너는 뭘 타고 와?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "giờ",
+     "giờ",
+     "저"
+    ],
+    [
+     "gặp",
+     "gặp",
+     "갑"
+    ],
+    [
+     "bằng",
+     "bằng",
+     "방"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Tớ gọi ô tô. Mưa mà đi xe máy là ướt như chuột.",
+   "rd": "떠 고이 오 또. 므어 마 디 쎄 마이 라 으엇 느 쭈옷.",
+   "ko": "나는 차를 부를 거야. 비 오는데 오토바이를 타면 생쥐처럼 흠뻑 젖어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "gọi",
+     "gọi",
+     "고이"
+    ],
+    [
+     "ô tô",
+     "ô tô",
+     "오 또"
+    ],
+    [
+     "Mưa",
+     "mưa",
+     "므어"
+    ],
+    [
+     "xe máy",
+     "xe máy",
+     "쎄 마이"
+    ],
+    [
+     "ướt",
+     "ướt",
+     "으엇"
+    ],
+    [
+     "như",
+     "như",
+     "느"
+    ],
+    [
+     "chuột",
+     "chuột",
+     "쭈옷"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Tớ đi bộ qua cũng được, có năm phút à.",
+   "rd": "떠 디 보 꽈 꿍 득, 꼬 남 풋 아.",
+   "ko": "나는 걸어서 가도 돼. 5분밖에 안 걸려.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bộ",
+     "bộ",
+     "보"
+    ],
+    [
+     "phút",
+     "phút",
+     "풋"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Sướng ghê. Thế đến nơi rồi mình làm gì trước?",
+   "rd": "쓰엉 게. 테 덴 너이 조이 민 람 지 쯔억?",
+   "ko": "좋겠다. 그럼 도착하면 뭘 먼저 할까?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Sướng",
+     "sướng",
+     "쓰엉"
+    ],
+    [
+     "đến nơi",
+     "đến nơi",
+     "덴 너이"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Tùy cậu. Xem phim cũng được, chơi trò chơi cũng được.",
+   "rd": "뛰 꺼우. 쌤 핌 꿍 득, 쩌이 쪼 쩌이 꿍 득.",
+   "ko": "너 좋을 대로 해. 영화를 봐도 되고 게임을 해도 돼.",
+   "note": "",
+   "tags": [
+    "expr:tùy"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tùy",
+     "tùy",
+     "뛰"
+    ],
+    [
+     "chơi",
+     "chơi",
+     "쩌이"
+    ],
+    [
+     "trò chơi",
+     "trò chơi",
+     "쪼 쩌이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Thế xem phim trước, ăn sau. Tớ đặt vé trên điện thoại cho dễ dàng.",
+   "rd": "테 쌤 핌 쯔억, 안 싸우. 떠 닷 배 쩬 디엔 토아이 쪼 제 장.",
+   "ko": "그럼 영화를 먼저 보고 밥은 나중에 먹자. 쉽게 휴대폰으로 표를 예매할게.",
+   "note": "",
+   "tags": [
+    "expr:dễ dàng"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "đặt",
+     "đặt",
+     "닷"
+    ],
+    [
+     "vé",
+     "vé",
+     "배"
+    ],
+    [
+     "trên",
+     "trên",
+     "쩬"
+    ],
+    [
+     "điện thoại",
+     "điện thoại",
+     "디엔 토아이"
+    ],
+    [
+     "dễ dàng",
+     "dễ dàng",
+     "제 장"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Được. Mà nhớ chọn phim vui vui nhé, trời mưa xem phim buồn là tớ khóc đấy.",
+   "rd": "득. 마 녀 쫀 핌 부이 부이 녜, 쩌이 므어 쌤 핌 부온 라 떠 콕 더이.",
+   "ko": "좋아. 그런데 꼭 재미있는 영화로 골라. 비 오는 날 슬픈 영화를 보면 나는 울어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nhớ",
+     "nhớ",
+     "녀"
+    ],
+    [
+     "chọn",
+     "chọn",
+     "쫀"
+    ],
+    [
+     "mưa",
+     "mưa",
+     "므어"
+    ],
+    [
+     "buồn",
+     "buồn",
+     "부온"
+    ],
+    [
+     "khóc",
+     "khóc",
+     "콕"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Yên tâm, tớ chọn phim hài. À mà… trời hết mưa rồi kìa.",
+   "rd": "옌 땀, 떠 쫀 핌 하이. 아 마… 쩌이 헷 므어 조이 끼어.",
+   "ko": "걱정 마, 코미디로 고를게. 어 그런데… 저기 봐, 비가 그쳤네.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Yên tâm",
+     "yên tâm",
+     "옌 땀"
+    ],
+    [
+     "chọn",
+     "chọn",
+     "쫀"
+    ],
+    [
+     "hài",
+     "hài",
+     "하이"
+    ],
+    [
+     "mưa",
+     "mưa",
+     "므어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Thôi kệ, đặt vé rồi thì đi luôn. Lần sau mình khỏi tin thông báo nữa!",
+   "rd": "토이 께, 닷 배 조이 티 디 루온. 런 싸우 민 코이 띤 통 바오 느어!",
+   "ko": "에라 모르겠다, 표를 예매했으니까 그냥 가자. 다음부터는 알림을 믿지 말자!",
+   "note": "",
+   "tags": [
+    "expr:thông báo"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "Thôi kệ",
+     "thôi kệ",
+     "토이 께"
+    ],
+    [
+     "đặt",
+     "đặt",
+     "닷"
+    ],
+    [
+     "vé",
+     "vé",
+     "배"
+    ],
+    [
+     "Lần",
+     "lần",
+     "런"
+    ],
+    [
+     "khỏi",
+     "khỏi",
+     "코이"
+    ],
+    [
+     "thông báo",
+     "thông báo",
+     "통 바오"
+    ]
+   ],
+   "emotion": "cheerful"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c"
+}

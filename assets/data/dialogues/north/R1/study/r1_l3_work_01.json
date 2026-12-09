@@ -1,0 +1,809 @@
+{
+ "id": "r1_l3_work_01",
+ "region": "R1",
+ "variant": "north",
+ "place": "학교",
+ "purpose": [
+  "study"
+ ],
+ "domain": [
+  "study"
+ ],
+ "title": "어학원 첫 수업",
+ "emoji": "📚",
+ "scene": "어학원 첫 수업. 함께 나오는 사람은 같은 반 학생.",
+ "speakers": {
+  "A": "{name}",
+  "B": "같은 반 학생"
+ },
+ "register": "casual",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "ban đầu",
+  "quá trình",
+  "một vài",
+  "lo lắng",
+  "thân thiện",
+  "giúp đỡ",
+  "tranh luận",
+  "trưởng"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Chào bạn, chỗ này trống không? Tôi là học viên mới của lớp này.",
+   "rd": "짜오 반, 쪼 나이 쫑 콩? 또이 라 혹 비엔 머이 꾸어 럽 나이.",
+   "ko": "안녕, 이 자리 비었어? 나는 이 반에 새로 온 수강생이야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chào",
+     "chào",
+     "짜오"
+    ],
+    [
+     "chỗ",
+     "chỗ",
+     "쪼"
+    ],
+    [
+     "trống",
+     "trống",
+     "쫑"
+    ],
+    [
+     "học viên",
+     "học viên",
+     "혹 비엔"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "lớp",
+     "lớp",
+     "럽"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Trống đấy, ngồi đi. Tôi cũng mới, hôm nay là buổi đầu tiên.",
+   "rd": "쫑 더이, 응오이 디. 또이 꿍 머이, 홈 나이 라 부오이 더우 띠엔.",
+   "ko": "비었어, 앉아. 나도 새로 왔어. 오늘이 첫 수업이야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Trống",
+     "trống",
+     "쫑"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "hôm nay",
+     "hôm nay",
+     "홈 나이"
+    ],
+    [
+     "buổi",
+     "buổi",
+     "부오이"
+    ],
+    [
+     "đầu tiên",
+     "đầu tiên",
+     "더우 띠엔"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "May quá. Tôi lo lắng từ tối qua đến giờ, sợ vào lớp ai cũng giỏi hơn mình.",
+   "rd": "마이 꽈. 또이 로 랑 뜨 또이 꽈 덴 저, 써 바오 럽 아이 꿍 조이 헌 민.",
+   "ko": "다행이다. 어젯밤부터 지금까지 걱정했어. 반에 들어오면 다들 나보다 잘할까 봐.",
+   "note": "",
+   "tags": [
+    "expr:lo lắng"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "lo lắng",
+     "lo lắng",
+     "로 랑"
+    ],
+    [
+     "từ",
+     "từ",
+     "뜨"
+    ],
+    [
+     "tối qua",
+     "tối qua",
+     "또이 꽈"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "저"
+    ],
+    [
+     "sợ",
+     "sợ",
+     "써"
+    ],
+    [
+     "lớp",
+     "lớp",
+     "럽"
+    ],
+    [
+     "giỏi",
+     "giỏi",
+     "조이"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Tôi cũng thế. Mà nhìn quanh thấy ai cũng run giống mình, nên đỡ rồi.",
+   "rd": "또이 꿍 테. 마 년 꽌 터이 아이 꿍 준 종 민, 넨 더 조이.",
+   "ko": "나도 그래. 그런데 둘러보니까 다들 우리처럼 떨고 있어서 좀 나아졌어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nhìn",
+     "nhìn",
+     "년"
+    ],
+    [
+     "thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "giống",
+     "giống",
+     "종"
+    ],
+    [
+     "nên",
+     "nên",
+     "넨"
+    ],
+    [
+     "đỡ",
+     "đỡ",
+     "더"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Lớp mình đông ghê. Có bạn từ Mỹ, từ Nga, hình như có cả Hàn Quốc với Hồng Kông nữa.",
+   "rd": "럽 민 동 게. 꼬 반 뜨 미, 뜨 응아, 힌 느 꼬 까 한 꾸옥 버이 홍 꽁 느어.",
+   "ko": "우리 반은 사람이 정말 많네. 미국에서 온 친구, 러시아에서 온 친구가 있고 한국이랑 홍콩에서 온 친구도 있는 것 같아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Lớp",
+     "lớp",
+     "럽"
+    ],
+    [
+     "đông",
+     "đông",
+     "동"
+    ],
+    [
+     "từ",
+     "từ",
+     "뜨"
+    ],
+    [
+     "Mỹ",
+     "mỹ",
+     "미"
+    ],
+    [
+     "từ",
+     "từ",
+     "뜨"
+    ],
+    [
+     "hình như",
+     "hình như",
+     "힌 느"
+    ],
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "Hàn Quốc",
+     "hàn quốc",
+     "한 꾸옥"
+    ],
+    [
+     "Hồng Kông",
+     "hồng kông",
+     "홍 꽁"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Vui nhỉ. Cô giáo nói mình chỉ được nói tiếng Việt trong lớp thôi.",
+   "rd": "부이 니. 꼬 자오 노이 민 찌 득 노이 띠엥 비엣 쫑 럽 토이.",
+   "ko": "재미있겠다. 선생님이 반에서는 베트남어로만 말해야 한다고 하셨어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Cô giáo",
+     "cô giáo",
+     "꼬 자오"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "Việt",
+     "việt",
+     "비엣"
+    ],
+    [
+     "lớp",
+     "lớp",
+     "럽"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Chết, tôi mới biết một vài câu chào hỏi. Ban đầu chắc tôi ngồi im quá.",
+   "rd": "쩻, 또이 머이 비엣 못 바이 꺼우 짜오 호이. 반 더우 짝 또이 응오이 임 꽈.",
+   "ko": "큰일이네, 나는 인사말을 몇 마디밖에 몰라. 처음에는 아마 가만히 앉아만 있을 것 같아.",
+   "note": "",
+   "tags": [
+    "expr:ban đầu",
+    "expr:một vài"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chết",
+     "chết",
+     "쩻"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "một vài",
+     "một vài",
+     "못 바이"
+    ],
+    [
+     "câu",
+     "câu",
+     "꺼우"
+    ],
+    [
+     "chào hỏi",
+     "chào hỏi",
+     "짜오 호이"
+    ],
+    [
+     "Ban đầu",
+     "ban đầu",
+     "반 더우"
+    ],
+    [
+     "chắc",
+     "chắc",
+     "짝"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Thì mình giúp đỡ nhau. Câu nào bạn không hiểu, tôi giải thích. Câu nào tôi không hiểu, mình cùng đoán.",
+   "rd": "티 민 줍 더 냐우. 꺼우 나오 반 콩 히에우, 또이 자이 틱. 꺼우 나오 또이 콩 히에우, 민 꿍 도안.",
+   "ko": "그럼 서로 도우면 되지. 네가 모르는 말은 내가 설명해 줄게. 내가 모르는 말은 같이 짐작해 보고.",
+   "note": "",
+   "tags": [
+    "expr:giúp đỡ"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "giúp đỡ",
+     "giúp đỡ",
+     "줍 더"
+    ],
+    [
+     "Câu",
+     "câu",
+     "꺼우"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "hiểu",
+     "hiểu",
+     "히에우"
+    ],
+    [
+     "giải thích",
+     "giải thích",
+     "자이 틱"
+    ],
+    [
+     "Câu",
+     "câu",
+     "꺼우"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "hiểu",
+     "hiểu",
+     "히에우"
+    ],
+    [
+     "cùng",
+     "cùng",
+     "꿍"
+    ],
+    [
+     "đoán",
+     "đoán",
+     "도안"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Nghe ổn đấy. Mà cô nói lớp cần bầu một lớp trưởng. Bạn làm đi.",
+   "rd": "응에 온 더이. 마 꼬 노이 럽 껀 버우 못 럽 쯔엉. 반 람 디.",
+   "ko": "괜찮은데. 그런데 선생님이 반에서 반장을 한 명 뽑아야 한다고 하셨어. 네가 해.",
+   "note": "",
+   "tags": [
+    "expr:trưởng"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "ổn",
+     "ổn",
+     "온"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "lớp",
+     "lớp",
+     "럽"
+    ],
+    [
+     "cần",
+     "cần",
+     "껀"
+    ],
+    [
+     "bầu",
+     "bầu",
+     "버우"
+    ],
+    [
+     "lớp",
+     "lớp",
+     "럽"
+    ],
+    [
+     "trưởng",
+     "trưởng",
+     "쯔엉"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Tôi à? Tôi còn chưa nhớ hết tên các bạn nữa.",
+   "rd": "또이 아? 또이 꼰 쯔어 녀 헷 뗀 깍 반 느어.",
+   "ko": "내가? 나는 아직 친구들 이름도 다 못 외웠어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "nhớ",
+     "nhớ",
+     "녀"
+    ],
+    [
+     "tên",
+     "tên",
+     "뗀"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Thì quá trình làm lớp trưởng sẽ giúp bạn nhớ. Bạn thân thiện mà, hợp lắm.",
+   "rd": "티 꽈 찐 람 럽 쯔엉 쌔 줍 반 녀. 반 턴 티엔 마, 헙 람.",
+   "ko": "반장을 하다 보면 외워지겠지. 너는 친절하니까 아주 잘 어울려.",
+   "note": "",
+   "tags": [
+    "expr:quá trình",
+    "expr:thân thiện",
+    "expr:trưởng"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "quá trình",
+     "quá trình",
+     "꽈 찐"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "lớp",
+     "lớp",
+     "럽"
+    ],
+    [
+     "trưởng",
+     "trưởng",
+     "쯔엉"
+    ],
+    [
+     "giúp",
+     "giúp",
+     "줍"
+    ],
+    [
+     "nhớ",
+     "nhớ",
+     "녀"
+    ],
+    [
+     "thân thiện",
+     "thân thiện",
+     "턴 티엔"
+    ],
+    [
+     "hợp",
+     "hợp",
+     "헙"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Thôi, bạn mới hợp. Bạn vào lớp năm phút mà đã thuyết phục được tôi rồi.",
+   "rd": "토이, 반 머이 헙. 반 바오 럽 남 풋 마 다 투엣 푹 득 또이 조이.",
+   "ko": "아니야, 네가 더 어울려. 반에 들어온 지 5분 만에 벌써 나를 설득했잖아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "hợp",
+     "hợp",
+     "헙"
+    ],
+    [
+     "lớp",
+     "lớp",
+     "럽"
+    ],
+    [
+     "phút",
+     "phút",
+     "풋"
+    ],
+    [
+     "thuyết phục",
+     "thuyết phục",
+     "투엣 푹"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Đừng tranh luận nữa, cô đang nhìn hai đứa mình kìa.",
+   "rd": "등 짠 루언 느어, 꼬 당 년 하이 드어 민 끼어.",
+   "ko": "그만 다투자, 선생님이 우리 둘을 보고 계셔.",
+   "note": "",
+   "tags": [
+    "expr:tranh luận"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "tranh luận",
+     "tranh luận",
+     "짠 루언"
+    ],
+    [
+     "nhìn",
+     "nhìn",
+     "년"
+    ],
+    [
+     "đứa",
+     "đứa",
+     "드어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Cô hỏi ai muốn làm lớp trưởng. Sao bạn lại chỉ tay sang tôi?",
+   "rd": "꼬 호이 아이 무온 람 럽 쯔엉. 싸오 반 라이 찌 따이 쌍 또이?",
+   "ko": "선생님이 누가 반장을 하고 싶은지 물으시네. 왜 나를 손가락으로 가리켜?",
+   "note": "",
+   "tags": [
+    "expr:trưởng"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "lớp",
+     "lớp",
+     "럽"
+    ],
+    [
+     "trưởng",
+     "trưởng",
+     "쯔엉"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Thì bạn cũng đang chỉ sang tôi mà. Giờ cả lớp vỗ tay cho hai đứa rồi đấy.",
+   "rd": "티 반 꿍 당 찌 쌍 또이 마. 저 까 럽 보 따이 쪼 하이 드어 조이 더이.",
+   "ko": "너도 나를 가리키고 있잖아. 이제 반 친구들이 모두 우리 둘한테 손뼉을 치고 있어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "Giờ",
+     "giờ",
+     "저"
+    ],
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "lớp",
+     "lớp",
+     "럽"
+    ],
+    [
+     "vỗ tay",
+     "vỗ tay",
+     "보 따이"
+    ],
+    [
+     "đứa",
+     "đứa",
+     "드어"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Thôi xong. Buổi đầu tiên mà lớp mình có luôn hai lớp trưởng, hỗ trợ nhau mà làm thế!",
+   "rd": "토이 쏭. 부오이 더우 띠엔 마 럽 민 꼬 루온 하이 럽 쯔엉, 호 쩌 냐우 마 람 테!",
+   "ko": "끝났네. 첫 수업부터 우리 반에 반장이 둘이나 생겼어. 서로 도우면서 해야겠다!",
+   "note": "",
+   "tags": [
+    "expr:trưởng"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "Buổi",
+     "buổi",
+     "부오이"
+    ],
+    [
+     "đầu tiên",
+     "đầu tiên",
+     "더우 띠엔"
+    ],
+    [
+     "lớp",
+     "lớp",
+     "럽"
+    ],
+    [
+     "lớp",
+     "lớp",
+     "럽"
+    ],
+    [
+     "trưởng",
+     "trưởng",
+     "쯔엉"
+    ],
+    [
+     "hỗ trợ",
+     "hỗ trợ",
+     "호 쩌"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c"
+}

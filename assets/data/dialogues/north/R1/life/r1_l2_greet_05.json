@@ -1,0 +1,431 @@
+{
+ "id": "r1_l2_greet_05",
+ "region": "R1",
+ "variant": "north",
+ "place": "인사·만남",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "길을 묻다가 친해짐",
+ "emoji": "👋",
+ "scene": "길을 묻다가 친해짐. 함께 나오는 사람은 길을 알려 주는 동네 사람.",
+ "speakers": {
+  "A": "{name}",
+  "B": "길을 알려 주는 동네 사람"
+ },
+ "register": "polite",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "cho con hỏi",
+  "rẽ phải",
+  "không sao",
+  "làm quà",
+  "nãy giờ"
+ ],
+ "b_gender": "male",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Chú ơi, cho con hỏi, chợ Bến Thành đi đường nào thế chú?",
+   "rd": "쭈 어이, 쪼 꼰 호이, 쩌 벤 탄 디 드엉 나오 테 쭈?",
+   "ko": "아저씨, 뭐 좀 여쭤볼게요, 벤탄 시장은 어느 길로 가요?",
+   "note": "",
+   "tags": [
+    "expr:cho con hỏi"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ],
+    [
+     "chợ",
+     "chợ",
+     "쩌"
+    ],
+    [
+     "Bến Thành",
+     "bến thành",
+     "벤 탄"
+    ],
+    [
+     "đường",
+     "đường",
+     "드엉"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Đi thẳng, đến ngã tư thì rẽ phải.",
+   "rd": "디 탕, 덴 응아 뜨 티 재 파이.",
+   "ko": "쭉 가다가 사거리에서 오른쪽으로 꺾어.",
+   "note": "",
+   "tags": [
+    "expr:rẽ phải"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "thẳng",
+     "thẳng",
+     "탕"
+    ],
+    [
+     "ngã",
+     "ngã",
+     "응아"
+    ],
+    [
+     "tư",
+     "tư",
+     "뜨"
+    ],
+    [
+     "rẽ",
+     "rẽ",
+     "재"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ, đi bộ có xa không chú?",
+   "rd": "자, 디 보 꼬 싸 콩 쭈?",
+   "ko": "네, 걸어가면 멀어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bộ",
+     "bộ",
+     "보"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Chừng mười phút. Mà trời nắng lắm đấy.",
+   "rd": "쯩 므어이 풋. 마 쩌이 낭 람 더이.",
+   "ko": "한 10분. 그런데 햇볕이 엄청 세.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chừng",
+     "chừng",
+     "쯩"
+    ],
+    [
+     "phút",
+     "phút",
+     "풋"
+    ],
+    [
+     "nắng",
+     "nắng",
+     "낭"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Dạ không sao, con có mũ đây.",
+   "rd": "자 콩 싸오, 꼰 꼬 무 더이.",
+   "ko": "괜찮아요, 모자가 있어요.",
+   "note": "",
+   "tags": [
+    "expr:không sao"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "mũ",
+     "mũ",
+     "무"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Con ra đấy mua gì?",
+   "rd": "꼰 자 더이 무어 지?",
+   "ko": "가서 뭘 사려고?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "gì",
+     "gì",
+     "지"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Con tính mua cà phê làm quà.",
+   "rd": "꼰 띤 무어 까 페 람 꽈.",
+   "ko": "선물로 커피를 사려고요.",
+   "note": "",
+   "tags": [
+    "expr:làm quà"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "tính",
+     "tính",
+     "띤"
+    ],
+    [
+     "cà phê",
+     "cà phê",
+     "까 페"
+    ],
+    [
+     "làm quà",
+     "làm quà",
+     "람 꽈"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Cà phê à? Nhà chú bán cà phê đây, ngay sau lưng con đấy.",
+   "rd": "까 페 아? 냐 쭈 반 까 페 더이, 응아이 싸우 릉 꼰 더이.",
+   "ko": "커피? 우리 집이 커피를 파는데, 바로 네 뒤야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Cà phê",
+     "cà phê",
+     "까 페"
+    ],
+    [
+     "Nhà",
+     "nhà",
+     "냐"
+    ],
+    [
+     "bán",
+     "bán",
+     "반"
+    ],
+    [
+     "cà phê",
+     "cà phê",
+     "까 페"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "lưng",
+     "lưng",
+     "릉"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Ơ, thế mà nãy giờ chú chỉ đường cho con đi chợ?",
+   "rd": "어, 테 마 나이 저 쭈 찌 드엉 쪼 꼰 디 쩌?",
+   "ko": "어, 그런데 여태 시장 가는 길을 알려 주신 거예요?",
+   "note": "",
+   "tags": [
+    "expr:nãy giờ"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "nãy giờ",
+     "nãy giờ",
+     "나이 저"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "đường",
+     "đường",
+     "드엉"
+    ],
+    [
+     "chợ",
+     "chợ",
+     "쩌"
+    ]
+   ],
+   "emotion": "surprised"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Thì con hỏi đường mà, đâu có hỏi cà phê.",
+   "rd": "티 꼰 호이 드엉 마, 더우 꼬 호이 까 페.",
+   "ko": "길을 물었잖아, 커피를 물은 게 아니고.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ],
+    [
+     "đường",
+     "đường",
+     "드엉"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ],
+    [
+     "cà phê",
+     "cà phê",
+     "까 페"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Dạ, thế con khỏi đi nữa. Chú bán cho con hai túi nhé.",
+   "rd": "자, 테 꼰 코이 디 느어. 쭈 반 쪼 꼰 하이 뚜이 녜.",
+   "ko": "네, 그럼 안 가도 되겠네요. 두 봉지 주세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "khỏi",
+     "khỏi",
+     "코이"
+    ],
+    [
+     "bán",
+     "bán",
+     "반"
+    ],
+    [
+     "túi",
+     "túi",
+     "뚜이"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Rồi, chú tặng thêm cốc cà phê đá, uống cho mát.",
+   "rd": "조이, 쭈 땅 템 꼭 까 페 다, 우옹 쪼 맛.",
+   "ko": "그래, 아이스 커피 한 잔을 덤으로 줄게, 시원하게 마셔.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "tặng",
+     "tặng",
+     "땅"
+    ],
+    [
+     "thêm",
+     "thêm",
+     "템"
+    ],
+    [
+     "cốc",
+     "cốc",
+     "꼭"
+    ],
+    [
+     "cà phê",
+     "cà phê",
+     "까 페"
+    ],
+    [
+     "đá",
+     "đá",
+     "다"
+    ],
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "mát",
+     "mát",
+     "맛"
+    ]
+   ],
+   "emotion": "gentle"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

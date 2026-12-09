@@ -1,0 +1,625 @@
+{
+ "id": "r1_l3_shop_04",
+ "region": "R1",
+ "variant": "north",
+ "place": "쇼핑·맛집",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "길거리 음식 주문",
+ "emoji": "🛍️",
+ "scene": "길거리 음식 주문. 함께 나오는 사람은 길거리 음식 파는 아주머니.",
+ "speakers": {
+  "A": "{name}",
+  "B": "길거리 음식 파는 아주머니"
+ },
+ "register": "polite",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "bánh xèo",
+  "sò",
+  "que",
+  "bột",
+  "đốt",
+  "chờ đợi",
+  "xứng đáng",
+  "thúi"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Cô ơi, cho con một cái bánh xèo. Con chờ có lâu không cô?",
+   "rd": "꼬 어이, 쪼 꼰 못 까이 반 쌔오. 꼰 쩌 꼬 러우 콩 꼬?",
+   "ko": "아주머니, 반쌔오 하나 주세요. 오래 기다려야 해요?",
+   "note": "",
+   "tags": [
+    "expr:bánh xèo"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "bánh xèo",
+     "bánh xèo",
+     "반 쌔오"
+    ],
+    [
+     "chờ",
+     "chờ",
+     "쩌"
+    ],
+    [
+     "lâu",
+     "lâu",
+     "러우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Năm phút thôi con. Cô mới đốt lò lại, bột cũng mới pha.",
+   "rd": "남 풋 토이 꼰. 꼬 머이 돗 로 라이, 봇 꿍 머이 파.",
+   "ko": "5분이면 돼. 방금 화덕에 불을 다시 지폈고 반죽도 새로 갰어.",
+   "note": "",
+   "tags": [
+    "expr:bột",
+    "expr:đốt"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "phút",
+     "phút",
+     "풋"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "đốt",
+     "đốt",
+     "돗"
+    ],
+    [
+     "lò",
+     "lò",
+     "로"
+    ],
+    [
+     "bột",
+     "bột",
+     "봇"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ. Mà mấy que này là gì thế cô? Thơm quá.",
+   "rd": "자. 마 머이 꾸애 나이 라 지 테 꼬? 텀 꽈.",
+   "ko": "네. 그런데 이 꼬치들은 뭐예요? 냄새가 정말 좋아요.",
+   "note": "",
+   "tags": [
+    "expr:que"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "gì",
+     "gì",
+     "지"
+    ],
+    [
+     "Thơm",
+     "thơm",
+     "텀"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Thịt nướng đấy. Còn kia là sò nướng mỡ hành, ăn thử không con?",
+   "rd": "팃 느엉 더이. 꼰 끼어 라 쏘 느엉 머 한, 안 트 콩 꼰?",
+   "ko": "숯불구이 고기야. 저쪽은 파기름을 얹은 조개구이인데 먹어 볼래?",
+   "note": "",
+   "tags": [
+    "expr:sò"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thịt",
+     "thịt",
+     "팃"
+    ],
+    [
+     "nướng",
+     "nướng",
+     "느엉"
+    ],
+    [
+     "Còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "sò",
+     "sò",
+     "쏘"
+    ],
+    [
+     "nướng",
+     "nướng",
+     "느엉"
+    ],
+    [
+     "mỡ hành",
+     "mỡ hành",
+     "머 한"
+    ],
+    [
+     "ăn thử",
+     "ăn thử",
+     "안 트"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Dạ cho con hai que thịt với một đĩa sò luôn.",
+   "rd": "자 쪼 꼰 하이 꾸애 팃 버이 못 디어 쏘 루온.",
+   "ko": "고기 꼬치 두 개랑 조개 한 접시도 주세요.",
+   "note": "",
+   "tags": [
+    "expr:sò",
+    "expr:que"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "thịt",
+     "thịt",
+     "팃"
+    ],
+    [
+     "đĩa",
+     "đĩa",
+     "디어"
+    ],
+    [
+     "sò",
+     "sò",
+     "쏘"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Được. Con ăn cay được không?",
+   "rd": "득. 꼰 안 까이 득 콩?",
+   "ko": "그래. 매운 건 먹을 수 있어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ăn cay",
+     "ăn cay",
+     "안 까이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Dạ một chút thôi cô. Lần trước con ăn cay quá, khóc luôn.",
+   "rd": "자 못 쭛 토이 꼬. 런 쯔억 꼰 안 까이 꽈, 콕 루온.",
+   "ko": "조금만요. 지난번에는 너무 맵게 먹어서 울었어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "một chút",
+     "một chút",
+     "못 쭛"
+    ],
+    [
+     "Lần",
+     "lần",
+     "런"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ],
+    [
+     "ăn cay",
+     "ăn cay",
+     "안 까이"
+    ],
+    [
+     "khóc",
+     "khóc",
+     "콕"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ha ha. Thế cô để ớt riêng. Mà con có ăn mắm tôm không?",
+   "rd": "하 하. 테 꼬 데 엇 지엥. 마 꼰 꼬 안 맘 똠 콩?",
+   "ko": "하하. 그럼 고추는 따로 줄게. 그런데 맘똠은 먹어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "ớt",
+     "ớt",
+     "엇"
+    ],
+    [
+     "riêng",
+     "riêng",
+     "지엥"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "mắm tôm",
+     "mắm tôm",
+     "맘 똠"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Mắm tôm là cái gì thế cô?",
+   "rd": "맘 똠 라 까이 지 테 꼬?",
+   "ko": "맘똠이 뭐예요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Mắm",
+     "mắm",
+     "맘"
+    ],
+    [
+     "tôm",
+     "tôm",
+     "똠"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Cái bát màu tím này đây. Ngửi thì hơi thối mà ăn là nghiện.",
+   "rd": "까이 밧 마우 띰 나이 더이. 응으이 티 허이 토이 마 안 라 응이엔.",
+   "ko": "여기 보라색 종지에 담긴 거야. 냄새는 좀 고약한데 먹으면 중독돼.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bát",
+     "bát",
+     "밧"
+    ],
+    [
+     "màu",
+     "màu",
+     "마우"
+    ],
+    [
+     "tím",
+     "tím",
+     "띰"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "Ngửi",
+     "ngửi",
+     "응으이"
+    ],
+    [
+     "hơi",
+     "hơi",
+     "허이"
+    ],
+    [
+     "thối",
+     "thối",
+     "토이"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "nghiện",
+     "nghiện",
+     "응이엔"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Con ngửi thử… Trời ơi! Cái này ăn được thật à cô?",
+   "rd": "꼰 응으이 트… 쩌이 어이! 까이 나이 안 득 텃 아 꼬?",
+   "ko": "한번 맡아 볼게요… 세상에! 이걸 정말 먹을 수 있어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ngửi",
+     "ngửi",
+     "응으이"
+    ],
+    [
+     "thử",
+     "thử",
+     "트"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "thật",
+     "thật",
+     "텃"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Được chứ. Người mới ăn ai cũng nói y như con thế.",
+   "rd": "득 쯔. 응어이 머이 안 아이 꿍 노이 이 느 꼰 테.",
+   "ko": "그럼. 처음 먹는 사람은 다 너처럼 말해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Người",
+     "người",
+     "응어이"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "y như",
+     "y như",
+     "이 느"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Thôi con xin nước mắm thường thôi cô.",
+   "rd": "토이 꼰 씬 느억 맘 트엉 토이 꼬.",
+   "ko": "저는 그냥 보통 느억맘으로 주세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nước mắm",
+     "nước mắm",
+     "느억 맘"
+    ],
+    [
+     "thường",
+     "thường",
+     "트엉"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Ừ, từ từ rồi quen. Bánh xèo xong rồi đây, ăn nóng mới ngon.",
+   "rd": "으, 뜨 뜨 조이 꾸엔. 반 쌔오 쏭 조이 더이, 안 농 머이 응온.",
+   "ko": "그래, 천천히 익숙해질 거야. 반쌔오 다 됐어, 뜨거울 때 먹어야 맛있어.",
+   "note": "",
+   "tags": [
+    "expr:bánh xèo",
+    "expr:que"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "từ từ",
+     "từ từ",
+     "뜨 뜨"
+    ],
+    [
+     "Bánh xèo",
+     "bánh xèo",
+     "반 쌔오"
+    ],
+    [
+     "rồi đây",
+     "rồi đây",
+     "조이 더이"
+    ],
+    [
+     "ăn nóng",
+     "ăn nóng",
+     "안 농"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "Dạ ngon quá cô ơi! Năm phút chờ đợi hoàn toàn xứng đáng.",
+   "rd": "자 응온 꽈 꼬 어이! 남 풋 쩌 더이 환 또안 씅 당.",
+   "ko": "정말 맛있어요! 5분 기다린 보람이 충분히 있어요.",
+   "note": "",
+   "tags": [
+    "expr:chờ đợi",
+    "expr:xứng đáng"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Năm phút",
+     "năm phút",
+     "남 풋"
+    ],
+    [
+     "chờ đợi",
+     "chờ đợi",
+     "쩌 더이"
+    ],
+    [
+     "hoàn toàn",
+     "hoàn toàn",
+     "환 또안"
+    ],
+    [
+     "xứng đáng",
+     "xứng đáng",
+     "씅 당"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "tl": "Thế hôm sau con thử chấm mắm tôm một miếng, ăn được là cô cho thêm một que!",
+   "rd": "테 홈 싸우 꼰 트 쩜 맘 똠 못 미엥, 안 득 라 꼬 쪼 템 못 꾸애!",
+   "ko": "그럼 다음에는 맘똠에 한 점 찍어 먹어 봐. 먹을 수 있으면 꼬치 하나를 더 줄게!",
+   "note": "",
+   "tags": [
+    "expr:que"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "Thế hôm",
+     "thế hôm",
+     "테 홈"
+    ],
+    [
+     "thử",
+     "thử",
+     "트"
+    ],
+    [
+     "chấm",
+     "chấm",
+     "쩜"
+    ],
+    [
+     "mắm tôm",
+     "mắm tôm",
+     "맘 똠"
+    ],
+    [
+     "miếng",
+     "miếng",
+     "미엥"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "thêm",
+     "thêm",
+     "템"
+    ]
+   ],
+   "emotion": "cheerful"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c"
+}

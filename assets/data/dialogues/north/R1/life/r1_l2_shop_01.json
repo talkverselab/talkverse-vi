@@ -1,0 +1,386 @@
+{
+ "id": "r1_l2_shop_01",
+ "region": "R1",
+ "variant": "north",
+ "place": "쇼핑·맛집",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "시장에서 값 깎기",
+ "emoji": "🛍️",
+ "scene": "시장에서 값 깎기. 함께 나오는 사람은 시장 옷 가게 주인.",
+ "speakers": {
+  "A": "{name}",
+  "B": "시장 옷 가게 주인"
+ },
+ "register": "polite",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "bao nhiêu",
+  "đắt quá",
+  "bớt chút đi",
+  "mua mở hàng",
+  "lỗ vốn"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Cô ơi, cái áo này bao nhiêu thế cô?",
+   "rd": "꼬 어이, 까이 아오 나이 바오 니에우 테 꼬?",
+   "ko": "아주머니, 이 옷은 얼마예요?",
+   "note": "",
+   "tags": [
+    "expr:bao nhiêu"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "áo",
+     "áo",
+     "아오"
+    ],
+    [
+     "bao nhiêu",
+     "bao nhiêu",
+     "바오 니에우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Ba trăm nghìn con.",
+   "rd": "바 짬 응인 꼰.",
+   "ko": "30만 동이야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ba trăm",
+     "ba trăm",
+     "바 짬"
+    ],
+    [
+     "nghìn",
+     "nghìn",
+     "응인"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Đắt quá cô ơi. Bớt chút đi cô.",
+   "rd": "닷 꽈 꼬 어이. 벗 쭛 디 꼬.",
+   "ko": "너무 비싸요. 좀 깎아 주세요.",
+   "note": "",
+   "tags": [
+    "expr:đắt quá",
+    "expr:bớt chút đi"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đắt",
+     "đắt",
+     "닷"
+    ],
+    [
+     "Bớt",
+     "bớt",
+     "벗"
+    ],
+    [
+     "chút",
+     "chút",
+     "쭛"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Hàng đẹp mà con. Thôi, hai trăm tám.",
+   "rd": "항 뎁 마 꼰. 토이, 하이 짬 땀.",
+   "ko": "물건이 좋잖아. 그래, 28만.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hàng",
+     "hàng",
+     "항"
+    ],
+    [
+     "đẹp",
+     "đẹp",
+     "뎁"
+    ],
+    [
+     "trăm",
+     "trăm",
+     "짬"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Một trăm rưỡi nhé cô.",
+   "rd": "못 짬 즈어이 녜 꼬.",
+   "ko": "15만으로 해 주세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "trăm",
+     "trăm",
+     "짬"
+    ],
+    [
+     "rưỡi",
+     "rưỡi",
+     "즈어이"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Trời, trả thế cô lỗ vốn sao.",
+   "rd": "쩌이, 짜 테 꼬 로 본 싸오.",
+   "ko": "아이고, 그렇게 부르면 내가 밑지잖아.",
+   "note": "",
+   "tags": [
+    "expr:lỗ vốn"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "trả",
+     "trả",
+     "짜"
+    ],
+    [
+     "lỗ",
+     "lỗ",
+     "로"
+    ],
+    [
+     "vốn",
+     "vốn",
+     "본"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Con là sinh viên mà cô.",
+   "rd": "꼰 라 씬 비엔 마 꼬.",
+   "ko": "저는 학생이잖아요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "sinh viên",
+     "sinh viên",
+     "씬 비엔"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Sinh viên gì mà trả giá giỏi thế. Hai trăm.",
+   "rd": "씬 비엔 지 마 짜 자 조이 테. 하이 짬.",
+   "ko": "무슨 학생이 값을 그렇게 잘 깎아. 20만.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Sinh viên",
+     "sinh viên",
+     "씬 비엔"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ],
+    [
+     "trả giá",
+     "trả giá",
+     "짜 자"
+    ],
+    [
+     "giỏi",
+     "giỏi",
+     "조이"
+    ],
+    [
+     "Hai trăm",
+     "hai trăm",
+     "하이 짬"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Dạ thôi, con đi xem chỗ khác.",
+   "rd": "자 토이, 꼰 디 쌤 쪼 칵.",
+   "ko": "아니에요, 다른 데를 볼게요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chỗ",
+     "chỗ",
+     "쪼"
+    ],
+    [
+     "khác",
+     "khác",
+     "칵"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Khoan, khoan! Mua mở hàng cho cô, một trăm bảy.",
+   "rd": "코안, 코안! 무어 머 항 쪼 꼬, 못 짬 바이.",
+   "ko": "잠깐, 잠깐! 오늘 첫 손님이니까 17만.",
+   "note": "",
+   "tags": [
+    "expr:mua mở hàng"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "mở",
+     "mở",
+     "머"
+    ],
+    [
+     "hàng",
+     "hàng",
+     "항"
+    ],
+    [
+     "một trăm",
+     "một trăm",
+     "못 짬"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Dạ, thế con lấy. Cô cười lên đi cô.",
+   "rd": "자, 테 꼰 러이. 꼬 끄어이 렌 디 꼬.",
+   "ko": "네, 그럼 살게요. 웃으세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "lấy",
+     "lấy",
+     "러이"
+    ],
+    [
+     "cười",
+     "cười",
+     "끄어이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Cười gì nổi. Ai dạy con trả giá thế? Mai dắt người đấy đến đây cho cô xem mặt.",
+   "rd": "끄어이 지 노이. 아이 자이 꼰 짜 자 테? 마이 잣 응어이 더이 덴 더이 쪼 꼬 쌤 맛.",
+   "ko": "웃음이 나오겠어? 누가 값 깎는 걸 가르쳤어? 내일 그 사람을 데려와 봐, 얼굴 좀 보게.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "Cười",
+     "cười",
+     "끄어이"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ],
+    [
+     "nổi",
+     "nổi",
+     "노이"
+    ],
+    [
+     "dạy",
+     "dạy",
+     "자이"
+    ],
+    [
+     "trả giá",
+     "trả giá",
+     "짜 자"
+    ],
+    [
+     "dắt",
+     "dắt",
+     "잣"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "xem mặt",
+     "xem mặt",
+     "쌤 맛"
+    ]
+   ],
+   "emotion": "gentle"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

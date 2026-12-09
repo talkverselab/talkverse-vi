@@ -1,0 +1,449 @@
+{
+ "id": "r1_l2_friend_07",
+ "region": "R1",
+ "variant": "north",
+ "place": "친구",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "사진 보며 수다",
+ "emoji": "🧑‍🤝‍🧑",
+ "scene": "사진 보며 수다. 함께 나오는 사람은 여행을 같이 다녀온 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "여행을 같이 다녀온 친구"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "xem này",
+  "nhắm mắt",
+  "buồn cười",
+  "xóa giúp",
+  "kỷ niệm"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Xem này, ảnh đi Đà Lạt hôm trước.",
+   "rd": "쌤 나이, 안 디 다 랏 홈 쯔억.",
+   "ko": "이것 봐, 저번에 달랏 갔을 때 사진이야.",
+   "note": "",
+   "tags": [
+    "expr:xem này"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "ảnh",
+     "ảnh",
+     "안"
+    ],
+    [
+     "Đà Lạt",
+     "đà lạt",
+     "다 랏"
+    ],
+    [
+     "hôm",
+     "hôm",
+     "홈"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Đâu, đưa tớ xem. Trời, đẹp ghê.",
+   "rd": "더우, 드어 떠 쌤. 쩌이, 뎁 게.",
+   "ko": "어디, 나도 보여 줘. 와, 진짜 예쁘다.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "đưa",
+     "đưa",
+     "드어"
+    ],
+    [
+     "đẹp",
+     "đẹp",
+     "뎁"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Tấm này chụp ở đồi thông đấy.",
+   "rd": "떰 나이 쭙 어 도이 통 더이.",
+   "ko": "이건 소나무 언덕에서 찍은 거야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tấm",
+     "tấm",
+     "떰"
+    ],
+    [
+     "chụp",
+     "chụp",
+     "쭙"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đồi",
+     "đồi",
+     "도이"
+    ],
+    [
+     "thông",
+     "thông",
+     "통"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Ơ, sao tấm nào tớ cũng nhắm mắt thế?",
+   "rd": "어, 싸오 떰 나오 떠 꿍 냠 맛 테?",
+   "ko": "어, 왜 사진마다 내가 눈을 감고 있어?",
+   "note": "",
+   "tags": [
+    "expr:nhắm mắt"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "tấm",
+     "tấm",
+     "떰"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "nhắm mắt",
+     "nhắm mắt",
+     "냠 맛"
+    ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😲"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Tại cậu cứ chớp mắt lúc tớ bấm máy.",
+   "rd": "따이 꺼우 끄 쩝 맛 룩 떠 밤 마이.",
+   "ko": "내가 셔터를 누를 때마다 네가 눈을 깜빡여서 그래.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "cứ",
+     "cứ",
+     "끄"
+    ],
+    [
+     "chớp mắt",
+     "chớp mắt",
+     "쩝 맛"
+    ],
+    [
+     "lúc",
+     "lúc",
+     "룩"
+    ],
+    [
+     "bấm",
+     "bấm",
+     "밤"
+    ],
+    [
+     "máy",
+     "máy",
+     "마이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Tấm này còn há miệng nữa. Buồn cười quá.",
+   "rd": "떰 나이 꼰 하 미엥 느어. 부온 끄어이 꽈.",
+   "ko": "이건 입까지 벌리고 있네. 너무 웃겨.",
+   "note": "",
+   "tags": [
+    "expr:buồn cười"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tấm",
+     "tấm",
+     "떰"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "há miệng",
+     "há miệng",
+     "하 미엥"
+    ],
+    [
+     "Buồn",
+     "buồn",
+     "부온"
+    ],
+    [
+     "cười",
+     "cười",
+     "끄어이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Tấm đấy tớ thích nhất đấy.",
+   "rd": "떰 더이 떠 틱 녓 더이.",
+   "ko": "나는 그 사진이 제일 좋아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tấm",
+     "tấm",
+     "떰"
+    ],
+    [
+     "tớ thích",
+     "tớ thích",
+     "떠 틱"
+    ],
+    [
+     "nhất",
+     "nhất",
+     "녓"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Thôi, xóa giúp đi.",
+   "rd": "토이, 쏘아 줍 디.",
+   "ko": "됐어, 지워 줘.",
+   "note": "",
+   "tags": [
+    "expr:xóa giúp"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "xóa",
+     "xóa",
+     "쏘아"
+    ],
+    [
+     "giúp",
+     "giúp",
+     "줍"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Xóa chi, để làm kỷ niệm.",
+   "rd": "쏘아 찌, 데 람 끼 니엠.",
+   "ko": "왜 지워, 추억으로 남겨야지.",
+   "note": "",
+   "tags": [
+    "expr:kỷ niệm"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Xóa",
+     "xóa",
+     "쏘아"
+    ],
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "kỷ niệm",
+     "kỷ niệm",
+     "끼 니엠"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Kỷ niệm gì mà xấu thế.",
+   "rd": "끼 니엠 지 마 써우 테.",
+   "ko": "무슨 추억이 이렇게 못생겼어.",
+   "note": "",
+   "tags": [
+    "expr:kỷ niệm"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Kỷ niệm",
+     "kỷ niệm",
+     "끼 니엠"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ],
+    [
+     "xấu",
+     "xấu",
+     "써우"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Thế lần sau đi nữa, chụp lại tấm đẹp hơn.",
+   "rd": "테 런 싸우 디 느어, 쭙 라이 떰 뎁 헌.",
+   "ko": "그럼 다음에 또 가서 더 잘 나온 걸 찍자.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "chụp",
+     "chụp",
+     "쭙"
+    ],
+    [
+     "tấm",
+     "tấm",
+     "떰"
+    ],
+    [
+     "đẹp",
+     "đẹp",
+     "뎁"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Được. Mà lần sau tớ đeo kính mát cho chắc.",
+   "rd": "득. 마 런 싸우 떠 대오 낀 맛 쪼 짝.",
+   "ko": "좋아. 근데 다음에는 확실하게 선글라스를 쓸래.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "đeo",
+     "đeo",
+     "대오"
+    ],
+    [
+     "kính",
+     "kính",
+     "낀"
+    ],
+    [
+     "mát",
+     "mát",
+     "맛"
+    ],
+    [
+     "chắc",
+     "chắc",
+     "짝"
+    ]
+   ],
+   "emotion": "gentle"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

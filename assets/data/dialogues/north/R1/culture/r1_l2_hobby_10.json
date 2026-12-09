@@ -1,0 +1,488 @@
+{
+ "id": "r1_l2_hobby_10",
+ "region": "R1",
+ "variant": "north",
+ "place": "취미",
+ "purpose": [
+  "culture"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "title": "다녀온 여행 이야기",
+ "emoji": "🎧",
+ "scene": "다녀온 여행 이야기. 함께 나오는 사람은 여행을 좋아하는 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "여행을 좋아하는 친구"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "trải nghiệm",
+  "cuộc sống",
+  "thế giới",
+  "lý do",
+  "với lại"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Cậu đi được bao nhiêu nước rồi?",
+   "rd": "꺼우 디 득 바오 니에우 느억 조이?",
+   "ko": "지금까지 몇 나라를 가 봤어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "bao nhiêu",
+     "bao nhiêu",
+     "바오 니에우"
+    ],
+    [
+     "nước",
+     "nước",
+     "느억"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Mười hai nước. Việt Nam là nước thứ mười ba.",
+   "rd": "므어이 하이 느억. 비엣 남 라 느억 트 므어이 바.",
+   "ko": "열두 나라. 베트남이 열세 번째야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nước",
+     "nước",
+     "느억"
+    ],
+    [
+     "Việt Nam",
+     "việt nam",
+     "비엣 남"
+    ],
+    [
+     "nước",
+     "nước",
+     "느억"
+    ],
+    [
+     "thứ",
+     "thứ",
+     "트"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Ghê thế. Lý do gì mà cậu thích đi thế?",
+   "rd": "게 테. 리 조 지 마 꺼우 틱 디 테?",
+   "ko": "대단하다. 무슨 이유로 그렇게 다니는 걸 좋아해?",
+   "note": "",
+   "tags": [
+    "expr:lý do"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Lý do",
+     "lý do",
+     "리 조"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ],
+    [
+     "thích",
+     "thích",
+     "틱"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Tớ muốn xem cuộc sống ở mỗi nơi khác nhau ra sao.",
+   "rd": "떠 무온 쌤 꾸옥 쏭 어 모이 너이 칵 냐우 자 싸오.",
+   "ko": "곳곳의 삶이 어떻게 다른지 보고 싶어서.",
+   "note": "",
+   "tags": [
+    "expr:cuộc sống"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "cuộc sống",
+     "cuộc sống",
+     "꾸옥 쏭"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "mỗi",
+     "mỗi",
+     "모이"
+    ],
+    [
+     "nơi",
+     "nơi",
+     "너이"
+    ],
+    [
+     "khác",
+     "khác",
+     "칵"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Thế trải nghiệm nào nhớ nhất?",
+   "rd": "테 짜이 응이엠 나오 녀 녓?",
+   "ko": "그럼 제일 기억에 남는 경험은 뭐야?",
+   "note": "",
+   "tags": [
+    "expr:trải nghiệm"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "trải nghiệm",
+     "trải nghiệm",
+     "짜이 응이엠"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "nhớ",
+     "nhớ",
+     "녀"
+    ],
+    [
+     "nhất",
+     "nhất",
+     "녓"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Bị lạc đường ở đây, rồi một bà cụ dắt tớ về đến khách sạn.",
+   "rd": "비 락 드엉 어 더이, 조이 못 바 꾸 잣 떠 베 덴 칵 산.",
+   "ko": "여기서 길을 잃었는데, 할머니 한 분이 호텔까지 데려다주신 일.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Bị",
+     "bị",
+     "비"
+    ],
+    [
+     "lạc",
+     "lạc",
+     "락"
+    ],
+    [
+     "đường",
+     "đường",
+     "드엉"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "bà cụ",
+     "bà cụ",
+     "바 꾸"
+    ],
+    [
+     "dắt",
+     "dắt",
+     "잣"
+    ],
+    [
+     "khách sạn",
+     "khách sạn",
+     "칵 산"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Dễ thương ghê. Bà có nói gì không?",
+   "rd": "제 트엉 게. 바 꼬 노이 지 콩?",
+   "ko": "정말 다정하시다. 할머니가 뭐라고 하셨어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Dễ",
+     "dễ",
+     "제"
+    ],
+    [
+     "thương",
+     "thương",
+     "트엉"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Bà nói nhiều lắm, mà tớ hiểu có một chữ \"ăn\".",
+   "rd": "바 노이 니에우 람, 마 떠 히에우 꼬 못 쯔 \"안\".",
+   "ko": "말씀을 많이 하셨는데, 나는 \"먹어\" 한마디만 알아들었어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ],
+    [
+     "hiểu",
+     "hiểu",
+     "히에우"
+    ],
+    [
+     "chữ",
+     "chữ",
+     "쯔"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Ha ha, chắc bà hỏi cậu ăn cơm chưa.",
+   "rd": "하 하, 짝 바 호이 꺼우 안 껌 쯔어.",
+   "ko": "하하, 아마 밥은 먹었냐고 물으셨을 거야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "chắc",
+     "chắc",
+     "짝"
+    ],
+    [
+     "hỏi",
+     "hỏi",
+     "호이"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "cơm",
+     "cơm",
+     "껌"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Ừ, với lại bà còn cho tớ hai quả chuối.",
+   "rd": "으, 버이 라이 바 꼰 쪼 떠 하이 꾸아 쭈오이.",
+   "ko": "응, 그리고 바나나도 두 개 주셨어.",
+   "note": "",
+   "tags": [
+    "expr:với lại"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "quả",
+     "quả",
+     "꾸아"
+    ],
+    [
+     "chuối",
+     "chuối",
+     "쭈오이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Thế giới rộng thế mà cậu nhớ nhất là quả chuối à?",
+   "rd": "테 저이 종 테 마 꺼우 녀 녓 라 꾸아 쭈오이 아?",
+   "ko": "세상이 그렇게 넓은데 제일 기억에 남는 게 바나나야?",
+   "note": "",
+   "tags": [
+    "expr:thế giới"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thế giới",
+     "thế giới",
+     "테 저이"
+    ],
+    [
+     "rộng",
+     "rộng",
+     "종"
+    ],
+    [
+     "nhớ",
+     "nhớ",
+     "녀"
+    ],
+    [
+     "nhất",
+     "nhất",
+     "녓"
+    ],
+    [
+     "quả",
+     "quả",
+     "꾸아"
+    ],
+    [
+     "chuối",
+     "chuối",
+     "쭈오이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Chuối ngon mà. Với lại không có nơi nào người ta tốt như thế.",
+   "rd": "쭈오이 응온 마. 버이 라이 콩 꼬 너이 나오 응어이 따 똣 느 테.",
+   "ko": "바나나가 맛있었거든. 그리고 사람들이 그렇게 친절한 곳은 어디에도 없었어.",
+   "note": "",
+   "tags": [
+    "expr:với lại"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "Chuối",
+     "chuối",
+     "쭈오이"
+    ],
+    [
+     "nơi",
+     "nơi",
+     "너이"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "tốt",
+     "tốt",
+     "똣"
+    ],
+    [
+     "như",
+     "như",
+     "느"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

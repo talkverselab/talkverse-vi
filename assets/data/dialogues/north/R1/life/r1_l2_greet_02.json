@@ -1,0 +1,457 @@
+{
+ "id": "r1_l2_greet_02",
+ "region": "R1",
+ "variant": "north",
+ "place": "인사·만남",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "카페에서 또 마주친 사람",
+ "emoji": "👋",
+ "scene": "카페에서 또 마주친 사람. 함께 나오는 사람은 어제 같은 카페에 있던 손님.",
+ "speakers": {
+  "A": "{name}",
+  "B": "어제 같은 카페에 있던 손님"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "phải không",
+  "quê muốn chết",
+  "may ghê",
+  "đâu có",
+  "được luôn"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Ơ, hôm qua bạn cũng ngồi bàn này phải không?",
+   "rd": "어, 홈 꽈 반 꿍 응오이 반 나이 파이 콩?",
+   "ko": "어, 어제도 이 자리에 앉아 있었죠?",
+   "note": "",
+   "tags": [
+    "expr:phải không"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "hôm qua",
+     "hôm qua",
+     "홈 꽈"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "bàn",
+     "bàn",
+     "반"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ]
+   ],
+   "emotion": "surprised",
+   "emoji": "😮"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Đúng rồi. Bạn ngồi cạnh cửa sổ, uống cà phê sữa đá.",
+   "rd": "둥 조이. 반 응오이 깐 끄어 쏘, 우옹 까 페 스어 다.",
+   "ko": "맞아요. 창가에 앉아서 연유 커피를 마셨잖아요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đúng",
+     "đúng",
+     "둥"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "cạnh",
+     "cạnh",
+     "깐"
+    ],
+    [
+     "cửa sổ",
+     "cửa sổ",
+     "끄어 쏘"
+    ],
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "cà phê",
+     "cà phê",
+     "까 페"
+    ],
+    [
+     "sữa",
+     "sữa",
+     "스어"
+    ],
+    [
+     "đá",
+     "đá",
+     "다"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Trời, nhớ kỹ thế?",
+   "rd": "쩌이, 녀 끼 테?",
+   "ko": "와, 그걸 그렇게 자세히 기억해요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "nhớ",
+     "nhớ",
+     "녀"
+    ],
+    [
+     "kỹ",
+     "kỹ",
+     "끼"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Tại bạn làm đổ cốc nước lên máy tính mà.",
+   "rd": "따이 반 람 도 꼭 느억 렌 마이 띤 마.",
+   "ko": "컴퓨터에 물을 쏟았잖아요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Tại",
+     "tại",
+     "따이"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ],
+    [
+     "đổ cốc",
+     "đổ cốc",
+     "도 꼭"
+    ],
+    [
+     "nước",
+     "nước",
+     "느억"
+    ],
+    [
+     "máy tính",
+     "máy tính",
+     "마이 띤"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Thôi, đừng nhắc nữa, ngượng chết đi được.",
+   "rd": "토이, 등 냑 느어, 응으엉 쩻 디 득.",
+   "ko": "아, 그 얘기는 그만해요, 창피해 죽겠어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "nhắc",
+     "nhắc",
+     "냑"
+    ],
+    [
+     "ngượng",
+     "ngượng",
+     "응으엉"
+    ],
+    [
+     "chết",
+     "chết",
+     "쩻"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Máy còn chạy không?",
+   "rd": "마이 꼰 짜이 콩?",
+   "ko": "컴퓨터는 아직 돼요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Máy",
+     "máy",
+     "마이"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Còn, may ghê. Mà bạn là khách du lịch à?",
+   "rd": "꼰, 마이 게. 마 반 라 칵 주 릭 아?",
+   "ko": "돼요, 정말 다행이죠. 그런데 여행 왔어요?",
+   "note": "",
+   "tags": [
+    "expr:may ghê"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "khách",
+     "khách",
+     "칵"
+    ],
+    [
+     "du lịch",
+     "du lịch",
+     "주 릭"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Ừ, mình mới đến Sài Gòn được ba ngày.",
+   "rd": "으, 민 머이 덴 싸이 곤 득 바 응아이.",
+   "ko": "네, 사이공에 온 지 사흘 됐어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "Sài Gòn",
+     "sài gòn",
+     "싸이 곤"
+    ],
+    [
+     "ngày",
+     "ngày",
+     "응아이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Ba ngày mà nói tiếng Việt giỏi thế?",
+   "rd": "바 응아이 마 노이 띠엥 비엣 조이 테?",
+   "ko": "사흘 됐는데 베트남어를 그렇게 잘해요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "ngày",
+     "ngày",
+     "응아이"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "Việt",
+     "việt",
+     "비엣"
+    ],
+    [
+     "giỏi",
+     "giỏi",
+     "조이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Đâu có, mình chỉ biết gọi cà phê thôi.",
+   "rd": "더우 꼬, 민 찌 비엣 고이 까 페 토이.",
+   "ko": "아니에요, 커피 주문하는 것밖에 몰라요.",
+   "note": "",
+   "tags": [
+    "expr:đâu có"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "gọi",
+     "gọi",
+     "고이"
+    ],
+    [
+     "cà phê",
+     "cà phê",
+     "까 페"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Thế mai ra đây, mình chỉ thêm cho.",
+   "rd": "테 마이 자 더이, 민 찌 템 쪼.",
+   "ko": "그럼 내일 또 나와요, 내가 더 알려 줄게요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thế mai",
+     "thế mai",
+     "테 마이"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "thêm",
+     "thêm",
+     "템"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Được luôn. Nhưng mai bạn ngồi xa cốc nước ra nhé.",
+   "rd": "득 루온. 니응 마이 반 응오이 싸 꼭 느억 자 녜.",
+   "ko": "좋아요. 대신 내일은 물컵에서 멀리 앉아요.",
+   "note": "",
+   "tags": [
+    "expr:được luôn"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "Nhưng",
+     "nhưng",
+     "니응"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "xa cốc",
+     "xa cốc",
+     "싸 꼭"
+    ],
+    [
+     "nước",
+     "nước",
+     "느억"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}

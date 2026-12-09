@@ -1,0 +1,814 @@
+{
+ "id": "r1_l3_love_08",
+ "region": "R1",
+ "variant": "north",
+ "place": "연애",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "친구에게 좋아하는 사람 털어놓기",
+ "emoji": "💕",
+ "scene": "친구에게 좋아하는 사람 털어놓기. 함께 나오는 사람은 친한 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "친한 친구"
+ },
+ "register": "casual",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "thực sự",
+  "cảm xúc",
+  "hiền lành",
+  "tỉnh táo",
+  "đáng lẽ",
+  "năn nỉ",
+  "ế",
+  "hết sức"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Này, tớ kể cậu nghe chuyện này, mà cậu đừng nói ai nhé.",
+   "rd": "나이, 떠 께 꺼우 응에 쭈옌 나이, 마 꺼우 등 노이 아이 녜.",
+   "ko": "있잖아, 이 얘기를 해 줄 테니까 아무한테도 말하지 마.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "kể",
+     "kể",
+     "께"
+    ],
+    [
+     "chuyện",
+     "chuyện",
+     "쭈옌"
+    ],
+    [
+     "đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Sao, nghe hồi hộp thế? Cậu thích ai rồi phải không?",
+   "rd": "싸오, 응에 호이 홉 테? 꺼우 틱 아이 조이 파이 콩?",
+   "ko": "왜, 왜 이렇게 두근거리게 말해? 누구를 좋아하게 됐지?",
+   "note": "",
+   "tags": [
+    "expr:ế"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "hồi hộp",
+     "hồi hộp",
+     "호이 홉"
+    ],
+    [
+     "thích",
+     "thích",
+     "틱"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Sao cậu biết? Tớ chưa nói gì mà.",
+   "rd": "싸오 꺼우 비엣? 떠 쯔어 노이 지 마.",
+   "ko": "어떻게 알았어? 나 아직 아무 말도 안 했는데.",
+   "note": "",
+   "tags": [
+    "expr:ế"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Nhìn mặt là biết. Dạo này cậu hay cười một mình như người đang mộng.",
+   "rd": "년 맛 라 비엣. 자오 나이 꺼우 하이 끄어이 못 민 느 응어이 당 몽.",
+   "ko": "얼굴만 봐도 알아. 요즘 너는 꿈꾸는 사람처럼 혼자서 자주 웃잖아.",
+   "note": "",
+   "tags": [
+    "expr:ế"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Nhìn",
+     "nhìn",
+     "년"
+    ],
+    [
+     "mặt",
+     "mặt",
+     "맛"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "Dạo",
+     "dạo",
+     "자오"
+    ],
+    [
+     "cười",
+     "cười",
+     "끄어이"
+    ],
+    [
+     "như",
+     "như",
+     "느"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "mộng",
+     "mộng",
+     "몽"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Thì... người ở lớp tiếng Việt. Hiền lành, nói chuyện nhẹ nhàng, cười lên như thiên thần thế.",
+   "rd": "티... 응어이 어 럽 띠엥 비엣. 히엔 란, 노이 쭈옌 녜 낭, 끄어이 렌 느 티엔 턴 테.",
+   "ko": "그게... 베트남어 반에 있는 사람이야. 착하고 말도 부드럽게 하고 웃으면 꼭 천사 같아.",
+   "note": "",
+   "tags": [
+    "expr:hiền lành",
+    "expr:ế"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "lớp",
+     "lớp",
+     "럽"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ],
+    [
+     "Việt",
+     "việt",
+     "비엣"
+    ],
+    [
+     "Hiền lành",
+     "hiền lành",
+     "히엔 란"
+    ],
+    [
+     "nói chuyện",
+     "nói chuyện",
+     "노이 쭈옌"
+    ],
+    [
+     "nhẹ nhàng",
+     "nhẹ nhàng",
+     "녜 낭"
+    ],
+    [
+     "cười",
+     "cười",
+     "끄어이"
+    ],
+    [
+     "như",
+     "như",
+     "느"
+    ],
+    [
+     "thiên thần",
+     "thiên thần",
+     "티엔 턴"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Trời, đến mức thiên thần luôn. Thế cậu nói với người ta chưa?",
+   "rd": "쩌이, 덴 믁 티엔 턴 루온. 테 꺼우 노이 버이 응어이 따 쯔어?",
+   "ko": "세상에, 천사라고까지 하네. 그래서 그 사람한테 말했어?",
+   "note": "",
+   "tags": [
+    "expr:ế"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "mức",
+     "mức",
+     "믁"
+    ],
+    [
+     "thiên thần",
+     "thiên thần",
+     "티엔 턴"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Chưa. Tớ sợ nói ra rồi hai đứa hết làm bạn được luôn.",
+   "rd": "쯔어. 떠 써 노이 자 조이 하이 드어 헷 람 반 득 루온.",
+   "ko": "아직. 말했다가 둘이 친구로도 못 지내게 될까 봐 무서워.",
+   "note": "",
+   "tags": [
+    "expr:ế"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "Tớ sợ",
+     "tớ sợ",
+     "떠 써"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "đứa",
+     "đứa",
+     "드어"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Nỗi sợ đấy ai cũng có. Nhưng cậu không nói thì người ta đâu có biết.",
+   "rd": "노이 써 더이 아이 꿍 꼬. 니응 꺼우 콩 노이 티 응어이 따 더우 꼬 비엣.",
+   "ko": "그런 두려움은 누구한테나 있어. 그래도 네가 말을 안 하면 그 사람은 모르잖아.",
+   "note": "",
+   "tags": [
+    "expr:ế"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Nỗi",
+     "nỗi",
+     "노이"
+    ],
+    [
+     "sợ",
+     "sợ",
+     "써"
+    ],
+    [
+     "Nhưng",
+     "nhưng",
+     "니응"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Tớ biết. Mà thực sự mỗi lần đứng gần là trái tim tớ đập loạn lên, nói không ra chữ.",
+   "rd": "떠 비엣. 마 특 쓰 모이 런 등 건 라 짜이 띰 떠 덥 로안 렌, 노이 콩 자 쯔.",
+   "ko": "알아. 그런데 정말로 가까이 설 때마다 심장이 마구 뛰어서 말이 한마디도 안 나와.",
+   "note": "",
+   "tags": [
+    "expr:thực sự",
+    "expr:ế"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ],
+    [
+     "thực sự",
+     "thực sự",
+     "특 쓰"
+    ],
+    [
+     "mỗi",
+     "mỗi",
+     "모이"
+    ],
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "đứng",
+     "đứng",
+     "등"
+    ],
+    [
+     "gần",
+     "gần",
+     "건"
+    ],
+    [
+     "trái tim",
+     "trái tim",
+     "짜이 띰"
+    ],
+    [
+     "đập",
+     "đập",
+     "덥"
+    ],
+    [
+     "loạn",
+     "loạn",
+     "로안"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "chữ",
+     "chữ",
+     "쯔"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Thế nhắn tin đi. Viết ra thì tỉnh táo hơn, cảm xúc cũng rõ hơn.",
+   "rd": "테 냑 띤 디. 비엣 자 티 띤 따오 헌, 깜 쑥 꿍 조 헌.",
+   "ko": "그럼 문자를 보내. 글로 쓰면 정신이 더 또렷해지고 마음도 더 분명해져.",
+   "note": "",
+   "tags": [
+    "expr:cảm xúc",
+    "expr:tỉnh táo",
+    "expr:ế"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thế nhắn",
+     "thế nhắn",
+     "테 냑"
+    ],
+    [
+     "Viết",
+     "viết",
+     "비엣"
+    ],
+    [
+     "tỉnh táo",
+     "tỉnh táo",
+     "띤 따오"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ],
+    [
+     "cảm xúc",
+     "cảm xúc",
+     "깜 쑥"
+    ],
+    [
+     "rõ",
+     "rõ",
+     "조"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Tớ viết rồi xóa cả chục lần rồi. Đáng lẽ tớ phải gửi từ tuần trước.",
+   "rd": "떠 비엣 조이 쏘아 까 쭉 런 조이. 당 레 떠 파이 그이 뜨 뚜언 쯔억.",
+   "ko": "썼다가 지운 게 열 번도 넘어. 원래는 지난주에 보냈어야 했어.",
+   "note": "",
+   "tags": [
+    "expr:đáng lẽ",
+    "expr:ế"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "viết",
+     "viết",
+     "비엣"
+    ],
+    [
+     "xóa",
+     "xóa",
+     "쏘아"
+    ],
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "chục",
+     "chục",
+     "쭉"
+    ],
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "Đáng lẽ",
+     "đáng lẽ",
+     "당 레"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "gửi",
+     "gửi",
+     "그이"
+    ],
+    [
+     "từ",
+     "từ",
+     "뜨"
+    ],
+    [
+     "tuần",
+     "tuần",
+     "뚜언"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Đưa điện thoại đây, tớ bấm gửi giúp cho.",
+   "rd": "드어 디엔 토아이 더이, 떠 밤 그이 줍 쪼.",
+   "ko": "휴대폰 이리 줘, 내가 대신 보내기를 눌러 줄게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Đưa",
+     "đưa",
+     "드어"
+    ],
+    [
+     "điện thoại",
+     "điện thoại",
+     "디엔 토아이"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "bấm",
+     "bấm",
+     "밤"
+    ],
+    [
+     "gửi",
+     "gửi",
+     "그이"
+    ],
+    [
+     "giúp",
+     "giúp",
+     "줍"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Thôi thôi, tớ năn nỉ cậu đấy! Để tớ tự làm.",
+   "rd": "토이 토이, 떠 난 니 꺼우 더이! 데 떠 뜨 람.",
+   "ko": "안 돼, 안 돼, 제발 부탁이야! 내가 직접 할게.",
+   "note": "",
+   "tags": [
+    "expr:năn nỉ"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "năn nỉ",
+     "năn nỉ",
+     "난 니"
+    ],
+    [
+     "Để",
+     "để",
+     "데"
+    ],
+    [
+     "tự",
+     "tự",
+     "뜨"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Thế tớ cho cậu đến chủ nhật. Cậu mà không nói là ế đến già đấy nhé.",
+   "rd": "테 떠 쪼 꺼우 덴 쭈 녓. 꺼우 마 콩 노이 라 에 덴 자 더이 녜.",
+   "ko": "그럼 일요일까지 시간을 줄게. 네가 말을 안 하면 늙을 때까지 혼자야.",
+   "note": "",
+   "tags": [
+    "expr:ế"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "chủ nhật",
+     "chủ nhật",
+     "쭈 녓"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "ế",
+     "ế",
+     "에"
+    ],
+    [
+     "già",
+     "già",
+     "자"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "Rồi, tớ sẽ cố hết sức. Mà lỡ người ta từ chối thì sao?",
+   "rd": "조이, 떠 쌔 꼬 헷 쓱. 마 러 응어이 따 뜨 쪼이 티 싸오?",
+   "ko": "알았어, 있는 힘을 다해 볼게. 그런데 혹시 거절하면 어떡해?",
+   "note": "",
+   "tags": [
+    "expr:ế",
+    "expr:hết sức"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "cố",
+     "cố",
+     "꼬"
+    ],
+    [
+     "hết sức",
+     "hết sức",
+     "헷 쓱"
+    ],
+    [
+     "lỡ",
+     "lỡ",
+     "러"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "từ chối",
+     "từ chối",
+     "뜨 쪼이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "tl": "Thì tớ dẫn cậu đi ăn chè. Còn người ta gật đầu thì cậu dẫn tớ đi, đằng nào tớ cũng có chè ăn!",
+   "rd": "티 떠 전 꺼우 디 안 쩨. 꼰 응어이 따 것 더우 티 꺼우 전 떠 디, 당 나오 떠 꿍 꼬 쩨 안!",
+   "ko": "그럼 내가 너를 데리고 쩨를 먹으러 갈게. 그 사람이 좋다고 하면 네가 나를 데려가고. 어느 쪽이든 나는 쩨를 먹는 거지!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "dẫn",
+     "dẫn",
+     "전"
+    ],
+    [
+     "ăn chè",
+     "ăn chè",
+     "안 쩨"
+    ],
+    [
+     "Còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "gật",
+     "gật",
+     "것"
+    ],
+    [
+     "đầu",
+     "đầu",
+     "더우"
+    ],
+    [
+     "dẫn",
+     "dẫn",
+     "전"
+    ],
+    [
+     "đằng",
+     "đằng",
+     "당"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "chè",
+     "chè",
+     "쩨"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ]
+   ],
+   "emotion": "cheerful"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c"
+}

@@ -1,0 +1,659 @@
+{
+ "id": "r1_l3_hobby_08",
+ "region": "R1",
+ "variant": "north",
+ "place": "취미",
+ "purpose": [
+  "culture"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "title": "축구 중계 보는 날",
+ "emoji": "🎧",
+ "scene": "축구 중계 보는 날. 함께 나오는 사람은 축구를 좋아하는 친구.",
+ "speakers": {
+  "A": "{name}",
+  "B": "축구를 좋아하는 친구"
+ },
+ "register": "casual",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "đấu",
+  "giải thưởng",
+  "ngôi sao",
+  "chuyên nghiệp",
+  "thể hiện",
+  "phạt",
+  "hồi hộp",
+  "giây"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Nhanh lên cậu ơi, trận đấu sắp bắt đầu rồi! Tớ giữ chỗ cho cậu đây.",
+   "rd": "냔 렌 꺼우 어이, 쩐 더우 쌉 밧 더우 조이! 떠 저 쪼 쪼 꺼우 더이.",
+   "ko": "빨리 와, 경기가 곧 시작해! 네 자리 맡아 놨어.",
+   "note": "",
+   "tags": [
+    "expr:đấu"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "trận",
+     "trận",
+     "쩐"
+    ],
+    [
+     "đấu",
+     "đấu",
+     "더우"
+    ],
+    [
+     "sắp",
+     "sắp",
+     "쌉"
+    ],
+    [
+     "bắt đầu",
+     "bắt đầu",
+     "밧 더우"
+    ],
+    [
+     "giữ",
+     "giữ",
+     "저"
+    ],
+    [
+     "chỗ",
+     "chỗ",
+     "쪼"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Đến rồi đến rồi. Hôm nay đội nào đá với đội nào thế?",
+   "rd": "덴 조이 덴 조이. 홈 나이 도이 나오 다 버이 도이 나오 테?",
+   "ko": "왔어 왔어. 오늘은 어느 팀이랑 어느 팀이 붙어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hôm nay",
+     "hôm nay",
+     "홈 나이"
+    ],
+    [
+     "đội",
+     "đội",
+     "도이"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "đá",
+     "đá",
+     "다"
+    ],
+    [
+     "đội",
+     "đội",
+     "도이"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Việt Nam đá với Thái Lan. Trận này mà thắng là được vào chung kết.",
+   "rd": "비엣 남 다 버이 타이 란. 쩐 나이 마 탕 라 득 바오 쭝 껫.",
+   "ko": "베트남이랑 태국이 붙어. 이 경기를 이기면 결승에 올라가.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Việt Nam",
+     "việt nam",
+     "비엣 남"
+    ],
+    [
+     "đá",
+     "đá",
+     "다"
+    ],
+    [
+     "Thái Lan",
+     "thái lan",
+     "타이 란"
+    ],
+    [
+     "Trận",
+     "trận",
+     "쩐"
+    ],
+    [
+     "thắng",
+     "thắng",
+     "탕"
+    ],
+    [
+     "chung kết",
+     "chung kết",
+     "쭝 껫"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Thảo nào quán đông thế. Ai là ngôi sao của đội mình?",
+   "rd": "타오 나오 꽌 동 테. 아이 라 응오이 싸오 꾸어 도이 민?",
+   "ko": "어쩐지 가게가 엄청 붐비더라. 우리 팀에서는 누가 스타야?",
+   "note": "",
+   "tags": [
+    "expr:ngôi sao"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thảo",
+     "thảo",
+     "타오"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "quán",
+     "quán",
+     "꽌"
+    ],
+    [
+     "đông",
+     "đông",
+     "동"
+    ],
+    [
+     "ngôi sao",
+     "ngôi sao",
+     "응오이 싸오"
+    ],
+    [
+     "đội",
+     "đội",
+     "도이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Số mười đấy. Anh ấy đá chuyên nghiệp ở nước ngoài mấy năm rồi.",
+   "rd": "쏘 므어이 더이. 안 어이 다 쭈옌 응이엡 어 느억 응오아이 머이 남 조이.",
+   "ko": "10번 선수야. 그 형은 외국에서 프로로 몇 년째 뛰고 있어.",
+   "note": "",
+   "tags": [
+    "expr:chuyên nghiệp"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Số",
+     "số",
+     "쏘"
+    ],
+    [
+     "ấy",
+     "ấy",
+     "어이"
+    ],
+    [
+     "đá",
+     "đá",
+     "다"
+    ],
+    [
+     "chuyên nghiệp",
+     "chuyên nghiệp",
+     "쭈옌 응이엡"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "nước ngoài",
+     "nước ngoài",
+     "느억 응오아이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Ồ, anh đấy chạy nhanh ghê. Ơ, sao trọng tài thổi còi thế?",
+   "rd": "오, 안 더이 짜이 냔 게. 어, 싸오 쫑 따이 토이 꼬이 테?",
+   "ko": "오, 저 사람 정말 빠르다. 어, 심판이 왜 휘슬을 불어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ồ",
+     "ồ",
+     "오"
+    ],
+    [
+     "chạy",
+     "chạy",
+     "짜이"
+    ],
+    [
+     "trọng tài",
+     "trọng tài",
+     "쫑 따이"
+    ],
+    [
+     "thổi",
+     "thổi",
+     "토이"
+    ],
+    [
+     "còi",
+     "còi",
+     "꼬이"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Phạt đền! Trời ơi, hồi hộp quá, tớ không dám xem.",
+   "rd": "팟 덴! 쩌이 어이, 호이 홉 꽈, 떠 콩 잠 쌤.",
+   "ko": "페널티킥이야! 아이고, 너무 떨려서 못 보겠어.",
+   "note": "",
+   "tags": [
+    "expr:phạt",
+    "expr:hồi hộp"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Phạt đền",
+     "phạt đền",
+     "팟 덴"
+    ],
+    [
+     "hồi hộp",
+     "hồi hộp",
+     "호이 홉"
+    ],
+    [
+     "dám",
+     "dám",
+     "잠"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Cậu che mắt thì sao biết vào hay không vào?",
+   "rd": "꺼우 쩨 맛 티 싸오 비엣 바오 하이 콩 바오?",
+   "ko": "눈을 가리면 들어갔는지 안 들어갔는지 어떻게 알아?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "che mắt",
+     "che mắt",
+     "쩨 맛"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Thì nghe cả quán hét là biết. … Vào rồi à?",
+   "rd": "티 응에 까 꽌 헷 라 비엣. … 바오 조이 아?",
+   "ko": "가게 사람들이 다 소리 지르는 걸 들으면 알아. … 들어갔어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "quán",
+     "quán",
+     "꽌"
+    ],
+    [
+     "hét",
+     "hét",
+     "헷"
+    ],
+    [
+     "biết",
+     "biết",
+     "비엣"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Vào rồi! Một không! Mọi người ôm nhau lắm kìa.",
+   "rd": "바오 조이! 못 콩! 모이 응어이 옴 냐우 람 끼어.",
+   "ko": "들어갔어! 1 대 0! 저기 봐, 사람들이 서로 얼싸안고 난리야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Mọi",
+     "mọi",
+     "모이"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "ôm",
+     "ôm",
+     "옴"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Đã quá! Hôm nay đội mình thể hiện hay hơn mấy trận trước nhiều.",
+   "rd": "다 꽈! 홈 나이 도이 민 테 히엔 하이 헌 머이 쩐 쯔억 니에우.",
+   "ko": "속이 다 시원하다! 오늘 우리 팀은 지난 경기들보다 훨씬 잘하네.",
+   "note": "",
+   "tags": [
+    "expr:thể hiện"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Hôm nay",
+     "hôm nay",
+     "홈 나이"
+    ],
+    [
+     "đội",
+     "đội",
+     "도이"
+    ],
+    [
+     "thể hiện",
+     "thể hiện",
+     "테 히엔"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ],
+    [
+     "trận",
+     "trận",
+     "쩐"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Mà còn bao lâu nữa mới hết trận?",
+   "rd": "마 꼰 바오 러우 느어 머이 헷 쩐?",
+   "ko": "그런데 경기가 끝나려면 얼마나 남았어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "bao lâu",
+     "bao lâu",
+     "바오 러우"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "trận",
+     "trận",
+     "쩐"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Còn ba mươi giây thôi. Giữ được là thắng.",
+   "rd": "꼰 바 므어이 저이 토이. 저 득 라 탕.",
+   "ko": "30초밖에 안 남았어. 지키기만 하면 이겨.",
+   "note": "",
+   "tags": [
+    "expr:giây"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "mươi giây",
+     "mươi giây",
+     "므어이 저이"
+    ],
+    [
+     "Giữ",
+     "giữ",
+     "저"
+    ],
+    [
+     "thắng",
+     "thắng",
+     "탕"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Hai mươi giây… mười giây… Hết giờ rồi!",
+   "rd": "하이 므어이 저이… 므어이 저이… 헷 저 조이!",
+   "ko": "20초… 10초… 시간이 다 됐다!",
+   "note": "",
+   "tags": [
+    "expr:giây"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "mươi giây",
+     "mươi giây",
+     "므어이 저이"
+    ],
+    [
+     "mười giây",
+     "mười giây",
+     "므어이 저이"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "저"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Thắng rồi! Năm nay mà được giải thưởng là tớ khao cả quán luôn!",
+   "rd": "탕 조이! 남 나이 마 득 자이 트엉 라 떠 카오 까 꽌 루온!",
+   "ko": "이겼다! 올해 우승 상을 타면 내가 가게 사람들한테 다 쏠게!",
+   "note": "",
+   "tags": [
+    "expr:giải thưởng"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thắng",
+     "thắng",
+     "탕"
+    ],
+    [
+     "giải thưởng",
+     "giải thưởng",
+     "자이 트엉"
+    ],
+    [
+     "khao cả",
+     "khao cả",
+     "카오 까"
+    ],
+    [
+     "quán",
+     "quán",
+     "꽌"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Cậu nói lớn quá, cả quán quay lại nhìn cậu rồi kìa. Chắc cậu phải khao thật đấy!",
+   "rd": "꺼우 노이 런 꽈, 까 꽌 꽈이 라이 년 꺼우 조이 끼어. 짝 꺼우 파이 카오 텃 더이!",
+   "ko": "너무 크게 말했어. 저기 봐, 가게 사람들이 다 너를 돌아보잖아. 진짜로 쏴야겠다!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "lớn",
+     "lớn",
+     "런"
+    ],
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "quán",
+     "quán",
+     "꽌"
+    ],
+    [
+     "nhìn",
+     "nhìn",
+     "년"
+    ],
+    [
+     "Chắc",
+     "chắc",
+     "짝"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "thật",
+     "thật",
+     "텃"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L3",
+ "written_by": "c"
+}

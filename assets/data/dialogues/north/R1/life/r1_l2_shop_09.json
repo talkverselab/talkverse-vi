@@ -1,0 +1,429 @@
+{
+ "id": "r1_l2_shop_09",
+ "region": "R1",
+ "variant": "north",
+ "place": "쇼핑·맛집",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "과일 가게에서 맛보기",
+ "emoji": "🛍️",
+ "scene": "과일 가게에서 맛보기. 함께 나오는 사람은 과일 가게 주인.",
+ "speakers": {
+  "A": "{name}",
+  "B": "과일 가게 주인"
+ },
+ "register": "polite",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [
+  "ăn thử",
+  "ngọt lịm",
+  "một ký",
+  "lựa giúp",
+  "chín"
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Xoài này con, ngọt lắm, ăn thử đi.",
+   "rd": "쏘아이 나이 꼰, 응옷 람, 안 트 디.",
+   "ko": "망고야, 아주 달아, 먹어 봐.",
+   "note": "",
+   "tags": [
+    "expr:ăn thử"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Xoài",
+     "xoài",
+     "쏘아이"
+    ],
+    [
+     "ngọt",
+     "ngọt",
+     "응옷"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "thử",
+     "thử",
+     "트"
+    ]
+   ],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Dạ. Ngọt lịm luôn cô. Bao nhiêu một cân thế cô?",
+   "rd": "자. 응옷 림 루온 꼬. 바오 니에우 못 껀 테 꼬?",
+   "ko": "네. 정말 꿀맛이네요. 1킬로에 얼마예요?",
+   "note": "",
+   "tags": [
+    "expr:ngọt lịm"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ngọt lịm",
+     "ngọt lịm",
+     "응옷 림"
+    ],
+    [
+     "Bao nhiêu",
+     "bao nhiêu",
+     "바오 니에우"
+    ],
+    [
+     "cân",
+     "cân",
+     "껀"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Sáu mươi nghìn một cân.",
+   "rd": "싸우 므어이 응인 못 껀.",
+   "ko": "1킬로에 6만 동.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Sáu mươi",
+     "sáu mươi",
+     "싸우 므어이"
+    ],
+    [
+     "nghìn",
+     "nghìn",
+     "응인"
+    ],
+    [
+     "cân",
+     "cân",
+     "껀"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Dạ, cho con một cân. Cô chọn giúp con quả chín nhé.",
+   "rd": "자, 쪼 꼰 못 껀. 꼬 쫀 줍 꼰 꾸아 찐 녜.",
+   "ko": "네, 1킬로 주세요. 익은 걸로 골라 주세요.",
+   "note": "",
+   "tags": [
+    "expr:chín"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "cân",
+     "cân",
+     "껀"
+    ],
+    [
+     "chọn",
+     "chọn",
+     "쫀"
+    ],
+    [
+     "giúp",
+     "giúp",
+     "줍"
+    ],
+    [
+     "quả",
+     "quả",
+     "꾸아"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Rồi. Ăn thử chôm chôm luôn này.",
+   "rd": "조이. 안 트 쫌 쫌 루온 나이.",
+   "ko": "그래. 람부탄도 먹어 봐.",
+   "note": "",
+   "tags": [
+    "expr:ăn thử"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "thử",
+     "thử",
+     "트"
+    ],
+    [
+     "chôm",
+     "chôm",
+     "쫌"
+    ],
+    [
+     "chôm",
+     "chôm",
+     "쫌"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😊"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Dạ, cũng ngon. Mà con mua xoài thôi cô.",
+   "rd": "자, 꿍 응온. 마 꼰 무어 쏘아이 토이 꼬.",
+   "ko": "네, 이것도 맛있네요. 그런데 망고만 살게요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "xoài",
+     "xoài",
+     "쏘아이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Thử măng cụt nữa. Mùa này ngon nhất.",
+   "rd": "트 망 꿋 느어. 무어 나이 응온 녓.",
+   "ko": "망고스틴도 먹어 봐. 지금이 제일 맛있는 철이야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thử măng",
+     "thử măng",
+     "트 망"
+    ],
+    [
+     "cụt",
+     "cụt",
+     "꿋"
+    ],
+    [
+     "Mùa",
+     "mùa",
+     "무어"
+    ],
+    [
+     "nhất",
+     "nhất",
+     "녓"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Dạ ngon. Mà cô ơi, con ăn thử nhiều quá, con ngại.",
+   "rd": "자 응온. 마 꼬 어이, 꼰 안 트 니에우 꽈, 꼰 응아이.",
+   "ko": "맛있어요. 그런데 너무 많이 먹어 봐서 죄송해요.",
+   "note": "",
+   "tags": [
+    "expr:ăn thử"
+   ],
+   "twist": false,
+   "lemmas": [
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "thử",
+     "thử",
+     "트"
+    ],
+    [
+     "nhiều",
+     "nhiều",
+     "니에우"
+    ],
+    [
+     "con ngại",
+     "con ngại",
+     "꼰 응아이"
+    ]
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Ngại gì, ăn đi. Sầu riêng này, dám thử không?",
+   "rd": "응아이 지, 안 디. 써우 지엥 나이, 잠 트 콩?",
+   "ko": "죄송하긴, 먹어. 두리안인데, 먹어 볼 용기 있어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Ngại",
+     "ngại",
+     "응아이"
+    ],
+    [
+     "gì",
+     "gì",
+     "지"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "Sầu riêng",
+     "sầu riêng",
+     "써우 지엥"
+    ],
+    [
+     "dám",
+     "dám",
+     "잠"
+    ],
+    [
+     "thử",
+     "thử",
+     "트"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "🥰"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Dạ… để con thử. Ơ, thơm mà!",
+   "rd": "자… 데 꼰 트. 어, 텀 마!",
+   "ko": "네… 먹어 볼게요. 어, 향이 좋은데요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "thử",
+     "thử",
+     "트"
+    ],
+    [
+     "thơm",
+     "thơm",
+     "텀"
+    ]
+   ],
+   "emotion": "cheerful",
+   "emoji": "😄"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Thấy chưa. Thế lấy mỗi thứ một cân nhé?",
+   "rd": "터이 쯔어. 테 러이 모이 트 못 껀 녜?",
+   "ko": "거봐. 그럼 한 가지씩 1킬로 줄까?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "lemmas": [
+    [
+     "Thấy",
+     "thấy",
+     "터이"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "lấy",
+     "lấy",
+     "러이"
+    ],
+    [
+     "mỗi",
+     "mỗi",
+     "모이"
+    ],
+    [
+     "thứ",
+     "thứ",
+     "트"
+    ],
+    [
+     "cân",
+     "cân",
+     "껀"
+    ]
+   ],
+   "emotion": "gentle",
+   "emoji": "😌"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Dạ thôi, con no rồi. Con ăn thử mà no thật đấy cô.",
+   "rd": "자 토이, 꼰 노 조이. 꼰 안 트 마 노 텃 더이 꼬.",
+   "ko": "아니에요, 배불러요. 맛만 봤는데 진짜로 배가 불러요.",
+   "note": "",
+   "tags": [
+    "expr:ăn thử"
+   ],
+   "twist": true,
+   "lemmas": [
+    [
+     "ăn thử",
+     "ăn thử",
+     "안 트"
+    ],
+    [
+     "thật",
+     "thật",
+     "텃"
+    ]
+   ],
+   "emotion": "gentle"
+  }
+ ],
+ "f_written": true,
+ "cliff": "L2",
+ "written_by": "c"
+}
