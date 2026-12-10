@@ -655,7 +655,10 @@
 "😊 일주일 안에 돌아왔어요. 다시 온 게 제일 잘한 거예요!": "😊 You came back within a week. Coming back is the best thing you could do!",
 "🤗 다시 돌아왔어요! 돌아온 것만으로 충분히 잘했어요.": "🤗 You're back! Just coming back is already great.",
 "2028학년도부터 856낱말 · 2027학년도까지 828낱말": "856 words from 2028 · 828 words through 2027",
-"예: Alex": "e.g. Alex"
+"예: Alex": "e.g. Alex",
+"영상은 한국어로 나옵니다": "The video is in Korean",
+"매달 자동 갱신 · 언제든 해지": "Renews automatically every month · Cancel anytime",
+"매년 자동 갱신 · 언제든 해지": "Renews automatically every year · Cancel anytime"
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",
@@ -807,6 +810,7 @@
 "🔥 {0}일 연속": "🔥 {0}-day streak",
 "🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 You've been at it every day for {0} days. Awesome!",
 "수능 기본 어휘 {0}개입니다. 수능은 이 낱말을 중심으로 출제합니다. 수·요일·나라 이름과, 여기 낱말끼리 합친 말(xe + đạp = xe đạp)은 목록에 없어도 기본 어휘로 봅니다.": "{0} basic CSAT words. The CSAT is built mainly around these words. Numbers, days of the week, country names, and compounds of words listed here (xe + đạp = xe đạp) count as basic vocabulary even if they are not in the list.",
-"{0}/{1}회 마침": "{0}/{1} sessions done"
+"{0}/{1}회 마침": "{0}/{1} sessions done",
+"{0}개월마다 자동 갱신 · 언제든 해지": "Renews automatically every {0} months · Cancel anytime"
 }
 }

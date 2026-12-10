@@ -11,9 +11,10 @@ import '../services/custom_script_service.dart';
 import '../widgets/episode_play_pane.dart';
 
 // 일본어앱 `custom_script_screen.dart`(ja ceb91c3)를 옮김 — 이 앱은 한국어 화면만 있어 tr 은 그대로 돌려준다.
-String tr(String s) => s;
+// 화면 언어로 옮긴 뒤 값을 채운다 — 보간 문자열 안의 문구(「S3 · 참고」)도 번역되게(EN_SCREEN_CHECK 12-10)
+String tr(String s) => UiLang.tr(s);
 String trf(String s, List<Object> a) {
-  var out = s;
+  var out = UiLang.tr(s);
   for (var i = 0; i < a.length; i++) {
     out = out.replaceAll('{$i}', '${a[i]}');
   }

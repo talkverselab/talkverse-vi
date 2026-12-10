@@ -47,7 +47,11 @@ class _PaywallScreenState extends State<PaywallScreen> {
         (true, _) => '종합 패키지 평생 — 모든 언어(서비스 운영 기간 동안)',
       };
 
-  static String terms(Plan p) => p.lifetime ? '한 번 결제 · 자동 갱신 없음' : '${p.months == 12 ? '1년' : '${p.months}개월'}마다 자동 갱신 · 언제든 해지';
+  static String terms(Plan p) => p.lifetime ? '한 번 결제 · 자동 갱신 없음' : switch (p.months) {
+        1 => '매달 자동 갱신 · 언제든 해지',
+        12 => '매년 자동 갱신 · 언제든 해지',
+        _ => '${p.months}개월마다 자동 갱신 · 언제든 해지',
+      };
 
   @override
   Widget build(BuildContext context) {

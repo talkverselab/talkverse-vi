@@ -655,7 +655,10 @@
 "😊 일주일 안에 돌아왔어요. 다시 온 게 제일 잘한 거예요!": "😊 Vous êtes revenu en moins d'une semaine. Revenir, c'est ce que vous pouviez faire de mieux !",
 "🤗 다시 돌아왔어요! 돌아온 것만으로 충분히 잘했어요.": "🤗 Vous revoilà ! Le simple fait de revenir, c'est déjà très bien.",
 "2028학년도부터 856낱말 · 2027학년도까지 828낱말": "856 mots à partir de 2028 · 828 mots jusqu'en 2027",
-"예: Alex": "ex. : Alex"
+"예: Alex": "ex. : Alex",
+"영상은 한국어로 나옵니다": "La vidéo est en coréen",
+"매달 자동 갱신 · 언제든 해지": "Renouvellement automatique chaque mois · Résiliable à tout moment",
+"매년 자동 갱신 · 언제든 해지": "Renouvellement automatique chaque année · Résiliable à tout moment"
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",
@@ -807,6 +810,7 @@
 "🔥 {0}일 연속": "🔥 {0} jours d'affilée",
 "🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Vous étudiez chaque jour depuis {0} jours. Bravo !",
 "수능 기본 어휘 {0}개입니다. 수능은 이 낱말을 중심으로 출제합니다. 수·요일·나라 이름과, 여기 낱말끼리 합친 말(xe + đạp = xe đạp)은 목록에 없어도 기본 어휘로 봅니다.": "Voici {0} mots de base du CSAT coréen. Le CSAT est construit autour de ces mots. Les nombres, les jours de la semaine, les noms de pays et les mots composés à partir de ces mots (xe + đạp = xe đạp) comptent comme vocabulaire de base même s'ils ne figurent pas dans la liste.",
-"{0}/{1}회 마침": "{0}/{1} séances terminées"
+"{0}/{1}회 마침": "{0}/{1} séances terminées",
+"{0}개월마다 자동 갱신 · 언제든 해지": "Renouvellement automatique tous les {0} mois · résiliable à tout moment"
 }
 }

@@ -217,9 +217,13 @@ class UiLang {
         if (rest != pm[2]) out = ko.replaceFirst(trimmed, '${pm[1]}$rest');
       }
     }
+    // 영어 화면: 「1 episodes」 → 「1 episode」(번역 원고는 복수 한 가지라 1 일 때만 고친다 — EN_SCREEN_CHECK 12-10)
+    if (code == 'en' && !identical(out, ko)) out = out.replaceAllMapped(_enOne, (m) => '${m[1]}1 ${m[2]}');
     if (_memo.length > 4000) _memo.clear();
     return _memo[ko] = out;
   }
+
+  static final _enOne = RegExp(r'(^|[^\d.,/])\b1 (episode|session|day|item|sentence|word|question|line|card|lesson|pattern|example|level|point|time|minute|second)s\b');
 }
 
 extension UiLangString on String {

@@ -20,9 +20,10 @@ import '../services/script_sync.dart';
 
 /// 일본어앱 sense_course_screen 을 베트남어판으로(2026-11-18 사용자 지시 「일본어 앱만큼」). 문장 키 = tl(베트남어)·rd(한글 독음)·ko.
 /// 원고 = tools/sense_course_vi.py → assets/data/grammar/sense_course.json(서버 판이 있으면 ScriptSync 로 그것).
-String tr(String s) => s;
+// 화면 언어로 옮긴 뒤 값을 채운다 — 보간 문자열 안의 문구(「S3 · 참고」)도 번역되게(EN_SCREEN_CHECK 12-10)
+String tr(String s) => UiLang.tr(s);
 String trf(String s, List<Object> a) {
-  var o = s;
+  var o = UiLang.tr(s);
   for (var i = 0; i < a.length; i++) {
     o = o.replaceAll('{$i}', '${a[i]}');
   }
@@ -798,7 +799,15 @@ class _ServerLessonVideoState extends State<_ServerLessonVideo> {
     if (url == null) return const SizedBox.shrink();
     return Padding(
       padding: const EdgeInsets.only(bottom: 12),
-      child: LessonVideo(url: url),
+      child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+        LessonVideo(url: url),
+        // 영상은 한국어판뿐 — 다른 화면 언어에서는 그 사실을 한 줄로 알린다(it 과 같음, EN_SCREEN_CHECK 12-10)
+        if (UiLang.code != 'ko')
+          Padding(
+            padding: const EdgeInsets.only(top: 6),
+            child: Text(tr('영상은 한국어로 나옵니다'), style: const TextStyle(fontSize: 11.5, color: _C.muted)),
+          ),
+      ]),
     );
   }
 }
