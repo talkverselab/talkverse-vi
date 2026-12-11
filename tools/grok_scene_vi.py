@@ -121,7 +121,13 @@ def do(eid):
         if all(os.path.exists(os.path.join(out, f'cut{n}.jpg')) for n, _ in chunk):
             print('SKIP', ep['id'], part, flush=True); continue
         pf = os.path.join(ROOT, 'data/review/dialogues', f"{ep['id']}_scene{part}_prompt.md")
-        open(pf, 'w', encoding='utf-8').write(prompt(ep, chunk, part))
+        c1 = os.path.join(out, 'cut1.jpg')
+        ref = os.path.exists(c1) and all(n != 1 for n, _ in chunk)  # 12-11 한국어 세션 방식: 둘째 요청부터 이 편 컷1 을 첨부(인물 이어짐)
+        body = prompt(ep, chunk, part)
+        if ref:
+            body += ('\n마지막 첨부 그림은 이 편의 컷1 이다. 같은 사람(얼굴·머리 모양·머리색·옷 색)과 같은 장소로 그릴 것 — 사람을 바꾸지 말 것.'
+                     '\n한 장면 한 장의 그림만(여러 그림을 이어 붙인 모음·작은 인물 여럿 금지). 십자 표시·국기·글자 없음.\n')
+        open(pf, 'w', encoding='utf-8').write(body)
         c = g.CDP(g.tab(tab)); c.call('Page.bringToFront')
         before = set() if fetch_only else set(last_imgs(c))
         if fetch_only:
@@ -130,7 +136,7 @@ def do(eid):
           # 그림은 새 대화에서만 안정적으로 나온다(2026-11-03: 긴 대화에서 그림 없이 "완료"만 답함) → 요청마다 프로젝트 첫 화면으로
           c.call('Page.navigate', url='https://grok.com/' + tab.split('?')[0] if tab.startswith('project/') and len(tab) > 20 else 'https://grok.com/project/ea655da2-d58a-4d8b-a1c5-e7890da9d116'); time.sleep(8)
           r = subprocess.run(['/usr/bin/python3', os.path.join(ROOT, 'tools/grok_send.py'), pf, pf.replace('_prompt.md', '_answer.md'),
-                            '--tab', tab, '--wait', '90', '--attach', f'{SHEET},{TONE}' + (f',{FSHEET}' if FEMALE else '') + (f',{HSHEET}' if hero(ep) else '')], capture_output=True, text=True)
+                            '--tab', tab, '--wait', '90', '--attach', f'{SHEET},{TONE}' + (f',{FSHEET}' if FEMALE else '') + (f',{HSHEET}' if hero(ep) else '') + (f',{c1}' if ref else '')], capture_output=True, text=True)
           last = (r.stdout.strip().splitlines() or [''])[-1]
         if last.startswith('LIMIT'):
             print('LIMIT', ep['id'], last, flush=True); return False
