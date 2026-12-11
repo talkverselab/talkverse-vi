@@ -1,4 +1,5 @@
 {
+  "hidden": true,
   "target": 50,
   "dialogues": [
     { "id": 1, "topic": "언어교류앱", "title": "프로필 보고 첫 메시지", "twist": "알고 보니 같은 학원 옆자리 사람",

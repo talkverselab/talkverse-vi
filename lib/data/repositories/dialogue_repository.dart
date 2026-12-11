@@ -96,9 +96,14 @@ class DialogueRepository {
       raw = await _read(_assetPath);
       northMissing = d == Dialect.north;
     }
-    final files = ((json.decode(raw) as Map<String, dynamic>)['episodes'] as List<dynamic>).cast<String>();
+    final idx = json.decode(raw) as Map<String, dynamic>;
+    final files = (idx['episodes'] as List<dynamic>).cast<String>();
+    // 서버 원고의 hidden = 아직 장면 그림이 없는 편(첫 심사 「그림 빈칸 금지」, 2026-12-11) — 지우지 않고 숨긴다.
+    // 편 번호(i+1)는 그대로 두어 이어 읽기 기록이 밀리지 않게 한다.
+    final hidden = ((idx['hidden'] as List<dynamic>?) ?? const []).cast<String>().toSet();
     final out = <Dialogue>[];
     for (var i = 0; i < files.length; i++) {
+      if (hidden.contains(files[i])) continue;
       final e = json.decode(await _read('$base${files[i]}')) as Map<String, dynamic>;
       final seg = files[i].split('/');
       out.add(Dialogue.fromEpisode(e, i + 1, domain: seg.length >= 3 ? seg[seg.length - 2] : ''));
@@ -122,7 +127,12 @@ class DialogueRepository {
       raw = await _read(_assetPath);
     }
     final map = json.decode(raw) as Map<String, dynamic>;
+    // 묶음 전체 숨김(hidden: true) 또는 편 번호 목록 — 장면 그림이 붙으면 서버 원고에서 푼다
+    final h = map['hidden'];
+    if (h == true) return _cache[d] = const [];
+    final hiddenIds = (h is List ? h : const []).map((e) => (e as num).toInt()).toSet();
     final list = ((map['dialogues'] as List<dynamic>?) ?? const [])
+        .where((e) => !hiddenIds.contains(((e as Map<String, dynamic>)['id'] as num?)?.toInt()))
         .map((e) => Dialogue.fromJson(e as Map<String, dynamic>))
         .toList(growable: false);
     _cache[d] = list;
