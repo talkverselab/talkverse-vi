@@ -7,12 +7,13 @@ sys.path.insert(0, '/Users/talkverse/Hanja/tools'); import grok_cdp as g
 PORT = os.environ.get('GROK_CDP_PORT', '9226'); g.PORT = PORT; g.BASE = 'http://127.0.0.1:' + PORT
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 src, dst = sys.argv[1], sys.argv[2]
+ATT = sys.argv[3] if len(sys.argv) > 3 else ''  # 첨부(화풍 본보기) — 브라우저가 있는 기계의 경로
 IMGS = "[...document.querySelectorAll('img')].filter(i=>i.src.includes('assets.grok.com')&&i.src.includes('/generated/')&&i.naturalWidth>=300).map(i=>i.src)"
 t = [x for x in g.tabs() if 'grok.com' in x['url']]
 if not t:
     urllib.request.urlopen(urllib.request.Request(g.BASE + '/json/new?https://grok.com/', method='PUT')); time.sleep(8)
 c = g.CDP(g.tab('grok.com')); c.call('Page.navigate', url='https://grok.com/'); time.sleep(8)
-r = subprocess.run(['/usr/bin/python3', os.path.join(ROOT, 'tools/grok_send.py'), src, dst + '.answer.md', '--tab', 'grok.com', '--wait', '120'], capture_output=True, text=True)
+r = subprocess.run(['/usr/bin/python3', os.path.join(ROOT, 'tools/grok_send.py'), src, dst + '.answer.md', '--tab', 'grok.com', '--wait', '120'] + (['--attach', ATT] if ATT else []), capture_output=True, text=True)
 last = (r.stdout.strip().splitlines() or [r.stderr.strip()[-200:]])[-1]
 print(last, flush=True)
 if last.startswith(('LIMIT', 'NOINPUT')): sys.exit(1)

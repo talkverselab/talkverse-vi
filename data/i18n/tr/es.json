@@ -658,7 +658,8 @@
 "예: Alex": "p. ej.: Alex",
 "영상은 한국어로 나옵니다": "El video está en coreano",
 "매달 자동 갱신 · 언제든 해지": "Se renueva automáticamente cada mes · Cancela cuando quieras",
-"매년 자동 갱신 · 언제든 해지": "Se renueva automáticamente cada año · Cancela cuando quieras"
+"매년 자동 갱신 · 언제든 해지": "Se renueva automáticamente cada año · Cancela cuando quieras",
+"가르치지 않는 말 {0}개": "Palabras que no se enseñan: {0}"
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",

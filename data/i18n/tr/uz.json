@@ -657,7 +657,8 @@
 "2028학년도부터 856낱말 · 2027학년도까지 828낱말": "2028-yildan 856 ta so‘z · 2027-yilgacha 828 ta so‘z",
 "영상은 한국어로 나옵니다": "Video koreys tilida",
 "매달 자동 갱신 · 언제든 해지": "Har oy avtomatik yangilanadi · Istalgan vaqtda bekor qilish mumkin",
-"매년 자동 갱신 · 언제든 해지": "Har yili avtomatik yangilanadi · Istalgan vaqtda bekor qilish mumkin"
+"매년 자동 갱신 · 언제든 해지": "Har yili avtomatik yangilanadi · Istalgan vaqtda bekor qilish mumkin",
+"가르치지 않는 말 {0}개": "O‘rgatilmaydigan so‘zlar: {0}"
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",

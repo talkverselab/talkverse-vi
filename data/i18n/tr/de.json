@@ -658,7 +658,8 @@
 "예: Alex": "z. B. Alex",
 "영상은 한국어로 나옵니다": "Das Video ist auf Koreanisch",
 "매달 자동 갱신 · 언제든 해지": "Verlängert sich automatisch jeden Monat · Jederzeit kündbar",
-"매년 자동 갱신 · 언제든 해지": "Verlängert sich automatisch jedes Jahr · Jederzeit kündbar"
+"매년 자동 갱신 · 언제든 해지": "Verlängert sich automatisch jedes Jahr · Jederzeit kündbar",
+"가르치지 않는 말 {0}개": "Nicht gelehrte Wörter: {0}"
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",

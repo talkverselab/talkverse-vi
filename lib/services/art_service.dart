@@ -36,12 +36,25 @@ class ArtService {
 
   bool get isLoaded => _byWord.isNotEmpty;
 
+  /// 표제어 → 그림 키. 「bát/chén/tô」「phở(bò/gà)」처럼 갈래·괄호가 붙은 낱말은 갈래마다·괄호를 뗀 꼴로 한 번 더 찾는다(12-11 그림 빈칸).
+  String? _keyOf(String word) {
+    final w = word.toLowerCase().trim();
+    final hit = _byWord[w];
+    if (hit != null) return hit;
+    final bare = w.replaceAll(RegExp(r'\(.*?\)'), '').trim();
+    for (final p in [bare, ...bare.split('/'), w.replaceAll(RegExp(r'[()]'), ' ').replaceAll(RegExp(r'\s+'), ' ').trim()]) {
+      final k = _byWord[p.trim()];
+      if (k != null) return k;
+    }
+    return null;
+  }
+
   String _url(String key) => _base.endsWith('/') ? '$_base$key' : '$_base/$key';
 
   /// 단어(표제어)의 512px 그림 주소. 없으면 null.
   Future<String?> urlFor(String word) async {
     await _ensure();
-    final key = _byWord[word.toLowerCase()];
+    final key = _keyOf(word);
     return key == null || _base.isEmpty ? null : _url(key);
   }
 

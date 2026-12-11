@@ -429,6 +429,7 @@ class _Unit extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final words = unit.words;
+    final teach = words.where((w) => !w.excluded).toList(), skip = words.where((w) => w.excluded).toList();
     final a = words.first;
     final conv = a.region == 'C';
     final color = _regionColors[a.region] ?? AppTheme.ink;
@@ -442,7 +443,7 @@ class _Unit extends StatelessWidget {
             child: Row(children: [
               Text(unit.shown, style: const TextStyle(color: AppTheme.ink, fontSize: 14, fontWeight: FontWeight.w800)),
               const SizedBox(width: 8),
-              Text('${words.length}낱말',
+              Text('${teach.length}낱말',
                   style: const TextStyle(color: AppTheme.muted, fontSize: 11)),
               const Spacer(),
               Container(
@@ -453,7 +454,29 @@ class _Unit extends StatelessWidget {
               ),
             ]),
           ),
-          _CardGrid(words: words),
+          // 「제외」 낱말(영어 표기·이름·12세 기준 등)은 그림 격자에 넣지 않고 끝에 접힌 줄로만(12-11 uk·사용자 「빈칸이 있으면 안돼」)
+          if (teach.isNotEmpty) _CardGrid(words: teach),
+          if (skip.isNotEmpty)
+            Theme(
+              data: Theme.of(context).copyWith(dividerColor: Colors.transparent),
+              child: ExpansionTile(
+                key: ValueKey('cliff-skip-${unit.id}'),
+                tilePadding: const EdgeInsets.symmetric(horizontal: 2),
+                childrenPadding: const EdgeInsets.fromLTRB(2, 0, 2, 6),
+                title: Text(UiLang.tr('가르치지 않는 말 {0}개').replaceAll('{0}', '${skip.length}'),
+                    style: const TextStyle(color: AppTheme.muted, fontSize: 12, fontWeight: FontWeight.w700)),
+                children: [
+                  for (final w in skip)
+                    Align(
+                      alignment: Alignment.centerLeft,
+                      child: Padding(
+                        padding: const EdgeInsets.symmetric(vertical: 2),
+                        child: Text('${w.word} — ${UiLang.tr(w.ko)}', style: const TextStyle(color: AppTheme.muted, fontSize: 12)),
+                      ),
+                    ),
+                ],
+              ),
+            ),
         ],
       ),
     );

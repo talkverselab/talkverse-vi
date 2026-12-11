@@ -657,7 +657,8 @@
 "2028학년도부터 856낱말 · 2027학년도까지 828낱말": "856 salita mula 2028 · 828 salita hanggang 2027",
 "영상은 한국어로 나옵니다": "Nasa Korean ang video",
 "매달 자동 갱신 · 언제든 해지": "Awtomatikong nire-renew bawat buwan · Puwedeng i-cancel anumang oras",
-"매년 자동 갱신 · 언제든 해지": "Awtomatikong nire-renew bawat taon · Puwedeng i-cancel anumang oras"
+"매년 자동 갱신 · 언제든 해지": "Awtomatikong nire-renew bawat taon · Puwedeng i-cancel anumang oras",
+"가르치지 않는 말 {0}개": "Mga salitang hindi itinuturo: {0}"
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",

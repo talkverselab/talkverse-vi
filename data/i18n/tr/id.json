@@ -658,7 +658,8 @@
 "예: Alex": "contoh: Alex",
 "영상은 한국어로 나옵니다": "Videonya berbahasa Korea",
 "매달 자동 갱신 · 언제든 해지": "Diperpanjang otomatis setiap bulan · Batalkan kapan saja",
-"매년 자동 갱신 · 언제든 해지": "Diperpanjang otomatis setiap tahun · Batalkan kapan saja"
+"매년 자동 갱신 · 언제든 해지": "Diperpanjang otomatis setiap tahun · Batalkan kapan saja",
+"가르치지 않는 말 {0}개": "Kata yang tidak diajarkan: {0}"
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",
