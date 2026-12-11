@@ -98,7 +98,7 @@ class _ToneDrillHubScreenState extends State<ToneDrillHubScreen> {
         foregroundColor: AppTheme.ink,
         surfaceTintColor: Colors.transparent,
         elevation: 0,
-        title: const Text('성조연습', style: TextStyle(color: AppTheme.ink, fontSize: 17, fontWeight: FontWeight.w800)),
+        title: const FittedBox(fit: BoxFit.scaleDown, alignment: Alignment.centerLeft, child: Text('성조연습', style: TextStyle(color: AppTheme.ink, fontSize: 17, fontWeight: FontWeight.w800))),
         actions: const [Padding(padding: EdgeInsets.only(right: 14), child: Center(child: DialectToggle()))],
       ),
       body: d == null

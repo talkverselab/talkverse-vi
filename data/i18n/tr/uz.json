@@ -658,7 +658,8 @@
 "영상은 한국어로 나옵니다": "Video koreys tilida",
 "매달 자동 갱신 · 언제든 해지": "Har oy avtomatik yangilanadi · Istalgan vaqtda bekor qilish mumkin",
 "매년 자동 갱신 · 언제든 해지": "Har yili avtomatik yangilanadi · Istalgan vaqtda bekor qilish mumkin",
-"가르치지 않는 말 {0}개": "O‘rgatilmaydigan so‘zlar: {0}"
+"가르치지 않는 말 {0}개": "O‘rgatilmaydigan so‘zlar: {0}",
+"고르기": "Tanlash"
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",

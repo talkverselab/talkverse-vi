@@ -208,7 +208,11 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
             valueListenable: AppPrefs.showRead,
             builder: (context, on, _) => TextButton(
               onPressed: AppPrefs.toggleShowRead,
-              child: Text('독음', style: TextStyle(color: on ? AppTheme.accent : AppTheme.muted, fontWeight: FontWeight.w700)),
+              // 번역이 길면(영어 「Pronunciation guide」) 제목을 밀어내지 않게 폭을 묶고 두 줄까지.
+              child: ConstrainedBox(
+                constraints: const BoxConstraints(maxWidth: 96),
+                child: Text('독음', maxLines: 2, textAlign: TextAlign.center, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: 12.5, height: 1.1, color: on ? AppTheme.accent : AppTheme.muted, fontWeight: FontWeight.w700)),
+              ),
             ),
           ),
         ],

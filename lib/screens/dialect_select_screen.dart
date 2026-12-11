@@ -182,8 +182,10 @@ class _RegionCard extends StatelessWidget {
                     ),
                   ),
                   const SizedBox(height: 8),
-                  Text(
+                  // 도시 이름은 한 줄로 줄여 맞춘다(작은 폰·큰 글자에서 「Ho Chi Minh City」가 두 줄이 되어 카드 아래가 넘쳤음)
+                  FittedBox(fit: BoxFit.scaleDown, alignment: Alignment.centerLeft, child: Text(
                     city,
+                    maxLines: 1,
                     style: TextStyle(
                       color: AppTheme.ink,
                       fontSize: 30,
@@ -195,11 +197,11 @@ class _RegionCard extends StatelessWidget {
                         ),
                       ],
                     ),
-                  ),
+                  )),
                   const Spacer(),
                   Row(
                     children: [
-                      Container(
+                      Flexible(child: Container(
                         padding: const EdgeInsets.symmetric(
                           horizontal: 12,
                           vertical: 6,
@@ -216,9 +218,10 @@ class _RegionCard extends StatelessWidget {
                             fontWeight: FontWeight.w800,
                           ),
                         ),
-                      ),
+                      )),
+                      const SizedBox(width: 8),
                       const Spacer(),
-                      Container(
+                      Flexible(child: FittedBox(fit: BoxFit.scaleDown, child: Container(
                         padding: const EdgeInsets.symmetric(
                           horizontal: 14,
                           vertical: 8,
@@ -227,10 +230,12 @@ class _RegionCard extends StatelessWidget {
                           color: accent,
                           borderRadius: BorderRadius.circular(14),
                         ),
+                        // 「선택」은 번역에서 「Optional(任意)」로 옮겨져 「고르기」로 바꿈. 좁은 폰·큰 글자에서 넘치지 않게 줄여 맞춘다.
                         child: const Row(
+                          mainAxisSize: MainAxisSize.min,
                           children: [
                             Text(
-                              '선택',
+                              '고르기',
                               style: TextStyle(
                                 color: Colors.white,
                                 fontSize: 14,
@@ -245,7 +250,7 @@ class _RegionCard extends StatelessWidget {
                             ),
                           ],
                         ),
-                      ),
+                      ))),
                     ],
                   ),
                 ],

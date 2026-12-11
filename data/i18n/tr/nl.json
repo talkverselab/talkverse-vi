@@ -659,7 +659,8 @@
 "영상은 한국어로 나옵니다": "De video is in het Koreaans",
 "매달 자동 갱신 · 언제든 해지": "Wordt elke maand automatisch verlengd · Altijd opzegbaar",
 "매년 자동 갱신 · 언제든 해지": "Wordt elk jaar automatisch verlengd · Altijd opzegbaar",
-"가르치지 않는 말 {0}개": "Niet onderwezen woorden: {0}"
+"가르치지 않는 말 {0}개": "Niet onderwezen woorden: {0}",
+"고르기": "Kiezen"
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",

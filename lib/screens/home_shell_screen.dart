@@ -91,6 +91,32 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
       surfaceTintColor: Colors.transparent,
       elevation: 0,
       centerTitle: false,
+      // 통합 앱에서만: 맨 위 왼쪽 단추 → Talkverse 언어 고르기(모든 탭에서 같은 자리, 프로필의 줄은 그대로)
+      leadingWidth: Embed.onSwitchLanguage != null ? 52 : null,
+      leading: Embed.onSwitchLanguage == null
+          ? null
+          : Padding(
+              padding: const EdgeInsets.only(left: 12),
+              child: Center(
+                child: Tooltip(
+                  message: UiLang.tr('다른 언어 배우기'),
+                  child: Material(
+                    key: const ValueKey('switch-language'),
+                    color: AppTheme.ink,
+                    borderRadius: BorderRadius.circular(9),
+                    child: InkWell(
+                      borderRadius: BorderRadius.circular(9),
+                      onTap: Embed.onSwitchLanguage,
+                      child: const SizedBox(
+                        width: 34,
+                        height: 34,
+                        child: Icon(Icons.apps_rounded, size: 20, color: Colors.white),
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+            ),
       title: Row(
         mainAxisSize: MainAxisSize.min,
         children: [
@@ -144,7 +170,10 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
         backgroundColor: AppTheme.washed,
         appBar: appBar,
         body: stack,
-        bottomNavigationBar: NavigationBar(
+        // 하단 탭 이름은 큰 글자에서 세 줄로 넘어가 잘렸다(「설정 및 프로필」) → 탭 줄만 글자 배율을 1.1 까지로 묶는다(글자 크기·색은 테마 그대로).
+        bottomNavigationBar: MediaQuery(
+          data: MediaQuery.of(context).copyWith(textScaler: MediaQuery.textScalerOf(context).clamp(maxScaleFactor: 1.1)),
+          child: NavigationBar(
           backgroundColor: AppTheme.paper,
           indicatorColor: AppTheme.green,
           selectedIndex: _tab,
@@ -157,7 +186,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
                 label: UiLang.tr(t.$3),
               ),
           ],
-        ),
+        )),
       );
     }
     // 넓은 화면(아이패드·태블릿·폴드 펼침): 레일 + 왼쪽 칸(탭 목록) | 오른쪽 칸(연 화면)

@@ -659,7 +659,8 @@
 "영상은 한국어로 나옵니다": "Il video è in coreano",
 "매달 자동 갱신 · 언제든 해지": "Si rinnova automaticamente ogni mese · Disdici quando vuoi",
 "매년 자동 갱신 · 언제든 해지": "Si rinnova automaticamente ogni anno · Disdici quando vuoi",
-"가르치지 않는 말 {0}개": "Parole non insegnate: {0}"
+"가르치지 않는 말 {0}개": "Parole non insegnate: {0}",
+"고르기": "Scegli"
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",

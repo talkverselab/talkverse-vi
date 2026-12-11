@@ -117,15 +117,21 @@ class AchievementPane extends StatelessWidget {
           const SizedBox(height: 18),
           Text('배지 ${s.earned} / ${s.badges.length}', style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppTheme.muted)),
           const SizedBox(height: 8),
-          GridView.count(
-            crossAxisCount: MediaQuery.sizeOf(context).width > 560 ? 5 : 4,
-            shrinkWrap: true,
-            physics: const NeverScrollableScrollPhysics(),
-            mainAxisSpacing: 8,
-            crossAxisSpacing: 8,
-            childAspectRatio: 0.82,
-            children: [for (final b in s.badges) _badge(context, b)],
-          ),
+          // 칸 수는 화면 전체가 아니라 이 칸의 너비로 정한다(아이패드 왼쪽 칸에서 5칸이 되어 넘쳤음).
+          // 높이는 글자 크기를 따라 늘린다(그림 26 + 두 줄 이름).
+          LayoutBuilder(builder: (context, c) {
+            final ts = MediaQuery.textScalerOf(context);
+            return GridView.count(
+              crossAxisCount: c.maxWidth > 560 ? 5 : 4,
+              shrinkWrap: true,
+              physics: const NeverScrollableScrollPhysics(),
+              mainAxisSpacing: 8,
+              crossAxisSpacing: 8,
+              childAspectRatio: ((c.maxWidth - 8 * ((c.maxWidth > 560 ? 5 : 4) - 1)) / (c.maxWidth > 560 ? 5 : 4)) /
+                  (30 + ts.scale(34) + ts.scale(10.5) * 1.4 * 2),
+              children: [for (final b in s.badges) _badge(context, b)],
+            );
+          }),
         ]);
       });
 

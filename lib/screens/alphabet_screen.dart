@@ -1,3 +1,4 @@
+import 'dart:math' as math;
 import '../services/achievements.dart';
 import 'package:audioplayers/audioplayers.dart';
 import 'package:flutter/material.dart' hide Text;
@@ -120,12 +121,18 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
     return Scaffold(
       backgroundColor: AppTheme.card,
       appBar: AppBar(
-        title: const Text('글자와 발음', style: TextStyle(fontWeight: FontWeight.w800, letterSpacing: -0.4)),
+        // 영어 등 긴 말에서 오른쪽 남부/북부 단추에 가려 잘리지 않게 줄여 맞춘다.
+        title: const FittedBox(fit: BoxFit.scaleDown, alignment: Alignment.centerLeft, child: Text('글자와 발음', style: TextStyle(fontWeight: FontWeight.w800, letterSpacing: -0.4))),
         actions: [
           Padding(
             padding: const EdgeInsets.only(right: 10),
             child: SegmentedButton<bool>(
-              style: const ButtonStyle(visualDensity: VisualDensity.compact),
+              style: const ButtonStyle(
+                visualDensity: VisualDensity(horizontal: -4, vertical: -3),
+                tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                padding: WidgetStatePropertyAll(EdgeInsets.symmetric(horizontal: 8)),
+                textStyle: WidgetStatePropertyAll(TextStyle(fontSize: 12, fontWeight: FontWeight.w700)),
+              ),
               segments: const [ButtonSegment(value: true, label: Text('남부')), ButtonSegment(value: false, label: Text('북부'))],
               selected: {_south},
               showSelectedIcon: false,
@@ -171,7 +178,7 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
                             ),
                             child: Column(children: [
                               Text('$id단계', style: TextStyle(fontSize: 11, fontWeight: FontWeight.w800, color: _step == id ? AppTheme.accentInk : AppTheme.muted)),
-                              Text(label, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: 12.5, fontWeight: FontWeight.w700, color: _step == id ? AppTheme.accentInk : AppTheme.ink2)),
+                              Text(label, maxLines: 2, textAlign: TextAlign.center, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: 12.5, height: 1.15, fontWeight: FontWeight.w700, color: _step == id ? AppTheme.accentInk : AppTheme.ink2)),
                             ]),
                           ),
                         ),
@@ -353,7 +360,8 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
                 for (var k = 0; k < depth; k++)
                   Padding(
                     padding: const EdgeInsets.only(bottom: 4),
-                    child: SizedBox(width: double.infinity, height: 42, child: k < ws.length ? _chip(ws[k], dense: true) : null),
+                    // 칸 높이는 글자 크기를 따라 늘린다(큰 글자에서 아래가 9px 넘쳤음)
+                    child: SizedBox(width: double.infinity, height: math.max(42, 12 + MediaQuery.textScalerOf(context).scale(13.5 * 1.35 + 9.5 * 1.45)), child: k < ws.length ? _chip(ws[k], dense: true) : null),
                   ),
               ]),
             ),
