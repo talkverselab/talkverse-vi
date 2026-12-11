@@ -92,6 +92,18 @@ def prompt(ep, cuts, part):
             + chat +
             f"장면: {ep.get('scene_f', ep['scene']) if F else ep['scene']}\n등장: {cast}\n" + '\n'.join(lines))
 
+def rules(ep, ref):
+    """12-11 uk 리뷰(38편 중 25편 다시): 뒤쪽 컷에서 방 벽색·이불 무늬·커튼, 바지·신발 색, 머리 모양이 바뀌고 인형·모자가 생김 → 편마다 못 박는다."""
+    common = ('\n모든 컷에서 같게: 두 사람의 얼굴·머리 모양·옷·바지·신발 색, 장소의 벽 색·가구·소품. '
+              '설정에 없는 인형·봉제 소품·모자를 넣지 말 것. 누운 자세·이불 덮기·얼굴만 크게 잡은 근접 컷 없이, 앉거나 선 모습 전신.')
+    if ep.get('place') == 'chat' and not ref:
+        return common + ('\n왼쪽 A 침실(모든 컷 똑같이): 베이지색 벽, 뒤쪽 창에 파란 커튼과 밤하늘, 나무 침대에 남색 바탕·노란 별 무늬 이불, A 는 침대 가장자리에 앉아 있음.'
+                         '\n오른쪽 B 거실(모든 컷 똑같이): 따뜻한 베이지 벽, 초록 소파에 노란 쿠션 두 개, 뒤에 나무 책장과 화분, B 는 소파에 앉아 있음.'
+                         '\n두 사람은 늘 각자 칸에만 — 한 칸에 둘이 같이 있지 않음.\n')
+    if ep.get('place') == 'chat':
+        return common + '\n두 사람은 늘 각자 칸에만(왼쪽 A 침실·오른쪽 B 거실) — 한 칸에 둘이 같이 있지 않음.\n'
+    return common + '\n'
+
 def imgs_ready(c, want):
     srcs = c.ev("(()=>{const r=[...document.querySelectorAll('.response-content-markdown')];const e=r[r.length-1];if(!e)return [];return [...e.closest('[class*=message],[class*=response]')?.querySelectorAll('img')||e.querySelectorAll('img')].map(i=>i.src)})()") or []
     busy = c.ev("!![...document.querySelectorAll('button')].find(e=>(e.getAttribute('aria-label')||'')==='응답 중지')")
@@ -136,11 +148,13 @@ def do(eid):
         if part > len(cuts) + 2: print('FAIL', ep['id'], '요청 횟수 초과', flush=True); return False
         chunk = miss[:N]
         pf = os.path.join(ROOT, 'data/review/dialogues', f"{ep['id']}_scene{part}_prompt.md")
-        c1 = os.path.join(out, 'cut1.jpg')
-        ref = os.path.exists(c1) and all(n != 1 for n, _ in chunk)  # 12-11 한국어 세션 방식: 둘째 요청부터 이 편 컷1 을 첨부(인물 이어짐)
-        body = prompt(ep, chunk, part)
+        # 참고 그림 = 이 편에 남아 있는 가장 앞 컷(uk 리뷰 통과분 — 다시 그릴 컷은 지워 둔다). 12-11 uk: 컷1 이 REDO 인 편도 있어 컷1 고정이 아님
+        keep = sorted((int(m.group(1)) for f in os.listdir(out) if (m := re.match(r'cut(\d+)\.jpg$', f))))
+        c1 = os.path.join(out, f'cut{keep[0]}.jpg') if keep else ''
+        ref = bool(keep)
+        body = prompt(ep, chunk, part) + rules(ep, ref)
         if ref:
-            body += ('\n마지막 첨부 그림은 이 편의 컷1 이다. 같은 사람(얼굴·머리 모양·머리색·옷 색)과 같은 장소로 그릴 것 — 사람을 바꾸지 말 것.'
+            body += (f'\n마지막 첨부 그림은 이 편의 컷{keep[0]} 이다. 방(벽 색·창·커튼·이불 무늬·가구 배치)과 사람(얼굴·머리 모양·옷·바지·신발 색)을 이 그림과 똑같이 — 바꾸지 말 것.'
                      '\n컷마다 한 장의 그림(여러 그림을 한 장에 이어 붙인 모음·작은 인물 여럿 금지). 십자 표시·국기·글자 없음.\n')
         open(pf, 'w', encoding='utf-8').write(body)
         c = g.CDP(g.tab(tab)); c.call('Page.bringToFront')

@@ -18,6 +18,7 @@ import 'package:vietnamese_universe/screens/tone_drill_screen.dart';
 import 'package:vietnamese_universe/widgets/episode_play_pane.dart';
 
 const _lang = String.fromEnvironment('AUDIT_LANG', defaultValue: 'ko');
+const _open = String.fromEnvironment('STORE_OPEN'); // 아이패드 홈: 오른쪽 칸에 이 단계(L1·L3)의 편 목록을 열어 둔 채로(uk 12-11)
 const _ep = String.fromEnvironment('STORE_EP', defaultValue: 'r1_cafe_s1');
 
 void main() {
@@ -61,6 +62,10 @@ void main() {
     await wait(t, _lang == 'ko' ? 2000 : 8000);
     await t.pumpWidget(MaterialApp(debugShowCheckedModeBanner: false, navigatorKey: navKey, theme: AppTheme.light(), home: const HomeShellScreen()));
     await wait(t, 3000);
+    if (_open.isNotEmpty) {
+      await t.tap(find.byKey(ValueKey('home-$_open')));
+      await wait(t, 3000);
+    }
     await shot(t, '1_home');
 
     final eps = await DialogueRepository.fresh.load();
