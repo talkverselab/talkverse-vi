@@ -6,6 +6,17 @@
 import re, sys, time
 import os
 sys.path.insert(0, '/Users/talkverse/Hanja/tools'); import grok_cdp as g
+
+# 12-11 병렬: --tab id:<CDP 탭 id> 면 그 탭 하나만(창 여러 개로 동시에 그리기)
+_tab0 = g.tab
+def _tab_by_id(frag):
+    if frag.startswith('id:'):
+        for t in g.tabs():
+            if t['id'] == frag[3:]:
+                return t
+        raise SystemExit('탭 없음: %s' % frag)
+    return _tab0(frag)
+g.tab = _tab_by_id
 g.BASE = 'http://127.0.0.1:' + os.environ.get('GROK_CDP_PORT', '9226')  # 이 세션 전용 Chrome(프로필 ~/chrome-grok-vi, 사용자 지시 2026-11-02) — 공용 9222 를 쓰려면 GROK_CDP_PORT=9222
 
 a = sys.argv[1:]

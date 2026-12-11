@@ -5,6 +5,17 @@
 16턴 편은 8컷 = 요청 2번. 이미 컷 파일이 있으면 건너뛴다. 사용자 지시 2026-11-03 "대화 컷그림도 요청해"."""
 import base64, glob, json, os, re, subprocess, sys, time
 sys.path.insert(0, '/Users/talkverse/Hanja/tools'); import grok_cdp as g
+
+# 12-11 병렬: --tab id:<CDP 탭 id> 면 그 탭 하나만(창 여러 개로 동시에 그리기)
+_tab0 = g.tab
+def _tab_by_id(frag):
+    if frag.startswith('id:'):
+        for t in g.tabs():
+            if t['id'] == frag[3:]:
+                return t
+        raise SystemExit('탭 없음: %s' % frag)
+    return _tab0(frag)
+g.tab = _tab_by_id
 g.BASE = 'http://127.0.0.1:' + os.environ.get('GROK_CDP_PORT', '9226')
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ART = os.path.expanduser('~/talkverse/vi-art')
@@ -116,17 +127,21 @@ def do(eid):
     out = os.path.join(ART, 'talkverse_art/scene/vi', ep['id'] + ('_f' if FEMALE else ''))
     os.makedirs(out, exist_ok=True)
     N = int(os.environ.get('SCENE_CHUNK', '1'))  # 2026-11-18 오후: 「빠른」이 4장 요청에 1장만 그려 → 요청당 1컷(환경변수로 4·6 가능)
-    for part, k in enumerate(range(0, len(cuts), N), 1):
-        chunk = cuts[k:k + N]
-        if all(os.path.exists(os.path.join(out, f'cut{n}.jpg')) for n, _ in chunk):
-            print('SKIP', ep['id'], part, flush=True); continue
+    # 12-11 사용자 「한번에 4컷 6컷 요청해」: 아직 없는 컷만 모아 N 장씩 — 덜 오면 온 만큼 저장하고 남은 컷을 다시 요청
+    part = 0
+    while True:
+        miss = [x for x in cuts if not os.path.exists(os.path.join(out, f'cut{x[0]}.jpg'))]
+        if not miss: break
+        part += 1
+        if part > len(cuts) + 2: print('FAIL', ep['id'], '요청 횟수 초과', flush=True); return False
+        chunk = miss[:N]
         pf = os.path.join(ROOT, 'data/review/dialogues', f"{ep['id']}_scene{part}_prompt.md")
         c1 = os.path.join(out, 'cut1.jpg')
         ref = os.path.exists(c1) and all(n != 1 for n, _ in chunk)  # 12-11 한국어 세션 방식: 둘째 요청부터 이 편 컷1 을 첨부(인물 이어짐)
         body = prompt(ep, chunk, part)
         if ref:
             body += ('\n마지막 첨부 그림은 이 편의 컷1 이다. 같은 사람(얼굴·머리 모양·머리색·옷 색)과 같은 장소로 그릴 것 — 사람을 바꾸지 말 것.'
-                     '\n한 장면 한 장의 그림만(여러 그림을 이어 붙인 모음·작은 인물 여럿 금지). 십자 표시·국기·글자 없음.\n')
+                     '\n컷마다 한 장의 그림(여러 그림을 한 장에 이어 붙인 모음·작은 인물 여럿 금지). 십자 표시·국기·글자 없음.\n')
         open(pf, 'w', encoding='utf-8').write(body)
         c = g.CDP(g.tab(tab)); c.call('Page.bringToFront')
         before = set() if fetch_only else set(last_imgs(c))
@@ -157,8 +172,11 @@ def do(eid):
             if idle >= 5: break
             time.sleep(15)
         print(ep['id'], part, 'imgs', len(new), flush=True)
+        if not new:
+            print('FAIL', ep['id'], part, '그림 수 부족', 0, flush=True); return False
         if len(new) < len(chunk):
-            print('FAIL', ep['id'], part, '그림 수 부족', len(new), flush=True); return False
+            print('PARTIAL', ep['id'], part, len(new), '/', len(chunk), flush=True)
+            chunk = chunk[:len(new)]
         for (n, _), url in zip(chunk, new[:len(chunk)]):
             b = fetch_b64(c, url)
             if not b: print('FAIL 받기', url[:80]); return False
