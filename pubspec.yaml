@@ -48,16 +48,6 @@ dev_dependencies:
   # Launcher icons
   flutter_launcher_icons: ^0.14.1
 
-# 앱 아이콘: daydream 연두(#C7FFD6) 배경 + 다크 말풍선 + 흰 "Vt"
-# (branding/icons/A-vietnamese.svg → tool/make_icon_vi.py 로 PNG 생성)
-flutter_launcher_icons:
-  android: true
-  ios: true
-  image_path: "assets/icon/vi_icon.png"
-  adaptive_icon_background: "#C7FFD6"
-  adaptive_icon_foreground: "assets/icon/vi_icon_fg.png"
-  remove_alpha_ios: true
-
 flutter:
   uses-material-design: true
 
@@ -130,7 +120,6 @@ flutter:
     - assets/audio/south/male/
     # 브랜딩 이미지 / 아이콘
     - assets/images/
-    - assets/icon/
     # 캐릭터/무기 스프라이트 (GPT 생성 → tool/import_assets3.py로 슬라이스)
     - assets/character/
     - assets/weapons/
