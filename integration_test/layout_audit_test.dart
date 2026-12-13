@@ -5,6 +5,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:integration_test/integration_test.dart';
+import 'package:vietnamese_universe/core/display_feature_inset.dart';
 import 'package:vietnamese_universe/core/app_prefs.dart';
 import 'package:vietnamese_universe/core/embed_env.dart';
 import 'package:vietnamese_universe/core/theme.dart';
@@ -103,9 +104,12 @@ void main() {
     await t.pumpWidget(MaterialApp(
       navigatorKey: navKey,
       theme: AppTheme.light(),
-      builder: (c, child) => MediaQuery(
-        data: MediaQuery.of(c).copyWith(textScaler: TextScaler.linear(sc)),
-        child: child!,
+      // 앱(embed.dart)과 같은 맨 바깥 틀 — 두 화면 기기·좌우 시스템 여백
+      builder: (c, child) => DisplayFeatureInset(
+        child: MediaQuery(
+          data: MediaQuery.of(c).copyWith(textScaler: TextScaler.linear(sc)),
+          child: child!,
+        ),
       ),
       home: const HomeShellScreen(),
     ));
