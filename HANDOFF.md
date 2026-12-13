@@ -1,6 +1,9 @@
 ## 2026-12-13 — 외부 앱 리뷰 수정 끝(uk 빌드 38 재료)(다음 세션은 여기부터)
 - uk 가 넘긴 외부 리뷰(RELAY_from_uk_20261213.md) vi 항목 전부 고침 3b89e4ac: 구매·복원 예외(복원 30초 제한)·영수증 400 만 버림·기한 남은 것만 복원 알림·이용 기록 로그인 때만(로그아웃·탈퇴 때 비움)·결제창 닫기 단추/「설정」/상품 없으면 구매 단추 숨김/숨긴 묶음 줄 조건부·하단 탭 ~70pt 흰 띠(탭 줄 MediaQuery 복사로 위쪽 여백이 다시 들어감)·두 화면 기기 여백(lib/core/display_feature_inset.dart, MaterialApp.builder)·복습 「단어 · 플래시카드」·성조연습 「완료 n/m」 오른쪽 고정. TV-iPhone 시뮬레이터 확인.
 - 새 문구 번역 20개 언어 추가 → 서버 원고 rev 72. uk 가 공용 usage_log 원본도 이 판으로 바꿈.
+- 듀오 가림 2차 56b85532: TV-Duo 는 displayFeatures 없이 padding.right 84 → 맨 바깥 틀이 좌우 시스템 여백을 지킴. layout_audit_test 도 같은 틀로 감쌈. 듀오 촬영은 simctl screenshot --display=primary.
+- 안드로이드 빌드 도구 Gradle 9.3.1·AGP 9.1.1·Kotlin 2.4.0(Flutter 3.50.1 요구, lo 본보기). 앱 안 APK 설치(REQUEST_INSTALL_PACKAGES·FileProvider·installApk·update_service/screen) 뺌, 릴리스 키 없으면 빌드 멈춤(디버그 서명으로 안 떨어짐). **로컬 빌드 261** https://apps.talkverse.uk/qPapz/1377 (PC 백업 함). CI Release APK 는 아직 옛 Gradle 기준이라 이 커밋은 [skip ci].
+- L0 상황 지도: vi 는 이미 그림 지도(home_map.jpg, 장소 8·묶음 19). 핀 44pt 이상·이름표 칸을 지도 폭 23% 로(겹침 없음). 확인 컷 integration_test/l0_map_test.dart.
 - 통합 앱 빌드 38 은 uk 가 한다. 아래 12-11 밤의 남은 일(로컬 모델 장면 그림 등)은 그대로.
 
 ## 2026-12-11 밤 — 회화 장면 그림 Grok 멈춤(사용자 「그만작업하고 나중에 로컬로 돌리자」)(다음 세션은 여기부터)

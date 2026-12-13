@@ -118,7 +118,9 @@ class _MapCanvas extends StatelessWidget {
         clipBehavior: Clip.antiAlias,
         decoration: BoxDecoration(borderRadius: BorderRadius.circular(AppTheme.rXl), border: Border.all(color: AppTheme.line), boxShadow: AppTheme.shadow),
         child: LayoutBuilder(builder: (context, c) {
-          final pin = (c.maxWidth / 11).clamp(34.0, 64.0);
+          // 핀은 누르기 좋게 44pt 이상(외부 리뷰 12-13). 이름표 칸은 이웃 핀 간격(지도 폭의 23%)을 넘지 않게 — 좁은 화면에서 이름표가 겹치지 않음
+          final pin = (c.maxWidth / 11).clamp(44.0, 64.0);
+          final slot = (pin * 2.6).clamp(pin, (c.maxWidth * 0.23).clamp(pin, double.infinity));
           return ValueListenableBuilder<Set<String>>(
             valueListenable: AppPrefs.doneEpisodes,
             builder: (context, done, _) => Stack(children: [
@@ -129,8 +131,8 @@ class _MapCanvas extends StatelessWidget {
               for (final p in places)
                 Positioned(
                   // 이름표가 두 줄까지 들어가는 폭(핀의 2.6배)을 주고, 지도 밖으로 나가지 않게 당긴다
-                  left: (p.x * c.maxWidth - pin * 1.3).clamp(0.0, (c.maxWidth - pin * 2.6).clamp(0.0, double.infinity)),
-                  width: pin * 2.6,
+                  left: (p.x * c.maxWidth - slot / 2).clamp(0.0, (c.maxWidth - slot).clamp(0.0, double.infinity)),
+                  width: slot,
                   top: p.y * c.maxHeight - pin * 1.25,
                   child: _Pin(place: p, size: pin, on: p.id == selected, done: doneCount?[p.id] ?? p.episodes.where(done.contains).length, onTap: () => onTap(p)),
                 ),
@@ -201,6 +203,7 @@ class _Pin extends StatelessWidget {
               padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
               decoration: BoxDecoration(color: AppTheme.paper.withValues(alpha: 0.92), borderRadius: BorderRadius.circular(10)),
               constraints: BoxConstraints(maxWidth: size * 2.6),
+              // 칸이 좁으면 칸 폭 안에서 두 줄로 줄인다(바깥 Positioned 폭이 상한)
               child: Text(place.name, maxLines: 2, textAlign: TextAlign.center, style: TextStyle(fontSize: (size * 0.24).clamp(10.0, 13.0), height: 1.15, fontWeight: FontWeight.w800, color: color)),
             ),
           ]),
