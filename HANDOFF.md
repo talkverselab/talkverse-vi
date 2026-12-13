@@ -9,7 +9,7 @@
 ## 2026-12-13 밤 — 토크버스 필수 회화 5편(숨김, 그림 대기)
 - 원고: 한국어앱 5편을 북부·남부 L1 낱말로 다시 씀 → 제미나이 검수(자동 모드) 확정. data/newdlg/TV/(gemini_review_20261213.txt = 베트남어 정본, tv_meta.txt = 한국어 뜻·감정·화자), 변환 tools/tv_to_app_vi.py → assets/data/dialogues/*/R1/essential/tv_01~05.json.
 - 앱: 편 파일의 "series": "토크버스 필수 회화" 태그만 보고 그 단계 주제 목록 맨 위 「⭐ 토크버스 필수 회화」 줄 + 편 카드 붉은 「★ 필수」 뱃지(dialogue_home_screen.dart kEssential·EssentialBadge). 새 편은 서버 원고만 올리면 붙는다(한국어앱과 같은 방식, 사용자 뜻).
-- 숨김: index.json hidden 에 5편. 그림이 오면(uk 리뷰 뒤, ~/talkverse/READY/vi_tv_scene_20261213/) 장면 컷 붙이고 hidden 에서 빼서 script_publish(새 빌드 불필요). 빌드 262·서버 rev 73 에 들어 있음.
+- 2026-12-14 06:50 그림 37컷 게시(vi-art 1ea1aaf5a, uk R2) → 숨김 풀고 서버 원고 rev 74. 남은 것: 1편 13번 남자판 북부 음성 재녹음(uk 가 GB10 태국어 뒤 redo_13m.sh) → audio_vin.json 커밋.
 - 1편 화자 넷: C·D 손님(턴 male=true), 음성 cast C man_y·D man_m.
 - 음성: 남부 vbee 올림(e5ca3178). 북부 MOSS 는 GB10 ~/tts_work/vi_moss1213/run_gb10.sh — uk 가 중국어 다음에 건다.
 
