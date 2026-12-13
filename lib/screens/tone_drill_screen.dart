@@ -173,8 +173,8 @@ class _ToneDrillHubScreenState extends State<ToneDrillHubScreen> {
         child: all ? const Icon(Icons.check, color: AppTheme.langVi) : const Text('💬', style: TextStyle(fontSize: 18)),
       ),
       title: Text('${p.title} · ${ws.length}개', style: const TextStyle(fontWeight: FontWeight.w800, color: AppTheme.ink)),
-      subtitle: Text('${ws.take(3).map((w) => w.vi).join(' · ')} …  완료 $done/${ws.length}', maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 12)),
-      trailing: const Icon(Icons.chevron_right),
+      subtitle: Text('${ws.take(3).map((w) => w.vi).join(' · ')} …', maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 12)),
+      trailing: _trail(done, ws.length),
       onTap: () => _open(TonePhraseScreen(set: p)),
     );
   }
@@ -195,8 +195,8 @@ class _ToneDrillHubScreenState extends State<ToneDrillHubScreen> {
         child: all ? const Icon(Icons.check, color: AppTheme.langVi) : Text('$t··', style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w800, color: AppTheme.ink)),
       ),
       title: Text('앞 음절 ${kToneNames[t]} · ${ws.length}개', style: const TextStyle(fontWeight: FontWeight.w800, color: AppTheme.ink)),
-      subtitle: Text('${ws.take(3).map((w) => w.vi).join(' · ')} …  완료 $done/${ws.length}', maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 12)),
-      trailing: const Icon(Icons.chevron_right),
+      subtitle: Text('${ws.take(3).map((w) => w.vi).join(' · ')} …', maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 12)),
+      trailing: _trail(done, ws.length),
       onTap: () => _open(TonePhraseScreen(set: DrillPhraseSet('세 음절 · 앞 ${kToneNames[t]}', p.rounds), unit: '말')),
     );
   }
@@ -221,12 +221,18 @@ class _ToneDrillHubScreenState extends State<ToneDrillHubScreen> {
         child: all ? const Icon(Icons.check, color: AppTheme.langVi) : Text('${c.first}·${c.second}', style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w800, color: AppTheme.ink)),
       ),
       title: Text(comboName(c.cell), style: const TextStyle(fontWeight: FontWeight.w800, color: AppTheme.ink)),
-      subtitle: Text('${reading == null ? '' : '$reading\n'}${ws.take(4).map((w) => w.vi).join(' · ')}${ws.length > 4 ? ' …' : ''}  완료 $done/${ws.length}', style: const TextStyle(fontSize: 12)),
+      subtitle: Text('${reading == null ? '' : '$reading\n'}${ws.take(4).map((w) => w.vi).join(' · ')}${ws.length > 4 ? ' …' : ''}', style: const TextStyle(fontSize: 12)),
       isThreeLine: reading != null,
-      trailing: const Icon(Icons.chevron_right),
+      trailing: _trail(done, ws.length),
       onTap: () => _open(ToneComboScreen(combo: c)),
     );
   }
+
+  // 「완료 0/12」는 오른쪽에 고정 — 글자 사이에서 줄이 바뀌지 않게
+  Widget _trail(int done, int n) => Row(mainAxisSize: MainAxisSize.min, children: [
+        Text('완료 $done/$n', maxLines: 1, softWrap: false, style: const TextStyle(fontSize: 12, color: AppTheme.muted, fontWeight: FontWeight.w700)),
+        const Icon(Icons.chevron_right),
+      ]);
 }
 
 // 판정은 참고용 — 빨강·「다시」 없이.
@@ -825,4 +831,5 @@ class _SentPainter extends CustomPainter {
 
   @override
   bool shouldRepaint(covariant _SentPainter o) => o.mine != mine || o.ref != ref;
+
 }

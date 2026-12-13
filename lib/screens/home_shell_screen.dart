@@ -171,8 +171,9 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
         appBar: appBar,
         body: stack,
         // 하단 탭 이름은 큰 글자에서 세 줄로 넘어가 잘렸다(「설정 및 프로필」) → 탭 줄만 글자 배율을 1.1 까지로 묶는다(글자 크기·색은 테마 그대로).
-        bottomNavigationBar: MediaQuery(
-          data: MediaQuery.of(context).copyWith(textScaler: MediaQuery.textScalerOf(context).clamp(maxScaleFactor: 1.1)),
+        // 바깥 MediaQuery 를 통째로 복사하면 스캐폴드가 지운 위쪽 여백(상태 표시줄)이 탭 줄에 다시 들어가 목록 아래 ~70pt 흰 띠가 생겼다 → 탭 자리 안쪽 값에 글자 배율만 묶는다
+        bottomNavigationBar: MediaQuery.withClampedTextScaling(
+          maxScaleFactor: 1.1,
           child: NavigationBar(
           backgroundColor: AppTheme.paper,
           indicatorColor: AppTheme.green,
@@ -665,7 +666,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  'VOCAB · FLASHCARD',
+                  '단어 · 플래시카드',
                   style: AppTheme.monoLabel(
                     size: 10.5,
                     color: AppTheme.ink.withValues(alpha: 0.7),

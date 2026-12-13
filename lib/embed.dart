@@ -1,4 +1,5 @@
 import 'services/usage.dart';
+import 'core/display_feature_inset.dart';
 import 'dart:io';
 import 'dart:ui' show PlatformDispatcher;
 
@@ -97,6 +98,8 @@ class TalkverseApp extends StatelessWidget {
         debugShowCheckedModeBanner: false,
         theme: AppTheme.light(),
         themeMode: ThemeMode.light,
+        // 두 화면 기기(듀오) 가림 — 모든 화면 공통 여백(외부 리뷰 12-13)
+        builder: (context, child) => DisplayFeatureInset(child: child ?? const SizedBox.shrink()),
         // 흐름(단독 앱, 12-08 전 언어 통일): (처음) 내려받기 → 화면 언어 → 방언 → 홈. 로그인은 프로필에서만.
         // 통합 앱 안에서는 예전대로 스플래시 → 방언 → 홈.
         home: (syncFirst && !SyncScreen.done)
