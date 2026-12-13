@@ -1,3 +1,8 @@
+## 2026-12-13 — 외부 앱 리뷰 수정 끝(uk 빌드 38 재료)(다음 세션은 여기부터)
+- uk 가 넘긴 외부 리뷰(RELAY_from_uk_20261213.md) vi 항목 전부 고침 3b89e4ac: 구매·복원 예외(복원 30초 제한)·영수증 400 만 버림·기한 남은 것만 복원 알림·이용 기록 로그인 때만(로그아웃·탈퇴 때 비움)·결제창 닫기 단추/「설정」/상품 없으면 구매 단추 숨김/숨긴 묶음 줄 조건부·하단 탭 ~70pt 흰 띠(탭 줄 MediaQuery 복사로 위쪽 여백이 다시 들어감)·두 화면 기기 여백(lib/core/display_feature_inset.dart, MaterialApp.builder)·복습 「단어 · 플래시카드」·성조연습 「완료 n/m」 오른쪽 고정. TV-iPhone 시뮬레이터 확인.
+- 새 문구 번역 20개 언어 추가 → 서버 원고 rev 72. uk 가 공용 usage_log 원본도 이 판으로 바꿈.
+- 통합 앱 빌드 38 은 uk 가 한다. 아래 12-11 밤의 남은 일(로컬 모델 장면 그림 등)은 그대로.
+
 ## 2026-12-11 밤 — 회화 장면 그림 Grok 멈춤(사용자 「그만작업하고 나중에 로컬로 돌리자」)(다음 세션은 여기부터)
 - **심사 빌드 2612112057**(uk, vi a2e898cf) 제출됨. 그림 없는 회화는 서버 원고 hidden 으로 숨김(지우지 않음) — 숨김 풀기 `python3 tools/scene_unhide_vi.py` → `tools/script_publish.py --publish`. 지금 rev 70, 숨김 남부·북부 각 168편 + 옛 묶음 70편(hidden: true).
 - **장면 그림 상태**(목록 ~/talkverse/READY/vi_scene_sheets/): _todo.txt 181편 중 _done.txt 47편 그림 다 있음(13편 uk 통과·서버·태그 끝 = _pass_2.txt), 34편 uk 리뷰 대기(3묶음 보냄 — 32편 + 다시 그린 17편 = _redo_done.txt). _redo_2.txt 의 나머지(r1_msg_s8·r1_l2_friend_08·r1_l2_greet_04 실패 등)와 약 109편 미착수. 그림은 vi-art 작업 폴더에만(통과분만 push, 그때 scene/vi/_temp.json 에서 그 편 줄 빼기).

@@ -1,5 +1,8 @@
 {
 "s": {
+"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → Talkverse → 구독 취소": "Batalkan langganan: Tetapan → nama saya (Apple ID) → Langganan → Talkverse → Batalkan Langganan",
+"단어 · 플래시카드": "Perkataan · Kad imbas",
+"플러팅 팩": "Pek Mengurat",
 "(이 방언에 없는 편)": "(Episod tiada dalam dialek ini)",
 "(참고용)": "(Untuk rujukan)",
 "1-115위": "Kedudukan 1-115",
@@ -663,6 +666,8 @@
 "고르기": "Pilih"
 },
 "t": {
+"언어교류앱 채팅 {0}편": "{0} episod sembang aplikasi pertukaran bahasa",
+"완료 {0}/{1}": "Selesai {0}/{1}",
 "ContentSync: 매니페스트 실패 {0}": "",
 "ContentSync: 받기 실패 {0} {1}": "",
 "ContentSync: 색인 읽기 실패 {0}": "",

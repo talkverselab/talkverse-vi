@@ -1,5 +1,8 @@
 {
 "s": {
+"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → Talkverse → 구독 취소": "Abo kündigen: Einstellungen → dein Name (Apple-ID) → Abonnements → Talkverse → Abo kündigen",
+"단어 · 플래시카드": "Wörter · Karteikarten",
+"플러팅 팩": "Flirt-Paket",
 "(이 방언에 없는 편)": "(Folge in diesem Dialekt nicht vorhanden)",
 "(참고용)": "(zur Orientierung)",
 "1-115위": "Rang 1-115",
@@ -663,6 +666,8 @@
 "고르기": "Wählen"
 },
 "t": {
+"언어교류앱 채팅 {0}편": "{0} Chats aus der Sprachtausch-App",
+"완료 {0}/{1}": "Fertig {0}/{1}",
 "ContentSync: 매니페스트 실패 {0}": "",
 "ContentSync: 받기 실패 {0} {1}": "",
 "ContentSync: 색인 읽기 실패 {0}": "",
