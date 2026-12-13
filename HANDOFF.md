@@ -6,6 +6,13 @@
 - L0 상황 지도: vi 는 이미 그림 지도(home_map.jpg, 장소 8·묶음 19). 핀 44pt 이상·이름표 칸을 지도 폭 23% 로(겹침 없음). 확인 컷 integration_test/l0_map_test.dart.
 - 통합 앱 빌드 38 은 uk 가 한다. 아래 12-11 밤의 남은 일(로컬 모델 장면 그림 등)은 그대로.
 
+## 2026-12-13 밤 — 토크버스 필수 회화 5편(숨김, 그림 대기)
+- 원고: 한국어앱 5편을 북부·남부 L1 낱말로 다시 씀 → 제미나이 검수(자동 모드) 확정. data/newdlg/TV/(gemini_review_20261213.txt = 베트남어 정본, tv_meta.txt = 한국어 뜻·감정·화자), 변환 tools/tv_to_app_vi.py → assets/data/dialogues/*/R1/essential/tv_01~05.json.
+- 앱: 편 파일의 "series": "토크버스 필수 회화" 태그만 보고 그 단계 주제 목록 맨 위 「⭐ 토크버스 필수 회화」 줄 + 편 카드 붉은 「★ 필수」 뱃지(dialogue_home_screen.dart kEssential·EssentialBadge). 새 편은 서버 원고만 올리면 붙는다(한국어앱과 같은 방식, 사용자 뜻).
+- 숨김: index.json hidden 에 5편. 그림이 오면(uk 리뷰 뒤, ~/talkverse/READY/vi_tv_scene_20261213/) 장면 컷 붙이고 hidden 에서 빼서 script_publish(새 빌드 불필요). 빌드 262·서버 rev 73 에 들어 있음.
+- 1편 화자 넷: C·D 손님(턴 male=true), 음성 cast C man_y·D man_m.
+- 음성: 남부 vbee 올림(e5ca3178). 북부 MOSS 는 GB10 ~/tts_work/vi_moss1213/run_gb10.sh — uk 가 중국어 다음에 건다.
+
 ## 2026-12-11 밤 — 회화 장면 그림 Grok 멈춤(사용자 「그만작업하고 나중에 로컬로 돌리자」)(다음 세션은 여기부터)
 - **심사 빌드 2612112057**(uk, vi a2e898cf) 제출됨. 그림 없는 회화는 서버 원고 hidden 으로 숨김(지우지 않음) — 숨김 풀기 `python3 tools/scene_unhide_vi.py` → `tools/script_publish.py --publish`. 지금 rev 70, 숨김 남부·북부 각 168편 + 옛 묶음 70편(hidden: true).
 - **장면 그림 상태**(목록 ~/talkverse/READY/vi_scene_sheets/): _todo.txt 181편 중 _done.txt 47편 그림 다 있음(13편 uk 통과·서버·태그 끝 = _pass_2.txt), 34편 uk 리뷰 대기(3묶음 보냄 — 32편 + 다시 그린 17편 = _redo_done.txt). _redo_2.txt 의 나머지(r1_msg_s8·r1_l2_friend_08·r1_l2_greet_04 실패 등)와 약 109편 미착수. 그림은 vi-art 작업 폴더에만(통과분만 push, 그때 scene/vi/_temp.json 에서 그 편 줄 빼기).
