@@ -1,0 +1,484 @@
+{
+ "id": "tv_05",
+ "region": "R1",
+ "variant": "south",
+ "place": "",
+ "purpose": [
+  "essential"
+ ],
+ "domain": [
+  "essential"
+ ],
+ "title": "큰 숫자 · 삼십억 동이요?",
+ "emoji": "🏠",
+ "scene": "하노이 원룸. 한 달 방값부터 매매가까지 자릿수가 점점 커지고, 결국 중개인은 노래방을 권한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "anh(중개인 남)"
+ },
+ "register": "casual",
+ "twist": 14,
+ "twist_type": "end",
+ "flags": [],
+ "expressions": [],
+ "b_gender": "male",
+ "f_written": true,
+ "cliff": "L1",
+ "series": "토크버스 필수 회화",
+ "free": true,
+ "written_by": "claude+gemini-1213",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Anh ơi, phòng này ở một tháng bao nhiêu tiền ạ?",
+   "rd": "안 어이, 퐁 나이 어 못 탕 바오 니에우 띠엔 아?",
+   "ko": "저기요, 이 방은 한 달에 얼마예요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "phòng",
+     "phòng",
+     "퐁"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "tháng",
+     "tháng",
+     "탕"
+    ],
+    [
+     "bao nhiêu",
+     "bao nhiêu",
+     "바오 니에우"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "띠엔"
+    ]
+   ],
+   "emoji": "🙏"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Năm triệu một tháng em nha.",
+   "rd": "남 찌에우 못 탕 엠 냐.",
+   "ko": "한 달에 오백만이에요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "triệu",
+     "triệu",
+     "찌에우"
+    ],
+    [
+     "tháng",
+     "tháng",
+     "탕"
+    ]
+   ],
+   "emoji": "😊"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Năm triệu… năm, rồi sáu số không. Được ạ.",
+   "rd": "남 찌에우… 남, 로이 싸우 쏘 콩. 득 아.",
+   "ko": "오백만… 오 다음에 영이 여섯 개. 괜찮아요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "triệu",
+     "triệu",
+     "찌에우"
+    ],
+    [
+     "số",
+     "số",
+     "쏘"
+    ]
+   ],
+   "emoji": "🙂"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Thêm năm trăm ngàn tiền nước nữa nha.",
+   "rd": "템 남 짬 응안 띠엔 느억 느어 냐.",
+   "ko": "물값 오십만이 더 있어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Thêm",
+     "thêm",
+     "템"
+    ],
+    [
+     "trăm ngàn",
+     "trăm ngàn",
+     "짬 응안"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "띠엔"
+    ],
+    [
+     "nước",
+     "nước",
+     "느억"
+    ]
+   ],
+   "emoji": "🙂"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Năm trăm ngàn… trăm, ngàn… vẫn được.",
+   "rd": "남 짬 응안… 짬, 응안… 번 득.",
+   "ko": "오십만… 십만, 만… 아직 괜찮아요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "trăm ngàn",
+     "trăm ngàn",
+     "짬 응안"
+    ],
+    [
+     "trăm",
+     "trăm",
+     "짬"
+    ],
+    [
+     "ngàn",
+     "ngàn",
+     "응안"
+    ],
+    [
+     "vẫn",
+     "vẫn",
+     "번"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Cọc trước hai tháng, là mười triệu.",
+   "rd": "꼭 쯔억 하이 탕, 라 므어이 찌에우.",
+   "ko": "두 달 치를 먼저 내야 하니까 천만이에요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Cọc",
+     "cọc",
+     "꼭"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ],
+    [
+     "tháng",
+     "tháng",
+     "탕"
+    ],
+    [
+     "triệu",
+     "triệu",
+     "찌에우"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Mười triệu! Một, mười, trăm, ngàn, mười ngàn, trăm ngàn, triệu, mười triệu…",
+   "rd": "므어이 찌에우! 못, 므어이, 짬, 응안, 므어이 응안, 짬 응안, 찌에우, 므어이 찌에우…",
+   "ko": "천만! 일, 십, 백, 천, 만, 십만, 백만, 천만…",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "triệu",
+     "triệu",
+     "찌에우"
+    ],
+    [
+     "trăm",
+     "trăm",
+     "짬"
+    ],
+    [
+     "ngàn",
+     "ngàn",
+     "응안"
+    ],
+    [
+     "mười ngàn",
+     "mười ngàn",
+     "므어이 응안"
+    ],
+    [
+     "trăm ngàn",
+     "trăm ngàn",
+     "짬 응안"
+    ],
+    [
+     "triệu",
+     "triệu",
+     "찌에우"
+    ],
+    [
+     "triệu",
+     "triệu",
+     "찌에우"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Còn nếu em muốn mua căn này thì ba tỷ.",
+   "rd": "꼰 네우 엠 무온 무어 깐 나이 티 바 띠.",
+   "ko": "이 집을 사고 싶으면 삼십억이에요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "nếu",
+     "nếu",
+     "네우"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "căn",
+     "căn",
+     "깐"
+    ],
+    [
+     "tỷ",
+     "tỷ",
+     "띠"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Ba tỷ?! Triệu, mười triệu, trăm triệu, tỷ… ba tỷ!",
+   "rd": "바 띠?! 찌에우, 므어이 찌에우, 짬 찌에우, 띠… 바 띠!",
+   "ko": "삼십억?! 백만, 천만, 일억, 십억… 삼십억!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "tỷ",
+     "tỷ",
+     "띠"
+    ],
+    [
+     "Triệu",
+     "triệu",
+     "찌에우"
+    ],
+    [
+     "triệu",
+     "triệu",
+     "찌에우"
+    ],
+    [
+     "trăm",
+     "trăm",
+     "짬"
+    ],
+    [
+     "triệu",
+     "triệu",
+     "찌에우"
+    ],
+    [
+     "tỷ",
+     "tỷ",
+     "띠"
+    ],
+    [
+     "tỷ",
+     "tỷ",
+     "띠"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Vậy là được đó em. Khu này đẹp lắm.",
+   "rd": "버이 라 득 도 엠. 쿠 나이 뎁 람.",
+   "ko": "그 정도면 괜찮죠. 이 동네 정말 좋아요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "đẹp",
+     "đẹp",
+     "뎁"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Anh ơi, em chỉ đi chơi một tháng thôi.",
+   "rd": "안 어이, 엠 찌 디 쩌이 못 탕 토이.",
+   "ko": "저기요, 저는 한 달만 놀러 온 거예요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "chơi",
+     "chơi",
+     "쩌이"
+    ],
+    [
+     "tháng",
+     "tháng",
+     "탕"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Vậy em có bao nhiêu?",
+   "rd": "버이 엠 꼬 바오 니에우?",
+   "ko": "그럼 얼마 있어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "bao nhiêu",
+     "bao nhiêu",
+     "바오 니에우"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Có phòng nào năm trăm ngàn một tháng không ạ?",
+   "rd": "꼬 퐁 나오 남 짬 응안 못 탕 콩 아?",
+   "ko": "한 달에 오십만짜리 방 있어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "phòng",
+     "phòng",
+     "퐁"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ],
+    [
+     "trăm ngàn",
+     "trăm ngàn",
+     "짬 응안"
+    ],
+    [
+     "tháng",
+     "tháng",
+     "탕"
+    ]
+   ],
+   "emoji": "☺️"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Có chứ. Phòng hát karaoke, năm trăm ngàn một tiếng.",
+   "rd": "꼬 쯔. 퐁 핫 까라오께, 남 짬 응안 못 띠엥.",
+   "ko": "있죠. 노래방이요. 한 시간에 오십만.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Phòng",
+     "phòng",
+     "퐁"
+    ],
+    [
+     "hát",
+     "hát",
+     "핫"
+    ],
+    [
+     "trăm ngàn",
+     "trăm ngàn",
+     "짬 응안"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ]
+   ]
+  }
+ ]
+}

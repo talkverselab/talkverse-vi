@@ -1,0 +1,543 @@
+{
+ "id": "tv_03",
+ "region": "R1",
+ "variant": "north",
+ "place": "",
+ "purpose": [
+  "essential"
+ ],
+ "domain": [
+  "essential"
+ ],
+ "title": "요일 · 일요일에 만나요",
+ "emoji": "📅",
+ "scene": "공원 벤치. 친구 마이가 지난번 데이트한 남자를 언제 다시 만나는지 묻는데, 요일마다 핑계가 나온다",
+ "speakers": {
+  "A": "{name}",
+  "B": "cậu(친구 마이)"
+ },
+ "register": "casual",
+ "twist": 16,
+ "twist_type": "end",
+ "flags": [],
+ "expressions": [],
+ "b_gender": "female",
+ "f_written": true,
+ "cliff": "L1",
+ "series": "토크버스 필수 회화",
+ "free": true,
+ "written_by": "claude+gemini-1213",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Mai ơi, bao giờ cậu gặp lại anh lần trước? Thứ hai nhé?",
+   "rd": "마이 어이, 바오 저 꺼우 갑 라이 안 런 쯔억? 트 하이 녜?",
+   "ko": "마이, 지난번 그 남자 언제 다시 만나? 월요일?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "bao giờ",
+     "bao giờ",
+     "바오 저"
+    ],
+    [
+     "gặp",
+     "gặp",
+     "갑"
+    ],
+    [
+     "lần",
+     "lần",
+     "런"
+    ],
+    [
+     "trước",
+     "trước",
+     "쯔억"
+    ],
+    [
+     "Thứ",
+     "thứ",
+     "트"
+    ]
+   ],
+   "emoji": "😏"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Thứ hai á? Anh ấy là nhất, sao lại để thứ hai?",
+   "rd": "트 하이 아? 안 어이 라 녓, 싸오 라이 데 트 하이?",
+   "ko": "월요일? 그 사람이 최고인데, 왜 월요일이야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Thứ",
+     "thứ",
+     "트"
+    ],
+    [
+     "á",
+     "á",
+     "아"
+    ],
+    [
+     "ấy",
+     "ấy",
+     "어이"
+    ],
+    [
+     "nhất",
+     "nhất",
+     "녓"
+    ],
+    [
+     "để",
+     "để",
+     "데"
+    ],
+    [
+     "thứ",
+     "thứ",
+     "트"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Vậy thứ ba?",
+   "rd": "버이 트 바?",
+   "ko": "그럼 화요일?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "thứ",
+     "thứ",
+     "트"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Thứ ba mình có ba việc phải làm.",
+   "rd": "트 바 민 꼬 바 비엑 파이 람.",
+   "ko": "화요일에는 할 일이 세 가지 있어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Thứ",
+     "thứ",
+     "트"
+    ],
+    [
+     "việc",
+     "việc",
+     "비엑"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "làm",
+     "làm",
+     "람"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Thứ tư?",
+   "rd": "트 뜨?",
+   "ko": "수요일?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Thứ",
+     "thứ",
+     "트"
+    ],
+    [
+     "tư",
+     "tư",
+     "뜨"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Thứ tư mình phải gặp bốn người khách.",
+   "rd": "트 뜨 민 파이 갑 본 응어이 칵.",
+   "ko": "수요일에는 손님을 네 명 만나야 해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Thứ",
+     "thứ",
+     "트"
+    ],
+    [
+     "tư",
+     "tư",
+     "뜨"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "gặp",
+     "gặp",
+     "갑"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "khách",
+     "khách",
+     "칵"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Thế thứ năm?",
+   "rd": "테 트 남?",
+   "ko": "그럼 목요일?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "thứ",
+     "thứ",
+     "트"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Thứ năm á? Năm phút cũng không có.",
+   "rd": "트 남 아? 남 풋 꿍 콩 꼬.",
+   "ko": "목요일? 오 분도 시간이 없어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Thứ",
+     "thứ",
+     "트"
+    ],
+    [
+     "á",
+     "á",
+     "아"
+    ],
+    [
+     "Năm phút",
+     "năm phút",
+     "남 풋"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Thứ sáu thì sao?",
+   "rd": "트 싸우 티 싸오?",
+   "ko": "금요일은 어때?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Thứ",
+     "thứ",
+     "트"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Thứ sáu mình đi chơi với sáu đứa bạn.",
+   "rd": "트 싸우 민 디 쩌이 버이 싸우 드어 반.",
+   "ko": "금요일에는 친구 여섯 명이랑 놀아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Thứ",
+     "thứ",
+     "트"
+    ],
+    [
+     "chơi",
+     "chơi",
+     "쩌이"
+    ],
+    [
+     "đứa",
+     "đứa",
+     "드어"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Thứ bảy thì chắc được chứ?",
+   "rd": "트 바이 티 짝 득 쯔?",
+   "ko": "토요일은 되겠지?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Thứ",
+     "thứ",
+     "트"
+    ],
+    [
+     "chắc",
+     "chắc",
+     "짝"
+    ]
+   ],
+   "emoji": "😤"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Thứ bảy cả nhà bảy người đi chơi cả ngày.",
+   "rd": "트 바이 까 냐 바이 응어이 디 쩌이 까 응아이.",
+   "ko": "토요일에는 일곱 식구가 하루 종일 놀러 가.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Thứ",
+     "thứ",
+     "트"
+    ],
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "chơi",
+     "chơi",
+     "쩌이"
+    ],
+    [
+     "cả",
+     "cả",
+     "까"
+    ],
+    [
+     "ngày",
+     "ngày",
+     "응아이"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Cậu không thích anh ấy à? Chỉ còn chủ nhật thôi.",
+   "rd": "꺼우 콩 틱 안 어이 아? 찌 꼰 쭈 녓 토이.",
+   "ko": "너 그 사람 안 좋아해? 일요일밖에 안 남았어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "thích",
+     "thích",
+     "틱"
+    ],
+    [
+     "ấy",
+     "ấy",
+     "어이"
+    ],
+    [
+     "Chỉ",
+     "chỉ",
+     "찌"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "chủ nhật",
+     "chủ nhật",
+     "쭈 녓"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Chủ nhật! Mình sẽ gặp anh ấy vào chủ nhật.",
+   "rd": "쭈 녓! 민 쌔 갑 안 어이 바오 쭈 녓.",
+   "ko": "일요일! 일요일에 그 사람을 만날 거야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Chủ nhật",
+     "chủ nhật",
+     "쭈 녓"
+    ],
+    [
+     "gặp",
+     "gặp",
+     "갑"
+    ],
+    [
+     "ấy",
+     "ấy",
+     "어이"
+    ],
+    [
+     "chủ nhật",
+     "chủ nhật",
+     "쭈 녓"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "Chủ nhật là ngày nghỉ của cậu mà?",
+   "rd": "쭈 녓 라 응아이 응이 꾸어 꺼우 마?",
+   "ko": "일요일은 너 쉬는 날이잖아?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Chủ nhật",
+     "chủ nhật",
+     "쭈 녓"
+    ],
+    [
+     "ngày",
+     "ngày",
+     "응아이"
+    ],
+    [
+     "nghỉ",
+     "nghỉ",
+     "응이"
+    ]
+   ],
+   "emoji": "😮"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "tl": "Ừ. Ngày mình thích nhất trong tuần, mình giữ cho người mình thích.",
+   "rd": "으. 응아이 민 틱 녓 쫑 뚜언, 민 저 쪼 응어이 민 틱.",
+   "ko": "응. 일주일 중에 제일 좋아하는 날은 좋아하는 사람한테 줄 거야.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Ngày",
+     "ngày",
+     "응아이"
+    ],
+    [
+     "thích",
+     "thích",
+     "틱"
+    ],
+    [
+     "nhất",
+     "nhất",
+     "녓"
+    ],
+    [
+     "tuần",
+     "tuần",
+     "뚜언"
+    ],
+    [
+     "giữ",
+     "giữ",
+     "저"
+    ],
+    [
+     "người",
+     "người",
+     "응어이"
+    ],
+    [
+     "thích",
+     "thích",
+     "틱"
+    ]
+   ]
+  }
+ ]
+}

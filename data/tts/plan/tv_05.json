@@ -1,0 +1,50 @@
+{
+ "ep": "tv_05",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": [
+   "polite"
+  ],
+  "2": [
+   "polite"
+  ],
+  "3": [
+   "neutral"
+  ],
+  "4": [
+   "neutral"
+  ],
+  "5": [
+   "neutral"
+  ],
+  "6": [
+   "neutral"
+  ],
+  "7": [
+   "surprised"
+  ],
+  "8": [
+   "cheerful"
+  ],
+  "9": [
+   "shout"
+  ],
+  "10": [
+   "cheerful"
+  ],
+  "11": [
+   "flustered"
+  ],
+  "12": [
+   "annoyed"
+  ],
+  "13": [
+   "shy"
+  ],
+  "14": [
+   "amused"
+  ]
+ }
+}

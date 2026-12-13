@@ -101,6 +101,7 @@ flutter:
     - assets/data/dialogues/south/R1/culture/
     - assets/data/dialogues/south/R1/love/
     - assets/data/dialogues/south/R1/chat/
+    - assets/data/dialogues/south/R1/essential/
     - assets/data/dialogues/north/
     - assets/data/dialogues/north/R1/friends/
     - assets/data/dialogues/north/R1/life/
@@ -110,6 +111,7 @@ flutter:
     - assets/data/dialogues/north/R1/culture/
     - assets/data/dialogues/north/R1/love/
     - assets/data/dialogues/north/R1/chat/
+    - assets/data/dialogues/north/R1/essential/
     - assets/data/wordsets/
     - assets/data/opi/
     - assets/data/map_places.json
