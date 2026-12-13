@@ -1,0 +1,174 @@
+Bạn là biên tập viên người Việt bản ngữ, rành cả giọng Bắc (Hà Nội) và giọng Nam (Sài Gòn). Dưới đây là 5 đoạn hội thoại ngắn cho người nước ngoài mới học tiếng Việt (trình độ sơ cấp). Mỗi đoạn dạy một chủ điểm cơ bản bằng cách lặp lại từ cần học theo thứ tự trong một tình huống hài hước, câu cuối có một cú twist. Alex là khách du lịch nam người nước ngoài.
+
+Yêu cầu:
+1. Kiểm tra từng câu của BẢN BẮC và BẢN NAM: có tự nhiên như người bản xứ nói ngoài đời không, đúng giọng vùng không (đại từ, từ địa phương, trợ từ cuối câu, cách nói giờ/tiền), xưng hô đúng quan hệ không.
+2. Giữ nguyên số câu, người nói, nội dung và cú twist. Giữ từ ngữ đơn giản (trình độ sơ cấp) — đừng thay bằng từ khó hơn. Giữ các từ cần học (số, giờ, thứ, tiền).
+3. Chỉ sửa khi thật sự cần. Câu nào ổn thì giữ nguyên.
+4. Trả lời theo dạng: với mỗi đoạn, in lại TOÀN BỘ bản Bắc đã sửa rồi TOÀN BỘ bản Nam đã sửa (mỗi dòng "số. Người nói: câu"), sau đó liệt kê ngắn những câu đã sửa và lý do (bằng tiếng Việt).
+
+
+## Đoạn 1: Số đếm & số điện thoại (quán cà phê)
+### Bản Bắc
+1. Khách 1: Cho em một ly nước. Cho em xin số điện thoại luôn.
+2. Linh: Dạ, số của em là một một ba. Ai nữa ạ?
+3. Khách 2: Hai ly nước. Anh muốn số thật mà.
+4. Linh: Dạ, số của anh là số ba.
+5. Khách 2: Số ba á? Sao số nhỏ thế?
+6. Linh: Số chờ đấy ạ. Anh số ba ngồi bên kia đợi nhé.
+7. Alex: Chào em. Thẻ của anh đủ mười dấu rồi.
+8. Linh: Em xem nhé. Một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười! Đủ mười dấu. Ly này em cho anh, không mất tiền.
+9. Alex: Ôi, cảm ơn em. Vậy cho anh ly nào ngon nhất.
+10. Linh: Em lưu số cho anh nhé. Anh nói số điện thoại giúp em.
+11. Alex: Không chín một hai, ba bốn năm, sáu bảy tám.
+12. Linh: Dạ. Em lưu luôn số em cho anh nhé. Không chín tám bảy, sáu năm bốn, ba hai một.
+13. Alex: Hả? Thật à?
+14. Linh: Dạ. Mười phút nữa em xong việc.
+### Bản Nam
+1. Khách 1: Cho em một ly nước. Cho em xin số điện thoại luôn.
+2. Linh: Dạ, số của em là một một ba. Ai nữa ạ?
+3. Khách 2: Hai ly nước. Anh muốn số thật mà.
+4. Linh: Dạ, số của anh là số ba.
+5. Khách 2: Số ba á? Sao số nhỏ vậy?
+6. Linh: Số chờ đó ạ. Anh số ba ngồi bên kia đợi nha.
+7. Alex: Chào em. Thẻ của anh đủ mười dấu rồi.
+8. Linh: Em xem nha. Một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười! Đủ mười dấu. Ly này em cho anh, không mất tiền.
+9. Alex: Ôi, cảm ơn em. Vậy cho anh ly nào ngon nhất.
+10. Linh: Em lưu số cho anh nha. Anh nói số điện thoại giúp em.
+11. Alex: Không chín một hai, ba bốn năm, sáu bảy tám.
+12. Linh: Dạ. Em lưu luôn số em cho anh nha. Không chín tám bảy, sáu năm bốn, ba hai một.
+13. Alex: Hả? Thật à?
+14. Linh: Dạ. Mười phút nữa em xong việc.
+
+## Đoạn 2: Giờ giấc (bạn đến muộn, nhắn tin)
+### Bản Bắc
+1. Alex: Tuấn ơi, tối nay mấy giờ mình gặp nhau?
+2. Tuấn: Sáu giờ nhé. Ở trước cửa.
+3. Alex: Mình tới rồi. Bây giờ là sáu giờ kém mười. Cậu đâu rồi?
+4. Tuấn: Xin lỗi! Sáu giờ mười mình tới.
+5. Alex: Sáu giờ mười lăm rồi đấy.
+6. Tuấn: Xin lỗi thật mà. Sáu rưỡi chắc chắn mình tới.
+7. Alex: Bảy giờ rồi. Mình đợi một tiếng rồi đấy.
+8. Tuấn: Sắp tới rồi! Tám giờ! Chín giờ là cùng.
+9. Alex: Chín giờ, mười giờ, mười một giờ… sắp mười hai giờ rồi!
+10. Tuấn: Năm phút nữa thôi! Đợi mình năm phút nữa thôi!
+11. Alex: Ở đây hết người rồi. Nói thật đi, cậu đang ở đâu?
+12. Tuấn: …Nói thật là mình vẫn ở nhà.
+13. Alex: Cái gì? Cậu đùa à? Thế mai mấy giờ được?
+14. Tuấn: Ừm… mai một giờ, hai giờ, ba giờ, bốn giờ, năm giờ đều được!
+15. Alex: Cậu ghê thật đấy.
+### Bản Nam
+1. Alex: Tuấn ơi, tối nay mấy giờ mình gặp nhau?
+2. Tuấn: Sáu giờ nha. Ở trước cửa.
+3. Alex: Mình tới rồi. Bây giờ là sáu giờ kém mười. Bạn đâu rồi?
+4. Tuấn: Xin lỗi! Sáu giờ mười mình tới.
+5. Alex: Sáu giờ mười lăm rồi đó.
+6. Tuấn: Xin lỗi thật mà. Sáu rưỡi chắc chắn mình tới.
+7. Alex: Bảy giờ rồi. Mình đợi một tiếng rồi đó.
+8. Tuấn: Sắp tới rồi! Tám giờ! Chín giờ là cùng.
+9. Alex: Chín giờ, mười giờ, mười một giờ… sắp mười hai giờ rồi!
+10. Tuấn: Năm phút nữa thôi! Đợi mình năm phút nữa thôi!
+11. Alex: Ở đây hết người rồi. Nói thật đi, bạn đang ở đâu?
+12. Tuấn: …Nói thật là mình vẫn ở nhà.
+13. Alex: Cái gì? Bạn giỡn à? Vậy mai mấy giờ được?
+14. Tuấn: Ừm… mai một giờ, hai giờ, ba giờ, bốn giờ, năm giờ đều được!
+15. Alex: Bạn ghê thật đó.
+
+## Đoạn 3: Thứ trong tuần (hỏi bạn khi nào gặp lại anh chàng hẹn hò)
+### Bản Bắc
+1. Alex: Mai ơi, bao giờ cậu gặp lại anh lần trước? Thứ hai nhé?
+2. Mai: Thứ hai á? Anh ấy là nhất, sao lại để thứ hai?
+3. Alex: Vậy thứ ba?
+4. Mai: Thứ ba mình có ba việc phải làm.
+5. Alex: Thứ tư?
+6. Mai: Thứ tư mình phải gặp bốn người khách.
+7. Alex: Thế thứ năm?
+8. Mai: Thứ năm á? Năm phút cũng không có.
+9. Alex: Thứ sáu thì sao?
+10. Mai: Thứ sáu mình đi chơi với sáu đứa bạn.
+11. Alex: Thứ bảy thì chắc được chứ?
+12. Mai: Thứ bảy cả nhà bảy người đi chơi cả ngày.
+13. Alex: Cậu không thích anh ấy à? Chỉ còn chủ nhật thôi.
+14. Mai: Chủ nhật! Mình sẽ gặp anh ấy vào chủ nhật.
+15. Alex: Chủ nhật là ngày nghỉ của cậu mà?
+16. Mai: Ừ. Ngày mình thích nhất trong tuần, mình giữ cho người mình thích.
+### Bản Nam
+1. Alex: Mai ơi, bao giờ bạn gặp lại anh lần trước? Thứ hai nha?
+2. Mai: Thứ hai á? Ảnh là nhất, sao lại để thứ hai?
+3. Alex: Vậy thứ ba?
+4. Mai: Thứ ba mình có ba việc phải làm.
+5. Alex: Thứ tư?
+6. Mai: Thứ tư mình phải gặp bốn người khách.
+7. Alex: Vậy thứ năm?
+8. Mai: Thứ năm á? Năm phút cũng không có.
+9. Alex: Thứ sáu thì sao?
+10. Mai: Thứ sáu mình đi chơi với sáu đứa bạn.
+11. Alex: Thứ bảy thì chắc được chứ?
+12. Mai: Thứ bảy cả nhà bảy người đi chơi cả ngày.
+13. Alex: Bạn không thích ảnh à? Chỉ còn chủ nhật thôi.
+14. Mai: Chủ nhật! Mình sẽ gặp ảnh vào chủ nhật.
+15. Alex: Chủ nhật là ngày nghỉ của bạn mà?
+16. Mai: Ừ. Ngày mình thích nhất trong tuần, mình giữ cho người mình thích.
+
+## Đoạn 4: Đếm tiền (xe bánh mì vỉa hè)
+### Bản Bắc
+1. Alex: Cô ơi, bánh mì bao nhiêu tiền ạ?
+2. Cô bán hàng: Ba mươi nghìn một cái cháu ạ.
+3. Alex: Ba mươi nghìn… đô ạ?!
+4. Cô bán hàng: Đô gì mà đô! Ba mươi nghìn đồng. Ba chục thôi.
+5. Alex: Ba chục? Lúc nãy cô nói ba mươi nghìn mà?
+6. Cô bán hàng: Ba mươi nghìn, ba chục, ba mươi k, đều là một cả.
+7. Alex: Thế ba mươi nghìn đồng là bao nhiêu đô ạ?
+8. Cô bán hàng: Hơn một đô một chút thôi.
+9. Alex: Vậy là không nhiều tiền lắm! Thế cho cháu mười cái!
+10. Cô bán hàng: Mười cái là ba trăm nghìn nhé.
+11. Alex: Đây ạ, năm trăm nghìn.
+12. Cô bán hàng: Trả lại cháu hai trăm nghìn. Một trăm, hai trăm. Đủ nhé.
+13. Alex: Cảm ơn cô ạ.
+14. Cô bán hàng: Mà cháu ăn một mình hết mười cái à?
+### Bản Nam
+1. Alex: Cô ơi, bánh mì bao nhiêu tiền ạ?
+2. Cô bán hàng: Ba mươi ngàn một cái con ạ.
+3. Alex: Ba mươi ngàn… đô ạ?!
+4. Cô bán hàng: Đô gì mà đô! Ba mươi ngàn đồng. Ba chục thôi.
+5. Alex: Ba chục? Lúc nãy cô nói ba mươi ngàn mà?
+6. Cô bán hàng: Ba mươi ngàn, ba chục, ba mươi k, đều là một cả.
+7. Alex: Vậy ba mươi ngàn đồng là bao nhiêu đô ạ?
+8. Cô bán hàng: Hơn một đô một chút thôi.
+9. Alex: Vậy là không nhiều tiền lắm! Vậy cho con mười cái!
+10. Cô bán hàng: Mười cái là ba trăm ngàn nha.
+11. Alex: Đây ạ, năm trăm ngàn.
+12. Cô bán hàng: Trả lại con hai trăm ngàn. Một trăm, hai trăm. Đủ nha.
+13. Alex: Cảm ơn cô ạ.
+14. Cô bán hàng: Mà con ăn một mình hết mười cái à?
+
+## Đoạn 5: Số lớn (thuê phòng một tháng)
+### Bản Bắc
+1. Alex: Anh ơi, phòng này ở một tháng bao nhiêu tiền ạ?
+2. Anh Nam (môi giới): Năm triệu một tháng em ạ.
+3. Alex: Năm triệu… năm, rồi sáu số không. Được ạ.
+4. Anh Nam (môi giới): Thêm năm trăm nghìn tiền nước nữa nhé.
+5. Alex: Năm trăm nghìn… trăm, nghìn… vẫn được.
+6. Anh Nam (môi giới): Trả trước hai tháng, là mười triệu.
+7. Alex: Mười triệu! Một, mười, trăm, nghìn, mười nghìn, trăm nghìn, triệu, mười triệu…
+8. Anh Nam (môi giới): Còn nếu em muốn mua căn này thì ba tỷ.
+9. Alex: Ba tỷ?! Triệu, mười triệu, trăm triệu, tỷ… ba tỷ!
+10. Anh Nam (môi giới): Vậy là được đấy em. Khu này đẹp lắm.
+11. Alex: Anh ơi, em chỉ đi chơi một tháng thôi.
+12. Anh Nam (môi giới): Thế em có bao nhiêu?
+13. Alex: Có phòng nào năm trăm nghìn một tháng không ạ?
+14. Anh Nam (môi giới): Có chứ. Phòng hát karaoke, năm trăm nghìn một tiếng.
+### Bản Nam
+1. Alex: Anh ơi, phòng này ở một tháng bao nhiêu tiền ạ?
+2. Anh Nam (môi giới): Năm triệu một tháng em ạ.
+3. Alex: Năm triệu… năm, rồi sáu số không. Được ạ.
+4. Anh Nam (môi giới): Thêm năm trăm ngàn tiền nước nữa nha.
+5. Alex: Năm trăm ngàn… trăm, ngàn… vẫn được.
+6. Anh Nam (môi giới): Trả trước hai tháng, là mười triệu.
+7. Alex: Mười triệu! Một, mười, trăm, ngàn, mười ngàn, trăm ngàn, triệu, mười triệu…
+8. Anh Nam (môi giới): Còn nếu em muốn mua căn này thì ba tỷ.
+9. Alex: Ba tỷ?! Triệu, mười triệu, trăm triệu, tỷ… ba tỷ!
+10. Anh Nam (môi giới): Vậy là được đó em. Khu này đẹp lắm.
+11. Alex: Anh ơi, em chỉ đi chơi một tháng thôi.
+12. Anh Nam (môi giới): Vậy em có bao nhiêu?
+13. Alex: Có phòng nào năm trăm ngàn một tháng không ạ?
+14. Anh Nam (môi giới): Có chứ. Phòng hát karaoke, năm trăm ngàn một tiếng.
