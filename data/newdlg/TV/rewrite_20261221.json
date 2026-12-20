@@ -1,0 +1,604 @@
+{
+ "tv_01": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "south": "Em ơi, cho anh một ly cà phê. Cho anh xin số điện thoại luôn nha.",
+   "north": "Em ơi, cho anh một cốc cà phê. Cho anh xin số điện thoại luôn nhé.",
+   "ko": "커피 한 잔 주세요. 전화번호도 좀 주세요.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "south": "Dạ, một một ba. Gọi là công an tới liền đó anh. Anh kế tiếp ạ!",
+   "north": "Dạ, một một ba ạ. Gọi là công an đến ngay đấy anh. Mời anh tiếp theo ạ!",
+   "ko": "네, 일일삼이에요. 전화하면 경찰이 바로 와요. 다음 손님!",
+   "emotion": "teasing"
+  },
+  {
+   "num": 3,
+   "speaker": "D",
+   "south": "Cho anh hai ly trà đá. Còn anh thì xin số thiệt nha.",
+   "north": "Cho anh hai cốc trà đá. Còn anh thì xin số thật nhé.",
+   "ko": "아이스티 두 잔 주세요. 저한테는 진짜 번호를 주세요.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "south": "Dạ, số của anh đây. Số ba.",
+   "north": "Dạ, số của anh đây ạ. Số ba.",
+   "ko": "네, 손님 번호는 여기 있어요. 삼 번이에요.",
+   "emotion": "polite"
+  },
+  {
+   "num": 5,
+   "speaker": "D",
+   "south": "Số ba hả? Sao ngắn quá vậy em?",
+   "north": "Số ba á? Sao ngắn thế em?",
+   "ko": "삼 번이요? 번호가 왜 이렇게 짧아요?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "south": "Số thứ tự đó ạ. Mời anh số ba qua bên kia ngồi đợi nha.",
+   "north": "Số thứ tự đấy ạ. Mời anh số ba sang bên kia ngồi đợi nhé.",
+   "ko": "대기 번호예요. 삼 번 손님은 저쪽에 앉아서 기다리세요.",
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "south": "Chào em. Thẻ của anh đủ mười dấu rồi.",
+   "north": "Chào em. Thẻ của anh đủ mười dấu rồi.",
+   "ko": "안녕하세요. 쿠폰을 열 개 채웠어요.",
+   "emotion": "cheerful",
+   "south_f": "Chào em. Thẻ của chị đủ mười dấu rồi.",
+   "north_f": "Chào em. Thẻ của chị đủ mười dấu rồi."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "south": "Để em đếm nha. Một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười! Đủ mười rồi. Anh được một ly miễn phí.",
+   "north": "Để em đếm nhé. Một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười! Đủ mười rồi ạ. Anh được một cốc miễn phí.",
+   "ko": "제가 세어 볼게요. 하나, 둘, 셋, 넷, 다섯, 여섯, 일곱, 여덟, 아홉, 열! 열 개가 맞네요. 한 잔은 공짜예요.",
+   "emotion": "cheerful",
+   "south_f": "Để em đếm nha. Một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười! Đủ mười rồi. Chị được một ly miễn phí.",
+   "north_f": "Để em đếm nhé. Một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười! Đủ mười rồi ạ. Chị được một cốc miễn phí."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "south": "Thích quá! Vậy cho anh ly mắc nhất nha.",
+   "north": "Thích quá! Thế cho anh cốc đắt nhất nhé.",
+   "ko": "신난다! 그럼 제일 비싼 걸로 주세요.",
+   "emotion": "excited",
+   "south_f": "Thích quá! Vậy cho chị ly mắc nhất nha.",
+   "north_f": "Thích quá! Thế cho chị cốc đắt nhất nhé."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "south": "Em tích điểm cho anh nha. Anh đọc số điện thoại giùm em nha.",
+   "north": "Em tích điểm cho anh nhé. Anh đọc số điện thoại giúp em ạ.",
+   "ko": "포인트를 적립해 드릴게요. 전화번호를 좀 불러 주세요.",
+   "emotion": "polite",
+   "south_f": "Em tích điểm cho chị nha. Chị đọc số điện thoại giùm em nha.",
+   "north_f": "Em tích điểm cho chị nhé. Chị đọc số điện thoại giúp em ạ."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "south": "Không chín một hai, ba bốn năm, sáu bảy tám.",
+   "north": "Không chín một hai, ba bốn năm, sáu bảy tám.",
+   "ko": "공구일이, 삼사오, 육칠팔이에요.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "south": "Dạ rồi. Còn đây là số của em. Không chín tám bảy, sáu năm bốn, ba hai một.",
+   "north": "Vâng ạ. Còn đây là số của em. Không chín tám bảy, sáu năm bốn, ba hai một.",
+   "ko": "네, 됐어요. 그리고 이건 제 번호예요. 공구팔칠, 육오사, 삼이일.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "south": "Hả? Số thiệt hả em?",
+   "north": "Hả? Số thật à em?",
+   "ko": "네? 진짜 번호예요?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "south": "Dạ, số thiệt. Mười phút nữa em tan ca.",
+   "north": "Vâng, số thật ạ. Mười phút nữa em tan làm.",
+   "ko": "네, 진짜예요. 저는 십 분 뒤에 일이 끝나요.",
+   "emotion": "shy"
+  }
+ ],
+ "tv_02": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "south": "Tuấn ơi, tối nay mấy giờ mình gặp nhau?",
+   "north": "Tuấn ơi, tối nay mấy giờ mình gặp nhau?",
+   "ko": "뚜언, 오늘 저녁에 우리 몇 시에 만나?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "south": "Sáu giờ nha. Trước quán cà phê.",
+   "north": "Sáu giờ nhé. Trước quán cà phê.",
+   "ko": "여섯 시에 보자. 카페 앞에서.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "south": "Mình tới rồi nè. Mới sáu giờ thiếu mười. Bạn tới đâu rồi?",
+   "north": "Mình đến rồi này. Mới sáu giờ kém mười. Cậu đến đâu rồi?",
+   "ko": "나 도착했어. 아직 여섯 시 십 분 전이야. 너는 어디쯤 왔어?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "south": "Xin lỗi nha! Sáu giờ mười mình tới.",
+   "north": "Xin lỗi nhé! Sáu giờ mười mình đến.",
+   "ko": "미안! 여섯 시 십 분에 도착해.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "south": "Sáu giờ mười lăm rồi đó.",
+   "north": "Sáu giờ mười lăm rồi đấy.",
+   "ko": "벌써 여섯 시 십오 분이야.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "south": "Kẹt xe quá! Sáu giờ rưỡi chắc chắn mình tới.",
+   "north": "Tắc đường quá! Sáu giờ rưỡi chắc chắn mình đến.",
+   "ko": "차가 너무 막혀! 여섯 시 반에는 꼭 갈게.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "south": "Bảy giờ rồi đó. Mình đợi hơn một tiếng rồi.",
+   "north": "Bảy giờ rồi đấy. Mình đợi hơn một tiếng rồi.",
+   "ko": "일곱 시야. 나 한 시간 넘게 기다렸어.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "south": "Sắp tới rồi! Tám giờ! Trễ lắm là chín giờ.",
+   "north": "Sắp đến rồi! Tám giờ! Muộn nhất là chín giờ.",
+   "ko": "거의 다 왔어! 여덟 시! 늦어도 아홉 시에는 가!",
+   "emotion": "flustered"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "south": "Chín giờ, mười giờ, mười một giờ… sắp mười hai giờ rồi!",
+   "north": "Chín giờ, mười giờ, mười một giờ… sắp mười hai giờ rồi!",
+   "ko": "아홉 시, 열 시, 열한 시… 곧 열두 시야!",
+   "emotion": "shout"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "south": "Năm phút nữa thôi! Đợi mình năm phút nữa thôi!",
+   "north": "Năm phút nữa thôi! Đợi mình năm phút nữa thôi!",
+   "ko": "오 분만! 오 분만 더 기다려 줘!",
+   "emotion": "flustered"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "south": "Quán đóng cửa rồi. Nói thiệt đi, bạn đang ở đâu?",
+   "north": "Quán đóng cửa rồi. Nói thật đi, cậu đang ở đâu?",
+   "ko": "가게가 문을 닫았어. 솔직히 말해, 너 지금 어디야?",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "south": "…Thiệt ra mình còn ở nhà.",
+   "north": "…Thật ra mình vẫn ở nhà.",
+   "ko": "…사실은 나 아직 집이야.",
+   "emotion": "shy"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "south": "Cái gì? Bạn giỡn hả? Vậy mai mấy giờ được?",
+   "north": "Cái gì? Cậu đùa à? Thế mai mấy giờ được?",
+   "ko": "뭐? 너 장난치니? 그럼 내일은 몇 시에 돼?",
+   "emotion": "shout"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "south": "Ừm… mai một giờ, hai giờ, ba giờ, bốn giờ, năm giờ đều được!",
+   "north": "Ừm… mai một giờ, hai giờ, ba giờ, bốn giờ, năm giờ đều được!",
+   "ko": "음… 내일은 한 시, 두 시, 세 시, 네 시, 다섯 시 다 돼!",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "south": "Thôi khỏi. Mai mình tới nhà bạn luôn.",
+   "north": "Thôi, mai mình đến thẳng nhà cậu luôn.",
+   "ko": "됐어. 내일은 내가 그냥 너희 집으로 갈게.",
+   "emotion": "tsukkomi"
+  }
+ ],
+ "tv_03": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "south": "Mai ơi, chừng nào gặp lại anh đẹp trai đó? Thứ hai hả?",
+   "north": "Mai ơi, bao giờ gặp lại anh đẹp trai ấy? Thứ hai à?",
+   "ko": "마이, 그 잘생긴 남자는 언제 다시 만나? 월요일?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "south": "Thứ hai hả? Ảnh là số một mà, sao lại thứ hai?",
+   "north": "Thứ hai á? Anh ấy là số một mà, sao lại thứ hai?",
+   "ko": "월요일? 그 사람은 일등인데, 왜 ‘둘째’ 날이야?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "south": "Vậy thứ ba?",
+   "north": "Thế thứ ba?",
+   "ko": "그럼 화요일?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "south": "Thứ ba mình còn ba đống việc chưa làm.",
+   "north": "Thứ ba mình còn ba đống việc chưa làm.",
+   "ko": "화요일에는 아직 못 한 일이 세 무더기나 있어.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "south": "Còn thứ tư?",
+   "north": "Còn thứ tư?",
+   "ko": "그러면 수요일은?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "south": "Thứ tư mình phải họp với bốn người khách.",
+   "north": "Thứ tư mình phải họp với bốn người khách.",
+   "ko": "수요일에는 손님 네 명이랑 회의를 해야 해.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "south": "Thứ năm thì sao?",
+   "north": "Thứ năm thì sao?",
+   "ko": "목요일은 어때?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "south": "Thứ năm hả? Năm phút rảnh cũng không có.",
+   "north": "Thứ năm á? Năm phút rảnh cũng không có.",
+   "ko": "목요일? 한가한 시간이 오 분도 없어.",
+   "emotion": "surprised"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "south": "Vậy thứ sáu đi.",
+   "north": "Thế thứ sáu đi.",
+   "ko": "그럼 금요일에 만나.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "south": "Thứ sáu mình đi chơi với sáu đứa bạn.",
+   "north": "Thứ sáu mình đi chơi với sáu đứa bạn.",
+   "ko": "금요일에는 친구 여섯 명이랑 놀러 가.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "south": "Thứ bảy chắc phải được chứ?",
+   "north": "Thứ bảy chắc phải được chứ?",
+   "ko": "토요일은 당연히 되겠지?",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "south": "Thứ bảy nhà mình bảy người đi chơi nguyên ngày.",
+   "north": "Thứ bảy cả nhà mình bảy người đi chơi cả ngày.",
+   "ko": "토요일에는 우리 일곱 식구가 하루 종일 놀러 가.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "south": "Bạn hết thích ảnh rồi hả? Còn có chủ nhật thôi đó.",
+   "north": "Cậu hết thích anh ấy rồi à? Chỉ còn chủ nhật thôi đấy.",
+   "ko": "너 이제 그 사람을 안 좋아해? 일요일밖에 안 남았어.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "south": "Đúng rồi, chủ nhật! Mình hẹn ảnh chủ nhật rồi.",
+   "north": "Đúng rồi, chủ nhật! Mình hẹn anh ấy chủ nhật rồi.",
+   "ko": "맞아, 일요일! 그 사람이랑 일요일에 만나기로 했어.",
+   "emotion": "excited"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "south": "Ủa? Chủ nhật bạn toàn ngủ nguyên ngày mà?",
+   "north": "Ơ? Chủ nhật cậu toàn ngủ cả ngày mà?",
+   "ko": "어? 너 일요일에는 맨날 하루 종일 자잖아?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "south": "Ừ. Ngày mình thích nhất thì để dành cho người mình thích nhất.",
+   "north": "Ừ. Ngày mình thích nhất thì để dành cho người mình thích nhất.",
+   "ko": "응. 제일 좋아하는 날은 제일 좋아하는 사람을 위해서 아껴 뒀어.",
+   "emotion": "shy"
+  }
+ ],
+ "tv_04": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "south": "Cô ơi, bánh mì bao nhiêu tiền ạ?",
+   "north": "Cô ơi, bánh mì bao nhiêu tiền ạ?",
+   "ko": "아주머니, 반미가 얼마예요?",
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "south": "Ba mươi ngàn một ổ nha con.",
+   "north": "Ba mươi nghìn một cái cháu ạ.",
+   "ko": "하나에 삼만이야.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "south": "Ba mươi ngàn… đô ạ?!",
+   "north": "Ba mươi nghìn… đô ạ?!",
+   "ko": "삼만… 달러요?!",
+   "emotion": "shout"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "south": "Đô gì mà đô! Ba mươi ngàn đồng. Ba chục thôi con.",
+   "north": "Đô gì mà đô! Ba mươi nghìn đồng. Ba chục thôi cháu ạ.",
+   "ko": "달러는 무슨 달러! 삼만 동이야. 삼십밖에 안 해.",
+   "emotion": "amused"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "south": "Ba chục? Hồi nãy cô nói ba mươi ngàn mà?",
+   "north": "Ba chục? Lúc nãy cô nói ba mươi nghìn mà?",
+   "ko": "삼십이요? 아까는 삼만이라고 하셨잖아요?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "south": "Ba mươi ngàn, ba chục, ba mươi k, cũng là một hết đó con.",
+   "north": "Ba mươi nghìn, ba chục, ba mươi k, cũng là một cả cháu ạ.",
+   "ko": "삼만, 삼십, 삼십 케이, 다 똑같은 말이야.",
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "south": "Vậy ba mươi ngàn đồng là bao nhiêu đô ạ?",
+   "north": "Thế ba mươi nghìn đồng là bao nhiêu đô ạ?",
+   "ko": "그럼 삼만 동은 몇 달러예요?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "south": "Hơn một đô chút xíu à.",
+   "north": "Hơn một đô một tí thôi.",
+   "ko": "일 달러를 조금 넘어.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "south": "Rẻ quá trời! Vậy cho con mười ổ!",
+   "north": "Rẻ quá! Thế cho cháu mười cái!",
+   "ko": "엄청 싸네요! 그럼 열 개 주세요!",
+   "emotion": "excited"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "south": "Mười ổ hả? Ba trăm ngàn nha con.",
+   "north": "Mười cái á? Ba trăm nghìn nhé.",
+   "ko": "열 개? 그러면 삼십만 동이야.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "south": "Dạ, con gửi cô năm trăm ngàn.",
+   "north": "Cháu gửi cô năm trăm nghìn ạ.",
+   "ko": "여기 오십만 동을 드릴게요.",
+   "emotion": "polite"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "south": "Cô thối con hai trăm ngàn. Một trăm, hai trăm. Đủ rồi nha.",
+   "north": "Cô trả lại cháu hai trăm nghìn. Một trăm, hai trăm. Đủ rồi nhé.",
+   "ko": "이십만 동을 거슬러 줄게. 십만, 이십만. 맞지?",
+   "emotion": "polite"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "south": "Dạ đủ rồi. Con cảm ơn cô.",
+   "north": "Vâng, đủ rồi ạ. Cháu cảm ơn cô.",
+   "ko": "네, 맞아요. 감사합니다.",
+   "emotion": "polite"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "south": "Mà con ăn một mình hết mười ổ luôn hả?",
+   "north": "Mà cháu ăn một mình hết cả mười cái à?",
+   "ko": "그런데 혼자서 열 개를 다 먹어?",
+   "emotion": "surprised"
+  }
+ ],
+ "tv_05": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "south": "Anh ơi, phòng này thuê một tháng bao nhiêu tiền ạ?",
+   "north": "Anh ơi, phòng này thuê một tháng bao nhiêu tiền ạ?",
+   "ko": "저기요, 이 방은 한 달 빌리는 데 얼마예요?",
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "south": "Năm triệu một tháng thôi em.",
+   "north": "Năm triệu một tháng thôi em ạ.",
+   "ko": "한 달에 오백만 동밖에 안 해요.",
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "south": "Năm triệu… số năm, rồi sáu số không. Dạ được ạ.",
+   "north": "Năm triệu… số năm, rồi sáu số không. Vâng, được ạ.",
+   "ko": "오백만… 오 뒤에 영이 여섯 개. 네, 괜찮아요.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "south": "Thêm năm trăm ngàn tiền điện nước nữa nha.",
+   "north": "Thêm năm trăm nghìn tiền điện nước nữa nhé.",
+   "ko": "전기 요금과 수도 요금으로 오십만 동이 더 들어요.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "south": "Năm trăm ngàn… năm số không. Vẫn được ạ.",
+   "north": "Năm trăm nghìn… năm số không. Vẫn được ạ.",
+   "ko": "오십만… 영이 다섯 개. 아직은 괜찮아요.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "south": "Cọc trước hai tháng là mười triệu nha.",
+   "north": "Đặt cọc trước hai tháng là mười triệu nhé.",
+   "ko": "보증금으로 두 달 치를 먼저 내야 하니까 천만 동이에요.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "south": "Mười triệu?! Một, mười, trăm, ngàn, mười ngàn, trăm ngàn, triệu, mười triệu…",
+   "north": "Mười triệu?! Một, mười, trăm, nghìn, mười nghìn, trăm nghìn, triệu, mười triệu…",
+   "ko": "천만?! 일, 십, 백, 천, 만, 십만, 백만, 천만…",
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "south": "Hay em mua luôn căn này đi. Có ba tỷ hà.",
+   "north": "Hay em mua luôn căn này đi. Có ba tỷ thôi.",
+   "ko": "아니면 이 집을 아예 사 버려요. 삼십억 동밖에 안 해요.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "south": "Ba tỷ?! Triệu, mười triệu, trăm triệu, tỷ… chín số không!",
+   "north": "Ba tỷ?! Triệu, mười triệu, trăm triệu, tỷ… chín số không!",
+   "ko": "삼십억?! 백만, 천만, 일억, 십억… 영이 아홉 개!",
+   "emotion": "shout"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "south": "Đúng rồi, em đếm giỏi ghê. Khu này đẹp lắm đó.",
+   "north": "Đúng rồi, em đếm giỏi thế. Khu này đẹp lắm đấy.",
+   "ko": "맞아요, 숫자를 참 잘 세네요. 이 동네가 정말 좋아요.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "south": "Anh ơi, em đi du lịch có một tháng thôi mà.",
+   "north": "Anh ơi, em chỉ đi du lịch một tháng thôi mà.",
+   "ko": "저기요, 저는 한 달만 여행하러 온 거예요.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "south": "Vậy em có bao nhiêu tiền?",
+   "north": "Thế em có bao nhiêu tiền?",
+   "ko": "그럼 돈이 얼마나 있어요?",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "south": "Dạ… có phòng nào năm trăm ngàn một tháng không anh?",
+   "north": "Dạ… có phòng nào năm trăm nghìn một tháng không ạ?",
+   "ko": "저… 한 달에 오십만 동짜리 방은 없어요?",
+   "emotion": "shy"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "south": "Có chứ. Phòng karaoke. Năm trăm ngàn một tiếng.",
+   "north": "Có chứ. Phòng karaoke. Năm trăm nghìn một tiếng.",
+   "ko": "있죠. 노래방이요. 한 시간에 오십만 동이에요.",
+   "emotion": "amused"
+  }
+ ]
+}

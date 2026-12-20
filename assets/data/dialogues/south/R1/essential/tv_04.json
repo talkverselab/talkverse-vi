@@ -26,14 +26,14 @@
  "cliff": "L1",
  "series": "토크버스 필수 회화",
  "free": true,
- "written_by": "claude+gemini-1213",
+ "written_by": "fable+gemini-1221",
  "turns": [
   {
    "num": 1,
    "speaker": "A",
    "tl": "Cô ơi, bánh mì bao nhiêu tiền ạ?",
    "rd": "꼬 어이, 반 미 바오 니에우 띠엔 아?",
-   "ko": "아주머니, 반미 얼마예요?",
+   "ko": "아주머니, 반미가 얼마예요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -60,9 +60,9 @@
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Ba mươi ngàn một ổ con ạ.",
-   "rd": "바 므어이 응안 못 오 꼰 아.",
-   "ko": "하나에 삼만이에요.",
+   "tl": "Ba mươi ngàn một ổ nha con.",
+   "rd": "바 므어이 응안 못 오 냐 꼰.",
+   "ko": "하나에 삼만이야.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -83,8 +83,7 @@
      "ổ",
      "오"
     ]
-   ],
-   "emoji": "😊"
+   ]
   },
   {
    "num": 3,
@@ -118,9 +117,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Đô gì mà đô! Ba mươi ngàn đồng. Ba chục thôi.",
-   "rd": "도 이 마 도! 바 므어이 응안 동. 바 쭉 토이.",
-   "ko": "달러는 무슨 달러! 삼만 동. 삼십이라고도 해.",
+   "tl": "Đô gì mà đô! Ba mươi ngàn đồng. Ba chục thôi con.",
+   "rd": "도 이 마 도! 바 므어이 응안 동. 바 쭉 토이 꼰.",
+   "ko": "달러는 무슨 달러! 삼만 동이야. 삼십밖에 안 해.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -210,9 +209,9 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Ba mươi ngàn, ba chục, ba mươi k, đều là một hết.",
-   "rd": "바 므어이 응안, 바 쭉, 바 므어이 까, 데우 라 못 헷.",
-   "ko": "삼만, 삼십, 삼십 k, 다 같은 거야.",
+   "tl": "Ba mươi ngàn, ba chục, ba mươi k, cũng là một hết đó con.",
+   "rd": "바 므어이 응안, 바 쭉, 바 므어이 까, 꿍 라 못 헷 도 꼰.",
+   "ko": "삼만, 삼십, 삼십 케이, 다 똑같은 말이야.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -237,11 +236,6 @@
      "ba mươi",
      "ba mươi",
      "바 므어이"
-    ],
-    [
-     "đều",
-     "đều",
-     "데우"
     ]
    ]
   },
@@ -287,9 +281,9 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Hơn một đô một chút thôi.",
-   "rd": "헌 못 도 못 쭛 토이.",
-   "ko": "일 달러 조금 넘어.",
+   "tl": "Hơn một đô chút xíu à.",
+   "rd": "헌 못 도 쭛 씨우 아.",
+   "ko": "일 달러를 조금 넘어.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -301,37 +295,33 @@
      "헌"
     ],
     [
-     "đô",
-     "đô",
-     "도"
+     "đô chút",
+     "đô chút",
+     "도 쭛"
     ],
     [
-     "một chút",
-     "một chút",
-     "못 쭛"
+     "xíu",
+     "xíu",
+     "씨우"
     ]
-   ]
+   ],
+   "emoji": "🙂"
   },
   {
    "num": 9,
    "speaker": "A",
-   "tl": "Vậy là không nhiều tiền lắm! Vậy cho con mười ổ!",
-   "rd": "버이 라 콩 니에우 띠엔 람! 버이 쪼 꼰 므어이 오!",
-   "ko": "그럼 별로 안 비싸네요! 그럼 열 개 주세요!",
+   "tl": "Rẻ quá trời! Vậy cho con mười ổ!",
+   "rd": "래 꽈 쩌이! 버이 쪼 꼰 므어이 오!",
+   "ko": "엄청 싸네요! 그럼 열 개 주세요!",
    "note": "",
    "tags": [],
    "twist": false,
    "emotion": "excited",
    "lemmas": [
     [
-     "nhiều",
-     "nhiều",
-     "니에우"
-    ],
-    [
-     "tiền",
-     "tiền",
-     "띠엔"
+     "Rẻ",
+     "rẻ",
+     "래"
     ],
     [
      "ổ",
@@ -343,42 +333,41 @@
   {
    "num": 10,
    "speaker": "B",
-   "tl": "Mười ổ là ba trăm ngàn nha.",
-   "rd": "므어이 오 라 바 짬 응안 냐.",
-   "ko": "열 개면 삼십만이야.",
+   "tl": "Mười ổ hả? Ba trăm ngàn nha con.",
+   "rd": "므어이 오 하? 바 짬 응안 냐 꼰.",
+   "ko": "열 개? 그러면 삼십만 동이야.",
    "note": "",
    "tags": [],
    "twist": false,
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Mười ổ",
-     "mười ổ",
-     "므어이 오"
+     "ổ",
+     "ổ",
+     "오"
     ],
     [
      "trăm ngàn",
      "trăm ngàn",
      "짬 응안"
     ]
-   ],
-   "emoji": "😊"
+   ]
   },
   {
    "num": 11,
    "speaker": "A",
-   "tl": "Đây ạ, năm trăm ngàn.",
-   "rd": "더이 아, 남 짬 응안.",
-   "ko": "여기요, 오십만이요.",
+   "tl": "Dạ, con gửi cô năm trăm ngàn.",
+   "rd": "야, 꼰 그이 꼬 남 짬 응안.",
+   "ko": "여기 오십만 동을 드릴게요.",
    "note": "",
    "tags": [],
    "twist": false,
    "emotion": "polite",
    "lemmas": [
     [
-     "Đây",
-     "đây",
-     "더이"
+     "gửi",
+     "gửi",
+     "그이"
     ],
     [
      "trăm ngàn",
@@ -390,16 +379,16 @@
   {
    "num": 12,
    "speaker": "B",
-   "tl": "Thối lại con hai trăm ngàn. Một trăm, hai trăm. Đủ nha.",
-   "rd": "토이 라이 꼰 하이 짬 응안. 못 짬, 하이 짬. 두 냐.",
-   "ko": "이십만 거슬러 줄게. 십만, 이십만. 맞지?",
+   "tl": "Cô thối con hai trăm ngàn. Một trăm, hai trăm. Đủ rồi nha.",
+   "rd": "꼬 토이 꼰 하이 짬 응안. 못 짬, 하이 짬. 두 로이 냐.",
+   "ko": "이십만 동을 거슬러 줄게. 십만, 이십만. 맞지?",
    "note": "",
    "tags": [],
    "twist": false,
    "emotion": "polite",
    "lemmas": [
     [
-     "Thối",
+     "thối",
      "thối",
      "토이"
     ],
@@ -434,27 +423,31 @@
   {
    "num": 13,
    "speaker": "A",
-   "tl": "Cảm ơn cô ạ.",
-   "rd": "깜 언 꼬 아.",
-   "ko": "감사합니다.",
+   "tl": "Dạ đủ rồi. Con cảm ơn cô.",
+   "rd": "야 두 로이. 꼰 깜 언 꼬.",
+   "ko": "네, 맞아요. 감사합니다.",
    "note": "",
    "tags": [],
    "twist": false,
    "emotion": "polite",
    "lemmas": [
     [
-     "Cảm ơn",
+     "đủ",
+     "đủ",
+     "두"
+    ],
+    [
+     "cảm ơn",
      "cảm ơn",
      "깜 언"
     ]
-   ],
-   "emoji": "🙏"
+   ]
   },
   {
    "num": 14,
    "speaker": "B",
-   "tl": "Mà con ăn một mình hết mười ổ hả?",
-   "rd": "마 꼰 안 못 민 헷 므어이 오 하?",
+   "tl": "Mà con ăn một mình hết mười ổ luôn hả?",
+   "rd": "마 꼰 안 못 민 헷 므어이 오 루온 하?",
    "ko": "그런데 혼자서 열 개를 다 먹어?",
    "note": "",
    "tags": [],

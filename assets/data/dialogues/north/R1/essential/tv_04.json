@@ -26,14 +26,14 @@
  "cliff": "L1",
  "series": "토크버스 필수 회화",
  "free": true,
- "written_by": "claude+gemini-1213",
+ "written_by": "fable+gemini-1221",
  "turns": [
   {
    "num": 1,
    "speaker": "A",
    "tl": "Cô ơi, bánh mì bao nhiêu tiền ạ?",
    "rd": "꼬 어이, 반 미 바오 니에우 띠엔 아?",
-   "ko": "아주머니, 반미 얼마예요?",
+   "ko": "아주머니, 반미가 얼마예요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -62,7 +62,7 @@
    "speaker": "B",
    "tl": "Ba mươi nghìn một cái cháu ạ.",
    "rd": "바 므어이 응인 못 까이 짜우 아.",
-   "ko": "하나에 삼만이에요.",
+   "ko": "하나에 삼만이야.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -113,9 +113,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Đô gì mà đô! Ba mươi nghìn đồng. Ba chục thôi.",
-   "rd": "도 지 마 도! 바 므어이 응인 동. 바 쭉 토이.",
-   "ko": "달러는 무슨 달러! 삼만 동. 삼십이라고도 해.",
+   "tl": "Đô gì mà đô! Ba mươi nghìn đồng. Ba chục thôi cháu ạ.",
+   "rd": "도 지 마 도! 바 므어이 응인 동. 바 쭉 토이 짜우 아.",
+   "ko": "달러는 무슨 달러! 삼만 동이야. 삼십밖에 안 해.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -156,7 +156,8 @@
      "ba chục",
      "바 쭉"
     ]
-   ]
+   ],
+   "emoji": "😂"
   },
   {
    "num": 5,
@@ -205,9 +206,9 @@
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Ba mươi nghìn, ba chục, ba mươi k, đều là một cả.",
-   "rd": "바 므어이 응인, 바 쭉, 바 므어이 까, 데우 라 못 까.",
-   "ko": "삼만, 삼십, 삼십 k, 다 같은 거야.",
+   "tl": "Ba mươi nghìn, ba chục, ba mươi k, cũng là một cả cháu ạ.",
+   "rd": "바 므어이 응인, 바 쭉, 바 므어이 까, 꿍 라 못 까 짜우 아.",
+   "ko": "삼만, 삼십, 삼십 케이, 다 똑같은 말이야.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -234,16 +235,12 @@
      "바 므어이"
     ],
     [
-     "đều",
-     "đều",
-     "데우"
-    ],
-    [
      "cả",
      "cả",
      "까"
     ]
-   ]
+   ],
+   "emoji": "😂"
   },
   {
    "num": 7,
@@ -287,9 +284,9 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Hơn một đô một chút thôi.",
-   "rd": "헌 못 도 못 쭛 토이.",
-   "ko": "일 달러 조금 넘어.",
+   "tl": "Hơn một đô một tí thôi.",
+   "rd": "헌 못 도 못 띠 토이.",
+   "ko": "일 달러를 조금 넘어.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -306,46 +303,75 @@
      "도"
     ],
     [
-     "một chút",
-     "một chút",
-     "못 쭛"
+     "một tí",
+     "một tí",
+     "못 띠"
     ]
    ]
   },
   {
    "num": 9,
    "speaker": "A",
-   "tl": "Vậy là không nhiều tiền lắm! Thế cho cháu mười cái!",
-   "rd": "버이 라 콩 니에우 띠엔 람! 테 쪼 짜우 므어이 까이!",
-   "ko": "그럼 별로 안 비싸네요! 그럼 열 개 주세요!",
+   "tl": "Rẻ quá! Thế cho cháu mười cái!",
+   "rd": "재 꽈! 테 쪼 짜우 므어이 까이!",
+   "ko": "엄청 싸네요! 그럼 열 개 주세요!",
    "note": "",
    "tags": [],
    "twist": false,
    "emotion": "excited",
    "lemmas": [
     [
-     "nhiều",
-     "nhiều",
-     "니에우"
-    ],
-    [
-     "tiền",
-     "tiền",
-     "띠엔"
+     "Rẻ",
+     "rẻ",
+     "재"
     ]
    ]
   },
   {
    "num": 10,
    "speaker": "B",
-   "tl": "Mười cái là ba trăm nghìn nhé.",
-   "rd": "므어이 까이 라 바 짬 응인 녜.",
-   "ko": "열 개면 삼십만이야.",
+   "tl": "Mười cái á? Ba trăm nghìn nhé.",
+   "rd": "므어이 까이 아? 바 짬 응인 녜.",
+   "ko": "열 개? 그러면 삼십만 동이야.",
    "note": "",
    "tags": [],
    "twist": false,
    "emotion": "cheerful",
    "lemmas": [
+    [
+     "á",
+     "á",
+     "아"
+    ],
+    [
+     "Ba trăm",
+     "ba trăm",
+     "바 짬"
+    ],
+    [
+     "nghìn",
+     "nghìn",
+     "응인"
+    ]
+   ],
+   "emoji": "😊"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Cháu gửi cô năm trăm nghìn ạ.",
+   "rd": "짜우 그이 꼬 남 짬 응인 아.",
+   "ko": "여기 오십만 동을 드릴게요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "gửi",
+     "gửi",
+     "그이"
+    ],
     [
      "trăm",
      "trăm",
@@ -360,41 +386,18 @@
    "emoji": "😊"
   },
   {
-   "num": 11,
-   "speaker": "A",
-   "tl": "Đây ạ, năm trăm nghìn.",
-   "rd": "더이 아, 남 짬 응인.",
-   "ko": "여기요, 오십만이요.",
-   "note": "",
-   "tags": [],
-   "twist": false,
-   "emotion": "polite",
-   "lemmas": [
-    [
-     "Đây",
-     "đây",
-     "더이"
-    ],
-    [
-     "trăm nghìn",
-     "trăm nghìn",
-     "짬 응인"
-    ]
-   ]
-  },
-  {
    "num": 12,
    "speaker": "B",
-   "tl": "Trả lại cháu hai trăm nghìn. Một trăm, hai trăm. Đủ nhé.",
-   "rd": "짜 라이 짜우 하이 짬 응인. 못 짬, 하이 짬. 두 녜.",
-   "ko": "이십만 거슬러 줄게. 십만, 이십만. 맞지?",
+   "tl": "Cô trả lại cháu hai trăm nghìn. Một trăm, hai trăm. Đủ rồi nhé.",
+   "rd": "꼬 짜 라이 짜우 하이 짬 응인. 못 짬, 하이 짬. 두 조이 녜.",
+   "ko": "이십만 동을 거슬러 줄게. 십만, 이십만. 맞지?",
    "note": "",
    "tags": [],
    "twist": false,
    "emotion": "polite",
    "lemmas": [
     [
-     "Trả",
+     "trả",
      "trả",
      "짜"
     ],
@@ -429,27 +432,31 @@
   {
    "num": 13,
    "speaker": "A",
-   "tl": "Cảm ơn cô ạ.",
-   "rd": "깜 언 꼬 아.",
-   "ko": "감사합니다.",
+   "tl": "Vâng, đủ rồi ạ. Cháu cảm ơn cô.",
+   "rd": "벙, 두 조이 아. 짜우 깜 언 꼬.",
+   "ko": "네, 맞아요. 감사합니다.",
    "note": "",
    "tags": [],
    "twist": false,
    "emotion": "polite",
    "lemmas": [
     [
-     "Cảm ơn",
+     "đủ",
+     "đủ",
+     "두"
+    ],
+    [
+     "cảm ơn",
      "cảm ơn",
      "깜 언"
     ]
-   ],
-   "emoji": "🙏"
+   ]
   },
   {
    "num": 14,
    "speaker": "B",
-   "tl": "Mà cháu ăn một mình hết mười cái à?",
-   "rd": "마 짜우 안 못 민 헷 므어이 까이 아?",
+   "tl": "Mà cháu ăn một mình hết cả mười cái à?",
+   "rd": "마 짜우 안 못 민 헷 까 므어이 까이 아?",
    "ko": "그런데 혼자서 열 개를 다 먹어?",
    "note": "",
    "tags": [],
@@ -460,6 +467,11 @@
      "ăn",
      "ăn",
      "안"
+    ],
+    [
+     "cả",
+     "cả",
+     "까"
     ]
    ],
    "emoji": "😮"

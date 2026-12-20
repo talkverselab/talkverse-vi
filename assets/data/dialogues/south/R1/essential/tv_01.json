@@ -28,14 +28,14 @@
  "cliff": "L1",
  "series": "토크버스 필수 회화",
  "free": true,
- "written_by": "claude+gemini-1213",
+ "written_by": "fable+gemini-1221",
  "turns": [
   {
    "num": 1,
    "speaker": "C",
-   "tl": "Cho mình một ly nước. Cho mình xin số điện thoại luôn.",
-   "rd": "쪼 민 못 리 느억. 쪼 민 씬 쏘 디엔 토아이 루온.",
-   "ko": "물 한 잔 주세요. 전화번호도 주세요.",
+   "tl": "Em ơi, cho anh một ly cà phê. Cho anh xin số điện thoại luôn nha.",
+   "rd": "엠 어이, 쪼 안 못 리 까 페. 쪼 안 씬 쏘 디엔 토아이 루온 냐.",
+   "ko": "커피 한 잔 주세요. 전화번호도 좀 주세요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -43,9 +43,9 @@
    "male": true,
    "lemmas": [
     [
-     "nước",
-     "nước",
-     "느억"
+     "cà phê",
+     "cà phê",
+     "까 페"
     ],
     [
      "số",
@@ -57,23 +57,39 @@
      "điện thoại",
      "디엔 토아이"
     ]
-   ]
+   ],
+   "emoji": "😄"
   },
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Dạ, số của em là một một ba. Ai nữa ạ?",
-   "rd": "야, 쏘 꾸어 엠 라 못 못 바. 아이 느어 아?",
-   "ko": "네, 손님 번호는 113번이에요. 다음 분?",
+   "tl": "Dạ, một một ba. Gọi là công an tới liền đó anh. Anh kế tiếp ạ!",
+   "rd": "야, 못 못 바. 고이 라 꽁 안 떠이 리엔 도 안. 안 께 띠엡 아!",
+   "ko": "네, 일일삼이에요. 전화하면 경찰이 바로 와요. 다음 손님!",
    "note": "",
    "tags": [],
    "twist": false,
    "emotion": "teasing",
    "lemmas": [
     [
-     "số",
-     "số",
-     "쏘"
+     "Gọi",
+     "gọi",
+     "고이"
+    ],
+    [
+     "công an",
+     "công an",
+     "꽁 안"
+    ],
+    [
+     "liền",
+     "liền",
+     "리엔"
+    ],
+    [
+     "kế tiếp",
+     "kế tiếp",
+     "께 띠엡"
     ]
    ],
    "emoji": "😜"
@@ -81,9 +97,9 @@
   {
    "num": 3,
    "speaker": "D",
-   "tl": "Hai ly nước. Anh muốn số thật mà.",
-   "rd": "하이 리 느억. 안 무온 쏘 텃 마.",
-   "ko": "물 두 잔이요. 진짜 번호 주세요.",
+   "tl": "Cho anh hai ly trà đá. Còn anh thì xin số thiệt nha.",
+   "rd": "쪼 안 하이 리 짜 다. 꼰 안 티 씬 쏘 티엣 냐.",
+   "ko": "아이스티 두 잔 주세요. 저한테는 진짜 번호를 주세요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -91,14 +107,19 @@
    "male": true,
    "lemmas": [
     [
-     "nước",
-     "nước",
-     "느억"
+     "trà",
+     "trà",
+     "짜"
     ],
     [
-     "muốn",
-     "muốn",
-     "무온"
+     "đá",
+     "đá",
+     "다"
+    ],
+    [
+     "Còn",
+     "còn",
+     "꼰"
     ],
     [
      "số",
@@ -106,9 +127,9 @@
      "쏘"
     ],
     [
-     "thật",
-     "thật",
-     "텃"
+     "thiệt",
+     "thiệt",
+     "티엣"
     ]
    ],
    "emoji": "😊"
@@ -116,9 +137,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Dạ, số của anh là số ba.",
-   "rd": "야, 쏘 꾸어 안 라 쏘 바.",
-   "ko": "네, 손님 번호는 3번이에요.",
+   "tl": "Dạ, số của anh đây. Số ba.",
+   "rd": "야, 쏘 꾸어 안 더이. 쏘 바.",
+   "ko": "네, 손님 번호는 여기 있어요. 삼 번이에요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -130,7 +151,12 @@
      "쏘"
     ],
     [
-     "số",
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "Số",
      "số",
      "쏘"
     ]
@@ -139,9 +165,9 @@
   {
    "num": 5,
    "speaker": "D",
-   "tl": "Số ba hả? Sao số nhỏ vậy?",
-   "rd": "쏘 바 하? 싸오 쏘 뇨 버이?",
-   "ko": "3번이요? 번호가 왜 이렇게 작아요?",
+   "tl": "Số ba hả? Sao ngắn quá vậy em?",
+   "rd": "쏘 바 하? 싸오 응안 꽈 버이 엠?",
+   "ko": "삼 번이요? 번호가 왜 이렇게 짧아요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -154,24 +180,18 @@
      "쏘"
     ],
     [
-     "Sao số",
-     "sao số",
-     "싸오 쏘"
-    ],
-    [
-     "nhỏ",
-     "nhỏ",
-     "뇨"
+     "ngắn",
+     "ngắn",
+     "응안"
     ]
-   ],
-   "emoji": "😮"
+   ]
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Số chờ đó ạ. Anh số ba ngồi bên kia đợi nha.",
-   "rd": "쏘 쩌 도 아. 안 쏘 바 응오이 벤 끼어 더이 냐.",
-   "ko": "대기 번호예요. 3번 손님은 저쪽에 앉아서 기다리세요.",
+   "tl": "Số thứ tự đó ạ. Mời anh số ba qua bên kia ngồi đợi nha.",
+   "rd": "쏘 트 뜨 도 아. 머이 안 쏘 바 꽈 벤 끼어 응오이 더이 냐.",
+   "ko": "대기 번호예요. 삼 번 손님은 저쪽에 앉아서 기다리세요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -183,9 +203,14 @@
      "쏘"
     ],
     [
-     "chờ",
-     "chờ",
-     "쩌"
+     "thứ tự",
+     "thứ tự",
+     "트 뜨"
+    ],
+    [
+     "Mời",
+     "mời",
+     "머이"
     ],
     [
      "số",
@@ -193,14 +218,14 @@
      "쏘"
     ],
     [
-     "ngồi",
-     "ngồi",
-     "응오이"
-    ],
-    [
      "bên",
      "bên",
      "벤"
+    ],
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
     ],
     [
      "đợi",
@@ -220,8 +245,6 @@
    "tags": [],
    "twist": false,
    "emotion": "cheerful",
-   "tl_f": "Chào em. Thẻ của chị đủ mười dấu rồi.",
-   "rd_f": "짜오 엠. 테 꾸어 찌 두 므어이 여우 로이.",
    "lemmas": [
     [
      "Chào",
@@ -243,95 +266,91 @@
      "dấu",
      "여우"
     ]
-   ]
+   ],
+   "tl_f": "Chào em. Thẻ của chị đủ mười dấu rồi.",
+   "rd_f": "짜오 엠. 테 꾸어 찌 두 므어이 여우 로이."
   },
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Em xem nha. Một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười! Đủ mười dấu. Ly này em cho anh, không tốn tiền.",
-   "rd": "엠 쌤 냐. 못, 하이, 바, 본, 남, 싸우, 바이, 땀, 찐, 므어이! 두 므어이 여우. 리 나이 엠 쪼 안, 콩 똔 띠엔.",
-   "ko": "볼게요. 하나, 둘, 셋, 넷, 다섯, 여섯, 일곱, 여덟, 아홉, 열! 열 개 다 찼네요. 이 잔은 공짜로 드릴게요.",
+   "tl": "Để em đếm nha. Một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười! Đủ mười rồi. Anh được một ly miễn phí.",
+   "rd": "데 엠 뎀 냐. 못, 하이, 바, 본, 남, 싸우, 바이, 땀, 찐, 므어이! 두 므어이 로이. 안 득 못 리 미엔 피.",
+   "ko": "제가 세어 볼게요. 하나, 둘, 셋, 넷, 다섯, 여섯, 일곱, 여덟, 아홉, 열! 열 개가 맞네요. 한 잔은 공짜예요.",
    "note": "",
    "tags": [],
    "twist": false,
    "emotion": "cheerful",
-   "tl_f": "Em xem nha. Một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười! Đủ mười dấu. Ly này em cho chị, không tốn tiền.",
-   "rd_f": "엠 쌤 냐. 못, 하이, 바, 본, 남, 싸우, 바이, 땀, 찐, 므어이! 두 므어이 여우. 리 나이 엠 쪼 찌, 콩 똔 띠엔.",
    "lemmas": [
+    [
+     "Để",
+     "để",
+     "데"
+    ],
+    [
+     "đếm",
+     "đếm",
+     "뎀"
+    ],
     [
      "Đủ",
      "đủ",
      "두"
     ],
     [
-     "mười dấu",
-     "mười dấu",
-     "므어이 여우"
-    ],
-    [
-     "tốn",
-     "tốn",
-     "똔"
-    ],
-    [
-     "tiền",
-     "tiền",
-     "띠엔"
+     "miễn phí",
+     "miễn phí",
+     "미엔 피"
     ]
-   ]
+   ],
+   "tl_f": "Để em đếm nha. Một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười! Đủ mười rồi. Chị được một ly miễn phí.",
+   "rd_f": "데 엠 뎀 냐. 못, 하이, 바, 본, 남, 싸우, 바이, 땀, 찐, 므어이! 두 므어이 로이. 찌 득 못 리 미엔 피."
   },
   {
    "num": 9,
    "speaker": "A",
-   "tl": "Ồ, cảm ơn em. Vậy cho anh ly nào ngon nhất.",
-   "rd": "오, 깜 언 엠. 버이 쪼 안 리 나오 응온 녓.",
-   "ko": "와, 고마워요. 그럼 제일 맛있는 걸로 주세요.",
+   "tl": "Thích quá! Vậy cho anh ly mắc nhất nha.",
+   "rd": "틱 꽈! 버이 쪼 안 리 막 녓 냐.",
+   "ko": "신난다! 그럼 제일 비싼 걸로 주세요.",
    "note": "",
    "tags": [],
    "twist": false,
    "emotion": "excited",
-   "tl_f": "Ồ, cảm ơn em. Vậy cho chị ly nào ngon nhất.",
-   "rd_f": "오, 깜 언 엠. 버이 쪼 찌 리 나오 응온 녓.",
    "lemmas": [
     [
-     "Ồ",
-     "ồ",
-     "오"
+     "Thích",
+     "thích",
+     "틱"
     ],
     [
-     "cảm ơn",
-     "cảm ơn",
-     "깜 언"
-    ],
-    [
-     "nào",
-     "nào",
-     "나오"
+     "ly mắc",
+     "ly mắc",
+     "리 막"
     ],
     [
      "nhất",
      "nhất",
      "녓"
     ]
-   ]
+   ],
+   "tl_f": "Thích quá! Vậy cho chị ly mắc nhất nha.",
+   "rd_f": "틱 꽈! 버이 쪼 찌 리 막 녓 냐.",
+   "emoji": "🤩"
   },
   {
    "num": 10,
    "speaker": "B",
-   "tl": "Em lưu số cho anh nha. Anh đọc số điện thoại giùm em.",
-   "rd": "엠 르우 쏘 쪼 안 냐. 안 덥 쏘 디엔 토아이 윰 엠.",
-   "ko": "번호 저장해 드릴게요. 전화번호를 불러 주세요.",
+   "tl": "Em tích điểm cho anh nha. Anh đọc số điện thoại giùm em nha.",
+   "rd": "엠 띡 디엠 쪼 안 냐. 안 덥 쏘 디엔 토아이 윰 엠 냐.",
+   "ko": "포인트를 적립해 드릴게요. 전화번호를 좀 불러 주세요.",
    "note": "",
    "tags": [],
    "twist": false,
    "emotion": "polite",
-   "tl_f": "Em lưu số cho chị nha. Chị đọc số điện thoại giùm em.",
-   "rd_f": "엠 르우 쏘 쪼 찌 냐. 찌 덥 쏘 디엔 토아이 윰 엠.",
    "lemmas": [
     [
-     "lưu số",
-     "lưu số",
-     "르우 쏘"
+     "tích điểm",
+     "tích điểm",
+     "띡 디엠"
     ],
     [
      "đọc",
@@ -353,14 +372,17 @@
      "giùm",
      "윰"
     ]
-   ]
+   ],
+   "tl_f": "Em tích điểm cho chị nha. Chị đọc số điện thoại giùm em nha.",
+   "rd_f": "엠 띡 디엠 쪼 찌 냐. 찌 덥 쏘 디엔 토아이 윰 엠 냐.",
+   "emoji": "🙏"
   },
   {
    "num": 11,
    "speaker": "A",
    "tl": "Không chín một hai, ba bốn năm, sáu bảy tám.",
    "rd": "콩 찐 못 하이, 바 본 남, 싸우 바이 땀.",
-   "ko": "공구일이, 삼사오, 육칠팔이요.",
+   "ko": "공구일이, 삼사오, 육칠팔이에요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -370,20 +392,23 @@
   {
    "num": 12,
    "speaker": "B",
-   "tl": "Dạ. Em lưu luôn số em cho anh nha. Không chín tám bảy, sáu năm bốn, ba hai một.",
-   "rd": "야. 엠 르우 루온 쏘 엠 쪼 안 냐. 콩 찐 땀 바이, 싸우 남 본, 바 하이 못.",
-   "ko": "네. 제 번호도 저장해 드릴게요. 공구팔칠, 육오사, 삼이일.",
+   "tl": "Dạ rồi. Còn đây là số của em. Không chín tám bảy, sáu năm bốn, ba hai một.",
+   "rd": "야 로이. 꼰 더이 라 쏘 꾸어 엠. 콩 찐 땀 바이, 싸우 남 본, 바 하이 못.",
+   "ko": "네, 됐어요. 그리고 이건 제 번호예요. 공구팔칠, 육오사, 삼이일.",
    "note": "",
    "tags": [],
    "twist": false,
    "emotion": "teasing",
-   "tl_f": "Dạ. Em lưu luôn số em cho chị nha. Không chín tám bảy, sáu năm bốn, ba hai một.",
-   "rd_f": "야. 엠 르우 루온 쏘 엠 쪼 찌 냐. 콩 찐 땀 바이, 싸우 남 본, 바 하이 못.",
    "lemmas": [
     [
-     "lưu",
-     "lưu",
-     "르우"
+     "Còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
     ],
     [
      "số",
@@ -395,42 +420,56 @@
   {
    "num": 13,
    "speaker": "A",
-   "tl": "Hả? Thiệt hả?",
-   "rd": "하? 티엣 하?",
-   "ko": "네? 진짜요?",
+   "tl": "Hả? Số thiệt hả em?",
+   "rd": "하? 쏘 티엣 하 엠?",
+   "ko": "네? 진짜 번호예요?",
    "note": "",
    "tags": [],
    "twist": false,
    "emotion": "surprised",
    "lemmas": [
     [
-     "Thiệt",
+     "Số",
+     "số",
+     "쏘"
+    ],
+    [
+     "thiệt",
      "thiệt",
      "티엣"
     ]
-   ],
-   "emoji": "😮"
+   ]
   },
   {
    "num": 14,
    "speaker": "B",
-   "tl": "Dạ. Mười phút nữa em xong việc.",
-   "rd": "야. 므어이 풋 느어 엠 쏭 비엑.",
-   "ko": "네. 십 분 뒤에 일 끝나요.",
+   "tl": "Dạ, số thiệt. Mười phút nữa em tan ca.",
+   "rd": "야, 쏘 티엣. 므어이 풋 느어 엠 딴 까.",
+   "ko": "네, 진짜예요. 저는 십 분 뒤에 일이 끝나요.",
    "note": "",
    "tags": [],
    "twist": true,
    "emotion": "shy",
    "lemmas": [
     [
+     "số",
+     "số",
+     "쏘"
+    ],
+    [
+     "thiệt",
+     "thiệt",
+     "티엣"
+    ],
+    [
      "Mười phút",
      "mười phút",
      "므어이 풋"
     ],
     [
-     "việc",
-     "việc",
-     "비엑"
+     "tan ca",
+     "tan ca",
+     "딴 까"
     ]
    ]
   }

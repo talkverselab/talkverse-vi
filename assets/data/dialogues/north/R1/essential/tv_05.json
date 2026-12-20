@@ -26,14 +26,14 @@
  "cliff": "L1",
  "series": "토크버스 필수 회화",
  "free": true,
- "written_by": "claude+gemini-1213",
+ "written_by": "fable+gemini-1221",
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "tl": "Anh ơi, phòng này ở một tháng bao nhiêu tiền ạ?",
-   "rd": "안 어이, 퐁 나이 어 못 탕 바오 니에우 띠엔 아?",
-   "ko": "저기요, 이 방은 한 달에 얼마예요?",
+   "tl": "Anh ơi, phòng này thuê một tháng bao nhiêu tiền ạ?",
+   "rd": "안 어이, 퐁 나이 투에 못 탕 바오 니에우 띠엔 아?",
+   "ko": "저기요, 이 방은 한 달 빌리는 데 얼마예요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -45,9 +45,9 @@
      "퐁"
     ],
     [
-     "ở",
-     "ở",
-     "어"
+     "thuê",
+     "thuê",
+     "투에"
     ],
     [
      "tháng",
@@ -70,9 +70,9 @@
   {
    "num": 2,
    "speaker": "B",
-   "tl": "Năm triệu một tháng em ạ.",
-   "rd": "남 찌에우 못 탕 엠 아.",
-   "ko": "한 달에 오백만이에요.",
+   "tl": "Năm triệu một tháng thôi em ạ.",
+   "rd": "남 찌에우 못 탕 토이 엠 아.",
+   "ko": "한 달에 오백만 동밖에 안 해요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -94,9 +94,9 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Năm triệu… năm, rồi sáu số không. Được ạ.",
-   "rd": "남 찌에우… 남, 조이 싸우 쏘 콩. 득 아.",
-   "ko": "오백만… 오 다음에 영이 여섯 개. 괜찮아요.",
+   "tl": "Năm triệu… số năm, rồi sáu số không. Vâng, được ạ.",
+   "rd": "남 찌에우… 쏘 남, 조이 싸우 쏘 콩. 벙, 득 아.",
+   "ko": "오백만… 오 뒤에 영이 여섯 개. 네, 괜찮아요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -111,6 +111,11 @@
      "số",
      "số",
      "쏘"
+    ],
+    [
+     "số",
+     "số",
+     "쏘"
     ]
    ],
    "emoji": "🙂"
@@ -118,9 +123,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Thêm năm trăm nghìn tiền nước nữa nhé.",
-   "rd": "템 남 짬 응인 띠엔 느억 느어 녜.",
-   "ko": "물값 오십만이 더 있어요.",
+   "tl": "Thêm năm trăm nghìn tiền điện nước nữa nhé.",
+   "rd": "템 남 짬 응인 띠엔 디엔 느억 느어 녜.",
+   "ko": "전기 요금과 수도 요금으로 오십만 동이 더 들어요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -147,6 +152,11 @@
      "띠엔"
     ],
     [
+     "điện",
+     "điện",
+     "디엔"
+    ],
+    [
      "nước",
      "nước",
      "느억"
@@ -157,9 +167,9 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Năm trăm nghìn… trăm, nghìn… vẫn được.",
-   "rd": "남 짬 응인… 짬, 응인… 번 득.",
-   "ko": "오십만… 십만, 만… 아직 괜찮아요.",
+   "tl": "Năm trăm nghìn… năm số không. Vẫn được ạ.",
+   "rd": "남 짬 응인… 남 쏘 콩. 번 득 아.",
+   "ko": "오십만… 영이 다섯 개. 아직은 괜찮아요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -176,37 +186,38 @@
      "응인"
     ],
     [
-     "trăm",
-     "trăm",
-     "짬"
+     "số",
+     "số",
+     "쏘"
     ],
     [
-     "nghìn",
-     "nghìn",
-     "응인"
-    ],
-    [
-     "vẫn",
+     "Vẫn",
      "vẫn",
      "번"
     ]
-   ]
+   ],
+   "emoji": "🙂"
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Trả trước hai tháng, là mười triệu.",
-   "rd": "짜 쯔억 하이 탕, 라 므어이 찌에우.",
-   "ko": "두 달 치를 먼저 내야 하니까 천만이에요.",
+   "tl": "Đặt cọc trước hai tháng là mười triệu nhé.",
+   "rd": "닷 꼭 쯔억 하이 탕 라 므어이 찌에우 녜.",
+   "ko": "보증금으로 두 달 치를 먼저 내야 하니까 천만 동이에요.",
    "note": "",
    "tags": [],
    "twist": false,
    "emotion": "neutral",
    "lemmas": [
     [
-     "Trả",
-     "trả",
-     "짜"
+     "Đặt",
+     "đặt",
+     "닷"
+    ],
+    [
+     "cọc",
+     "cọc",
+     "꼭"
     ],
     [
      "trước",
@@ -223,14 +234,15 @@
      "triệu",
      "찌에우"
     ]
-   ]
+   ],
+   "emoji": "🙂"
   },
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Mười triệu! Một, mười, trăm, nghìn, mười nghìn, trăm nghìn, triệu, mười triệu…",
-   "rd": "므어이 찌에우! 못, 므어이, 짬, 응인, 므어이 응인, 짬 응인, 찌에우, 므어이 찌에우…",
-   "ko": "천만! 일, 십, 백, 천, 만, 십만, 백만, 천만…",
+   "tl": "Mười triệu?! Một, mười, trăm, nghìn, mười nghìn, trăm nghìn, triệu, mười triệu…",
+   "rd": "므어이 찌에우?! 못, 므어이, 짬, 응인, 므어이 응인, 짬 응인, 찌에우, 므어이 찌에우…",
+   "ko": "천만?! 일, 십, 백, 천, 만, 십만, 백만, 천만…",
    "note": "",
    "tags": [],
    "twist": false,
@@ -276,29 +288,14 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Còn nếu em muốn mua căn này thì ba tỷ.",
-   "rd": "꼰 네우 엠 무온 무어 깐 나이 티 바 띠.",
-   "ko": "이 집을 사고 싶으면 삼십억이에요.",
+   "tl": "Hay em mua luôn căn này đi. Có ba tỷ thôi.",
+   "rd": "하이 엠 무어 루온 깐 나이 디. 꼬 바 띠 토이.",
+   "ko": "아니면 이 집을 아예 사 버려요. 삼십억 동밖에 안 해요.",
    "note": "",
    "tags": [],
    "twist": false,
    "emotion": "cheerful",
    "lemmas": [
-    [
-     "Còn",
-     "còn",
-     "꼰"
-    ],
-    [
-     "nếu",
-     "nếu",
-     "네우"
-    ],
-    [
-     "muốn",
-     "muốn",
-     "무온"
-    ],
     [
      "căn",
      "căn",
@@ -314,9 +311,9 @@
   {
    "num": 9,
    "speaker": "A",
-   "tl": "Ba tỷ?! Triệu, mười triệu, trăm triệu, tỷ… ba tỷ!",
-   "rd": "바 띠?! 찌에우, 므어이 찌에우, 짬 찌에우, 띠… 바 띠!",
-   "ko": "삼십억?! 백만, 천만, 일억, 십억… 삼십억!",
+   "tl": "Ba tỷ?! Triệu, mười triệu, trăm triệu, tỷ… chín số không!",
+   "rd": "바 띠?! 찌에우, 므어이 찌에우, 짬 찌에우, 띠… 찐 쏘 콩!",
+   "ko": "삼십억?! 백만, 천만, 일억, 십억… 영이 아홉 개!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -353,36 +350,52 @@
      "띠"
     ],
     [
-     "tỷ",
-     "tỷ",
-     "띠"
+     "số",
+     "số",
+     "쏘"
     ]
    ]
   },
   {
    "num": 10,
    "speaker": "B",
-   "tl": "Vậy là được đấy em. Khu này đẹp lắm.",
-   "rd": "버이 라 득 더이 엠. 쿠 나이 뎁 람.",
-   "ko": "그 정도면 괜찮죠. 이 동네 정말 좋아요.",
+   "tl": "Đúng rồi, em đếm giỏi thế. Khu này đẹp lắm đấy.",
+   "rd": "둥 조이, 엠 뎀 조이 테. 쿠 나이 뎁 람 더이.",
+   "ko": "맞아요, 숫자를 참 잘 세네요. 이 동네가 정말 좋아요.",
    "note": "",
    "tags": [],
    "twist": false,
    "emotion": "cheerful",
    "lemmas": [
     [
+     "Đúng",
+     "đúng",
+     "둥"
+    ],
+    [
+     "đếm",
+     "đếm",
+     "뎀"
+    ],
+    [
+     "giỏi",
+     "giỏi",
+     "조이"
+    ],
+    [
      "đẹp",
      "đẹp",
      "뎁"
     ]
-   ]
+   ],
+   "emoji": "😄"
   },
   {
    "num": 11,
    "speaker": "A",
-   "tl": "Anh ơi, em chỉ đi chơi một tháng thôi.",
-   "rd": "안 어이, 엠 찌 디 쩌이 못 탕 토이.",
-   "ko": "저기요, 저는 한 달만 놀러 온 거예요.",
+   "tl": "Anh ơi, em chỉ đi du lịch một tháng thôi mà.",
+   "rd": "안 어이, 엠 찌 디 주 릭 못 탕 토이 마.",
+   "ko": "저기요, 저는 한 달만 여행하러 온 거예요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -394,23 +407,24 @@
      "찌"
     ],
     [
-     "chơi",
-     "chơi",
-     "쩌이"
+     "du lịch",
+     "du lịch",
+     "주 릭"
     ],
     [
      "tháng",
      "tháng",
      "탕"
     ]
-   ]
+   ],
+   "emoji": "😳"
   },
   {
    "num": 12,
    "speaker": "B",
-   "tl": "Thế em có bao nhiêu?",
-   "rd": "테 엠 꼬 바오 니에우?",
-   "ko": "그럼 얼마 있어요?",
+   "tl": "Thế em có bao nhiêu tiền?",
+   "rd": "테 엠 꼬 바오 니에우 띠엔?",
+   "ko": "그럼 돈이 얼마나 있어요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -420,15 +434,20 @@
      "bao nhiêu",
      "bao nhiêu",
      "바오 니에우"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "띠엔"
     ]
    ]
   },
   {
    "num": 13,
    "speaker": "A",
-   "tl": "Có phòng nào năm trăm nghìn một tháng không ạ?",
-   "rd": "꼬 퐁 나오 남 짬 응인 못 탕 콩 아?",
-   "ko": "한 달에 오십만짜리 방 있어요?",
+   "tl": "Dạ… có phòng nào năm trăm nghìn một tháng không ạ?",
+   "rd": "자… 꼬 퐁 나오 남 짬 응인 못 탕 콩 아?",
+   "ko": "저… 한 달에 오십만 동짜리 방은 없어요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -465,9 +484,9 @@
   {
    "num": 14,
    "speaker": "B",
-   "tl": "Có chứ. Phòng hát karaoke, năm trăm nghìn một tiếng.",
-   "rd": "꼬 쯔. 퐁 핫 까라오께, 남 짬 응인 못 띠엥.",
-   "ko": "있죠. 노래방이요. 한 시간에 오십만.",
+   "tl": "Có chứ. Phòng karaoke. Năm trăm nghìn một tiếng.",
+   "rd": "꼬 쯔. 퐁 까라오께. 남 짬 응인 못 띠엥.",
+   "ko": "있죠. 노래방이요. 한 시간에 오십만 동이에요.",
    "note": "",
    "tags": [],
    "twist": true,
@@ -479,14 +498,9 @@
      "퐁"
     ],
     [
-     "hát",
-     "hát",
-     "핫"
-    ],
-    [
-     "trăm",
-     "trăm",
-     "짬"
+     "Năm trăm",
+     "năm trăm",
+     "남 짬"
     ],
     [
      "nghìn",
