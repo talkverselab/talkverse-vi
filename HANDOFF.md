@@ -22,7 +22,7 @@
 ## 2026-12-11 밤 — 회화 장면 그림 Grok 멈춤(사용자 「그만작업하고 나중에 로컬로 돌리자」)(다음 세션은 여기부터)
 - **심사 빌드 2612112057**(uk, vi a2e898cf) 제출됨. 그림 없는 회화는 서버 원고 hidden 으로 숨김(지우지 않음) — 숨김 풀기 `python3 tools/scene_unhide_vi.py` → `tools/script_publish.py --publish`. 지금 rev 70, 숨김 남부·북부 각 168편 + 옛 묶음 70편(hidden: true).
 - **장면 그림 상태**(목록 ~/talkverse/READY/vi_scene_sheets/): _todo.txt 181편 중 _done.txt 47편 그림 다 있음(13편 uk 통과·서버·태그 끝 = _pass_2.txt), 34편 uk 리뷰 대기(3묶음 보냄 — 32편 + 다시 그린 17편 = _redo_done.txt). _redo_2.txt 의 나머지(r1_msg_s8·r1_l2_friend_08·r1_l2_greet_04 실패 등)와 약 109편 미착수. 그림은 vi-art 작업 폴더에만(통과분만 push, 그때 scene/vi/_temp.json 에서 그 편 줄 빼기).
-- **멈춘 이유**: Grok 요청 108번 중 빈 답 25번, 1묶음 38편 중 25편 연속성 탈락(벽색·이불·옷 바뀜). 사용자: 나중에 **로컬 모델로** 돌린다. Grok 도구는 그대로 남김: tools/grok_scene_vi.py(편 단위 한 요청 SCENE_CHUNK=99, 남은 통과 컷 참고 첨부, rules() 고정 방·옷), ~/tts_work/vi/scene_par2_1211.sh·scene_redo_1211.sh. 요청문 who() 에 「한국인 학습자 역」 문구가 남아 있음 — 여행자로 고칠 것.
+- **멈춘 이유**: Grok 요청 108번 중 빈 답 25번, 1묶음 38편 중 25편 연속성 탈락(벽색·이불·옷 바뀜). 사용자: 나중에 **로컬 모델로** 돌린다. Grok 도구는 그대로 남김: tools/grok_scene_vi.py(편 단위 한 요청 SCENE_CHUNK=99, 남은 통과 컷 참고 첨부, rules() 고정 방·옷), ~/tts_work/vi/scene_par2_1211.sh·scene_redo_1211.sh. 요청문의 「한국인 학습자 역」 문구는 12-21 에 여행자 Alex·Stella 로 고침.
 - **uk 리뷰 결과가 오면**: _review_3.tsv PASS → vi-art add·_temp.json 줄 빼기·push → uk R2 → scene_unhide_vi.py → rev↑, vi_scene_unreviewed.tsv·"art_review":"opus-1211" 태그.
 - 낱말 그림: 남은 것 hố·đồ lưu niệm(요청문 고침, 안 그림). tiêu biểu 는 그림에서 뺌(글자 카드).
 - 스토어 스크린숏 끝: ~/talkverse/READY/store_shots/vi/ (integration_test/store_shots_test.dart).
