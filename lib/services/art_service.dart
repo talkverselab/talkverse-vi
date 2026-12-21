@@ -116,17 +116,23 @@ class ArtService {
     return WordArt(w, ko, reading, _base.isEmpty ? null : _url(key));
   }
 
-  /// 편의 장면 컷(턴 번호 1부터 → 컷 (num+1)~/2). 아직 vi 장면 컷이 없으면 null.
+  /// 편의 장면 컷(턴 번호 1부터). 아직 vi 장면 컷이 없으면 null.
+  /// 대사를 그 편의 컷 수로 고르게 나눈다(2026-12-21 uk 공용 규칙): 줄 i(0부터)·전체 N줄·컷 C장 → 컷 floor(i×C/N)+1.
+  /// 12줄·4컷 = 3·3·3·3, 10줄·4컷 = 3·2·3·2, 컷이 줄 수의 반이면 옛 「두 줄에 한 컷」과 같다. total 을 모르면(0) 두 줄에 한 컷.
   /// 학습자가 여자로 설정돼 있으면 여자판 컷(편id + '_f')을 먼저 — 없으면 기본 컷(2026-11-04).
-  Future<String?> sceneCut(String episodeId, int turnNum, {bool large = false}) async {
-    final n = (turnNum + 1) ~/ 2;
-    if (AppPrefs.isFemale) {
-      final f = await _sceneCuts('${episodeId}_f', large: large);
-      if (f[n] != null) return f[n];
+  Future<String?> sceneCut(String episodeId, int turnNum, {int total = 0, bool large = false}) async {
+    String? pick(Map<int, String> cuts) {
+      if (cuts.isEmpty) return null;
+      final c = cuts.keys.fold<int>(0, (a, b) => b > a ? b : a);
+      final n = total > 0 ? (turnNum - 1) * c ~/ total + 1 : (turnNum + 1) ~/ 2;
+      return cuts[n] ?? cuts[cuts.keys.last];
     }
-    final cuts = await _sceneCuts(episodeId, large: large);
-    if (cuts.isEmpty) return null;
-    return cuts[n] ?? cuts[cuts.keys.last];
+
+    if (AppPrefs.isFemale) {
+      final f = pick(await _sceneCuts('${episodeId}_f', large: large));
+      if (f != null) return f;
+    }
+    return pick(await _sceneCuts(episodeId, large: large));
   }
 
   Future<Map<int, String>> _sceneCuts(String episodeId, {bool large = false}) async {

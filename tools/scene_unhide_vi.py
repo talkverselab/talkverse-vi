@@ -18,7 +18,8 @@ for side in ('south', 'north'):
     keep = []
     for f in old:
         e = json.loads((p.parent / f).read_text(encoding='utf-8'))
-        if have.get(e['id'], 0) >= -(-len(e['turns']) // 2):
+        # 4컷 편(12-21 uk 공용 규칙: 대사를 컷 수로 등분)은 4장이면 다 찬 것
+        if have.get(e['id'], 0) >= min(4, -(-len(e['turns']) // 2)):
             print('풀기', side, e['id'])
         else:
             keep.append(f)
