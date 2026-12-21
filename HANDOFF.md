@@ -534,3 +534,4 @@ _세션 정리용 점검 메모. CLAUDE.md · git 기록 · 작업 트리만 읽
 - ① 화면 문구 번역표 반영 끝(63ba8c05, MENU_DONE.tsv). 서버 원고에는 아직 안 올림.
 - ② 뜻풀이: en·ja·zh-Hant·th 11,851문장 완료, id 도 d1·d2 완료, es 는 c1~c3·d1 만. 남음: es c4~c8·d2, ms fil my km lo hi uz kk mn pt de fr it nl 전체. 서버 올리기(`tools/i18n/pack_content.py --upload`, `tools/script_publish.py --publish`)·빌드·TR_DONE.tsv 안 함. 다시 시작은 사용자가 말할 때.
 - id 는 c6~c8 몫이 원래 없었는지 pack 결과(문장 수)를 올리기 전에 확인할 것.
+- 12-21 18:05 문법 세션(3090 MOSS, 사용자 「모두 진행해」 12-21): 필수 회화 5/5편 음성 만들어 서버에 올림(후처리 2단계). 작업 폴더 ~/tts_work/_moss3090_1221/vin — audio_vin.json 은 vi 세션이 받아쓰기 확인 뒤 커밋
