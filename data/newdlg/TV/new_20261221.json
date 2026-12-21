@@ -1,0 +1,897 @@
+{
+ "_fix_01_05": [
+  "공통: 다섯 편 모두 note 가 한 줄도 없습니다. 한국어 편은 핵심 틀이 처음 나오는 줄마다 note 가 있으니, 편마다 서너 줄(예: thiếu mười·rưỡi, ba chục·k, triệu·tỷ)에 note 를 넣어야 합니다.",
+  "공통: twist_type 이 전부 'end' 이고, emotion 에 목록 밖 값(flustered·annoyed·tsukkomi)이 tv_02·tv_05 에 있습니다. 정해진 값으로 바꿔야 합니다.",
+  "tv_01: 남부판 scene 이 「하노이 골목 카페」로 적혀 있습니다(남부는 호치민이거나 지명이 없어야 합니다). 113 이 경찰 신고 번호라는 것과 số thứ tự(대기 번호)에 note 가 필요합니다.",
+  "tv_02: speakers 의 B 가 「cậu」인데 남부 대사는 bạn·mình 을 씁니다(표기를 맞춰야 합니다). giờ(시각)와 tiếng(시간의 길이)의 차이, thiếu/kém mười(십 분 전), rưỡi(반)에 note 가 없어서 한국어 편의 「시·시간」 설명에 해당하는 것이 빠졌습니다.",
+  "tv_03: 요일 이름이 숫자(thứ hai = 둘째 날)라는 말장난이 뼈대인데 note 가 없어 한국어 뜻만 보면 왜 웃긴지 알 수 없습니다. 또 한국어 편에 있는 「오늘 무슨 요일이야?」(hôm nay thứ mấy?)와 어제·오늘·내일(hôm qua·hôm nay·ngày mai)이 한 번도 나오지 않습니다.",
+  "tv_04: 2번 줄의 한국어 뜻 「하나에 삼만이야」에 단위(동)가 없고, 4번 줄 「삼십밖에 안 해」는 ba chục 이 삼만 동의 줄임말이라는 note 가 없으면 뜻이 통하지 않습니다. 12번 줄 「Đủ rồi nha」의 뜻이 「맞지?」로 물음이 되어 원문과 다릅니다.",
+  "tv_05: 남부판 scene 이 「하노이 원룸」입니다. 베트남어는 세 자리씩(ngàn·triệu·tỷ), 한국어는 네 자리씩(만·억) 끊는다는 것이 한국어 화자가 가장 헷갈리는 점인데 이를 짚는 note 가 없습니다. 12번 줄 B 의 「Vậy em có bao nhiêu tiền?」은 감정이 annoyed 라서 손님에게 무례하게 들립니다."
+ ],
+ "tv_06": {
+  "title": "호칭 · 저를 부르는 말이 세 개예요",
+  "emoji": "👨‍👩‍👧",
+  "scene": "가족이 하는 민박집에 막 도착한 '나'. 교과서에서 배운 tôi 로 인사하자 딸 비가 고쳐 주고, 어머니와 꼬마 조카가 차례로 나타날 때마다 '나'를 가리키는 말이 바뀐다.",
+  "why": "베트남어에는 정해진 「나·너」가 없고 상대에 따라 anh·chị·em·con·cháu·chú·cô 로 바뀌어서, 학습자가 첫 인사부터 걸립니다.",
+  "cliff": "L1",
+  "register": "polite",
+  "speakers": {
+   "A": "{name}",
+   "B": "em(민박집 딸 비)",
+   "C": "cô(비의 어머니)",
+   "D": "bé(비의 어린 조카 빈)"
+  },
+  "b_gender": "female",
+  "twist": 12,
+  "twist_type": "reveal",
+  "turns": [
+   {
+    "num": 1,
+    "speaker": "A",
+    "south": "Xin chào. Tôi tên là {name}.",
+    "north": "Xin chào. Tôi tên là {name}.",
+    "ko": "안녕하세요. 저는 {name}입니다.",
+    "note": "교과서에서 배우는 tôi 는 「저」이지만, 일상에서는 딱딱하고 거리가 멀게 들립니다.",
+    "emotion": "polite"
+   },
+   {
+    "num": 2,
+    "speaker": "B",
+    "south": "Đừng nói \"tôi\" anh ơi, nghe lạ lắm. Anh lớn hơn em mà.",
+    "north": "Đừng nói \"tôi\" anh ơi, nghe lạ lắm. Anh lớn hơn em mà.",
+    "south_f": "Đừng nói \"tôi\" chị ơi, nghe lạ lắm. Chị lớn hơn em mà.",
+    "north_f": "Đừng nói \"tôi\" chị ơi, nghe lạ lắm. Chị lớn hơn em mà.",
+    "ko": "\"tôi\"라고 하지 마세요, 어색하게 들려요. 저보다 나이가 많으시잖아요.",
+    "note": "",
+    "emotion": "amused"
+   },
+   {
+    "num": 3,
+    "speaker": "A",
+    "south": "Vậy tôi phải nói sao?",
+    "north": "Thế tôi phải nói thế nào?",
+    "ko": "그럼 저는 뭐라고 말해야 해요?",
+    "note": "",
+    "emotion": "surprised"
+   },
+   {
+    "num": 4,
+    "speaker": "B",
+    "south": "Anh nói \"anh\", còn em là \"em\". Em tên Vy.",
+    "north": "Anh nói \"anh\", còn em là \"em\". Em tên là Vy.",
+    "south_f": "Chị nói \"chị\", còn em là \"em\". Em tên Vy.",
+    "north_f": "Chị nói \"chị\", còn em là \"em\". Em tên là Vy.",
+    "ko": "자기를 \"anh\"이라고 하세요. 그리고 저는 \"em\"이에요. 제 이름은 비예요.",
+    "ko_f": "자기를 \"chị\"라고 하세요. 그리고 저는 \"em\"이에요. 제 이름은 비예요.",
+    "note": "베트남어에는 정해진 「나·너」가 없습니다. 나이가 많은 남자는 anh, 나이가 많은 여자는 chị, 어린 쪽은 em 이고, 이 말이 「나」도 되고 「너」도 됩니다.",
+    "emotion": "cheerful"
+   },
+   {
+    "num": 5,
+    "speaker": "A",
+    "south": "Chào em. Anh tên là {name}. Vậy được chưa?",
+    "north": "Chào em. Anh tên là {name}. Thế được chưa?",
+    "south_f": "Chào em. Chị tên là {name}. Vậy được chưa?",
+    "north_f": "Chào em. Chị tên là {name}. Thế được chưa?",
+    "ko": "안녕하세요. 제 이름은 {name}입니다. 이제 됐어요?",
+    "note": "",
+    "emotion": "cheerful"
+   },
+   {
+    "num": 6,
+    "speaker": "B",
+    "south": "Dạ được rồi! A, mẹ em về kìa.",
+    "north": "Vâng, được rồi ạ! A, mẹ em về kìa.",
+    "ko": "네, 됐어요! 아, 저기 저희 엄마가 오시네요.",
+    "note": "",
+    "emotion": "cheerful"
+   },
+   {
+    "num": 7,
+    "speaker": "C",
+    "south": "Chào con. Con ăn cơm chưa?",
+    "north": "Chào cháu. Cháu ăn cơm chưa?",
+    "ko": "어서 와. 밥은 먹었니?",
+    "note": "어른은 자식뻘인 사람을 남부에서는 con, 북부에서는 cháu 라고 부릅니다.",
+    "emotion": "cheerful"
+   },
+   {
+    "num": 8,
+    "speaker": "A",
+    "south": "Dạ chào… Anh chưa ăn ạ.",
+    "north": "Dạ chào… Anh chưa ăn ạ.",
+    "south_f": "Dạ chào… Chị chưa ăn ạ.",
+    "north_f": "Dạ chào… Chị chưa ăn ạ.",
+    "ko": "안녕하세요… 오빠는 아직 안 먹었어요.",
+    "ko_f": "안녕하세요… 언니는 아직 안 먹었어요.",
+    "note": "방금 배운 anh(여자는 chị)을 어머니뻘 어른에게 그대로 써서, 「오빠는(언니는) 안 먹었어요」처럼 들립니다.",
+    "emotion": "polite"
+   },
+   {
+    "num": 9,
+    "speaker": "B",
+    "south": "Trời ơi, không phải! Với mẹ em thì anh phải nói \"con\".",
+    "north": "Ôi, không phải! Với mẹ em thì anh phải nói \"cháu\".",
+    "south_f": "Trời ơi, không phải! Với mẹ em thì chị phải nói \"con\".",
+    "north_f": "Ôi, không phải! Với mẹ em thì chị phải nói \"cháu\".",
+    "ko": "아이고, 아니에요! 우리 엄마한테는 자기를 「아이」라고 해야 해요.",
+    "note": "부모님뻘 어른 앞에서는 「나」가 남부에서는 con, 북부에서는 cháu 가 됩니다. 상대는 cô(아주머니)·chú(아저씨)·bác(부모님보다 나이가 많은 어른)이라고 부릅니다.",
+    "emotion": "amused"
+   },
+   {
+    "num": 10,
+    "speaker": "A",
+    "south": "Dạ, con chào cô. Con chưa ăn ạ.",
+    "north": "Vâng, cháu chào cô ạ. Cháu chưa ăn ạ.",
+    "ko": "네, 안녕하세요, 아주머니. 저는 아직 안 먹었어요.",
+    "note": "",
+    "emotion": "polite"
+   },
+   {
+    "num": 11,
+    "speaker": "C",
+    "south": "Giỏi quá! Vô ăn cơm với cô nè.",
+    "north": "Giỏi quá! Vào ăn cơm với cô nào.",
+    "ko": "잘하네! 들어와서 나랑 같이 밥 먹자.",
+    "note": "어머니도 자기를 「나」라고 하지 않고 cô 라고 합니다.",
+    "emotion": "cheerful"
+   },
+   {
+    "num": 12,
+    "speaker": "D",
+    "south": "Con chào chú! Chú là ai vậy?",
+    "north": "Cháu chào chú ạ! Chú là ai thế ạ?",
+    "south_f": "Con chào cô! Cô là ai vậy?",
+    "north_f": "Cháu chào cô ạ! Cô là ai thế ạ?",
+    "ko": "아저씨, 안녕하세요! 아저씨는 누구예요?",
+    "ko_f": "아줌마, 안녕하세요! 아줌마는 누구예요?",
+    "note": "아이는 어른 남자를 chú(아저씨), 어른 여자를 cô(아줌마)라고 부릅니다.",
+    "emotion": "cheerful"
+   },
+   {
+    "num": 13,
+    "speaker": "A",
+    "south": "Chú hả? Anh mới hai mươi lăm tuổi mà!",
+    "north": "Chú á? Anh mới hai mươi lăm tuổi thôi mà!",
+    "south_f": "Cô hả? Chị mới hai mươi lăm tuổi mà!",
+    "north_f": "Cô á? Chị mới hai mươi lăm tuổi thôi mà!",
+    "ko": "아저씨라고? 형은 이제 겨우 스물다섯 살인데!",
+    "ko_f": "아줌마라고? 누나는 이제 겨우 스물다섯 살인데!",
+    "note": "",
+    "emotion": "shout"
+   },
+   {
+    "num": 14,
+    "speaker": "B",
+    "south": "Bin là cháu em. Với Bin thì anh là \"chú\" rồi.",
+    "north": "Bin là cháu em. Với Bin thì anh là \"chú\" rồi.",
+    "south_f": "Bin là cháu em. Với Bin thì chị là \"cô\" rồi.",
+    "north_f": "Bin là cháu em. Với Bin thì chị là \"cô\" rồi.",
+    "ko": "빈은 제 조카예요. 빈한테는 이제 「아저씨」예요.",
+    "ko_f": "빈은 제 조카예요. 빈한테는 이제 「아줌마」예요.",
+    "note": "",
+    "emotion": "teasing"
+   },
+   {
+    "num": 15,
+    "speaker": "A",
+    "south": "Anh, con, chú… Một mình anh mà có tới ba cách gọi luôn!",
+    "north": "Anh, cháu, chú… Một mình anh mà có tận ba cách gọi!",
+    "south_f": "Chị, con, cô… Một mình chị mà có tới ba cách gọi luôn!",
+    "north_f": "Chị, cháu, cô… Một mình chị mà có tận ba cách gọi!",
+    "ko": "오빠, 아이, 아저씨… 저는 한 사람인데 부르는 말이 세 개나 돼요!",
+    "ko_f": "언니, 아이, 아줌마… 저는 한 사람인데 부르는 말이 세 개나 돼요!",
+    "note": "cách gọi = 부르는 법. 호칭은 이름(tên)이 아니라서 tên 이라고 하지 않습니다.",
+    "emotion": "surprised"
+   },
+   {
+    "num": 16,
+    "speaker": "D",
+    "south": "Chú ơi, chú ngồi kế con nha!",
+    "north": "Chú ơi, chú ngồi cạnh cháu nhé!",
+    "south_f": "Cô ơi, cô ngồi kế con nha!",
+    "north_f": "Cô ơi, cô ngồi cạnh cháu nhé!",
+    "ko": "아저씨, 아저씨는 제 옆에 앉으세요!",
+    "ko_f": "아줌마, 아줌마는 제 옆에 앉으세요!",
+    "note": "",
+    "emotion": "excited"
+   }
+  ],
+  "reviewed": "gemini 2026-12-21",
+  "written_by": "fable+gemini-1221"
+ },
+ "tv_07": {
+  "title": "나이 묻기 · 하루만 빨라도 형",
+  "emoji": "🎂",
+  "scene": "카페에서 열린 언어 교환 모임. 처음 만난 민이 인사하자마자 나이를 묻는다. 동갑인 것을 알고 말을 놓았는데, 민이 태어난 달까지 따지기 시작한다.",
+  "why": "호칭을 정하려면 나이를 알아야 해서 베트남에서는 처음 만나면 나이부터 묻고, 나이가 밝혀지는 순간 「나·너」가 바뀝니다.",
+  "cliff": "L1",
+  "register": "casual",
+  "speakers": {
+   "A": "{name}",
+   "B": "anh → bạn(모임에서 처음 만난 민)"
+  },
+  "b_gender": "male",
+  "twist": 12,
+  "twist_type": "reveal",
+  "turns": [
+   {
+    "num": 1,
+    "speaker": "A",
+    "south": "Chào anh. Em tên là {name}.",
+    "north": "Chào anh. Em tên là {name}.",
+    "ko": "안녕하세요. 저는 {name}입니다.",
+    "note": "나이를 모르는 또래 남자는 일단 anh(여자는 chị)으로 높이고, 자기를 em 으로 낮추면 안전합니다.",
+    "emotion": "polite"
+   },
+   {
+    "num": 2,
+    "speaker": "B",
+    "south": "Chào bạn, mình tên Minh. Mà bạn bao nhiêu tuổi rồi?",
+    "north": "Chào bạn, mình tên là Minh. Mà bạn bao nhiêu tuổi rồi?",
+    "ko": "안녕하세요, 저는 민이에요. 그런데 나이가 어떻게 돼요?",
+    "note": "bao nhiêu tuổi? = 몇 살이에요? 베트남에서는 호칭을 정하려고 처음 만나면 나이부터 묻습니다. 실례가 아닙니다.",
+    "emotion": "cheerful"
+   },
+   {
+    "num": 3,
+    "speaker": "A",
+    "south": "Dạ, em hai mươi bảy tuổi. Còn anh?",
+    "north": "Em hai mươi bảy tuổi ạ. Còn anh?",
+    "ko": "저는 스물일곱 살이에요. 그쪽은요?",
+    "note": "",
+    "emotion": "polite"
+   },
+   {
+    "num": 4,
+    "speaker": "B",
+    "south": "Ủa, mình cũng hai mươi bảy! Bạn sinh năm mấy?",
+    "north": "Ơ, mình cũng hai mươi bảy! Bạn sinh năm bao nhiêu?",
+    "ko": "어, 저도 스물일곱이에요! 몇 년생이에요?",
+    "note": "sinh năm mấy?(북부 sinh năm bao nhiêu?) = 몇 년생이에요? 나이보다 태어난 해를 더 자주 묻습니다.",
+    "emotion": "surprised"
+   },
+   {
+    "num": 5,
+    "speaker": "A",
+    "south": "Em sinh năm chín chín.",
+    "north": "Em sinh năm chín chín.",
+    "ko": "저는 구십구 년생이에요.",
+    "note": "태어난 해는 끝의 두 자리만 말합니다. chín chín = 99년.",
+    "emotion": "neutral"
+   },
+   {
+    "num": 6,
+    "speaker": "B",
+    "south": "Mình cũng chín chín nè! Vậy là bằng tuổi rồi!",
+    "north": "Mình cũng chín chín này! Thế là bằng tuổi rồi!",
+    "ko": "저도 구십구 년생이에요! 그럼 우리는 동갑이네요!",
+    "note": "bằng tuổi = 동갑.",
+    "emotion": "excited"
+   },
+   {
+    "num": 7,
+    "speaker": "A",
+    "south": "Bằng tuổi hả? Vậy em gọi anh là gì?",
+    "north": "Bằng tuổi á? Thế em gọi anh là gì?",
+    "ko": "동갑이라고요? 그럼 제가 뭐라고 불러야 해요?",
+    "note": "",
+    "emotion": "surprised"
+   },
+   {
+    "num": 8,
+    "speaker": "B",
+    "south": "Đừng gọi \"anh\" nữa. Bằng tuổi thì nói \"mình\" với \"bạn\" thôi.",
+    "north": "Đừng gọi \"anh\" nữa. Bằng tuổi thì nói \"tớ\" với \"cậu\" thôi.",
+    "ko": "이제 「형」이라고 부르지 마. 동갑끼리는 그냥 「나」, 「너」라고 해.",
+    "ko_f": "이제 「오빠」라고 부르지 마. 동갑끼리는 그냥 「나」, 「너」라고 해.",
+    "note": "동갑 친구끼리는 남부에서는 mình(나)·bạn(너), 북부에서는 tớ(나)·cậu(너)를 씁니다. 나이를 아는 순간 호칭이 바뀝니다.",
+    "emotion": "cheerful"
+   },
+   {
+    "num": 9,
+    "speaker": "A",
+    "south": "Vậy… Minh ơi, mình với bạn là bạn rồi ha!",
+    "north": "Thế… Minh ơi, tớ với cậu là bạn rồi nhỉ!",
+    "ko": "그럼… 민, 나랑 너는 이제 친구네!",
+    "note": "",
+    "emotion": "cheerful"
+   },
+   {
+    "num": 10,
+    "speaker": "B",
+    "south": "Ừ! Mà khoan, bạn sinh tháng mấy?",
+    "north": "Ừ! Mà khoan đã, cậu sinh tháng mấy?",
+    "ko": "응! 그런데 잠깐, 너는 몇 월에 태어났어?",
+    "note": "",
+    "emotion": "teasing"
+   },
+   {
+    "num": 11,
+    "speaker": "A",
+    "south": "Mình sinh tháng mười hai.",
+    "north": "Tớ sinh tháng mười hai.",
+    "ko": "나는 십이월에 태어났어.",
+    "note": "",
+    "emotion": "neutral"
+   },
+   {
+    "num": 12,
+    "speaker": "B",
+    "south": "Mình tháng một. Lớn hơn tới mười một tháng lận đó. Gọi \"anh\" lại đi!",
+    "north": "Tớ tháng một. Lớn hơn tận mười một tháng đấy. Gọi \"anh\" lại đi!",
+    "ko": "나는 일월이야. 내가 열한 달이나 빠르네. 다시 「형」이라고 불러!",
+    "ko_f": "나는 일월이야. 내가 열한 달이나 빠르네. 다시 「오빠」라고 불러!",
+    "note": "",
+    "emotion": "teasing"
+   },
+   {
+    "num": 13,
+    "speaker": "A",
+    "south": "Hả? Mới nói đừng gọi mà!",
+    "north": "Hả? Vừa bảo đừng gọi mà!",
+    "ko": "뭐? 방금 부르지 말라고 했잖아!",
+    "note": "",
+    "emotion": "surprised"
+   },
+   {
+    "num": 14,
+    "speaker": "B",
+    "south": "Lớn hơn một ngày cũng là anh.",
+    "north": "Lớn hơn một ngày cũng là anh.",
+    "ko": "하루만 빨라도 형이야.",
+    "ko_f": "하루만 빨라도 오빠야.",
+    "note": "lớn hơn = 나이가 더 많다. 친한 사이에서는 몇 달, 며칠 차이로도 이렇게 장난을 칩니다.",
+    "emotion": "amused"
+   },
+   {
+    "num": 15,
+    "speaker": "A",
+    "south": "Dạ được, anh Minh. Anh lớn thì anh trả tiền cà phê nha!",
+    "north": "Vâng được, anh Minh. Anh lớn thì anh trả tiền cà phê nhé!",
+    "ko": "네, 알겠어요, 민 형. 형이 나이가 많으니까 커피값은 형이 내세요!",
+    "ko_f": "네, 알겠어요, 민 오빠. 오빠가 나이가 많으니까 커피값은 오빠가 내세요!",
+    "note": "베트남에서도 보통 나이 많은 쪽이 삽니다.",
+    "emotion": "teasing"
+   },
+   {
+    "num": 16,
+    "speaker": "B",
+    "south": "…Thôi thôi, mình bằng tuổi mà!",
+    "north": "…Thôi thôi, mình bằng tuổi mà!",
+    "ko": "…아니야, 아니야, 우리는 동갑이잖아!",
+    "note": "여기서 mình 은 「우리」입니다.",
+    "emotion": "worried"
+   }
+  ],
+  "reviewed": "gemini 2026-12-21",
+  "written_by": "fable+gemini-1221"
+ },
+ "tv_08": {
+  "title": "성조 · 친구 하나 주세요",
+  "emoji": "🍉",
+  "scene": "시장 안 쌀국수 가게, 바로 옆은 과일 가게다. '나'는 주문할 때마다 성조가 하나씩 틀려서 탁자가 친구가 되고, 소고기가 벌레가 되고, 코코넛이 오 킬로짜리 수박이 된다.",
+  "why": "철자가 같아도 성조가 다르면 전혀 다른 낱말이 되어서, 여행자가 주문할 때 실제로 자주 틀리는 짝(bàn·bạn·bán, bò·bọ, muối·muỗi, dừa·dưa)을 모았습니다.",
+  "cliff": "L1",
+  "register": "polite",
+  "speakers": {
+   "A": "{name}",
+   "B": "chị(쌀국수 가게 주인)"
+  },
+  "b_gender": "female",
+  "twist": 10,
+  "twist_type": "chaos",
+  "turns": [
+   {
+    "num": 1,
+    "speaker": "A",
+    "south": "Chị ơi, cho em một cái bạn.",
+    "north": "Chị ơi, cho em một cái bạn.",
+    "ko": "저기요, 저한테 친구를 하나 주세요.",
+    "note": "bàn(낮게 내려가는 소리) = 탁자, bạn(낮게 뚝 끊는 소리) = 친구. 성조 하나로 뜻이 바뀝니다.",
+    "emotion": "polite"
+   },
+   {
+    "num": 2,
+    "speaker": "B",
+    "south": "Bạn hả? Chị không bán bạn đâu. À, cái bàn hả? Ngồi đây nè.",
+    "north": "Bạn á? Chị không bán bạn đâu. À, cái bàn à? Ngồi đây này.",
+    "ko": "친구요? 나는 친구는 안 팔아요. 아, 탁자요? 여기 앉아요.",
+    "note": "bán(올라가는 소리) = 팔다. bán·bàn·bạn 은 성조만 다릅니다.",
+    "emotion": "amused"
+   },
+   {
+    "num": 3,
+    "speaker": "A",
+    "south": "Dạ, cho em một tô phở bọ.",
+    "north": "Vâng, cho em một bát phở bọ.",
+    "ko": "네, 벌레 쌀국수를 한 그릇 주세요.",
+    "note": "",
+    "emotion": "polite"
+   },
+   {
+    "num": 4,
+    "speaker": "B",
+    "south": "Phở bọ?! Quán chị sạch lắm, không có bọ đâu! Phở bò chứ?",
+    "north": "Phở bọ?! Quán chị sạch lắm, không có bọ đâu! Phở bò chứ?",
+    "ko": "벌레 쌀국수요?! 우리 가게는 아주 깨끗해요, 벌레는 없어요! 소고기 쌀국수 말이죠?",
+    "note": "bò(내려가는 소리) = 소, bọ(뚝 끊는 소리) = 벌레.",
+    "emotion": "shout"
+   },
+   {
+    "num": 5,
+    "speaker": "A",
+    "south": "Dạ đúng rồi, phở bò. Cho em ít muỗi thôi nha.",
+    "north": "Vâng đúng rồi, phở bò. Cho em ít muỗi thôi nhé.",
+    "ko": "네, 맞아요, 소고기 쌀국수요. 모기는 조금만 넣어 주세요.",
+    "note": "",
+    "emotion": "polite"
+   },
+   {
+    "num": 6,
+    "speaker": "B",
+    "south": "Muỗi hả? Ở đây cũng không có muỗi luôn! Ít muối chứ gì?",
+    "north": "Muỗi á? Ở đây cũng không có muỗi đâu! Ít muối chứ gì?",
+    "ko": "모기요? 여기는 모기도 없어요! 소금을 조금만 넣으라는 거죠?",
+    "note": "muối(올라가는 소리) = 소금, muỗi(북부에서는 꺾이는 소리, 남부에서는 낮게 내려갔다가 올라가는 소리) = 모기.",
+    "emotion": "amused"
+   },
+   {
+    "num": 7,
+    "speaker": "A",
+    "south": "Dạ, ít muối. Cho em thêm một trái dưa nữa.",
+    "north": "Vâng, ít muối. Cho em thêm một quả dưa nữa.",
+    "ko": "네, 소금을 조금만요. 그리고 수박도 한 통 주세요.",
+    "note": "",
+    "emotion": "polite"
+   },
+   {
+    "num": 8,
+    "speaker": "B",
+    "south": "Dưa hấu hả? Nguyên trái luôn hả? Thôi được, đợi chị chút.",
+    "north": "Dưa hấu á? Cả quả luôn à? Thôi được, đợi chị tí.",
+    "ko": "수박이요? 한 통을 통째로요? 알았어요, 잠깐만 기다려요.",
+    "note": "",
+    "emotion": "surprised"
+   },
+   {
+    "num": 9,
+    "speaker": "A",
+    "south": "Dạ, em khát nước quá.",
+    "north": "Vâng, em khát nước quá.",
+    "ko": "네, 제가 목이 너무 말라요.",
+    "note": "",
+    "emotion": "neutral"
+   },
+   {
+    "num": 10,
+    "speaker": "B",
+    "south": "Phở bò của em nè. Còn đây là trái dưa hấu, năm ký!",
+    "north": "Phở bò của em đây. Còn đây là quả dưa hấu, năm cân!",
+    "ko": "소고기 쌀국수 나왔어요. 그리고 이건 수박이에요, 오 킬로예요!",
+    "note": "킬로그램은 남부에서 ký, 북부에서 cân 이라고 합니다.",
+    "emotion": "cheerful"
+   },
+   {
+    "num": 11,
+    "speaker": "A",
+    "south": "Ủa, không phải! Em muốn trái dừa. Dừa! Để uống nước.",
+    "north": "Ơ, không phải! Em muốn quả dừa cơ. Dừa! Để uống nước.",
+    "ko": "어, 아니에요! 저는 코코넛을 원해요. 코코넛이요! 물을 마시려고요.",
+    "note": "dưa(평평한 소리) = 수박·참외 같은 박과 과일, dừa(내려가는 소리) = 코코넛.",
+    "emotion": "shout"
+   },
+   {
+    "num": 12,
+    "speaker": "B",
+    "south": "Dừa thì phải nói dừa chứ! Chị cắt dưa rồi đó.",
+    "north": "Dừa thì phải nói là dừa chứ! Chị bổ dưa rồi đấy.",
+    "ko": "코코넛이면 코코넛이라고 해야죠! 수박은 벌써 잘랐어요.",
+    "note": "과일을 자르는 것은 남부에서 cắt, 북부에서는 수박처럼 큰 과일을 쪼갤 때 bổ 라고 합니다.",
+    "emotion": "shout"
+   },
+   {
+    "num": 13,
+    "speaker": "A",
+    "south": "Em xin lỗi chị. Em nói sai hoài.",
+    "north": "Em xin lỗi chị. Em nói sai suốt.",
+    "ko": "죄송해요. 제가 자꾸 틀리게 말해요.",
+    "note": "",
+    "emotion": "sad"
+   },
+   {
+    "num": 14,
+    "speaker": "B",
+    "south": "Không sao. Hồi nãy em xin một cái bạn mà.",
+    "north": "Không sao. Lúc nãy em xin một cái bạn mà.",
+    "ko": "괜찮아요. 아까 친구를 하나 달라고 했잖아요.",
+    "note": "",
+    "emotion": "teasing"
+   },
+   {
+    "num": 15,
+    "speaker": "A",
+    "south": "Dạ… em muốn nói cái bàn mà.",
+    "north": "Vâng… em định nói cái bàn mà.",
+    "ko": "네… 탁자라고 말하려던 거였어요.",
+    "note": "",
+    "emotion": "shy"
+   },
+   {
+    "num": 16,
+    "speaker": "B",
+    "south": "Thì giờ em có bạn rồi đó. Ngồi xuống, ăn dưa với chị nè.",
+    "north": "Thì giờ em có bạn rồi đấy. Ngồi xuống, ăn dưa với chị đi.",
+    "ko": "그래서 이제 친구가 생겼잖아요. 앉아요, 나랑 같이 수박 먹어요.",
+    "note": "",
+    "emotion": "cheerful"
+   }
+  ],
+  "reviewed": "gemini 2026-12-21",
+  "written_by": "fable+gemini-1221"
+ },
+ "tv_09": {
+  "title": "분류사 · 쌀국수 한 잔이요?",
+  "emoji": "🐱",
+  "scene": "아침을 파는 작은 가게. '나'는 방금 배운 세는 말을 다음 주문에 그대로 써서 쌀국수를 '한 잔', 코코넛을 '한 그릇' 시킨다. 가게 고양이까지 세어 보다가 점원에게 큰 실수를 한다.",
+  "why": "베트남어는 이름 앞에 꼭 분류사(ly·tô·trái·con·người…)를 붙여 세는데, 한국어의 잔·그릇·마리와 짝이 맞지 않고 남북 낱말도 달라서 주문할 때마다 걸립니다.",
+  "cliff": "L1",
+  "register": "polite",
+  "speakers": {
+   "A": "{name}",
+   "B": "em(아침 가게 점원)"
+  },
+  "b_gender": "female",
+  "twist": 9,
+  "twist_type": "slip",
+  "turns": [
+   {
+    "num": 1,
+    "speaker": "A",
+    "south": "Em ơi, cho anh một cái cà phê đá.",
+    "north": "Em ơi, cho anh một cái cà phê đá.",
+    "south_f": "Em ơi, cho chị một cái cà phê đá.",
+    "north_f": "Em ơi, cho chị một cái cà phê đá.",
+    "ko": "저기요, 아이스커피 한 개 주세요.",
+    "note": "",
+    "emotion": "polite"
+   },
+   {
+    "num": 2,
+    "speaker": "B",
+    "south": "\"Cái\" hả anh? Cà phê thì nói \"một ly cà phê\" nha.",
+    "north": "\"Cái\" á anh? Cà phê thì nói \"một cốc cà phê\" nhé.",
+    "south_f": "\"Cái\" hả chị? Cà phê thì nói \"một ly cà phê\" nha.",
+    "north_f": "\"Cái\" á chị? Cà phê thì nói \"một cốc cà phê\" nhé.",
+    "ko": "\"한 개\"요? 커피는 \"커피 한 잔\"이라고 해요.",
+    "note": "셀 때는 「một + 분류사 + 이름」 순서입니다. cái 는 물건에 두루 쓰지만 마실 것은 잔으로 셉니다. 잔은 남부에서 ly, 북부에서 cốc 입니다.",
+    "emotion": "amused"
+   },
+   {
+    "num": 3,
+    "speaker": "A",
+    "south": "À, một ly cà phê. Vậy cho anh một ly phở nữa.",
+    "north": "À, một cốc cà phê. Thế cho anh một cốc phở nữa.",
+    "south_f": "À, một ly cà phê. Vậy cho chị một ly phở nữa.",
+    "north_f": "À, một cốc cà phê. Thế cho chị một cốc phở nữa.",
+    "ko": "아, 커피 한 잔. 그럼 쌀국수도 한 잔 주세요.",
+    "note": "",
+    "emotion": "cheerful"
+   },
+   {
+    "num": 4,
+    "speaker": "B",
+    "south": "Ly phở hả? Anh uống phở hả? Phở thì \"một tô phở\".",
+    "north": "Cốc phở á? Anh uống phở à? Phở thì \"một bát phở\".",
+    "south_f": "Ly phở hả? Chị uống phở hả? Phở thì \"một tô phở\".",
+    "north_f": "Cốc phở á? Chị uống phở à? Phở thì \"một bát phở\".",
+    "ko": "쌀국수 한 잔이요? 쌀국수를 마셔요? 쌀국수는 \"한 그릇\"이에요.",
+    "note": "그릇은 남부에서 tô, 북부에서 bát 입니다.",
+    "emotion": "teasing"
+   },
+   {
+    "num": 5,
+    "speaker": "A",
+    "south": "Một tô phở. Rồi, cho anh một tô dừa!",
+    "north": "Một bát phở. Rồi, cho anh một bát dừa!",
+    "south_f": "Một tô phở. Rồi, cho chị một tô dừa!",
+    "north_f": "Một bát phở. Rồi, cho chị một bát dừa!",
+    "ko": "쌀국수 한 그릇. 좋아요, 코코넛도 한 그릇 주세요!",
+    "note": "",
+    "emotion": "excited"
+   },
+   {
+    "num": 6,
+    "speaker": "B",
+    "south": "Trời ơi, dừa là trái cây mà. \"Một trái dừa\" nha anh.",
+    "north": "Ôi trời, dừa là hoa quả mà. \"Một quả dừa\" anh nhé.",
+    "south_f": "Trời ơi, dừa là trái cây mà. \"Một trái dừa\" nha chị.",
+    "north_f": "Ôi trời, dừa là hoa quả mà. \"Một quả dừa\" chị nhé.",
+    "ko": "아이고, 코코넛은 과일이잖아요. \"코코넛 한 통\"이라고 해요.",
+    "note": "과일은 남부에서 trái, 북부에서 quả 로 셉니다.",
+    "emotion": "amused"
+   },
+   {
+    "num": 7,
+    "speaker": "A",
+    "south": "Khó quá! Ly, tô, trái… Còn mèo kia thì sao? Một trái mèo hả?",
+    "north": "Khó quá! Cốc, bát, quả… Còn mèo kia thì sao? Một quả mèo à?",
+    "ko": "너무 어려워요! 잔, 그릇, 통… 그럼 저 고양이는요? 고양이 한 통이에요?",
+    "note": "",
+    "emotion": "worried"
+   },
+   {
+    "num": 8,
+    "speaker": "B",
+    "south": "Ha ha, \"một con mèo\" chứ! Con vật thì nói \"con\": con mèo, con chó, con cá.",
+    "north": "Ha ha, \"một con mèo\" chứ! Con vật thì nói \"con\": con mèo, con chó, con cá.",
+    "ko": "하하, \"고양이 한 마리\"죠! 동물은 \"con\"으로 세요. 고양이 한 마리, 개 한 마리, 물고기 한 마리.",
+    "note": "con = 마리. 동물 이름 앞에 붙입니다.",
+    "emotion": "amused"
+   },
+   {
+    "num": 9,
+    "speaker": "A",
+    "south": "À, con là con vật. Vậy còn em? Một con em hả?",
+    "north": "À, con là con vật. Thế còn em? Một con em à?",
+    "ko": "아, con 은 동물이군요. 그럼 그쪽은요? \"한 마리\"예요?",
+    "note": "방금 배운 con 을 사람에게 잘못 붙인 말실수입니다. 실제로는 사람에게 이렇게 말하면 안 됩니다.",
+    "emotion": "neutral"
+   },
+   {
+    "num": 10,
+    "speaker": "B",
+    "south": "Trời đất ơi! Em là người mà, đâu phải con vật!",
+    "north": "Ối giời ơi! Em là người mà, có phải con vật đâu!",
+    "ko": "세상에! 저는 사람이에요, 동물이 아니에요!",
+    "note": "사람에게 con 을 붙이면 낮잡아 부르는 말이 되므로 조심해야 합니다.",
+    "emotion": "shout"
+   },
+   {
+    "num": 11,
+    "speaker": "A",
+    "south": "Chết, anh xin lỗi! Vậy người thì nói sao?",
+    "north": "Chết, anh xin lỗi! Thế người thì nói thế nào?",
+    "south_f": "Chết, chị xin lỗi! Vậy người thì nói sao?",
+    "north_f": "Chết, chị xin lỗi! Thế người thì nói thế nào?",
+    "ko": "이런, 미안해요! 그럼 사람은 뭐라고 해요?",
+    "note": "",
+    "emotion": "worried"
+   },
+   {
+    "num": 12,
+    "speaker": "B",
+    "south": "Người thì nói \"người\". Một người bạn, một người khách.",
+    "north": "Người thì nói \"người\". Một người bạn, một người khách.",
+    "ko": "사람은 \"người\"라고 해요. 친구 한 명, 손님 한 명.",
+    "note": "사람은 người(명)로 셉니다.",
+    "emotion": "neutral"
+   },
+   {
+    "num": 13,
+    "speaker": "A",
+    "south": "Vậy em là một người… đẹp.",
+    "north": "Thế em là một người… đẹp.",
+    "ko": "그럼 그쪽은… 예쁜 사람 한 명이네요.",
+    "note": "",
+    "emotion": "shy"
+   },
+   {
+    "num": 14,
+    "speaker": "B",
+    "south": "…Anh học nhanh quá ha. Ly cà phê này em mời.",
+    "north": "…Anh học nhanh thế. Cốc cà phê này em mời.",
+    "south_f": "…Chị học nhanh quá ha. Ly cà phê này em mời.",
+    "north_f": "…Chị học nhanh thế. Cốc cà phê này em mời.",
+    "ko": "…정말 빨리 배우시네요. 이 커피 한 잔은 제가 살게요.",
+    "note": "",
+    "emotion": "shy"
+   },
+   {
+    "num": 15,
+    "speaker": "A",
+    "south": "Một ly cà phê, một tô phở, một trái dừa, và một người bạn mới!",
+    "north": "Một cốc cà phê, một bát phở, một quả dừa, và một người bạn mới!",
+    "ko": "커피 한 잔, 쌀국수 한 그릇, 코코넛 한 통, 그리고 새 친구 한 명!",
+    "note": "",
+    "emotion": "cheerful"
+   }
+  ],
+  "reviewed": "gemini 2026-12-21",
+  "written_by": "fable+gemini-1221"
+ },
+ "tv_10": {
+  "title": "시제 · 밥 먹었어요?",
+  "emoji": "🍚",
+  "scene": "메시지. 새로 사귄 친구 타오가 아침, 점심, 저녁마다 밥을 먹었느냐고 묻는다. '나'가 왜 자꾸 묻느냐고 하자 뜻밖의 대답이 돌아온다.",
+  "why": "베트남어 동사는 모양이 바뀌지 않고 chưa·đang·rồi·sẽ·đã 만 붙여 때를 나타내며, 「ăn cơm chưa?」는 날마다 듣는 인사라서 같은 동사 ăn 하나로 틀을 되풀이했습니다.",
+  "cliff": "L1",
+  "register": "casual",
+  "speakers": {
+   "A": "{name}",
+   "B": "em(새로 사귄 친구 타오)"
+  },
+  "b_gender": "female",
+  "twist": 13,
+  "twist_type": "emotion",
+  "turns": [
+   {
+    "num": 1,
+    "speaker": "B",
+    "south": "Anh ơi, anh ăn sáng chưa?",
+    "north": "Anh ơi, anh ăn sáng chưa?",
+    "south_f": "Chị ơi, chị ăn sáng chưa?",
+    "north_f": "Chị ơi, chị ăn sáng chưa?",
+    "ko": "오빠, 아침 먹었어요?",
+    "ko_f": "언니, 아침 먹었어요?",
+    "note": "「동사 + chưa?」 = 「~했어요?」. 동사 ăn(먹다)은 언제나 모양이 그대로입니다.",
+    "emotion": "cheerful"
+   },
+   {
+    "num": 2,
+    "speaker": "A",
+    "south": "Anh chưa ăn. Anh đang nằm trên giường.",
+    "north": "Anh chưa ăn. Anh đang nằm trên giường.",
+    "south_f": "Chị chưa ăn. Chị đang nằm trên giường.",
+    "north_f": "Chị chưa ăn. Chị đang nằm trên giường.",
+    "ko": "아직 안 먹었어. 나는 침대에 누워 있어.",
+    "note": "chưa + 동사 = 아직 안 ~했다. đang + 동사 = ~하고 있다.",
+    "emotion": "neutral"
+   },
+   {
+    "num": 3,
+    "speaker": "B",
+    "south": "Mười giờ rồi đó! Dậy ăn đi anh.",
+    "north": "Mười giờ rồi đấy! Dậy ăn đi anh.",
+    "south_f": "Mười giờ rồi đó! Dậy ăn đi chị.",
+    "north_f": "Mười giờ rồi đấy! Dậy ăn đi chị.",
+    "ko": "벌써 열 시예요! 일어나서 드세요.",
+    "note": "",
+    "emotion": "teasing"
+   },
+   {
+    "num": 4,
+    "speaker": "B",
+    "south": "Anh ơi, anh ăn trưa chưa?",
+    "north": "Anh ơi, anh ăn trưa chưa?",
+    "south_f": "Chị ơi, chị ăn trưa chưa?",
+    "north_f": "Chị ơi, chị ăn trưa chưa?",
+    "ko": "오빠, 점심 먹었어요?",
+    "ko_f": "언니, 점심 먹었어요?",
+    "note": "",
+    "emotion": "cheerful"
+   },
+   {
+    "num": 5,
+    "speaker": "A",
+    "south": "Anh đang ăn nè. Anh đang ăn phở.",
+    "north": "Anh đang ăn đây. Anh đang ăn phở.",
+    "south_f": "Chị đang ăn nè. Chị đang ăn phở.",
+    "north_f": "Chị đang ăn đây. Chị đang ăn phở.",
+    "ko": "지금 먹고 있어. 쌀국수를 먹고 있어.",
+    "note": "",
+    "emotion": "cheerful"
+   },
+   {
+    "num": 6,
+    "speaker": "B",
+    "south": "Ngon hông anh? Chút nữa em cũng ăn phở.",
+    "north": "Ngon không anh? Tí nữa em cũng ăn phở.",
+    "south_f": "Ngon hông chị? Chút nữa em cũng ăn phở.",
+    "north_f": "Ngon không chị? Tí nữa em cũng ăn phở.",
+    "ko": "맛있어요? 저도 조금 이따가 쌀국수를 먹을 거예요.",
+    "note": "chút nữa(북부 tí nữa) = 조금 이따가. 말할 때는 때를 나타내는 말이 있으면 sẽ 를 흔히 뺍니다.",
+    "emotion": "cheerful"
+   },
+   {
+    "num": 7,
+    "speaker": "B",
+    "south": "Anh ơi, anh ăn tối chưa?",
+    "north": "Anh ơi, anh ăn tối chưa?",
+    "south_f": "Chị ơi, chị ăn tối chưa?",
+    "north_f": "Chị ơi, chị ăn tối chưa?",
+    "ko": "오빠, 저녁 먹었어요?",
+    "ko_f": "언니, 저녁 먹었어요?",
+    "note": "",
+    "emotion": "cheerful"
+   },
+   {
+    "num": 8,
+    "speaker": "A",
+    "south": "Anh ăn rồi. Sao em hỏi hoài vậy? Sáng hỏi, trưa hỏi, tối cũng hỏi.",
+    "north": "Anh ăn rồi. Sao em hỏi suốt thế? Sáng hỏi, trưa hỏi, tối cũng hỏi.",
+    "south_f": "Chị ăn rồi. Sao em hỏi hoài vậy? Sáng hỏi, trưa hỏi, tối cũng hỏi.",
+    "north_f": "Chị ăn rồi. Sao em hỏi suốt thế? Sáng hỏi, trưa hỏi, tối cũng hỏi.",
+    "ko": "먹었어. 왜 자꾸 물어봐? 아침에도 묻고, 점심에도 묻고, 저녁에도 묻네.",
+    "note": "동사 + rồi = 이미 ~했다.",
+    "emotion": "amused"
+   },
+   {
+    "num": 9,
+    "speaker": "B",
+    "south": "Ở đây hỏi \"ăn chưa\" là quan tâm đó anh.",
+    "north": "Ở đây hỏi \"ăn chưa\" là quan tâm đấy anh.",
+    "south_f": "Ở đây hỏi \"ăn chưa\" là quan tâm đó chị.",
+    "north_f": "Ở đây hỏi \"ăn chưa\" là quan tâm đấy chị.",
+    "ko": "여기서는 \"밥 먹었어요?\"라고 묻는 게 마음을 쓴다는 뜻이에요.",
+    "note": "「Ăn cơm chưa?」는 인사이면서 상대를 챙기는 말입니다. quan tâm = 마음을 쓰다.",
+    "emotion": "shy"
+   },
+   {
+    "num": 10,
+    "speaker": "A",
+    "south": "Vậy hả? Vậy… em ăn tối chưa?",
+    "north": "Thế à? Thế… em ăn tối chưa?",
+    "ko": "그래? 그럼… 너는 저녁 먹었어?",
+    "note": "",
+    "emotion": "shy"
+   },
+   {
+    "num": 11,
+    "speaker": "B",
+    "south": "Em chưa ăn. Em đang đợi.",
+    "north": "Em chưa ăn. Em đang đợi.",
+    "ko": "저는 아직 안 먹었어요. 기다리고 있어요.",
+    "note": "",
+    "emotion": "neutral"
+   },
+   {
+    "num": 12,
+    "speaker": "A",
+    "south": "Em đang đợi ai vậy?",
+    "north": "Em đang đợi ai thế?",
+    "ko": "누구를 기다리고 있어?",
+    "note": "",
+    "emotion": "surprised"
+   },
+   {
+    "num": 13,
+    "speaker": "B",
+    "south": "Em đang đợi anh rủ đó. Em đã đợi từ sáng rồi.",
+    "north": "Em đang đợi anh rủ đấy. Em đã đợi từ sáng rồi.",
+    "south_f": "Em đang đợi chị rủ đó. Em đã đợi từ sáng rồi.",
+    "north_f": "Em đang đợi chị rủ đấy. Em đã đợi từ sáng rồi.",
+    "ko": "오빠가 같이 먹자고 하기를 기다리고 있어요. 아침부터 기다렸어요.",
+    "ko_f": "언니가 같이 먹자고 하기를 기다리고 있어요. 아침부터 기다렸어요.",
+    "note": "rủ = 같이 하자고 하다. đã + 동사 (+ rồi) = ~했다. 지난 일을 또렷하게 말할 때 붙입니다.",
+    "emotion": "shy"
+   },
+   {
+    "num": 14,
+    "speaker": "A",
+    "south": "Nhưng anh ăn rồi… Không sao, anh sẽ ăn nữa!",
+    "north": "Nhưng anh ăn rồi… Không sao, anh sẽ ăn nữa!",
+    "south_f": "Nhưng chị ăn rồi… Không sao, chị sẽ ăn nữa!",
+    "north_f": "Nhưng chị ăn rồi… Không sao, chị sẽ ăn nữa!",
+    "ko": "그런데 나는 이미 먹었는데… 괜찮아, 또 먹을게!",
+    "note": "sẽ + 동사 = ~할 것이다. 다짐하거나 약속할 때 붙입니다.",
+    "emotion": "excited"
+   },
+   {
+    "num": 15,
+    "speaker": "B",
+    "south": "Ăn rồi mà sẽ ăn nữa hả? Anh giỏi ghê.",
+    "north": "Ăn rồi mà vẫn ăn nữa à? Anh giỏi thật.",
+    "south_f": "Ăn rồi mà sẽ ăn nữa hả? Chị giỏi ghê.",
+    "north_f": "Ăn rồi mà vẫn ăn nữa à? Chị giỏi thật.",
+    "ko": "이미 먹었는데 또 먹을 거예요? 오빠 대단하네요.",
+    "ko_f": "이미 먹었는데 또 먹을 거예요? 언니 대단하네요.",
+    "note": "",
+    "emotion": "teasing"
+   },
+   {
+    "num": 16,
+    "speaker": "A",
+    "south": "Ba mươi phút nữa anh tới. Em đừng ăn trước nha!",
+    "north": "Ba mươi phút nữa anh đến. Em đừng ăn trước nhé!",
+    "south_f": "Ba mươi phút nữa chị tới. Em đừng ăn trước nha!",
+    "north_f": "Ba mươi phút nữa chị đến. Em đừng ăn trước nhé!",
+    "ko": "삼십 분 뒤에 갈게. 먼저 먹지 마!",
+    "note": "",
+    "emotion": "excited"
+   }
+  ],
+  "reviewed": "gemini 2026-12-21",
+  "written_by": "fable+gemini-1221"
+ }
+}

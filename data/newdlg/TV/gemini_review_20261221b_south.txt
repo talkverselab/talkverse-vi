@@ -1,0 +1,174 @@
+<!-- Gemini 모델: 모드 선택 도구 열기, 현재 자동 모드 모드 사용 중 Gemini
+자동 모드 -->
+1. 줄별 검수 (고칠 것이 있는 줄만)
+6편 8번: Dạ chào… Chưa ăn ạ. / Dạ chào… Anh chưa ăn ạ. → Dạ chào cô… Chưa ăn ạ. (남부 구어에서 어른 앞에서는 자기 호칭을 생략하거나 con을 붙이는 편이며, Anh chưa ăn ạ는 한국어 오역 「오빠는 안 먹었어요」를 맞추려다 어색해짐.)
+6편 12번: Chú ơi, chú là ai vậy? (아이가 어른에게 바로 Con chào chú를 쓰기보다 Dạ con chào chú, chú là ai vậy?가 자연스럽고, chú는 보통 아버지 남동생·또래 남성이라 민박집 손님에게는 chú가 살짝 어색할 수 있음.)
+6편 15번: Anh, con, chú… Một mình anh mà có tới ba tên luôn! → Anh, con, chú… Một mình anh mà xưng tới ba kiểu luôn! (tên은 이름이라 호칭·자칭 대명사를 뜻할 때는 cách xưng hô 또는 xưng이 자연스러움.)
+7편 5번: Em sinh năm chín chín. → Em sinh năm 99. 또는 Em sinh năm chín mươi chín. (구어에서 두 자리 연도를 말할 때 chín chín은 뚝 끊겨 어색하며 보통 chín mươi chín이나 숫자로 씀.)
+7편 8번: Đừng gọi "anh" nữa. Bằng tuổi thì nói "bạn" với "mình" thôi. → Đừng gọi "anh" nữa. Bằng tuổi thì xưng "mình" với "bạn" thôi. (남부 구어에서 동갑 간에는 mình·bạn 순서가 더 자연스럽고, nói보다 xưng이 맞음.)
+7편 12번: Mình tháng một. Lớn hơn tới mười một tháng lận. Gọi "anh" lại đi! → Mình tháng một. Lớn hơn tới mười một tháng lận đó. Gọi "anh" lại đi! (남부 강조 어기 đó나 cơ mà가 붙으면 장난치는 뉘앙스가 살아남.)
+8편 1번: Chị ơi, cho em một cái bạn. → 실수 유도용으로 통함 (bàn→bạn 성조 오류로 말장난 성립).
+8편 5번: Dạ đúng rồi, phở bò. Cho em ít muỗi thôi nha. → 실수 유도용으로 통함 (성조 오류 유도 목적은 맞으나, 실제 쌀국수집에서 ít muối 대신 ít muỗi를 알아듣는 건 과장된 농담).
+8편 7번: Dạ, ít muối. Cho em thêm một trái dưa nữa. → Dạ, ít muối. Cho em thêm một trái dưa hấu nữa. (문맥상 dưa만 쓰면 수박·멜론·참외가 혼동되므로 반전용으로는 dưa hấu와 대비가 필요함.)
+8편 12번: Dừa thì phải nói dừa chứ! Chị cắt dưa rồi đó. → Dừa thì phải nói "dừa" chứ! Chị lỡ cắt dưa rồi đó. (이미 잘라버린 실수에는 lỡ를 넣는 것이 호치민 구어에 자연스러움.)
+9편 1번: Em ơi, cho anh một cái cà phê đá. → Em ơi, cho anh một ly cà phê đá. (초반부터 cái를 쓰면 2번의 교정과 겹치므로, 1번은 의도된 오답으로 두되 설명에서 ly를 먼저 짚어 주는 편이 좋음.)
+9편 7번: Khó quá! Ly, tô, trái… Còn mèo kia thì sao? Một trái mèo hả? → Khó quá! Ly, tô, trái… Còn con mèo kia thì sao? Một trái mèo hả? (앞에 con을 붙여야 자연스러움.)
+9편 9번: À, con là con vật. Vậy còn em? Một con em hả? → À, "con" là con vật. Vậy còn em? Kêu "một con em" hả? (사람에게 con을 붙이는 말장난을 살리려면 kêu·gọi 동사를 넣는 편이 자연스러움.)
+10편 2번: Anh chưa ăn. Anh đang nằm trên giường. → Anh chưa ăn. Anh đang nằm trên giường nè. (메시지 구어에서는 끝맺음에 nè·à가 붙는 것이 자연스러움.)
+10편 6번: Ngon hông anh? Chút nữa em cũng sẽ ăn phở. → Ngon hông anh? Chút nữa em cũng ăn phở nữa. (호치민 구어에서 미래를 말할 때 sẽ를 빼거나 tí nữa/chút nữa만 쓰는 편이 훨씬 자연스러움; sẽ는 다소 딱딱함.)
+10편 9번: Ở đây hỏi "ăn chưa" là quan tâm đó anh. → Ở đây hỏi "ăn chưa" là quan tâm đó anh. (의미는 통하나 초급 학습자에게 quan tâm은 다소 추상적이므로 lo·để ý 등으로 풀어서 제시하는 것이 좋음.)
+10편 13번: Em đang đợi anh mời đó. Em đã đợi từ sáng rồi. → Em đang đợi anh rủ đó. Em đợi từ sáng tới giờ rồi. (mời는 공식 초대 느낌이고, 친구 사이 식사 권유·기다림에는 đợi từ sáng tới giờ가 자연스러움.)
+2. 호치민 현실·관행·지적 사항
+6편
+2번 Đừng nói "tôi" … nghe lạ lắm: 자연스러움. 호치민 일상에서 tôi는 거리감·냉정함이 느껴짐.
+15번 tên: 호칭·자칭을 tên으로 부르는 것은 틀림. cách xưng hô 또는 xưng으로 고쳐야 함.
+12·16번 아이의 Con chào chú: 맞음. 아이가 어른에게 con으로 자칭하고 chú/cô로 부르는 것은 자연스러움.
+7편
+5번 sinh năm chín chín: 구어에서 어색함. chín mươi chín 또는 숫자로 말하는 것이 자연스러움.
+8번 bạn과 mình: 동갑 간에 통용되나 mình·bạn 순서가 더 자연스러움.
+12번 Lớn hơn tới mười một tháng lận: 장난스러운 과장으로는 통하나 구어 어미 보완이 필요함.
+8편
+1번 cho em một cái bạn: 실수 유도용으로 성립함.
+5~7번 ít muối / một trái dưa: 농담·오해 장치로는 성립하나 실제 주방에서는 dưa hấu·dừa 구분이 명확함.
+12번 cắt dưa: lỡ cắt로 수정 권장.
+설명의 성조 풀이: 호치민 남부 방언은 hỏi와 ngã가 합쳐져 발음되므로 성조 구분 설명을 남부 합류 기준으로 수정해야 함.
+9편
+1번 cà phê đá: 자연스러움.
+7번 Còn mèo kia thì sao?: con mèo로 수정 권장.
+9~10번 Một con em hả?: 12세 이용가 학습 앱 기준으로 과도한 모욕은 아니나, con을 사람에게 붙이는 농담은 불쾌감을 줄 수 있으므로 맥락 주석(장난·실수)을 명시해야 함.
+10편
+2번 Anh đang nằm trên giường: 자연스러움(구어 어미 추가 권장).
+6번 sẽ: 구어에서 다소 딱딱함.
+9번 quan tâm: 초급에게는 다소 어려움.
+13번 Em đang đợi anh mời đó. Em đã đợi từ sáng rồi: mời 대신 rủ·đợi từ sáng tới giờ가 자연스러움.
+3. 쉬운 어휘 대안
+quan tâm (10편) → để ý / lo cho (신경 쓰다, 챙기다)
+cách xưng hô (6편 설명) → cách gọi (부르는 법)
+nguyên trái (8편) →  cả trái (통째로)
+4. 반전 한 줄 평가
+6편: 호칭이 계속 바뀌는 설정이 직관적이어서 호치민 사람에게도 소소하게 웃김.
+7편: 생월·일수까지 따지며 말을 바꾸는 깐족거림이 현실 고증이라 공감이 감.
+8편: 성조 실수가 연쇄적으로 터지는 슬랩스틱이라 말장난 맛이 살아남.
+9편: 분류사 오류에서 시작해 마지막에 con으로 꽂히는 구조가 꽤 재치 있음.
+10편: 하루 종일 밥 타령을 하던 이유가 '기다림'으로 수렴하는 반전이 은근히 귀여움.
+5. 「설명:」 오류 지적
+6편 9번 설명: con을 「아이」로 번역한 것은 오역(자칭일 때는 「나/애」에 가까움).
+8편 설명 전반: 남부 방언에서 hỏi와 ngã가 합쳐지므로, 「올라가는 소리/꺾이는 소리」 같은 북부·표준 기준 묘사를 남부 발음 기준으로 정정해야 함.
+9편 6번 설명: trái를 「둥근 것」으로만 일반화했으나 실제로는 과일·일부 사물에 한정됨.
+6. 수정본 (베트남어만, 줄 번호 유지)
+6편
+A: Xin chào. Tôi tên là {name}.
+여자판: Xin chào. Tôi tên là {name}.
+B: Đừng nói "tôi" anh ơi, nghe lạ lắm. Anh lớn hơn em mà.
+여자판: Đừng nói "tôi" chị ơi, nghe lạ lắm. Chị lớn hơn em mà.
+A: Vậy tôi phải nói sao?
+B: Anh nói "anh", còn em là "em". Em tên Vy.
+여자판: Chị nói "chị", còn em là "em". Em tên Vy.
+A: Chào em. Anh tên là {name}. Vậy được chưa?
+여자판: Chào em. Chị tên là {name}. Vậy được chưa?
+B: Dạ được rồi! A, mẹ em về kìa.
+C: Chào con. Con ăn cơm chưa?
+A: Dạ chào cô… Chưa ăn ạ.
+여자판: Dạ chào cô… Chưa ăn ạ.
+B: Trời ơi, không phải! Với mẹ em thì anh phải nói "con".
+여자판: Trời ơi, không phải! Với mẹ em thì chị phải nói "con".
+A: Dạ, con chào cô. Con chưa ăn ạ.
+C: Giỏi quá! Vô ăn cơm với cô nè.
+D: Dạ con chào chú! Chú là ai vậy?
+여자판: Dạ con chào cô! Cô là ai vậy?
+A: Chú hả? Anh mới hai mươi lăm tuổi mà!
+여자판: Cô hả? Chị mới hai mươi lăm tuổi mà!
+B: Bin là cháu em. Với Bin thì anh là "chú" rồi.
+여자판: Bin là cháu em. Với Bin thì chị là "cô" rồi.
+A: Anh, con, chú… Một mình anh mà xưng tới ba kiểu luôn!
+여자판: Chị, con, cô… Một mình chị mà xưng tới ba kiểu luôn!
+D: Chú ơi, chú ngồi kế con nha!
+여자판: Cô ơi, cô ngồi kế con nha!
+7편
+A: Chào anh. Em tên là {name}.
+B: Chào bạn, mình tên Minh. Mà bạn bao nhiêu tuổi rồi?
+A: Dạ, em hai mươi bảy tuổi. Còn anh?
+B: Ủa, mình cũng hai mươi bảy! Bạn sinh năm mấy?
+A: Em sinh năm chín mươi chín.
+B: Mình cũng chín mươi chín nè! Vậy là bằng tuổi rồi!
+A: Bằng tuổi hả? Vậy em gọi anh là gì?
+B: Đừng gọi "anh" nữa. Bằng tuổi thì xưng "mình" với "bạn" thôi.
+A: Vậy… Minh ơi, mình với bạn là bạn rồi ha!
+B: Ừ! Mà khoan, bạn sinh tháng mấy?
+A: Mình sinh tháng mười hai.
+B: Mình tháng một. Lớn hơn tới mười một tháng lận đó. Gọi "anh" lại đi!
+A: Hả? Mới nói đừng gọi mà!
+B: Lớn hơn một ngày cũng là anh.
+A: Dạ được, anh Minh. Anh lớn thì anh trả tiền cà phê nha!
+B: …Thôi thôi, mình bằng tuổi mà!
+8편
+A: Chị ơi, cho em một cái bạn.
+B: Bạn hả? Chị không bán bạn đâu. À, cái bàn hả? Ngồi đây nè.
+A: Dạ, cho em một tô phở bọ.
+B: Phở bọ?! Quán chị sạch lắm, không có bọ đâu! Phở bò chứ?
+A: Dạ đúng rồi, phở bò. Cho em ít muỗi thôi nha.
+B: Muỗi hả? Ở đây cũng không có muỗi luôn! Ít muối chứ gì?
+A: Dạ, ít muối. Cho em thêm một trái dưa hấu nữa.
+B: Dưa hấu hả? Nguyên trái luôn hả? Thôi được, đợi chị chút.
+A: Dạ, em khát nước quá.
+B: Phở bò của em nè. Còn đây là trái dưa hấu, năm ký!
+A: Ủa, không phải! Em muốn trái dừa. Dừa! Để uống nước.
+B: Dừa thì phải nói "dừa" chứ! Chị lỡ cắt dưa rồi đó.
+A: Em xin lỗi chị. Em nói sai hoài.
+B: Không sao. Hồi nãy em xin một cái bạn mà.
+A: Dạ… em muốn nói cái bàn mà.
+B: Thì giờ em có bạn rồi đó. Ngồi xuống, ăn dưa với chị nè.
+9편
+A: Em ơi, cho anh một cái cà phê đá.
+여자판: Em ơi, cho chị một cái cà phê đá.
+B: "Cái" hả anh? Cà phê thì nói "một ly cà phê" nha.
+여자판: "Cái" hả chị? Cà phê thì nói "một ly cà phê" nha.
+A: À, một ly cà phê. Vậy cho anh một ly phở nữa.
+여자판: À, một ly cà phê. Vậy cho chị một ly phở nữa.
+B: Ly phở hả? Anh uống phở hả? Phở thì "một tô phở".
+여자판: Ly phở hả? Chị uống phở hả? Phở thì "một tô phở".
+A: Một tô phở. Rồi, cho anh một tô dừa!
+여자판: Một tô phở. Rồi, cho chị một tô dừa!
+B: Trời ơi, dừa là trái cây mà. "Một trái dừa" nha anh.
+여자판: Trời ơi, dừa là trái cây mà. "Một trái dừa" nha chị.
+A: Khó quá! Ly, tô, trái… Còn con mèo kia thì sao? Một trái mèo hả?
+B: Ha ha, "một con mèo" chứ! Con vật thì nói "con": con mèo, con chó, con cá.
+A: À, "con" là con vật. Vậy còn em? Kêu "một con em" hả?
+B: Trời đất ơi! Em là người mà, đâu phải con vật!
+A: Chết, anh xin lỗi! Vậy người thì nói sao?
+여자판: Chết, chị xin lỗi! Vậy người thì nói sao?
+B: Người thì nói "người". Một người bạn, một người khách.
+A: Vậy em là một người… đẹp.
+B: …Anh học nhanh quá ha. Ly cà phê này em mời.
+여자판: …Chị học nhanh quá ha. Ly cà phê này em mời.
+A: Một ly cà phê, một tô phở, một trái dừa, và một người bạn mới!
+10편
+B: Anh ơi, anh ăn sáng chưa?
+여자판: Chị ơi, chị ăn sáng chưa?
+A: Anh chưa ăn. Anh đang nằm trên giường nè.
+여자판: Chị chưa ăn. Chị đang nằm trên giường nè.
+B: Mười giờ rồi đó! Dậy ăn đi anh.
+여자판: Mười giờ rồi đó! Dậy ăn đi chị.
+B: Anh ơi, anh ăn trưa chưa?
+여자판: Chị ơi, chị ăn trưa chưa?
+A: Anh đang ăn nè. Anh đang ăn phở.
+여자판: Chị đang ăn nè. Chị đang ăn phở.
+B: Ngon hông anh? Chút nữa em cũng ăn phở nữa.
+여자판: Ngon hông chị? Chút nữa em cũng ăn phở nữa.
+B: Anh ơi, anh ăn tối chưa?
+여자판: Chị ơi, chị ăn tối chưa?
+A: Anh ăn rồi. Sao em hỏi hoài vậy? Sáng hỏi, trưa hỏi, tối cũng hỏi.
+여자판: Chị ăn rồi. Sao em hỏi hoài vậy? Sáng hỏi, trưa hỏi, tối cũng hỏi.
+B: Ở đây hỏi "ăn chưa" là quan tâm đó anh.
+여자판: Ở đây hỏi "ăn chưa" là quan tâm đó chị.
+A: Vậy hả? Vậy… em ăn tối chưa?
+B: Em chưa ăn. Em đang đợi.
+A: Em đang đợi ai vậy?
+B: Em đang đợi anh rủ đó. Em đợi từ sáng tới giờ rồi.
+여자판: Em đang đợi chị rủ đó. Em đợi từ sáng tới giờ rồi.
+A: Nhưng anh ăn rồi… Không sao, anh sẽ ăn nữa!
+여자판: Nhưng chị ăn rồi… Không sao, chị sẽ ăn nữa!
+B: Ăn rồi mà sẽ ăn nữa hả? Anh giỏi ghê.
+여자판: Ăn rồi mà sẽ ăn nữa hả? Chị giỏi ghê.
+A: Ba mươi phút nữa anh tới. Em đừng ăn trước nha!
+여자판: Ba mươi phút nữa chị tới. Em đừng ăn trước nha!
