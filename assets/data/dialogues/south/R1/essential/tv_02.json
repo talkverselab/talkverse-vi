@@ -1,0 +1,523 @@
+{
+ "id": "tv_02",
+ "region": "R1",
+ "variant": "south",
+ "place": "",
+ "purpose": [
+  "essential"
+ ],
+ "domain": [
+  "essential"
+ ],
+ "title": "시간 읽기 · 오 분만!",
+ "emoji": "⏰",
+ "scene": "메시지. 저녁 여섯 시에 만나기로 한 친구 뚜언이 계속 늦는다는데, 알고 보니 아직 집이다",
+ "speakers": {
+  "A": "{name}",
+  "B": "cậu(친구 뚜언)"
+ },
+ "register": "casual",
+ "twist": 15,
+ "twist_type": "end",
+ "flags": [],
+ "expressions": [],
+ "b_gender": "male",
+ "f_written": true,
+ "cliff": "L1",
+ "series": "토크버스 필수 회화",
+ "free": true,
+ "written_by": "fable+gemini-1221",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Tuấn ơi, tối nay mấy giờ mình gặp nhau?",
+   "rd": "뚜언 어이, 또이 나이 머이 여 민 갑 냐우?",
+   "ko": "뚜언, 오늘 저녁에 우리 몇 시에 만나?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Tuấn",
+     "tuấn",
+     "뚜언"
+    ],
+    [
+     "tối",
+     "tối",
+     "또이"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "여"
+    ],
+    [
+     "gặp",
+     "gặp",
+     "갑"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Sáu giờ nha. Trước quán cà phê.",
+   "rd": "싸우 여 냐. 쯔억 꽌 까 페.",
+   "ko": "여섯 시에 보자. 카페 앞에서.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "giờ",
+     "giờ",
+     "여"
+    ],
+    [
+     "Trước",
+     "trước",
+     "쯔억"
+    ],
+    [
+     "quán",
+     "quán",
+     "꽌"
+    ],
+    [
+     "cà phê",
+     "cà phê",
+     "까 페"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Mình tới rồi nè. Mới sáu giờ thiếu mười. Bạn tới đâu rồi?",
+   "rd": "민 떠이 로이 네. 머이 싸우 여 티에우 므어이. 반 떠이 더우 로이?",
+   "ko": "나 도착했어. 아직 여섯 시 십 분 전이야. 너는 어디쯤 왔어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "여"
+    ],
+    [
+     "thiếu",
+     "thiếu",
+     "티에우"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Xin lỗi nha! Sáu giờ mười mình tới.",
+   "rd": "씬 로이 냐! 싸우 여 므어이 민 떠이.",
+   "ko": "미안! 여섯 시 십 분에 도착해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Xin lỗi",
+     "xin lỗi",
+     "씬 로이"
+    ],
+    [
+     "Sáu giờ",
+     "sáu giờ",
+     "싸우 여"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Sáu giờ mười lăm rồi đó.",
+   "rd": "싸우 여 므어이 람 로이 도.",
+   "ko": "벌써 여섯 시 십오 분이야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "giờ",
+     "giờ",
+     "여"
+    ],
+    [
+     "mười lăm",
+     "mười lăm",
+     "므어이 람"
+    ]
+   ],
+   "emoji": "😤"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Kẹt xe quá! Sáu giờ rưỡi chắc chắn mình tới.",
+   "rd": "깻 쎄 꽈! 싸우 여 르어이 짝 짠 민 떠이.",
+   "ko": "차가 너무 막혀! 여섯 시 반에는 꼭 갈게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Kẹt",
+     "kẹt",
+     "깻"
+    ],
+    [
+     "Sáu giờ",
+     "sáu giờ",
+     "싸우 여"
+    ],
+    [
+     "rưỡi",
+     "rưỡi",
+     "르어이"
+    ],
+    [
+     "chắc chắn",
+     "chắc chắn",
+     "짝 짠"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Bảy giờ rồi đó. Mình đợi hơn một tiếng rồi.",
+   "rd": "바이 여 로이 도. 민 더이 헌 못 띠엥 로이.",
+   "ko": "일곱 시야. 나 한 시간 넘게 기다렸어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "giờ",
+     "giờ",
+     "여"
+    ],
+    [
+     "đợi",
+     "đợi",
+     "더이"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ],
+    [
+     "tiếng",
+     "tiếng",
+     "띠엥"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Sắp tới rồi! Tám giờ! Trễ lắm là chín giờ.",
+   "rd": "쌉 떠이 로이! 땀 여! 쩨 람 라 찐 여.",
+   "ko": "거의 다 왔어! 여덟 시! 늦어도 아홉 시에는 가!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Sắp",
+     "sắp",
+     "쌉"
+    ],
+    [
+     "Tám giờ",
+     "tám giờ",
+     "땀 여"
+    ],
+    [
+     "Trễ",
+     "trễ",
+     "쩨"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "여"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Chín giờ, mười giờ, mười một giờ… sắp mười hai giờ rồi!",
+   "rd": "찐 여, 므어이 여, 므어이 못 여… 쌉 므어이 하이 여 로이!",
+   "ko": "아홉 시, 열 시, 열한 시… 곧 열두 시야!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Chín giờ",
+     "chín giờ",
+     "찐 여"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "여"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "여"
+    ],
+    [
+     "sắp",
+     "sắp",
+     "쌉"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "여"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Năm phút nữa thôi! Đợi mình năm phút nữa thôi!",
+   "rd": "남 풋 느어 토이! 더이 민 남 풋 느어 토이!",
+   "ko": "오 분만! 오 분만 더 기다려 줘!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "phút",
+     "phút",
+     "풋"
+    ],
+    [
+     "Đợi",
+     "đợi",
+     "더이"
+    ],
+    [
+     "phút",
+     "phút",
+     "풋"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Quán đóng cửa rồi. Nói thiệt đi, bạn đang ở đâu?",
+   "rd": "꽌 동 끄어 로이. 노이 티엣 디, 반 당 어 더우?",
+   "ko": "가게가 문을 닫았어. 솔직히 말해, 너 지금 어디야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Quán",
+     "quán",
+     "꽌"
+    ],
+    [
+     "đóng cửa",
+     "đóng cửa",
+     "동 끄어"
+    ],
+    [
+     "Nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "thiệt",
+     "thiệt",
+     "티엣"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "…Thiệt ra mình còn ở nhà.",
+   "rd": "…티엣 라 민 꼰 어 냐.",
+   "ko": "…사실은 나 아직 집이야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Thiệt",
+     "thiệt",
+     "티엣"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "ở",
+     "ở",
+     "어"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Cái gì? Bạn giỡn hả? Vậy mai mấy giờ được?",
+   "rd": "까이 이? 반 연 하? 버이 마이 머이 여 득?",
+   "ko": "뭐? 너 장난치니? 그럼 내일은 몇 시에 돼?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "gì",
+     "gì",
+     "이"
+    ],
+    [
+     "giỡn",
+     "giỡn",
+     "연"
+    ],
+    [
+     "Vậy mai",
+     "vậy mai",
+     "버이 마이"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "여"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Ừm… mai một giờ, hai giờ, ba giờ, bốn giờ, năm giờ đều được!",
+   "rd": "음… 마이 못 여, 하이 여, 바 여, 본 여, 남 여 데우 득!",
+   "ko": "음… 내일은 한 시, 두 시, 세 시, 네 시, 다섯 시 다 돼!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Ừm",
+     "ừm",
+     "음"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "여"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "여"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "여"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "여"
+    ],
+    [
+     "giờ",
+     "giờ",
+     "여"
+    ],
+    [
+     "đều",
+     "đều",
+     "데우"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "Thôi khỏi. Mai mình tới nhà bạn luôn.",
+   "rd": "토이 코이. 마이 민 떠이 냐 반 루온.",
+   "ko": "됐어. 내일은 내가 그냥 너희 집으로 갈게.",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "khỏi",
+     "khỏi",
+     "코이"
+    ],
+    [
+     "nhà",
+     "nhà",
+     "냐"
+    ]
+   ]
+  }
+ ]
+}

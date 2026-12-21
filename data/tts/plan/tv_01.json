@@ -1,0 +1,52 @@
+{
+ "ep": "tv_01",
+ "cast": {
+  "B": "woman_y",
+  "C": "man_y",
+  "D": "man_m"
+ },
+ "turns": {
+  "1": [
+   "cheerful"
+  ],
+  "2": [
+   "teasing"
+  ],
+  "3": [
+   "cheerful"
+  ],
+  "4": [
+   "polite"
+  ],
+  "5": [
+   "surprised"
+  ],
+  "6": [
+   "amused"
+  ],
+  "7": [
+   "cheerful"
+  ],
+  "8": [
+   "cheerful"
+  ],
+  "9": [
+   "excited"
+  ],
+  "10": [
+   "polite"
+  ],
+  "11": [
+   "neutral"
+  ],
+  "12": [
+   "teasing"
+  ],
+  "13": [
+   "surprised"
+  ],
+  "14": [
+   "shy"
+  ]
+ }
+}

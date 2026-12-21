@@ -1,0 +1,50 @@
+{
+ "ep": "tv_04",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": [
+   "polite"
+  ],
+  "2": [
+   "cheerful"
+  ],
+  "3": [
+   "shout"
+  ],
+  "4": [
+   "amused"
+  ],
+  "5": [
+   "surprised"
+  ],
+  "6": [
+   "amused"
+  ],
+  "7": [
+   "neutral"
+  ],
+  "8": [
+   "polite"
+  ],
+  "9": [
+   "excited"
+  ],
+  "10": [
+   "cheerful"
+  ],
+  "11": [
+   "polite"
+  ],
+  "12": [
+   "polite"
+  ],
+  "13": [
+   "polite"
+  ],
+  "14": [
+   "surprised"
+  ]
+ }
+}

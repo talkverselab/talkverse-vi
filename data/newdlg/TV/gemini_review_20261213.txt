@@ -1,0 +1,392 @@
+<!-- Gemini 모델: 모드 선택 도구 열기, 현재 자동 모드 모드 사용 중 Gemini
+자동 모드 -->
+Gemini의 응답
+
+Chào bạn! Mình đã rà soát kỹ 5 đoạn hội thoại theo đúng tiêu chí: tự nhiên như đời thực, chuẩn sắc thái vùng miền (Bắc / Nam), xưng hô hợp lý, giữ nguyên số câu, nhân vật, cốt truyện, cú twist và từ vựng sơ cấp. Nhìn chung bản gốc viết khá duyên và rõ ý, chỉ cần tinh chỉnh nhẹ một số chi tiết xưng hô, sắc thái trợ từ và cách nói tự nhiên cho khớp từng vùng.
+
+Đoạn 1: Số đếm & số điện thoại (quán cà phê)
+Bản Bắc
+
+Khách 1: Cho em một ly nước. Cho em xin số điện thoại luôn.
+
+Linh: Dạ, số của em là một một ba. Ai nữa ạ?
+
+Khách 2: Hai ly nước. Anh muốn số thật mà.
+
+Linh: Dạ, số của anh là số ba.
+
+Khách 2: Số ba á? Sao số nhỏ thế?
+
+Linh: Số chờ đấy ạ. Anh số ba ngồi bên kia đợi nhé.
+
+Alex: Chào em. Thẻ của anh đủ mười dấu rồi.
+
+Linh: Em xem nhé. Một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười! Đủ mười dấu. Ly này em cho anh, không mất tiền.
+
+Alex: Ôi, cảm ơn em. Vậy cho anh ly nào ngon nhất.
+
+Linh: Em lưu số cho anh nhé. Anh nói số điện thoại giúp em.
+
+Alex: Không chín một hai, ba bốn năm, sáu bảy tám.
+
+Linh: Dạ. Em lưu luôn số em cho anh nhé. Không chín tám bảy, sáu năm bốn, ba hai một.
+
+Alex: Hả? Thật à?
+
+Linh: Dạ. Mười phút nữa em xong việc.
+
+Bản Nam
+
+Khách 1: Cho mình một ly nước. Cho mình xin số điện thoại luôn.
+
+Linh: Dạ, số của em là một một ba. Ai nữa ạ?
+
+Khách 2: Hai ly nước. Anh muốn số thật mà.
+
+Linh: Dạ, số của anh là số ba.
+
+Khách 2: Số ba hả? Sao số nhỏ vậy?
+
+Linh: Số chờ đó ạ. Anh số ba ngồi bên kia đợi nha.
+
+Alex: Chào em. Thẻ của anh đủ mười dấu rồi.
+
+Linh: Em xem nha. Một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười! Đủ mười dấu. Ly này em cho anh, không tốn tiền.
+
+Alex: Ồ, cảm ơn em. Vậy cho anh ly nào ngon nhất.
+
+Linh: Em lưu số cho anh nha. Anh đọc số điện thoại giùm em.
+
+Alex: Không chín một hai, ba bốn năm, sáu bảy tám.
+
+Linh: Dạ. Em lưu luôn số em cho anh nha. Không chín tám bảy, sáu năm bốn, ba hai một.
+
+Alex: Hả? Thiệt hả?
+
+Linh: Dạ. Mười phút nữa em xong việc.
+
+Các câu đã sửa & lý do:
+
+Bản Bắc: Giữ nguyên toàn bộ 14 câu — cách xưng hô ("em" với nhân viên quán, "anh" xưng với khách nam/Alex), trợ từ ("nhé", "đấy", "á", "à") và cách nói "không mất tiền" đều tự nhiên, chuẩn giọng Bắc.
+
+Bản Nam:
+
+Câu 1: Đổi "em" thành "mình" cho hợp với người khách xưng "mình" tự nhiên ở miền Nam.
+
+Câu 5: Đổi "á" thành "hả" cho đúng khẩu ngữ Nam.
+
+Câu 8: Đổi "không mất tiền" thành "không tốn tiền" (từ thông dụng hơn trong giao tiếp đời thường miền Nam, giữ mức sơ cấp).
+
+Câu 9: Đổi "Ôi" thành "Ồ" cho nhẹ và tự nhiên hơn khi khách nhận quà.
+
+Câu 10: Đổi "nói" thành "đọc" (đọc số điện thoại) và "giúp" thành "giùm" cho đúng thói quen dùng từ miền Nam.
+
+Câu 13: Đổi "Thật à?" thành "Thiệt hả?" cho chuẩn giọng Nam.
+
+Đoạn 2: Giờ giấc (bạn đến muộn, nhắn tin)
+Bản Bắc
+
+Alex: Tuấn ơi, tối nay mấy giờ mình gặp nhau?
+
+Tuấn: Sáu giờ nhé. Ở trước cửa.
+
+Alex: Mình tới rồi. Bây giờ là sáu giờ kém mười. Cậu đâu rồi?
+
+Tuấn: Xin lỗi! Sáu giờ mười mình tới.
+
+Alex: Sáu giờ mười lăm rồi đấy.
+
+Tuấn: Xin lỗi thật mà. Sáu rưỡi chắc chắn mình tới.
+
+Alex: Bảy giờ rồi. Mình đợi một tiếng rồi đấy.
+
+Tuấn: Sắp tới rồi! Tám giờ! Chín giờ là cùng.
+
+Alex: Chín giờ, mười giờ, mười một giờ… sắp mười hai giờ rồi!
+
+Tuấn: Năm phút nữa thôi! Đợi mình năm phút nữa thôi!
+
+Alex: Ở đây hết người rồi. Nói thật đi, cậu đang ở đâu?
+
+Tuấn: …Nói thật là mình vẫn ở nhà.
+
+Alex: Cái gì? Cậu đùa à? Thế mai mấy giờ được?
+
+Tuấn: Ừm… mai một giờ, hai giờ, ba giờ, bốn giờ, năm giờ đều được!
+
+Alex: Cậu ghê thật đấy.
+
+Bản Nam
+
+Alex: Tuấn ơi, tối nay mấy giờ mình gặp nhau?
+
+Tuấn: Sáu giờ nha. Ở trước cửa.
+
+Alex: Mình tới rồi. Bây giờ là sáu giờ kém mười. Bạn đâu rồi?
+
+Tuấn: Xin lỗi! Sáu giờ mười mình tới.
+
+Alex: Sáu giờ mười lăm rồi đó.
+
+Tuấn: Xin lỗi thiệt mà. Sáu rưỡi chắc chắn mình tới.
+
+Alex: Bảy giờ rồi. Mình đợi một tiếng rồi đó.
+
+Tuấn: Sắp tới rồi! Tám giờ! Chín giờ là cùng.
+
+Alex: Chín giờ, mười giờ, mười một giờ… sắp mười hai giờ rồi!
+
+Tuấn: Năm phút nữa thôi! Đợi mình năm phút nữa thôi!
+
+Alex: Ở đây hết người rồi. Nói thiệt đi, bạn đang ở đâu?
+
+Tuấn: …Nói thiệt là mình vẫn ở nhà.
+
+Alex: Cái gì? Bạn giỡn hả? Vậy mai mấy giờ được?
+
+Tuấn: Ừm… mai một giờ, hai giờ, ba giờ, bốn giờ, năm giờ đều được!
+
+Alex: Bạn ghê thiệt đó.
+
+Các câu đã sửa & lý do:
+
+Bản Bắc: Giữ nguyên toàn bộ 15 câu — dùng "cậu - mình", "nhé", "đấy", "thế" khớp với hội thoại thân mật kiểu Hà Nội.
+
+Bản Nam:
+
+Câu 3, 11, 13, 15: Giữ nhất quán cách gọi "bạn" (vốn đã có ở câu 3, 11, 13, 15 của bản gốc) thay vì đổi sang "cậu".
+
+Câu 6, 11, 12, 15: Đổi "thật" thành "thiệt" cho đúng sắc thái nói chuyện thân mật miền Nam.
+
+Câu 13: Đổi "đùa à" thành "giỡn hả" và "Thế" thành "Vậy" cho tự nhiên đúng giọng Nam.
+
+Đoạn 3: Thứ trong tuần (hỏi bạn khi nào gặp lại anh chàng hẹn hò)
+Bản Bắc
+
+Alex: Mai ơi, bao giờ cậu gặp lại anh lần trước? Thứ hai nhé?
+
+Mai: Thứ hai á? Anh ấy là nhất, sao lại để thứ hai?
+
+Alex: Vậy thứ ba?
+
+Mai: Thứ ba mình có ba việc phải làm.
+
+Alex: Thứ tư?
+
+Mai: Thứ tư mình phải gặp bốn người khách.
+
+Alex: Thế thứ năm?
+
+Mai: Thứ năm á? Năm phút cũng không có.
+
+Alex: Thứ sáu thì sao?
+
+Mai: Thứ sáu mình đi chơi với sáu đứa bạn.
+
+Alex: Thứ bảy thì chắc được chứ?
+
+Mai: Thứ bảy cả nhà bảy người đi chơi cả ngày.
+
+Alex: Cậu không thích anh ấy à? Chỉ còn chủ nhật thôi.
+
+Mai: Chủ nhật! Mình sẽ gặp anh ấy vào chủ nhật.
+
+Alex: Chủ nhật là ngày nghỉ của cậu mà?
+
+Mai: Ừ. Ngày mình thích nhất trong tuần, mình giữ cho người mình thích.
+
+Bản Nam
+
+Alex: Mai ơi, chừng nào bạn gặp lại anh lần trước? Thứ hai nha?
+
+Mai: Thứ hai hả? Ảnh là nhất, sao lại để thứ hai?
+
+Alex: Vậy thứ ba?
+
+Mai: Thứ ba mình có ba việc phải làm.
+
+Alex: Thứ tư?
+
+Mai: Thứ tư mình phải gặp bốn người khách.
+
+Alex: Vậy thứ năm?
+
+Mai: Thứ năm hả? Năm phút cũng không có.
+
+Alex: Thứ sáu thì sao?
+
+Mai: Thứ sáu mình đi chơi với sáu đứa bạn.
+
+Alex: Thứ bảy thì chắc được chứ?
+
+Mai: Thứ bảy cả nhà bảy người đi chơi cả ngày.
+
+Alex: Bạn không thích ảnh hả? Chỉ còn chủ nhật thôi.
+
+Mai: Chủ nhật! Mình sẽ gặp ảnh vào chủ nhật.
+
+Alex: Chủ nhật là ngày nghỉ của bạn mà?
+
+Mai: Ừ. Ngày mình thích nhất trong tuần, mình giữ cho người mình thích.
+
+Các câu đã sửa & lý do:
+
+Bản Bắc: Giữ nguyên toàn bộ 16 câu — tự nhiên, rõ ràng, đúng nhịp hỏi - đáp và giữ trọn ý sâu sắc ở câu cuối.
+
+Bản Nam:
+
+Câu 1: Đổi "bao giờ" thành "chừng nào" (tự nhiên hơn khi hỏi thời điểm sắp tới ở miền Nam) và đổi "cậu" thành "bạn" cho thống nhất với các câu sau (13, 15).
+
+Câu 2, 8, 13: Đổi "á" và "à" thành "hả" cho đúng ngữ điệu giao tiếp miền Nam.
+
+Đoạn 4: Đếm tiền (xe bánh mì vỉa hè)
+Bản Bắc
+
+Alex: Cô ơi, bánh mì bao nhiêu tiền ạ?
+
+Cô bán hàng: Ba mươi nghìn một cái cháu ạ.
+
+Alex: Ba mươi nghìn… đô ạ?!
+
+Cô bán hàng: Đô gì mà đô! Ba mươi nghìn đồng. Ba chục thôi.
+
+Alex: Ba chục? Lúc nãy cô nói ba mươi nghìn mà?
+
+Cô bán hàng: Ba mươi nghìn, ba chục, ba mươi k, đều là một cả.
+
+Alex: Thế ba mươi nghìn đồng là bao nhiêu đô ạ?
+
+Cô bán hàng: Hơn một đô một chút thôi.
+
+Alex: Vậy là không nhiều tiền lắm! Thế cho cháu mười cái!
+
+Cô bán hàng: Mười cái là ba trăm nghìn nhé.
+
+Alex: Đây ạ, năm trăm nghìn.
+
+Cô bán hàng: Trả lại cháu hai trăm nghìn. Một trăm, hai trăm. Đủ nhé.
+
+Alex: Cảm ơn cô ạ.
+
+Cô bán hàng: Mà cháu ăn một mình hết mười cái à?
+
+Bản Nam
+
+Alex: Cô ơi, bánh mì bao nhiêu tiền ạ?
+
+Cô bán hàng: Ba mươi ngàn một ổ con ạ.
+
+Alex: Ba mươi ngàn… đô ạ?!
+
+Cô bán hàng: Đô gì mà đô! Ba mươi ngàn đồng. Ba chục thôi.
+
+Alex: Ba chục? Hồi nãy cô nói ba mươi ngàn mà?
+
+Cô bán hàng: Ba mươi ngàn, ba chục, ba mươi k, đều là một hết.
+
+Alex: Vậy ba mươi ngàn đồng là bao nhiêu đô ạ?
+
+Cô bán hàng: Hơn một đô một chút thôi.
+
+Alex: Vậy là không nhiều tiền lắm! Vậy cho con mười ổ!
+
+Cô bán hàng: Mười ổ là ba trăm ngàn nha.
+
+Alex: Đây ạ, năm trăm ngàn.
+
+Cô bán hàng: Thối lại con hai trăm ngàn. Một trăm, hai trăm. Đủ nha.
+
+Alex: Cảm ơn cô ạ.
+
+Cô bán hàng: Mà con ăn một mình hết mười ổ hả?
+
+Các câu đã sửa & lý do:
+
+Bản Bắc: Giữ nguyên toàn bộ 14 câu — cách gọi "cháu - cô", "nghìn", "thế", "nhé" đều chuẩn và tự nhiên.
+
+Bản Nam:
+
+Câu 2, 9, 10, 14: Đổi "cái" thành "ổ" (ổ bánh mì) vì trong tiếng Việt miền Nam nói "một ổ bánh mì" tự nhiên hơn "một cái bánh mì".
+
+Câu 5: Đổi "Lúc nãy" thành "Hồi nãy" cho đúng khẩu ngữ Nam.
+
+Câu 6: Đổi "cả" thành "hết" cho tự nhiên hơn ở cuối câu liệt kê miền Nam.
+
+Câu 12: Đổi "Trả lại" thành "Thối lại" (thối tiền — từ rất quen thuộc khi mua bán ở miền Nam).
+
+Câu 14: Đổi "à" thành "hả" cho đúng ngữ điệu hỏi của người bán hàng miền Nam.
+
+Đoạn 5: Số lớn (thuê phòng một tháng)
+Bản Bắc
+
+Alex: Anh ơi, phòng này ở một tháng bao nhiêu tiền ạ?
+
+Anh Nam (môi giới): Năm triệu một tháng em ạ.
+
+Alex: Năm triệu… năm, rồi sáu số không. Được ạ.
+
+Anh Nam (môi giới): Thêm năm trăm nghìn tiền nước nữa nhé.
+
+Alex: Năm trăm nghìn… trăm, nghìn… vẫn được.
+
+Anh Nam (môi giới): Trả trước hai tháng, là mười triệu.
+
+Alex: Mười triệu! Một, mười, trăm, nghìn, mười nghìn, trăm nghìn, triệu, mười triệu…
+
+Anh Nam (môi giới): Còn nếu em muốn mua căn này thì ba tỷ.
+
+Alex: Ba tỷ?! Triệu, mười triệu, trăm triệu, tỷ… ba tỷ!
+
+Anh Nam (môi giới): Vậy là được đấy em. Khu này đẹp lắm.
+
+Alex: Anh ơi, em chỉ đi chơi một tháng thôi.
+
+Anh Nam (môi giới): Thế em có bao nhiêu?
+
+Alex: Có phòng nào năm trăm nghìn một tháng không ạ?
+
+Anh Nam (môi giới): Có chứ. Phòng hát karaoke, năm trăm nghìn một tiếng.
+
+Bản Nam
+
+Alex: Anh ơi, phòng này ở một tháng bao nhiêu tiền ạ?
+
+Anh Nam (môi giới): Năm triệu một tháng em nha.
+
+Alex: Năm triệu… năm, rồi sáu số không. Được ạ.
+
+Anh Nam (môi giới): Thêm năm trăm ngàn tiền nước nữa nha.
+
+Alex: Năm trăm ngàn… trăm, ngàn… vẫn được.
+
+Anh Nam (môi giới): Cọc trước hai tháng, là mười triệu.
+
+Alex: Mười triệu! Một, mười, trăm, ngàn, mười ngàn, trăm ngàn, triệu, mười triệu…
+
+Anh Nam (môi giới): Còn nếu em muốn mua căn này thì ba tỷ.
+
+Alex: Ba tỷ?! Triệu, mười triệu, trăm triệu, tỷ… ba tỷ!
+
+Anh Nam (môi giới): Vậy là được đó em. Khu này đẹp lắm.
+
+Alex: Anh ơi, em chỉ đi chơi một tháng thôi.
+
+Anh Nam (môi giới): Vậy em có bao nhiêu?
+
+Alex: Có phòng nào năm trăm ngàn một tháng không ạ?
+
+Anh Nam (môi giới): Có chứ. Phòng hát karaoke, năm trăm ngàn một tiếng.
+
+Các câu đã sửa & lý do:
+
+Bản Bắc: Giữ nguyên toàn bộ 14 câu — các câu chốt hạ ("được đấy em", "năm trăm nghìn một tiếng") đều duyên và giữ trọn cú twist.
+
+Bản Nam:
+
+Câu 2: Đổi "em ạ" thành "em nha" cho nghe thân thiện, kéo khách kiểu môi giới miền Nam (vẫn giữ lễ phép của Alex ở câu 1).
+
+Câu 6: Đổi "Trả trước" thành "Cọc trước" (từ rất phổ biến khi thuê phòng/nhà ở miền Nam, dễ hiểu ở mức sơ cấp).
+
+Câu 12: Đổi "Thế" thành "Vậy" cho đúng giọng Nam.
+
+Nếu bạn cần làm thêm bộ hội thoại tương tự cho các chủ điểm sơ cấp khác (ví dụ: ngày tháng, đồ ăn/đặt món, hay hỏi đường), cứ gửi mình biên tập tiếp nhé!

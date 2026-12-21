@@ -102,6 +102,10 @@ class Dialogue {
   /// 절벽구간 단계(L1~L4, 편 파일의 `cliff`). 옛 묶음은 빈 문자열.
   final String cliff;
 
+  /// 묶음 이름(편 파일의 `series`). 「토크버스 필수 회화」 편은 L1 주제 목록 맨 위 줄로 모이고 「★ 필수」 뱃지가 붙는다(2026-12-13).
+  final String series;
+  bool get essential => series.isNotEmpty;
+
   /// 이용권 없이 열리는 편(편 파일의 `free`). L1 의 절반과 L2·L3·L4(여행) 다섯 편씩 — 서버 원고로 바꿀 수 있다.
   final bool free;
 
@@ -120,6 +124,7 @@ class Dialogue {
     this.targets = const [],
     this.domain = '',
     this.cliff = '',
+    this.series = '',
     this.free = false,
   }) : sceneM = scene;
 
@@ -138,6 +143,7 @@ class Dialogue {
     return Dialogue(
       domain: domain,
       cliff: j['cliff'] as String? ?? '',
+      series: j['series'] as String? ?? '',
       free: j['free'] == true,
       key: j['id'] as String,
       scene: j['scene'] as String? ?? '',
@@ -164,8 +170,9 @@ class Dialogue {
             lemmasF: _lemmas(t['lemmas_f']),
             emojiM: t['emoji'] as String?,
             emojiF: t['emoji_f'] as String?,
-            bMale: j['b_gender'] == 'male',
-            bMaleF: j['b_gender_f'] == null ? null : j['b_gender_f'] == 'male',
+            // 턴의 male = 셋째·넷째 화자(C·D) 목소리 성별(필수 회화 1편의 손님들)
+            bMale: t['male'] is bool ? t['male'] as bool : j['b_gender'] == 'male',
+            bMaleF: t['male'] is bool ? t['male'] as bool : (j['b_gender_f'] == null ? null : j['b_gender_f'] == 'male'),
           ),
       ],
     );

@@ -1,0 +1,53 @@
+{
+ "ep": "tv_02",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": [
+   "cheerful"
+  ],
+  "2": [
+   "cheerful"
+  ],
+  "3": [
+   "neutral"
+  ],
+  "4": [
+   "flustered"
+  ],
+  "5": [
+   "annoyed"
+  ],
+  "6": [
+   "flustered"
+  ],
+  "7": [
+   "annoyed"
+  ],
+  "8": [
+   "flustered"
+  ],
+  "9": [
+   "shout"
+  ],
+  "10": [
+   "flustered"
+  ],
+  "11": [
+   "annoyed"
+  ],
+  "12": [
+   "flustered"
+  ],
+  "13": [
+   "shout"
+  ],
+  "14": [
+   "cheerful"
+  ],
+  "15": [
+   "tsukkomi"
+  ]
+ }
+}

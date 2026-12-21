@@ -1,0 +1,137 @@
+<!-- Gemini 모델: 모드 선택 도구 열기, 현재 자동 모드 모드 사용 중 Gemini
+자동 모드 -->
+1. 남부·북부 자연스러움 검수 (수정 필요한 줄만)
+1편 1번 [Bắc]: Em ơi, cho anh một cốc cà phê. → Em ơi, cho anh một ly cà phê. (하노이 카페에서도 유리잔/머그 메뉴는 ly를 쓰는 경우가 자연스럽고, cốc은 투박하거나 물컵 느낌을 줍니다.)
+1편 2번 [Nam]: Dạ, một một ba. Gọi là công an tới liền đó anh. Anh kế tiếp ạ! → Dạ, một một ba. Gọi là công an tới liền á anh. Kế tiếp ạ! (남부 구어에서 đó보다 á/à가 자연스럽고, 손님 호칭을 한 문장 안에서 중복하지 않는 편이 매끄럽습니다.)
+1편 3번 [Bắc]: Cho anh hai cốc trà đá. → Cho anh hai cốc trà đá nhé. (앞 문장·남부판과 톤을 맞추고 종결어미를 붙여 자연스럽게 합니다.)
+1편 4번 [Bắc]: Dạ, số của anh đây ạ. Số ba. → Dạ, số của anh đây ạ. Số ba ạ. (직원이 이어 붙이는 짧은 확인에도 ạ를 붙여 공손도를 유지합니다.)
+1편 8번 [Nam / Nam-nữ]: Đủ mười rồi. → Đủ mười ly rồi. / Đủ mười ly rồi. (남부 구어에서는 đủ mười rồi보다 단위를 살짝 살리거나 mười ly luôn rồi처럼 받쳐 주는 편이 자연스럽습니다.)
+1편 9번 [Nam / Nam-nữ]: Thích quá! Vậy cho anh ly mắc nhất nha. → Đã quá! Vậy cho anh ly mắc nhất nha. / Đã quá! Vậy cho chị ly mắc nhất nha. (남부 젊은 층·여행자 구어에서 신난 감탄은 thích quá보다 đã quá가 훨씬 살아납니다.)
+1편 10번 [Nam / Nam-nữ]: Anh đọc số điện thoại giùm em. → Anh đọc số điện thoại giùm em nha. / Chị đọc số điện thoại giùm em nha. (앞뒤 구어 호흡을 맞추기 위해 끝맺음을 자연스럽게 다듬었습니다.)
+1편 12번 [Nam]: Dạ rồi. → Dạ, được rồi. (번호 입력 완료 응답으로 Dạ rồi는 약간 뚝 끊기므로 được rồi가 자연스럽습니다.)
+1편 14번 [Nam]: Dạ, số thiệt. → Dạ, số thiệt á. (남부 구어에서 농담·반전 뒤 확인에는 á가 자연스럽습니다.)
+2편 3번 [Nam]: Mới sáu giờ kém mười. → Mới sáu giờ thiếu mười à. (호찌민에서는 kém보다 thiếu가 훨씬 자연스럽습니다.)
+2편 6번 [Nam]: Sáu giờ rưỡi chắc chắn mình tới. → Sáu giờ rưỡi chắc chắn tới. (친구 사이 구어에서 mình을 빼면 더 자연스럽습니다.)
+2편 8번 [Nam]: Trễ lắm là chín giờ. → Trễ lắm là chín giờ à. (약속 시간을 둘러대는 말끝에 à를 붙여 구어감을 살립니다.)
+2편 10번 [Nam]: Năm phút nữa thôi! Đợi mình năm phút nữa thôi! → Năm phút nữa thôi! Chờ mình năm phút nữa thôi! (남부 구어에서는 đợi보다 chờ가 더 자주 쓰입니다.)
+2편 15번 [Bắc]: Thôi, mai mình đến thẳng nhà cậu luôn. → Thôi khỏi, mai tớ qua thẳng nhà cậu luôn. (친구 사이 거리감을 줄이고 tớ/cậu 호칭 통일 및 qua로 자연스럽게 고쳤습니다.)
+3편 1번 [Nam]: Chừng nào gặp lại anh đẹp trai đó? → Chừng nào gặp lại anh đẹp trai đó vậy? (질문 끝맺음에 vậy를 넣어야 남부 구어 질문이 됩니다.)
+3편 2번 [Nam / Bắc]: Ảnh là số một mà, sao lại thứ hai? / Anh ấy là số một mà, sao lại thứ hai? → Ảnh là nhất mà, sao lại thứ hai? / Anh ấy là nhất mà, sao lại thứ hai? (thứ hai와 대비되는 말장난은 số một보다 nhất이 훨씬 자연스럽습니다.)
+3편 4번 [Nam]: Thứ ba mình còn ba đống việc chưa làm. → Thứ ba mình còn ba đống việc chưa xong. (밀린 일 표현은 chưa làm보다 chưa xong이 자연스럽습니다.)
+3편 11번 [Nam]: Thứ bảy chắc phải được chứ? → Thứ bảy chắc được chứ? (chắc phải는 중복이므로 chắc으로 줄입니다.)
+3편 15번 [Bắc]: Ơ? Chủ nhật cậu toàn ngủ cả ngày mà? → Ơ? Chủ nhật cậu toàn ngủ nguyên ngày cơ mà? (반박·의아함에는 cơ mà가 하노이 구어에 더 잘 맞습니다.)
+3편 16번 [Nam / Bắc]: Ngày mình thích nhất thì để dành cho người mình thích nhất. → Ngày mình thích nhất thì để dành cho người mình thích nhất thôi. / Ngày mình thích nhất thì để dành cho người mình thích nhất thôi. (여운을 주는 반전 대사라 thôi를 붙여 문장을 닫아 줍니다.)
+4편 2번 [Nam / Bắc]: Ba mươi ngàn một ổ nha con. / Ba mươi nghìn một cái cháu ạ. → Ba mươi ngàn một ổ nha con. / Ba mươi nghìn một ổ cháu ạ. (반미 개수는 북부라도 cái보다 ổ가 자연스럽습니다.)
+4편 4번 [Nam / Bắc]: Ba chục thôi con. / Ba chục thôi cháu. → Ba chục thôi nha con. / Ba chục thôi cháu ạ. (앞 문장·수레 아주머니 톤에 맞춰 호칭/어미를 정리했습니다.)
+4편 6번 [Nam / Bắc]: Ba mươi ngàn, ba chục, ba mươi k, cũng là một hết đó con. / Ba mươi nghìn, ba chục, ba mươi k, cũng là một cả cháu ạ. → Ba mươi ngàn, ba chục, ba ca, cũng là một hết á con. / Ba mươi nghìn, ba chục, ba ca, cũng là một cả cháu ạ. (실제 구어에서는 ba mươi k 대신 ba ca로 읽거나 풀어 말합니다.)
+4편 9번 [Bắc]: Thế cho cháu mười cái! → Thế cho cháu mười ổ! (반미 단위 통일.)
+4편 10번 [Nam / Bắc]: Mười ổ hả? / Mười cái á? → Mười ổ hả? / Mười ổ á? (반미 단위 통일.)
+4편 12번 [Nam / Bắc]: Cô thối con hai trăm ngàn. / Cô trả lại cháu hai trăm nghìn. → Cô thối con hai trăm ngàn nha. / Cô thối cháu hai trăm nghìn nhé. (거스름돈 안내에 자연스러운 구어 어미를 붙입니다.)
+4편 14번 [Bắc]: Mà cháu ăn một mình hết cả mười cái à? → Mà cháu ăn một mình hết cả mười ổ à? (반미 단위 통일.)
+5편 2번 [Nam / Bắc]: Năm triệu một tháng thôi em. / Năm triệu một tháng thôi em ạ. → Năm triệu một tháng thôi nha em. / Năm triệu một tháng thôi em ạ. (남부 중개인 구어에 nha가 자연스럽습니다.)
+5편 4번 [Nam]: Thêm năm trăm ngàn tiền điện nước nữa nha. → Thêm năm trăm ngàn tiền điện nước nữa á. (추가 비용 안내 구어 톤 조정.)
+5편 6번 [Nam / Bắc]: Cọc trước hai tháng, là mười triệu. / Đặt cọc trước hai tháng, là mười triệu. → Cọc trước hai tháng là mười triệu nha. / Đặt cọc trước hai tháng là mười triệu nhé. (쉼표 없이 이어 말하고 구어 어미를 붙입니다.)
+5편 8번 [Nam]: Có ba tỷ à. → Có ba tỷ hà. (겨우 뉘앙스의 남부 의문·감탄 종결사는 à보다 hà가 자연스럽습니다.)
+5편 10번 [Nam]: Đúng rồi, em đếm giỏi ghê. → Đúng rồi, em đếm giỏi ghê á. (남부 칭찬 감탄 톤 조정.)
+5편 14번 [Nam / Bắc]: Năm trăm ngàn một tiếng. / Năm trăm nghìn một tiếng. → Năm trăm ngàn một tiếng nha. / Năm trăm nghìn một tiếng nhé. (반전 마무리 구어감 보완.)
+2. 베트남 현실·관행·질문별 답변
+1편 2번 (113 농담과 công an): 12세 이상 학습 앱에서 문제없고 실제 농담으로도 통합니다. 113은 베트남 경찰 긴급번호이며, 일상에서 công an은 욕설이나 비속어가 아닌 표준·구어 명사입니다.
+1편 14번 (tan ca / tan làm): 맞습니다. 교대 근무가 있는 카페 직원은 남·북부 모두 tan ca를 가장 흔히 쓰지만, 초안처럼 남부 tan ca / 북부 tan làm으로 대비해도 뜻은 통합니다(북부도 카페 교대면 tan ca가 더 정확).
+2편 3번 남부 (sáu giờ kém mười vs sáu giờ thiếu mười): 호찌민에서는 sáu giờ thiếu mười가 훨씬 자연스럽습니다. kém은 북부식 어감이 강합니다.
+2편 15번 북부 (Thôi, mai mình đến thẳng nhà cậu luôn.): 문법은 맞지만 또래 친구 대화로는 mình보다 tớ/cậu가 자연스럽고, đến 대신 qua가 현장감이 삽니다.
+3편 2번 (thứ hai와 số một 말장난): 개념은 이해되지만 베트남어에서 thứ hai는 ‘월요일’이지 ‘둘째’로 바로 직결되는 말장난은 약합니다. ‘1등’을 뜻하는 nhất과 대비하는 편이 자연스럽습니다.
+3편 15번 북부 Ơ? / 16번 thì để dành cho: Ơ?는 자연스럽습니다. 16번은 문장 구조가 길어 보이지만 반전 대사로는 성립하며, 끝에 thôi를 붙이면 리듬이 좋아집니다.
+4편 6번 (ba mươi k 발음): 실제 회화에서는 ba mươi k라고 길게 말하기보다 ba ca(또는 ba mươi ngàn/nghìn)로 줄여 말합니다. k를 소리 내 읽을 때는 ca(카)로 발음합니다.
+4편 가격·거스름돈: 반미 1개 30,000동은 도시·관광지 노점 기준으로 현실적입니다. 500,000동을 내고 200,000동을 거슬러 받는 계산 자체는 맞지만, 11~12번은 구어 어미(nha/nhé)를 넣어야 자연스럽습니다.
+5편 가격·보증금·Cọc trước / Đặt cọc trước: 원룸 월 500만 동, 전기·수도 50만 동, 보증금 2개월(1,000만 동), 매매 30억 동, 노래방 시간당 50만 동 모두 대도시 기준 현실적인 범위입니다. Đặt cọc trước는 조금 딱딱하고 구어·중개 현장에서는 Cọc trước가 더 자연스럽습니다.
+5편 8번 남부 (Có ba tỷ à.): ‘겨우 30억’이라는 빈정거림·가벼운 과장에는 à보다 hà가 호찌민 구어에 더 잘 맞습니다.
+3. 초급자용 쉬운 낱말 대안
+số thứ tự → số chờ (대기 번호)
+tích điểm → cộng điểm (포인트 적립)
+đặt cọc → cọc (보증금 걸기)
+thối (남부 거스름돈) → 문맥상 trả lại와 나란히 노출하되, 초급 설명 카드에는 tiền thừa로 병기 권장
+4. 편별 반전(끝줄) 웃음 포인트 평가
+1편: 번호 농담에서 진짜 번호·퇴근 예고로 넘어가는 반전이 깔끔하고, 베트남 젊은 층 감성에도 무난히 먹힙니다.
+2편: 밤새 기다리게 만든 친구가 결국 집에서 잠옷 차림이라는 설정이 직관적이라 웃깁니다.
+3편: 일요일에 하루 종일 자는 사람이 ‘최애’를 위해 아껴 뒀다는 결말이 로코 클리셰 비틀기로 자연스럽습니다.
+4편: 10개 주문해 놓고 혼자 다 먹느냐는 질문이 생활 밀착형이라 소소한 웃음을 줍니다.
+5편: 월세·매매가를 따지다 결국 시간당 50만 동 노래방으로 귀결되는 결말이 가장 한국·베트남 공통으로 펀치라인이 강합니다.
+5. 전체 수정본 (베트남어만)
+1편
+[Nam] Em ơi, cho anh một ly cà phê. Cho anh xin số điện thoại luôn nha. / [Bắc] Em ơi, cho anh một ly cà phê. Cho anh xin số điện thoại luôn nhé.
+[Nam] Dạ, một một ba. Gọi là công an tới liền á anh. Kế tiếp ạ! / [Bắc] Dạ, một một ba ạ. Gọi là công an đến ngay đấy anh. Mời anh tiếp theo ạ!
+[Nam] Cho anh hai ly trà đá. Còn anh thì xin số thiệt nha. / [Bắc] Cho anh hai cốc trà đá nhé. Còn anh thì xin số thật nhé.
+[Nam] Dạ, số của anh đây. Số ba. / [Bắc] Dạ, số của anh đây ạ. Số ba ạ.
+[Nam] Số ba hả? Sao ngắn quá vậy em? / [Bắc] Số ba á? Sao ngắn thế em?
+[Nam] Số thứ tự đó ạ. Mời anh số ba qua bên kia ngồi đợi nha. / [Bắc] Số thứ tự đấy ạ. Mời anh số ba sang bên kia ngồi đợi nhé.
+[Nam] Chào em. Thẻ của anh đủ mười dấu rồi. / [Bắc] Chào em. Thẻ của anh đủ mười dấu rồi. / [Nam-nữ] Chào em. Thẻ của chị đủ mười dấu rồi. / [Bắc-nữ] Chào em. Thẻ của chị đủ mười dấu rồi.
+[Nam] Để em đếm nha. Một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười! Đủ mười ly rồi. Anh được một ly miễn phí. / [Bắc] Để em đếm nhé. Một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười! Đủ mười rồi ạ. Anh được một cốc miễn phí. / [Nam-nữ] Để em đếm nha. Một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười! Đủ mười ly rồi. Chị được một ly miễn phí. / [Bắc-nữ] Để em đếm nhé. Một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười! Đủ mười rồi ạ. Chị được một cốc miễn phí.
+[Nam] Đã quá! Vậy cho anh ly mắc nhất nha. / [Bắc] Thích quá! Thế cho anh cốc đắt nhất nhé. / [Nam-nữ] Đã quá! Vậy cho chị ly mắc nhất nha. / [Bắc-nữ] Thích quá! Thế cho chị cốc đắt nhất nhé.
+[Nam] Em tích điểm cho anh nha. Anh đọc số điện thoại giùm em nha. / [Bắc] Em tích điểm cho anh nhé. Anh đọc số điện thoại giúp em ạ. / [Nam-nữ] Em tích điểm cho chị nha. Chị đọc số điện thoại giùm em nha. / [Bắc-nữ] Em tích điểm cho chị nhé. Chị đọc số điện thoại giúp em ạ.
+[Nam] Không chín một hai, ba bốn năm, sáu bảy tám. / [Bắc] Không chín một hai, ba bốn năm, sáu bảy tám.
+[Nam] Dạ, được rồi. Còn đây là số của em. Không chín tám bảy, sáu năm bốn, ba hai một. / [Bắc] Vâng ạ. Còn đây là số của em. Không chín tám bảy, sáu năm bốn, ba hai một.
+[Nam] Hả? Số thiệt hả em? / [Bắc] Hả? Số thật à em?
+[Nam] Dạ, số thiệt á. Mười phút nữa em tan ca. / [Bắc] Vâng, số thật ạ. Mười phút nữa em tan làm.
+2편
+[Nam] Tuấn ơi, tối nay mấy giờ mình gặp nhau? / [Bắc] Tuấn ơi, tối nay mấy giờ mình gặp nhau?
+[Nam] Sáu giờ nha. Trước quán cà phê. / [Bắc] Sáu giờ nhé. Trước quán cà phê.
+[Nam] Mình tới rồi nè. Mới sáu giờ thiếu mười à. Bạn tới đâu rồi? / [Bắc] Mình đến rồi này. Mới sáu giờ kém mười. Cậu đến đâu rồi?
+[Nam] Xin lỗi nha! Sáu giờ mười mình tới. / [Bắc] Xin lỗi nhé! Sáu giờ mười mình đến.
+[Nam] Sáu giờ mười lăm rồi đó. / [Bắc] Sáu giờ mười lăm rồi đấy.
+[Nam] Kẹt xe quá! Sáu giờ rưỡi chắc chắn tới. / [Bắc] Tắc đường quá! Sáu giờ rưỡi chắc chắn mình đến.
+[Nam] Bảy giờ rồi đó. Mình đợi hơn một tiếng rồi. / [Bắc] Bảy giờ rồi đấy. Mình đợi hơn một tiếng rồi.
+[Nam] Sắp tới rồi! Tám giờ! Trễ lắm là chín giờ à. / [Bắc] Sắp đến rồi! Tám giờ! Muộn nhất là chín giờ.
+[Nam] Chín giờ, mười giờ, mười một giờ… sắp mười hai giờ rồi! / [Bắc] Chín giờ, mười giờ, mười một giờ… sắp mười hai giờ rồi!
+[Nam] Năm phút nữa thôi! Chờ mình năm phút nữa thôi! / [Bắc] Năm phút nữa thôi! Đợi mình năm phút nữa thôi!
+[Nam] Quán đóng cửa rồi. Nói thiệt đi, bạn đang ở đâu? / [Bắc] Quán đóng cửa rồi. Nói thật đi, cậu đang ở đâu?
+[Nam] …Thiệt ra mình còn ở nhà. / [Bắc] …Thật ra mình vẫn ở nhà.
+[Nam] Cái gì? Bạn giỡn hả? Vậy mai mấy giờ được? / [Bắc] Cái gì? Cậu đùa à? Thế mai mấy giờ được?
+[Nam] Ừm… mai một giờ, hai giờ, ba giờ, bốn giờ, năm giờ đều được! / [Bắc] Ừm… mai một giờ, hai giờ, ba giờ, bốn giờ, năm giờ đều được!
+[Nam] Thôi khỏi. Mai mình tới nhà bạn luôn. / [Bắc] Thôi khỏi, mai tớ qua thẳng nhà cậu luôn.
+3편
+[Nam] Mai ơi, chừng nào gặp lại anh đẹp trai đó vậy? Thứ hai hả? / [Bắc] Mai ơi, bao giờ gặp lại anh đẹp trai ấy? Thứ hai à?
+[Nam] Thứ hai hả? Ảnh là nhất mà, sao lại thứ hai? / [Bắc] Thứ hai á? Anh ấy là nhất mà, sao lại thứ hai?
+[Nam] Vậy thứ ba? / [Bắc] Thế thứ ba?
+[Nam] Thứ ba mình còn ba đống việc chưa xong. / [Bắc] Thứ ba mình còn ba đống việc chưa làm.
+[Nam] Còn thứ tư? / [Bắc] Còn thứ tư?
+[Nam] Thứ tư mình phải họp với bốn người khách. / [Bắc] Thứ tư mình phải họp với bốn người khách.
+[Nam] Thứ năm thì sao? / [Bắc] Thứ năm thì sao?
+[Nam] Thứ năm hả? Năm phút rảnh cũng không có. / [Bắc] Thứ năm á? Năm phút rảnh cũng không có.
+[Nam] Vậy thứ sáu đi. / [Bắc] Thế thứ sáu đi.
+[Nam] Thứ sáu mình đi chơi với sáu đứa bạn. / [Bắc] Thứ sáu mình đi chơi với sáu đứa bạn.
+[Nam] Thứ bảy chắc được chứ? / [Bắc] Thứ bảy chắc phải được chứ?
+[Nam] Thứ bảy nhà mình bảy người đi chơi nguyên ngày. / [Bắc] Thứ bảy cả nhà mình bảy người đi chơi cả ngày.
+[Nam] Bạn hết thích ảnh rồi hả? Còn có chủ nhật thôi đó. / [Bắc] Cậu hết thích anh ấy rồi à? Chỉ còn chủ nhật thôi đấy.
+[Nam] Đúng rồi, chủ nhật! Mình hẹn ảnh chủ nhật rồi. / [Bắc] Đúng rồi, chủ nhật! Mình hẹn anh ấy chủ nhật rồi.
+[Nam] Ủa? Chủ nhật bạn toàn ngủ nguyên ngày mà? / [Bắc] Ơ? Chủ nhật cậu toàn ngủ nguyên ngày cơ mà?
+[Nam] Ừ. Ngày mình thích nhất thì để dành cho người mình thích nhất thôi. / [Bắc] Ừ. Ngày mình thích nhất thì để dành cho người mình thích nhất thôi.
+4편
+[Nam] Cô ơi, bánh mì bao nhiêu tiền ạ? / [Bắc] Cô ơi, bánh mì bao nhiêu tiền ạ?
+[Nam] Ba mươi ngàn một ổ nha con. / [Bắc] Ba mươi nghìn một ổ cháu ạ.
+[Nam] Ba mươi ngàn… đô ạ?! / [Bắc] Ba mươi nghìn… đô ạ?!
+[Nam] Đô gì mà đô! Ba mươi ngàn đồng. Ba chục thôi nha con. / [Bắc] Đô gì mà đô! Ba mươi nghìn đồng. Ba chục thôi cháu ạ.
+[Nam] Ba chục? Hồi nãy cô nói ba mươi ngàn mà? / [Bắc] Ba chục? Lúc nãy cô nói ba mươi nghìn mà?
+[Nam] Ba mươi ngàn, ba chục, ba ca, cũng là một hết á con. / [Bắc] Ba mươi nghìn, ba chục, ba ca, cũng là một cả cháu ạ.
+[Nam] Vậy ba mươi ngàn đồng là bao nhiêu đô ạ? / [Bắc] Thế ba mươi nghìn đồng là bao nhiêu đô ạ?
+[Nam] Hơn một đô chút xíu à. / [Bắc] Hơn một đô một tí thôi.
+[Nam] Rẻ quá trời! Vậy cho con mười ổ! / [Bắc] Rẻ quá! Thế cho cháu mười ổ!
+[Nam] Mười ổ hả? Ba trăm ngàn nha con. / [Bắc] Mười ổ á? Ba trăm nghìn nhé.
+[Nam] Dạ, con gửi cô năm trăm ngàn. / [Bắc] Cháu gửi cô năm trăm nghìn ạ.
+[Nam] Cô thối con hai trăm ngàn nha. Một trăm, hai trăm. Đủ rồi nha. / [Bắc] Cô thối cháu hai trăm nghìn nhé. Một trăm, hai trăm. Đủ rồi nhé.
+[Nam] Dạ đủ rồi. Con cảm ơn cô. / [Bắc] Vâng, đủ rồi ạ. Cháu cảm ơn cô.
+[Nam] Mà con ăn một mình hết mười ổ luôn hả? / [Bắc] Mà cháu ăn một mình hết cả mười ổ à?
+5편
+[Nam] Anh ơi, phòng này thuê một tháng bao nhiêu tiền ạ? / [Bắc] Anh ơi, phòng này thuê một tháng bao nhiêu tiền ạ?
+[Nam] Năm triệu một tháng thôi nha em. / [Bắc] Năm triệu một tháng thôi em ạ.
+[Nam] Năm triệu… số năm, rồi sáu số không. Dạ được ạ. / [Bắc] Năm triệu… số năm, rồi sáu số không. Vâng, được ạ.
+[Nam] Thêm năm trăm ngàn tiền điện nước nữa á. / [Bắc] Thêm năm trăm nghìn tiền điện nước nữa nhé.
+[Nam] Năm trăm ngàn… năm số không. Vẫn được ạ. / [Bắc] Năm trăm nghìn… năm số không. Vẫn được ạ.
+[Nam] Cọc trước hai tháng là mười triệu nha. / [Bắc] Đặt cọc trước hai tháng là mười triệu nhé.
+[Nam] Mười triệu?! Một, mười, trăm, ngàn, mười ngàn, trăm ngàn, triệu, mười triệu… / [Bắc] Mười triệu?! Một, mười, trăm, nghìn, mười nghìn, trăm nghìn, triệu, mười triệu…
+[Nam] Hay em mua luôn căn này đi. Có ba tỷ hà. / [Bắc] Hay em mua luôn căn này đi. Có ba tỷ thôi.
+[Nam] Ba tỷ?! Triệu, mười triệu, trăm triệu, tỷ… chín số không! / [Bắc] Ba tỷ?! Triệu, mười triệu, trăm triệu, tỷ… chín số không!
+[Nam] Đúng rồi, em đếm giỏi ghê á. Khu này đẹp lắm đó. / [Bắc] Đúng rồi, em đếm giỏi thế. Khu này đẹp lắm đấy.
+[Nam] Anh ơi, em đi du lịch có một tháng thôi mà. / [Bắc] Anh ơi, em chỉ đi du lịch một tháng thôi mà.
+[Nam] Vậy em có bao nhiêu tiền? / [Bắc] Thế em có bao nhiêu tiền?
+[Nam] Dạ… có phòng nào năm trăm ngàn một tháng không anh? / [Bắc] Dạ… có phòng nào năm trăm nghìn một tháng không ạ?
+[Nam] Có chứ. Phòng karaoke. Năm trăm ngàn một tiếng nha. / [Bắc] Có chứ. Phòng karaoke. Năm trăm nghìn một tiếng nhé.

@@ -1,3 +1,8 @@
+## 2026-12-21 — 필수 회화 5편 Fable 재작성 공개(다음 세션은 여기부터)
+- Fable 하위 에이전트가 대사만 다시 씀 → 제미나이 검수(Opus 하위 에이전트, 다섯 곳 반영) → 서버 원고 rev 75. 장면·컷 37·줄 번호·사용자 두 줄(1편 7·2편 13) 그대로. 원고 data/newdlg/TV/rewrite_20261221.json, 검수 답 gemini_review_20261221.txt, 변환 tools/tv_rewrite_apply_vi.py(tv_to_app_vi.py 는 옛 12-13 원고용 — 다시 돌리면 덮어씀).
+- 음성: 남부 vbee 109조각 올림(~/tts_work/vi_vbee1221, 받아쓰기 확인). 북부 MOSS 는 준비만 함(~/tts_work/vi_moss1221/run_gb10.sh) — 차례가 오면 uk 가 건다, vi 가 먼저 시작하지 말 것. 끝나면 data/tts/audio_vin.json 커밋. 음성이 오기 전 바뀐 줄은 기기 목소리(대사와 녹음 글자가 다르면 앱이 녹음을 안 씀). 4편 6번 「k」 는 「ca」 로 읽혀야 함.
+- 번역: 12-21 필수 회화 새 글 91줄 20개 언어 끝(클로드 듀엣 「talkverse앱번역」 채널 → PR → vi 검사·서버 올림). 앞으로 번역은 그 채널로. 시뮬레이터는 M4 에서만(~/bin/sim-m4).
+
 ## 2026-12-13 — 외부 앱 리뷰 수정 끝(uk 빌드 38 재료)(다음 세션은 여기부터)
 - uk 가 넘긴 외부 리뷰(RELAY_from_uk_20261213.md) vi 항목 전부 고침 3b89e4ac: 구매·복원 예외(복원 30초 제한)·영수증 400 만 버림·기한 남은 것만 복원 알림·이용 기록 로그인 때만(로그아웃·탈퇴 때 비움)·결제창 닫기 단추/「설정」/상품 없으면 구매 단추 숨김/숨긴 묶음 줄 조건부·하단 탭 ~70pt 흰 띠(탭 줄 MediaQuery 복사로 위쪽 여백이 다시 들어감)·두 화면 기기 여백(lib/core/display_feature_inset.dart, MaterialApp.builder)·복습 「단어 · 플래시카드」·성조연습 「완료 n/m」 오른쪽 고정. TV-iPhone 시뮬레이터 확인.
 - 새 문구 번역 20개 언어 추가 → 서버 원고 rev 72. uk 가 공용 usage_log 원본도 이 판으로 바꿈.
@@ -6,10 +11,18 @@
 - L0 상황 지도: vi 는 이미 그림 지도(home_map.jpg, 장소 8·묶음 19). 핀 44pt 이상·이름표 칸을 지도 폭 23% 로(겹침 없음). 확인 컷 integration_test/l0_map_test.dart.
 - 통합 앱 빌드 38 은 uk 가 한다. 아래 12-11 밤의 남은 일(로컬 모델 장면 그림 등)은 그대로.
 
+## 2026-12-13 밤 — 토크버스 필수 회화 5편(숨김, 그림 대기)
+- 원고: 한국어앱 5편을 북부·남부 L1 낱말로 다시 씀 → 제미나이 검수(자동 모드) 확정. data/newdlg/TV/(gemini_review_20261213.txt = 베트남어 정본, tv_meta.txt = 한국어 뜻·감정·화자), 변환 tools/tv_to_app_vi.py → assets/data/dialogues/*/R1/essential/tv_01~05.json.
+- 앱: 편 파일의 "series": "토크버스 필수 회화" 태그만 보고 그 단계 주제 목록 맨 위 「⭐ 토크버스 필수 회화」 줄 + 편 카드 붉은 「★ 필수」 뱃지(dialogue_home_screen.dart kEssential·EssentialBadge). 새 편은 서버 원고만 올리면 붙는다(한국어앱과 같은 방식, 사용자 뜻).
+- 2026-12-14 06:50 그림 37컷 게시(vi-art 1ea1aaf5a, uk R2) → 숨김 풀고 서버 원고 rev 74. 음성 끝(12-14 09:20 13번 남자판 다시 만듦 — 받아쓰기 「Hả? Thật à?」 일치).
+- **12-14 사용자: 필수 회화 5편 Fable 재작성**(uk 전달) — 장면·컷 구성 그대로(그림 37컷 살림), 대사만, 사용자 두 줄(1편 7줄·2편 13줄) 뜻 유지. 12-14 11:2x Fable 하위 에이전트 시도 → 429(한도 12-19 13:00 풀림). **12-19 13:00 뒤** Agent(model fable) 재시도(브리프 = 이 세션 기록, 산출 scratchpad/tv_fable/rewrite.json 형태 {tv_0N:[{num,speaker,north,south,ko,emotion}]}) → 제미나이 검수(Opus 하위 에이전트) → tv_to_app_vi 식으로 반영·서버 원고 → 바뀐 줄 음성은 uk 가 GB10 차례 → uk 에 「vi 필수 회화 Fable 재작성 끝」. 그때까지 지금 판 공개 유지.
+- 1편 화자 넷: C·D 손님(턴 male=true), 음성 cast C man_y·D man_m.
+- 음성: 남부 vbee 올림(e5ca3178). 북부 MOSS 는 GB10 ~/tts_work/vi_moss1213/run_gb10.sh — uk 가 중국어 다음에 건다.
+
 ## 2026-12-11 밤 — 회화 장면 그림 Grok 멈춤(사용자 「그만작업하고 나중에 로컬로 돌리자」)(다음 세션은 여기부터)
 - **심사 빌드 2612112057**(uk, vi a2e898cf) 제출됨. 그림 없는 회화는 서버 원고 hidden 으로 숨김(지우지 않음) — 숨김 풀기 `python3 tools/scene_unhide_vi.py` → `tools/script_publish.py --publish`. 지금 rev 70, 숨김 남부·북부 각 168편 + 옛 묶음 70편(hidden: true).
 - **장면 그림 상태**(목록 ~/talkverse/READY/vi_scene_sheets/): _todo.txt 181편 중 _done.txt 47편 그림 다 있음(13편 uk 통과·서버·태그 끝 = _pass_2.txt), 34편 uk 리뷰 대기(3묶음 보냄 — 32편 + 다시 그린 17편 = _redo_done.txt). _redo_2.txt 의 나머지(r1_msg_s8·r1_l2_friend_08·r1_l2_greet_04 실패 등)와 약 109편 미착수. 그림은 vi-art 작업 폴더에만(통과분만 push, 그때 scene/vi/_temp.json 에서 그 편 줄 빼기).
-- **멈춘 이유**: Grok 요청 108번 중 빈 답 25번, 1묶음 38편 중 25편 연속성 탈락(벽색·이불·옷 바뀜). 사용자: 나중에 **로컬 모델로** 돌린다. Grok 도구는 그대로 남김: tools/grok_scene_vi.py(편 단위 한 요청 SCENE_CHUNK=99, 남은 통과 컷 참고 첨부, rules() 고정 방·옷), ~/tts_work/vi/scene_par2_1211.sh·scene_redo_1211.sh. 요청문 who() 에 「한국인 학습자 역」 문구가 남아 있음 — 여행자로 고칠 것.
+- **멈춘 이유**: Grok 요청 108번 중 빈 답 25번, 1묶음 38편 중 25편 연속성 탈락(벽색·이불·옷 바뀜). 사용자: 나중에 **로컬 모델로** 돌린다. Grok 도구는 그대로 남김: tools/grok_scene_vi.py(편 단위 한 요청 SCENE_CHUNK=99, 남은 통과 컷 참고 첨부, rules() 고정 방·옷), ~/tts_work/vi/scene_par2_1211.sh·scene_redo_1211.sh. 요청문의 「한국인 학습자 역」 문구는 12-21 에 여행자 Alex·Stella 로 고침.
 - **uk 리뷰 결과가 오면**: _review_3.tsv PASS → vi-art add·_temp.json 줄 빼기·push → uk R2 → scene_unhide_vi.py → rev↑, vi_scene_unreviewed.tsv·"art_review":"opus-1211" 태그.
 - 낱말 그림: 남은 것 hố·đồ lưu niệm(요청문 고침, 안 그림). tiêu biểu 는 그림에서 뺌(글자 카드).
 - 스토어 스크린숏 끝: ~/talkverse/READY/store_shots/vi/ (integration_test/store_shots_test.dart).
