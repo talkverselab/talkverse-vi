@@ -1245,7 +1245,7 @@
 "제 고향은 {town}입니다.": "La mia città natale è {town}.",
 "제 고향은 {kind}입니다.": "La mia città natale è {kind}.",
 "제 고향은 {famous}[으로/로] 유명합니다.": "La mia città natale è famosa per {famous}.",
-"고향의 날씨는 {weather:다}.": "Nella mia città natale {weather:다}.",
+"고향의 날씨는 {weather:다}.": "Quanto al clima della mia città natale, {weather:다}.",
 "저는 {visit} 고향에 갑니다.": "Torno nella mia città natale {visit}.",
 "저는 한국의 {kind}인 {town}에서 태어나고 자랐습니다.": "Sono nato e cresciuto a {town}, {kind} della Corea.",
 "제 고향이라고 하면 사람들은 보통 {famous}[을/를] 먼저 떠올립니다.": "Quando si parla della mia città natale, di solito la gente pensa subito a {famous}.",

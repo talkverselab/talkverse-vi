@@ -1,3 +1,10 @@
+## 지금 상태 12-25 밤 (world 계정에서 이어서 함)
+- 배포: 안드로이드 268 https://apps.talkverse.uk/qPapz/1523 · 아이폰 TestFlight 2612251922(둘 다 커밋 4162d8d2 의 앱 내용, 심사 제출 안 함). 새 화면(상대 이름표·첫 실행 언어)은 기기에서 못 봄. PC 백업은 PC 재개 뒤.
+- 서버 rev 82: ① 필수 회화 1편 11·12번 — 전화번호 끝자리를 말하지 않게(사용자 결정, 옛 번호는 번역 묶음에서도 지움) ② 말하기 시험 실전연습 원고 몇 문장 고침(nấu → làm 등).
+- 말하기 시험 실전연습 「나라를 고르게 하기」(사용자 12-25 고르는 창): 화면 언어가 한국어가 아니면 한국 기준 8개 주제를 opi/practice_world_vi.json 으로 바꿔 끼움(나라·지역 56곳, 도시, 직접 쓰기). 원고 data/opi/practice_world_src.py → tools/build_opi_practice_vi.py, 화면 lib/screens/opi_practice_screen.dart, 시험 test/opi_world_test.dart. **다음 빌드부터**(268 에는 없음).
+- 다시 녹음할 줄 = ~/talkverse/READY/rerecord/vi.tsv (필수 회화 1편 11·12번 남·북 포함 — 서버에 옛 번호를 말하는 녹음 8개가 있으나 글이 달라 앱은 쓰지 않음. 필수 6~10편은 녹음 없음).
+- 남은 것: 새 그림·녹음(PC 재개 뒤, uk 차례), 북부판 「liền」 약 20줄, 원어민 확인.
+
 ## 2026-12-21 밤 — 필수 회화 6~10편 원고(앱에는 아직 안 넣음)
 - uk 전달(READY/RELAY_tv_from_ko_20261221.md): 한국어 10편을 보고 베트남어에 없는 5편을 Fable 하위 에이전트가 새로 씀 — 06 호칭 · 07 나이 묻기 · 08 성조 · 09 분류사 · 10 시제. 원고 data/newdlg/TV/new_20261221.json(남부·북부·여자판·뜻·설명, 맨 위 _fix_01_05 = 있던 1~5편에서 고칠 곳 7가지, 다시 쓰지는 않음). 제미나이 검수(자동 모드, 남부·북부 따로) 반영함: gemini_review_20261221b_*.txt.
 - 아티팩트 「베트남어 필수 회화」 https://claude.ai/artifact/6vUY7F7kn3hG922z9BkbHa (10편, 만드는 도구 tools/tv_artifact_vi.py → publish, slug 2ff5153e-4869-4516-85eb-9ddf14a1b2a1).

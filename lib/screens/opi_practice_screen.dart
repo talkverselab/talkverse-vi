@@ -12,12 +12,49 @@ import 'word_flashcard_screen.dart';
 /// 말하기 시험 실전연습(사용자 2026-12-03): 기본/업그레이드를 고르고 → 한국어 질문에 답하면 →
 /// 그 사람에게 맞는 답안 원고가 만들어지고 → 그 원고를 외운다.
 /// 자료 `opi/practice_vi.json`(tools/build_opi_practice_vi.py) = {topics:[{id,group,title,q,slots,basic,upgraded}]}.
+/// 화면 언어가 한국어가 아니면 한국 기준 주제를 `opi/practice_world_vi.json` 의 것(나라·도시를 고르는 판)으로 바꿔 끼운다
+/// (사용자 2026-12-25 「나라를 고르게 하기」). 한국어 화면은 그대로.
 class OpiPractice {
   static Future<List<Map<String, dynamic>>>? _f;
-  static Future<List<Map<String, dynamic>>> load() => _f ??= ScriptSync.instance
-      .load('opi/practice_vi.json')
-      .then((raw) => ((jsonDecode(raw) as Map<String, dynamic>)['topics'] as List).cast<Map<String, dynamic>>());
+  static String? _for; // 어느 화면 언어로 읽은 것인지
+  static List<Map<String, dynamic>> countries = const [];
+
+  static Future<List<Map<String, dynamic>>> load() {
+    if (_f == null || _for != UiLang.code) {
+      _for = UiLang.code;
+      _f = _load(UiLang.code);
+    }
+    return _f!;
+  }
+
+  static Future<List<Map<String, dynamic>>> _load(String lang) async {
+    List<Map<String, dynamic>> maps(dynamic v) => (v as List).cast<Map<String, dynamic>>();
+    final topics = maps((jsonDecode(await ScriptSync.instance.load('opi/practice_vi.json')) as Map<String, dynamic>)['topics']);
+    if (lang == 'ko') return topics;
+    try {
+      final w = jsonDecode(await ScriptSync.instance.load('opi/practice_world_vi.json')) as Map<String, dynamic>;
+      countries = maps(w['countries']);
+      final by = {for (final t in maps(w['topics'])) t['replace'] as String: t};
+      return [for (final t in topics) by[t['id']] ?? t];
+    } catch (_) {
+      return topics;
+    }
+  }
+
   static void clear() => _f = null;
+
+  /// 나라 고르기 차례 — 지난번에 고른 곳 → 화면 언어를 쓰는 곳 → 나머지.
+  static List<Map<String, dynamic>> countriesFor(String lang, String? last) {
+    int rank(Map<String, dynamic> c) => c['ko'] == last ? 0 : ((c['langs'] as List?)?.contains(lang) ?? false) ? 1 : 2;
+    return [for (var r = 0; r < 3; r++) ...countries.where((c) => rank(c) == r)];
+  }
+
+  /// 칸의 보기 — 자료에 적힌 것, 또는 나라 목록·고른 나라의 도시.
+  static List<Map<String, dynamic>>? optionsOf(Map<String, dynamic> slot, Map<String, String> ans, {String? last}) => switch (slot['from']) {
+        'countries' => countriesFor(UiLang.code, last),
+        'cities' => (countries.where((c) => c['ko'] == ans['country']).firstOrNull?['cities'] as List?)?.cast<Map<String, dynamic>>() ?? const [],
+        _ => (slot['options'] as List?)?.cast<Map<String, dynamic>>(),
+      };
 
   static final _ref = RegExp(r'\{(\w+)(?::([^}\]]+))?\}(?:\[([^\]]+)\])?');
 
@@ -30,11 +67,14 @@ class OpiPractice {
     return '013678'.contains(t[t.length - 1]) ? 1 : 0;
   }
 
-  /// 베트남어 틀 채우기 — {칸} 에 고른 베트남어.
-  static String fillVi(String tpl, Map<String, dynamic> slots, Map<String, String> ans) => tpl.replaceAllMapped(RegExp(r'\{(\w+)\}'), (m) {
-        final o = option(slots[m.group(1)], ans[m.group(1)]);
-        return o == null ? (ans[m.group(1)] ?? '') : o['vi'] as String;
-      });
+  /// 베트남어 틀 채우기 — {칸} 에 고른 베트남어. 칸으로 시작하는 문장은 첫 글자를 대문자로 쓴다(「năm ngoái tôi…」 → 「Năm ngoái tôi…」).
+  static String fillVi(String tpl, Map<String, dynamic> slots, Map<String, String> ans) {
+    final s = tpl.replaceAllMapped(RegExp(r'\{(\w+)\}'), (m) {
+      final o = option(slots[m.group(1)], ans[m.group(1)]);
+      return o == null ? (ans[m.group(1)] ?? '') : o['vi'] as String;
+    });
+    return s.isEmpty ? s : s[0].toUpperCase() + s.substring(1);
+  }
 
   /// 한국어 틀 채우기 — {칸} = 보기 이름, {칸:꼴} = 그 꼴, 뒤의 [이/가] 는 받침에 맞춰.
   /// 화면 언어가 한국어가 아니고 틀의 번역이 있으면 번역 틀을 채운다 — 보기도 번역된 말로 넣고 조사는 붙이지 않는다.
@@ -64,8 +104,12 @@ class OpiPractice {
       });
 
   static Map<String, dynamic>? option(dynamic slot, String? key) {
-    final opts = ((slot as Map?)?['options'] as List?)?.cast<Map<String, dynamic>>();
-    if (opts == null || key == null) return null;
+    if (slot == null || key == null) return null;
+    final Iterable<Map<String, dynamic>> opts = switch ((slot as Map)['from']) {
+      'countries' => countries,
+      'cities' => countries.expand((c) => (c['cities'] as List).cast<Map<String, dynamic>>()),
+      _ => (slot['options'] as List?)?.cast<Map<String, dynamic>>() ?? const [],
+    };
     return opts.where((o) => o['ko'] == key).firstOrNull;
   }
 }
@@ -83,10 +127,13 @@ class _OpiPracticeScreenState extends State<OpiPracticeScreen> {
   final Map<String, String> _ans = {};
   final _text = TextEditingController();
   bool _loaded = false;
+  String? _lastCountry; // 다른 주제에서 고른 나라 — 목록 맨 위에 둔다
 
   List<Map<String, dynamic>> get _slots => (widget.topic['slots'] as List).cast<Map<String, dynamic>>();
   Map<String, dynamic> get _slotMap => {for (final s in _slots) s['id'] as String: s};
-  String get _key => 'opi_practice_${widget.topic['id']}';
+  bool get _world => widget.topic['replace'] != null;
+  String get _key => 'opi_practice_${_world ? 'world_' : ''}${widget.topic['id']}';
+  static const _countryKey = 'opi_practice_country';
 
   /// 이 단계 원고에 쓰이는 칸만 묻는다(기본은 질문이 더 적다).
   List<Map<String, dynamic>> get _asked {
@@ -96,6 +143,7 @@ class _OpiPracticeScreenState extends State<OpiPracticeScreen> {
         used.add(m.group(1)!);
       }
     }
+    if (_slots.any((s) => s['from'] == 'cities' && used.contains(s['id']))) used.add('country'); // 도시 보기는 나라를 알아야 나온다
     return [for (final s in _slots) if (used.contains(s['id'])) s];
   }
 
@@ -103,6 +151,7 @@ class _OpiPracticeScreenState extends State<OpiPracticeScreen> {
   void initState() {
     super.initState();
     SharedPreferences.getInstance().then((p) {
+      _lastCountry = p.getString(_countryKey);
       final raw = p.getString(_key);
       if (raw != null) {
         try {
@@ -127,11 +176,20 @@ class _OpiPracticeScreenState extends State<OpiPracticeScreen> {
 
   void _answer(String id, String v) {
     setState(() {
+      if (id == 'country' && _ans[id] != v) {
+        for (final s in _slots.where((s) => s['from'] == 'cities')) {
+          _ans.remove(s['id']);
+        }
+      }
       _ans[id] = v;
       _step++;
       _text.clear();
     });
     _save();
+    if (id == 'country') {
+      _lastCountry = v;
+      SharedPreferences.getInstance().then((p) => p.setString(_countryKey, v)).ignore();
+    }
   }
 
   void _restart() => setState(() {
@@ -190,7 +248,8 @@ class _OpiPracticeScreenState extends State<OpiPracticeScreen> {
       ];
 
   List<Widget> _ask(Map<String, dynamic> s) {
-    final opts = (s['options'] as List?)?.cast<Map<String, dynamic>>();
+    final opts = OpiPractice.optionsOf(s, _ans, last: _lastCountry);
+    final typed = opts == null || s['other'] == true; // 보기가 없거나, 보기 말고 직접 쓸 수도 있는 칸
     return [
       Padding(
         padding: const EdgeInsets.fromLTRB(4, 4, 4, 4),
@@ -201,16 +260,18 @@ class _OpiPracticeScreenState extends State<OpiPracticeScreen> {
         child: Text(s['ask'] as String, style: const TextStyle(color: AppTheme.ink, fontSize: 16, fontWeight: FontWeight.w800)),
       ),
       if (opts != null)
-        for (final o in opts) _choice('opi-opt-${s['id']}-${o['ko']}', o['ko'] as String, o['vi'] as String, () => _answer(s['id'] as String, o['ko'] as String))
-      else ...[
+        for (final o in opts) _choice('opi-opt-${s['id']}-${o['ko']}', o['ko'] as String, o['ko'] == o['vi'] ? '' : o['vi'] as String, () => _answer(s['id'] as String, o['ko'] as String)),
+      if (typed) ...[
+        if (opts != null && opts.isNotEmpty)
+          const Padding(padding: EdgeInsets.fromLTRB(4, 6, 4, 6), child: Text('목록에 없으면 로마자로 직접 써 주세요', style: TextStyle(color: AppTheme.muted, fontSize: 12.5))),
         TextField(
           key: const ValueKey('opi-text'),
           controller: _text,
-          autofocus: true,
+          autofocus: opts == null || opts.isEmpty,
           textInputAction: TextInputAction.done,
           onSubmitted: (v) => v.trim().isEmpty ? null : _answer(s['id'] as String, v.trim()),
           decoration: InputDecoration(
-            hintText: UiLang.tr('예: Alex'),
+            hintText: s['id'] == 'name' ? UiLang.tr('예: Alex') : null,
             filled: true,
             fillColor: AppTheme.paper,
             border: OutlineInputBorder(borderRadius: BorderRadius.circular(12), borderSide: const BorderSide(color: AppTheme.line)),
@@ -290,7 +351,7 @@ class _OpiPracticeScreenState extends State<OpiPracticeScreen> {
             key: ValueKey(key),
             shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
             title: Text(title, style: const TextStyle(color: AppTheme.ink, fontSize: 15, fontWeight: FontWeight.w800)),
-            subtitle: Text(sub, style: const TextStyle(color: AppTheme.muted, fontSize: 12.5)),
+            subtitle: sub.isEmpty ? null : Text(sub, style: const TextStyle(color: AppTheme.muted, fontSize: 12.5)),
             trailing: const Icon(Icons.chevron_right, color: AppTheme.muted),
             onTap: onTap,
           ),

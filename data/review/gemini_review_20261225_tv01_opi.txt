@@ -1,0 +1,22 @@
+<!-- Gemini 모델: 모드 선택 도구 열기, 현재 자동 모드 모드 사용 중 Gemini
+자동 모드 -->
+남부 11 손님 (Đông người quá, số cuối để anh tự bấm nha.) — 카페에서 손님이 직원에게 기기 입력을 맡길 때 tự bấm보다 tự nhập이 더 자연스럽고, 남부 구어에서는 nha 대신 hen이나 nghen을 쓰는 편이라 nha는 「취향」에 가깝다.
+남부 12 점원 (Dạ rồi. ...) — 상대의 제안에 응할 때 Dạ rồi는 약간 건성으로 들릴 수 있으므로, 서비스 상황에서는 Dạ được ạ나 Dạ vâng 쪽이 더 무난하다.
+남부 12 점원 (Không chín tám bảy, sáu năm bốn, ba hai.) — 베트남 전화번호는 보통 10자리라 끝자리를 빼더라도 앞부분을 세 덩어리로 끊어 읽는 리듬이 어색하고, 린(em)이 자기 번호를 줄 때 Còn đây là số của em은 다소 번역투다.
+북부 11 손님 (Đông người quá, số cuối để anh tự bấm nhé.) — nhé는 부드럽게 권유하거나 다독일 때 잘 어울리지만, tự bấm 대신 tự nhập을 쓰는 편이 실제 결제·적립 단말기 맥락에 맞는다.
+북부 12 점원 (Vâng ạ. ...) — 북부 점원 말투로 Vâng ạ는 자연스럽지만, 직원이 손님에게 개인 번호를 건네는 상황 자체가 농담·플러팅 뉘앙스가 강해 Còn đây là số của em 같은 설명조는 어색하다.
+여행자 손님 호칭 (anh/chị ↔ 앞줄 Anh đọc... / anh tự bấm) — 앞줄 맥락이 anh로 고정되어 있으므로 여행자 손님이 여성일 수도 있다면 Anh/Chị 병기 대신 화자 트랙을 분리하는 편이 자연스럽다.
+[자기소개] Tôi đến từ {country}, hiện nay tôi đang sống ở {city}. — {country}에 Đài Loan, Hồng Kông, Ma Cao가 들어가도 문법은 성립하지만, 시험 답안에서는 hiện nay를 빼고 đang sống ở만 쓰는 편이 더 자연스럽다.
+[회사·업무] Hiện nay tôi đang làm việc cho {co} ở {country}. — làm việc cho {co}는 영어 work for 직역에 가까워 원어민은 보통 làm việc tại {co}나 làm ở {co}를 쓴다.
+[고향] Tôi sinh ra và lớn lên ở {town}, {kind} của {country}. — {town}이 읍·면·동이나 소도시가 아니라 대도시·특별행정구일 때 {kind}에 thành phố나 vùng을 넣으면 의미가 겹치거나 어색해질 수 있다.
+[내가 온 곳 소개] Nếu đến {country}, bạn nên đi thăm {place}. — {country} 자리에 Hồng Kông이나 Ma Cao가 오면 đất nước를 피하려는 의도와 달리 화자가 이를 '나라'급 단위로 묶어 말하는 셈이 되므로, ở đây나 nơi này로 받는 편이 안전하다.
+[내가 온 곳 소개] Điều người nước ngoài thường khen về {country} là {trait}. — khen về {country}보다 khen {country} 또는 đánh giá cao {country}가 자연스럽고, {trait}에 nền văn hóa đa dạng이 오면 điều ... là 구문과 호응이 매끄럽다.
+[내가 온 곳 소개] Tôi hy vọng một ngày nào đó được đón bạn ở {country}. — được đón bạn은 수동·피동 느낌이라 화자가 주체일 때는 có dịp đón bạn이나 được đón tiếp bạn이 더 자연스럽다.
+보기 목록의 {food} 미사용 — [내가 온 곳 소개] 아래 {food} 보기가 제시되어 있지만 본문 틀에는 {food} 자리가 빠져 있어 어느 문장에도 들어갈 수 없다.
+나라·지역 이름 (Các Tiểu vương quốc Ả Rập Thống nhất, Đông Timor, Síp 등) — 표기 자체는 통용되지만 말하기 시험에서 Các Tiểu vương quốc Ả Rập Thống nhất처럼 긴 이름은 발음·호흡 부담이 크고, Síp은 일상 회화보다 지리 용어에 가깝다.
+꼭 고침
+남부 11·북부 11 손님의 tự bấm을 tự nhập으로 바꾼다.
+남부 12 점원의 Dạ rồi를 서비스 맥락에 맞는 응답(Dạ vâng 등)으로 바꾼다.
+[회사·업무]의 làm việc cho {co}를 làm việc tại {co}(또는 làm ở {co})로 바꾼다.
+[내가 온 곳 소개]의 được đón bạn을 có dịp đón bạn(또는 자연스러운 능동 표현)으로 바꾼다.
+[내가 온 곳 소개]에 정의만 있고 쓰이지 않는 {food} 보기를 연결하거나 삭제한다.

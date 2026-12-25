@@ -25,7 +25,7 @@ topic('intro', '나와 주변', '자기소개', 'Anh/chị hãy giới thiệu v
    ('Sở thích của tôi là {hobby}.', '제 취미는 {hobby:을} 것입니다.'),
    ('Rất vui được nói chuyện hôm nay.', '오늘 이야기를 나누게 되어 반갑습니다.')],
   [('Xin chào. Tôi xin tự giới thiệu, tôi tên là {name}.', '안녕하세요. 제 소개를 하겠습니다. 제 이름은 {name}입니다.'),
-   ('Năm nay tôi {age} và đang làm {job}.', '저는 올해 {age}이고, {job}[으로/로] 일하고 있습니다.'),
+   ('Năm nay tôi {age}, hiện là {job}.', '저는 올해 {age}이고, 지금은 {job}입니다.'),
    ('Tôi sinh ra và lớn lên ở Hàn Quốc, hiện nay tôi đang sống ở {city}.', '저는 한국에서 태어나고 자랐으며, 지금은 {city}에 살고 있습니다.'),
    ('Mọi người thường nói tôi là người {char}.', '사람들은 보통 저를 {char:한} 사람이라고 말합니다.'),
    ('Khi có thời gian rảnh, tôi thường {hobby} vì việc đó giúp tôi giảm căng thẳng.', '시간이 날 때는 보통 {hobby:을} 편인데, 그러면 스트레스가 풀리기 때문입니다.'),
@@ -169,7 +169,7 @@ topic('hometown', '나와 주변', '고향', 'Anh/chị hãy giới thiệu về
   [('Quê tôi ở {town}.', '제 고향은 {town}입니다.'),
    ('Quê tôi là {kind}.', '제 고향은 {kind}입니다.'),
    ('Quê tôi nổi tiếng về {famous}.', '제 고향은 {famous}[으로/로] 유명합니다.'),
-   ('Thời tiết ở quê tôi {weather}.', '고향의 날씨는 {weather:다}.'),
+   ('Quê tôi {weather}.', '고향의 날씨는 {weather:다}.'),
    ('Tôi về quê {visit}.', '저는 {visit} 고향에 갑니다.')],
   [('Tôi sinh ra và lớn lên ở {town}, {kind} của Hàn Quốc.', '저는 한국의 {kind}인 {town}에서 태어나고 자랐습니다.'),
    ('Nói đến quê tôi, người ta thường nghĩ ngay đến {famous}.', '제 고향이라고 하면 사람들은 보통 {famous}[을/를] 먼저 떠올립니다.'),
@@ -223,15 +223,15 @@ topic('cooking', '여가·취미', '요리', 'Anh/chị có hay nấu ăn không
   [('can', '요리를 얼마나 하나요?', CCAN), ('freq', '얼마나 자주 하나요?', FREQ), ('dish', '가장 잘 만드는 음식은 무엇인가요?', CDISH), ('whom', '주로 누구를 위해 요리하나요?', CWHOM), ('vdish', '배워 보고 싶은 베트남 음식은 무엇인가요?', VDISH)],
   [('Tôi {can}.', '저는 요리를 {can:다}.'),
    ('Tôi nấu ăn {freq}.', '요리는 {freq} 합니다.'),
-   ('Món tôi nấu ngon nhất là {dish}.', '제가 가장 잘 만드는 음식은 {dish}입니다.'),
+   ('Món tôi làm ngon nhất là {dish}.', '제가 가장 잘 만드는 음식은 {dish}입니다.'),
    ('Tôi thường nấu {whom}.', '보통 {whom:을} 위해 요리합니다.'),
-   ('Tôi muốn học nấu {vdish}.', '{vdish} 만드는 법을 배우고 싶습니다.')],
+   ('Tôi muốn học làm {vdish}.', '{vdish} 만드는 법을 배우고 싶습니다.')],
   [('Tôi {can}, và tôi rất thích vào bếp.', '저는 요리를 {can:다}. 그리고 부엌에 들어가는 것을 아주 좋아합니다.'),
    ('Tôi thường nấu ăn {freq}.', '저는 보통 {freq} 요리합니다.'),
    ('Món tủ của tôi là {dish}, ai ăn cũng khen ngon.', '제가 가장 자신 있는 음식은 {dish}인데, 먹어 본 사람마다 맛있다고 합니다.'),
    ('Tôi thấy vui nhất khi nấu {whom}.', '{whom:을} 위해 요리할 때가 가장 즐겁습니다.'),
    ('Nấu ăn ở nhà vừa tiết kiệm vừa tốt cho sức khỏe.', '집에서 요리하면 돈도 아끼고 건강에도 좋습니다.'),
-   ('Lần tới, tôi muốn thử nấu {vdish} theo công thức của người Việt.', '다음에는 베트남 사람들의 조리법대로 {vdish}[을/를] 만들어 보고 싶습니다.')])
+   ('Lần tới, tôi muốn thử làm {vdish} theo công thức của người Việt.', '다음에는 베트남 사람들의 조리법대로 {vdish}[을/를] 만들어 보고 싶습니다.')])
 
 # ── 2026-12-03 주제 다섯 더: 학교·전공 · 독서 · 출장 · 집에서 보내는 휴가 · 한국 소개 ──
 MAJOR = O(('경영학', 'quản trị kinh doanh'), ('컴퓨터공학', 'công nghệ thông tin'), ('영어영문학', 'ngôn ngữ Anh'), ('경제학', 'kinh tế'), ('디자인', 'thiết kế'), ('공학', 'kỹ thuật'))
@@ -273,7 +273,7 @@ topic('reading', '여가·취미', '독서', 'Anh/chị có thích đọc sách 
    ('Sau này tôi muốn đọc thử một cuốn sách bằng tiếng Việt.', '나중에는 베트남어로 된 책도 한 권 읽어 보고 싶습니다.')])
 
 TPLACE = O(('베트남', 'Việt Nam'), ('일본', 'Nhật Bản'), ('미국', 'Mỹ'), ('중국', 'Trung Quốc'), ('부산', 'Busan'), ('제주도', 'đảo Jeju'))
-TFREQ = O(('한 달에 한 번', 'mỗi tháng một lần'), ('일 년에 두세 번', 'mỗi năm hai ba lần'), ('가끔', 'thỉnh thoảng'))
+TFREQ = O(('한 달에 한 번', 'mỗi tháng một lần'), ('일 년에 두세 번', 'mỗi năm hai ba lần'), ('가끔', 'vài tháng một lần'))
 TPURP = [('거래처 회의', 'họp với đối tác', {'려고': '거래처와 회의를 하려고', '것': '거래처와 회의를 하는 것'}), ('공장 방문', 'thăm nhà máy', {'려고': '공장을 방문하려고', '것': '공장을 방문하는 것'}),
          ('전시회 참가', 'tham gia triển lãm', {'려고': '전시회에 참가하려고', '것': '전시회에 참가하는 것'}), ('교육 받기', 'tham gia khóa đào tạo', {'려고': '교육을 받으려고', '것': '교육을 받는 것'})]
 TDAYS = O(('이틀', 'hai ngày'), ('사흘', 'ba ngày'), ('일주일', 'một tuần'))

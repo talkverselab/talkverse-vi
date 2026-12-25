@@ -53,6 +53,10 @@ FIX = {
  'r1_interview_s1': {4: dict(n='Dạ được. Hôm qua em còn cãi nhau được luôn.')},
  'r1_l2_hobby_05': {4: dict(n='Thế ra chợ là lựa chọn số một.')},
  'r1_l3_love_07': {9: dict(n='Hả? Nồi canh? Sao lại rơi vào đấy được?')},
+ # 전화번호 끝자리를 말하지 않기(사용자 2026-12-25 저녁) — 이어지는 숫자는 끝자리가 짐작되므로 뒤섞인 숫자로
+ 'tv_01': {
+  11: dict(s='Không chín một ba, năm hai bốn, tám sáu. Đông người quá, số cuối để anh tự bấm nha.', sf='Không chín một ba, năm hai bốn, tám sáu. Đông người quá, số cuối để chị tự bấm nha.', n='Không chín một ba, năm hai bốn, tám sáu. Đông người quá, số cuối để anh tự bấm nhé.', nf='Không chín một ba, năm hai bốn, tám sáu. Đông người quá, số cuối để chị tự bấm nhé.', ko='공구일삼, 오이사, 팔육. 사람이 많아서 끝자리는 제가 직접 누를게요.'),
+  12: dict(s='Dạ rồi. Còn đây là số của em. Không chín tám sáu, hai bảy năm, một bốn. Số cuối thì lát nữa em nói nha.', n='Vâng ạ. Còn đây là số của em. Không chín tám sáu, hai bảy năm, một bốn. Số cuối thì lát nữa em nói nhé.', ko='네, 됐어요. 그리고 이건 제 번호예요. 공구팔육, 이칠오, 일사. 끝자리는 이따가 알려 드릴게요.')},
  # 학습자 이름
  'r1_office_s3': {1: dict(s='Dạ chào chị! Em là {name}, mới vô làm.', ko='안녕하세요! 저 {name}, 신입이에요.')},
  'r1_rand_s5': {3: dict(s='Mình tên {name}. Bạn ở đâu?', n='Mình tên {name}. Bạn ở đâu?', ko='내 이름은 {name}. 너 어디 살아?')},

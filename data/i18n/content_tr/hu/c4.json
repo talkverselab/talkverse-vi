@@ -1245,7 +1245,7 @@
 "제 고향은 {town}입니다.": "A szülővárosom: {town}.",
 "제 고향은 {kind}입니다.": "A szülővárosom {kind}.",
 "제 고향은 {famous}[으로/로] 유명합니다.": "A szülővárosom erről híres: {famous}.",
-"고향의 날씨는 {weather:다}.": "A szülővárosomban {weather:다}.",
+"고향의 날씨는 {weather:다}.": "A szülővárosom időjárása: {weather:다}.",
 "저는 {visit} 고향에 갑니다.": "Én {visit} megyek haza a szülővárosomba.",
 "저는 한국의 {kind}인 {town}에서 태어나고 자랐습니다.": "Itt születtem és nőttem fel: {town}, ami {kind} Koreában.",
 "제 고향이라고 하면 사람들은 보통 {famous}[을/를] 먼저 떠올립니다.": "Ha a szülővárosomról van szó, az emberek általában először erre gondolnak: {famous}.",

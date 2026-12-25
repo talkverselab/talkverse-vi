@@ -190,8 +190,8 @@
 "vi": "Xin chào. Tôi xin tự giới thiệu, tôi tên là {name}."
 },
 {
-"ko": "저는 올해 {age}이고, {job}[으로/로] 일하고 있습니다.",
-"vi": "Năm nay tôi {age} và đang làm {job}."
+"ko": "저는 올해 {age}이고, 지금은 {job}입니다.",
+"vi": "Năm nay tôi {age}, hiện là {job}."
 },
 {
 "ko": "저는 한국에서 태어나고 자랐으며, 지금은 {city}에 살고 있습니다.",
@@ -1391,7 +1391,7 @@
 },
 {
 "ko": "고향의 날씨는 {weather:다}.",
-"vi": "Thời tiết ở quê tôi {weather}."
+"vi": "Quê tôi {weather}."
 },
 {
 "ko": "저는 {visit} 고향에 갑니다.",
@@ -1775,7 +1775,7 @@
 },
 {
 "ko": "제가 가장 잘 만드는 음식은 {dish}입니다.",
-"vi": "Món tôi nấu ngon nhất là {dish}."
+"vi": "Món tôi làm ngon nhất là {dish}."
 },
 {
 "ko": "보통 {whom:을} 위해 요리합니다.",
@@ -1783,7 +1783,7 @@
 },
 {
 "ko": "{vdish} 만드는 법을 배우고 싶습니다.",
-"vi": "Tôi muốn học nấu {vdish}."
+"vi": "Tôi muốn học làm {vdish}."
 },
 {
 "ko": "저는 요리를 {can:다}. 그리고 부엌에 들어가는 것을 아주 좋아합니다.",
@@ -1807,7 +1807,7 @@
 },
 {
 "ko": "다음에는 베트남 사람들의 조리법대로 {vdish}[을/를] 만들어 보고 싶습니다.",
-"vi": "Lần tới, tôi muốn thử nấu {vdish} theo công thức của người Việt."
+"vi": "Lần tới, tôi muốn thử làm {vdish} theo công thức của người Việt."
 },
 {
 "ko": "학교와 전공에 대해 말해 주세요.",
@@ -2464,5 +2464,364 @@
 {
 "ko": "언젠가 한국에서 맞이할 수 있기를 바랍니다.",
 "vi": "Tôi hy vọng một ngày nào đó được đón bạn ở Hàn Quốc."
+},
+{
+"ko": "캐나다",
+"vi": "Canada"
+},
+{
+"ko": "영국",
+"vi": "Anh"
+},
+{
+"ko": "아일랜드",
+"vi": "Ireland"
+},
+{
+"ko": "호주",
+"vi": "Úc"
+},
+{
+"ko": "뉴질랜드",
+"vi": "New Zealand"
+},
+{
+"ko": "마카오",
+"vi": "Ma Cao"
+},
+{
+"ko": "몽골",
+"vi": "Mông Cổ"
+},
+{
+"ko": "태국",
+"vi": "Thái Lan"
+},
+{
+"ko": "인도네시아",
+"vi": "Indonesia"
+},
+{
+"ko": "말레이시아",
+"vi": "Malaysia"
+},
+{
+"ko": "싱가포르",
+"vi": "Singapore"
+},
+{
+"ko": "브루나이",
+"vi": "Brunei"
+},
+{
+"ko": "필리핀",
+"vi": "Philippines"
+},
+{
+"ko": "미얀마",
+"vi": "Myanmar"
+},
+{
+"ko": "캄보디아",
+"vi": "Campuchia"
+},
+{
+"ko": "동티모르",
+"vi": "Đông Timor"
+},
+{
+"ko": "인도",
+"vi": "Ấn Độ"
+},
+{
+"ko": "우즈베키스탄",
+"vi": "Uzbekistan"
+},
+{
+"ko": "카자흐스탄",
+"vi": "Kazakhstan"
+},
+{
+"ko": "러시아",
+"vi": "Nga"
+},
+{
+"ko": "튀르키예",
+"vi": "Thổ Nhĩ Kỳ"
+},
+{
+"ko": "이란",
+"vi": "Iran"
+},
+{
+"ko": "이집트",
+"vi": "Ai Cập"
+},
+{
+"ko": "사우디아라비아",
+"vi": "Ả Rập Xê Út"
+},
+{
+"ko": "아랍에미리트",
+"vi": "UAE"
+},
+{
+"ko": "독일",
+"vi": "Đức"
+},
+{
+"ko": "오스트리아",
+"vi": "Áo"
+},
+{
+"ko": "스위스",
+"vi": "Thụy Sĩ"
+},
+{
+"ko": "프랑스",
+"vi": "Pháp"
+},
+{
+"ko": "벨기에",
+"vi": "Bỉ"
+},
+{
+"ko": "네덜란드",
+"vi": "Hà Lan"
+},
+{
+"ko": "스페인",
+"vi": "Tây Ban Nha"
+},
+{
+"ko": "포르투갈",
+"vi": "Bồ Đào Nha"
+},
+{
+"ko": "폴란드",
+"vi": "Ba Lan"
+},
+{
+"ko": "헝가리",
+"vi": "Hungary"
+},
+{
+"ko": "그리스",
+"vi": "Hy Lạp"
+},
+{
+"ko": "키프로스",
+"vi": "Síp"
+},
+{
+"ko": "멕시코",
+"vi": "Mexico"
+},
+{
+"ko": "브라질",
+"vi": "Brazil"
+},
+{
+"ko": "아르헨티나",
+"vi": "Argentina"
+},
+{
+"ko": "콜롬비아",
+"vi": "Colombia"
+},
+{
+"ko": "칠레",
+"vi": "Chile"
+},
+{
+"ko": "페루",
+"vi": "Peru"
+},
+{
+"ko": "에콰도르",
+"vi": "Ecuador"
+},
+{
+"ko": "볼리비아",
+"vi": "Bolivia"
+},
+{
+"ko": "파라과이",
+"vi": "Paraguay"
+},
+{
+"ko": "우루과이",
+"vi": "Uruguay"
+},
+{
+"ko": "베네수엘라",
+"vi": "Venezuela"
+},
+{
+"ko": "어느 나라·지역에서 왔나요?"
+},
+{
+"ko": "어느 도시에 사나요?"
+},
+{
+"ko": "저는 {country}에서 왔고, 지금은 {city}에 살고 있습니다.",
+"vi": "Tôi đến từ {country}, hiện nay tôi đang sống ở {city}."
+},
+{
+"ko": "어느 나라·지역에 사나요?"
+},
+{
+"ko": "어느 나라·지역에서 일하나요?"
+},
+{
+"ko": "지금 저는 {country}에 있는 {co}에서 일하고 있습니다.",
+"vi": "Hiện nay tôi đang làm việc cho {co} ở {country}."
+},
+{
+"ko": "조용한 동네",
+"vi": "một khu dân cư yên tĩnh"
+},
+{
+"ko": "오래된 건물",
+"vi": "những tòa nhà cổ"
+},
+{
+"ko": "일 년 내내 더움",
+"vi": "nóng quanh năm"
+},
+{
+"ko": "일 년 내내 덥습니다"
+},
+{
+"ko": "비 오는 철과 마른 철이 있음",
+"vi": "có mùa mưa và mùa khô"
+},
+{
+"ko": "비가 오는 철과 마른 철이 있습니다"
+},
+{
+"ko": "겨울이 길고 추움",
+"vi": "có mùa đông dài và lạnh"
+},
+{
+"ko": "겨울이 길고 춥습니다"
+},
+{
+"ko": "저는 {country}의 {kind}인 {town}에서 태어나고 자랐습니다.",
+"vi": "Tôi sinh ra và lớn lên ở {town}, {kind} của {country}."
+},
+{
+"ko": "카레",
+"vi": "cà ri"
+},
+{
+"ko": "수프",
+"vi": "món súp"
+},
+{
+"ko": "닭고기 요리",
+"vi": "món gà"
+},
+{
+"ko": "내가 온 곳 소개"
+},
+{
+"ko": "아직 와 본 적이 없는 사람에게 내가 태어나고 자란 곳을 소개해 주세요.",
+"vi": "Anh/chị hãy giới thiệu về nơi mình sinh ra và lớn lên cho người chưa từng đến."
+},
+{
+"ko": "오래된 거리",
+"vi": "những khu phố cổ"
+},
+{
+"ko": "바닷가",
+"vi": "các bãi biển"
+},
+{
+"ko": "산과 숲",
+"vi": "vùng núi và rừng"
+},
+{
+"ko": "박물관",
+"vi": "các viện bảo tàng"
+},
+{
+"ko": "야시장",
+"vi": "các khu chợ đêm"
+},
+{
+"ko": "국립 공원",
+"vi": "các vườn quốc gia"
+},
+{
+"ko": "밥 요리",
+"vi": "các món cơm"
+},
+{
+"ko": "국수 요리",
+"vi": "các món mì"
+},
+{
+"ko": "빵과 치즈",
+"vi": "bánh mì và phô mai"
+},
+{
+"ko": "고기 요리",
+"vi": "các món thịt"
+},
+{
+"ko": "해산물 요리",
+"vi": "các món hải sản"
+},
+{
+"ko": "단 음식",
+"vi": "các món ngọt"
+},
+{
+"ko": "좋은 점은 무엇인가요?"
+},
+{
+"ko": "아름다운 자연",
+"vi": "thiên nhiên tươi đẹp"
+},
+{
+"ko": "다양한 문화",
+"vi": "nền văn hóa đa dạng"
+},
+{
+"ko": "오래된 역사",
+"vi": "lịch sử lâu đời"
+},
+{
+"ko": "저는 {country}에서 왔습니다.",
+"vi": "Tôi đến từ {country}."
+},
+{
+"ko": "그곳의 날씨는 {weather:다}.",
+"vi": "Ở đó {weather}."
+},
+{
+"ko": "{country}에 오면 {place}[을/를] 꼭 가 보세요.",
+"vi": "Nếu đến {country}, bạn nên đi thăm {place}."
+},
+{
+"ko": "{country}[은/는] {trait}[으로/로] 유명합니다.",
+"vi": "{country} nổi tiếng về {trait}."
+},
+{
+"ko": "저는 {country}에서 왔는데, 꼭 한번 가 볼 만한 곳입니다.",
+"vi": "Tôi đến từ {country}, một nơi rất đáng để đến thăm."
+},
+{
+"ko": "{country}에 처음 오신다면 {place}[을/를] 소개하고 싶습니다.",
+"vi": "Nếu bạn đến {country} lần đầu, tôi muốn giới thiệu {place}."
+},
+{
+"ko": "외국인들이 {country}에 대해 자주 칭찬하는 것은 {trait}입니다.",
+"vi": "Điều người nước ngoài thường khen về {country} là {trait}."
+},
+{
+"ko": "언젠가 {country}에서 맞이할 수 있기를 바랍니다.",
+"vi": "Tôi hy vọng một ngày nào đó được đón bạn ở {country}."
 }
 ]
