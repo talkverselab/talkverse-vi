@@ -21,6 +21,17 @@ OLD_S = {'그림 내려받는 중', '처음 한 번만 그림을 내려받습니
 OLD_T = {'{0} / {1}   ·   그림 {2}장 · 약 {3}MB'}
 
 
+def name_templates(code):
+    """이름이 든 회화 문장 틀 — 깔린 앱(268·2612251922 까지)은 영어 뜻풀이 틀을 고른 언어 틀보다 먼저 써서 영어로 나온다.
+    화면 문구 묶음은 그보다 먼저 읽으므로 고른 언어 틀을 여기에도 싣는다(2026-12-26)."""
+    out = {}
+    for p in sorted((ROOT / 'data/i18n/content_tr' / code).glob('*.json')):
+        for ko, tr in json.loads(p.read_text(encoding='utf-8')).items():
+            if '{name}' in ko and tr and '{name}' in tr and not HAN.search(tr):
+                out[ko.replace('{name}', '{0}')] = tr.replace('{name}', '{0}')
+    return [[k, v] for k, v in out.items()]
+
+
 def main():
     DAYS = json.loads((ROOT / 'data/i18n/extra_days.json').read_text(encoding='utf-8'))
     src = json.loads((ROOT / 'data/i18n/ui_src.json').read_text(encoding='utf-8'))
@@ -42,6 +53,7 @@ def main():
                 bad += 1; continue
             t.append([k, v])
         t.sort(key=lambda x: -len(PH.sub('', x[0])))
+        t += name_templates(code)
         han = sum(1 for k, v in d.get('s', {}).items() if k in S and v and HAN.search(v))
         (out_dir / f'{code}.json').write_text(json.dumps({'s': s, 't': t}, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
         print(f'{code}: 문장 {len(s)}/{len(S)} · 틀 {len(t)}/{len(T)} · 뺀 틀 {bad} · 한글 남아 뺀 문장 {han}')

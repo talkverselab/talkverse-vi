@@ -231,7 +231,7 @@
    "num": 9,
    "speaker": "B",
    "tl": "Đùa thôi. Mà nhớ nhắn tin cho em nhé.",
-   "rd": "두어 토이. 마 녀 냑 띤 쪼 엠 녜.",
+   "rd": "두어 토이. 마 녀 냔 띤 쪼 엠 녜.",
    "ko": "농담이에요. 그런데 문자는 꼭 해요.",
    "note": "",
    "tags": [],
@@ -250,19 +250,19 @@
     [
      "nhắn tin",
      "nhắn tin",
-     "냑 띤"
+     "냔 띤"
     ]
    ],
    "emotion": "cheerful",
    "tl_f": "Đùa thôi. Mà nhớ nhắn tin cho anh nhé.",
-   "rd_f": "두어 토이. 마 녀 냑 띤 쪼 안 녜.",
+   "rd_f": "두어 토이. 마 녀 냔 띤 쪼 안 녜.",
    "emoji": "😊"
   },
   {
    "num": 10,
    "speaker": "A",
    "tl": "Nhớ chứ. Ngày nào anh cũng nhắn.",
-   "rd": "녀 쯔. 응아이 나오 안 꿍 냑.",
+   "rd": "녀 쯔. 응아이 나오 안 꿍 냔.",
    "ko": "당연하죠. 매일 할게요.",
    "note": "",
    "tags": [],
@@ -286,12 +286,12 @@
     [
      "nhắn",
      "nhắn",
-     "냑"
+     "냔"
     ]
    ],
    "emotion": "gentle",
    "tl_f": "Nhớ chứ. Ngày nào em cũng nhắn.",
-   "rd_f": "녀 쯔. 응아이 나오 엠 꿍 냑."
+   "rd_f": "녀 쯔. 응아이 나오 엠 꿍 냔."
   },
   {
    "num": 11,

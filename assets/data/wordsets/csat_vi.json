@@ -605,7 +605,7 @@
 },
 {
 "word": "chè/trà",
-"ko": "쩨(디저트)",
+"ko": "차 (마시는 것)",
 "reading": "쩨 / 짜",
 "y15": true,
 "y22": false
@@ -626,7 +626,7 @@
 },
 {
 "word": "chó",
-"ko": "개",
+"ko": "개 (동물)",
 "reading": "쪼",
 "y15": true,
 "y22": true
@@ -668,7 +668,7 @@
 },
 {
 "word": "chúng",
-"ko": "우리들(복수)",
+"ko": "그들 · ~들",
 "reading": "쭝",
 "y15": false,
 "y22": true
@@ -1208,7 +1208,7 @@
 {
 "word": "cậu",
 "ko": "너 · 친구",
-"reading": "껴우",
+"reading": "꺼우",
 "y15": true,
 "y22": true
 },
@@ -1306,7 +1306,7 @@
 {
 "word": "dành",
 "ko": "남겨 두다",
-"reading": "아잉",
+"reading": "얀",
 "y15": true,
 "y22": true
 },
@@ -1362,21 +1362,21 @@
 {
 "word": "dưa",
 "ko": "오이 · 참외",
-"reading": "으아",
+"reading": "이으어",
 "y15": true,
 "y22": false
 },
 {
 "word": "dưa chuột",
 "ko": "오이",
-"reading": "으아 쭈옷",
+"reading": "이으어 쭈옷",
 "y15": true,
 "y22": false
 },
 {
 "word": "dưa hấu",
 "ko": "수박",
-"reading": "으아 허우",
+"reading": "이으어 허우",
 "y15": true,
 "y22": false
 },
@@ -1418,14 +1418,14 @@
 {
 "word": "dần",
 "ko": "점점",
-"reading": "언",
+"reading": "연",
 "y15": false,
 "y22": true
 },
 {
 "word": "dần dần",
 "ko": "점점",
-"reading": "언 언",
+"reading": "연 연",
 "y15": true,
 "y22": false
 },
@@ -1467,7 +1467,7 @@
 {
 "word": "dọn",
 "ko": "치우다",
-"reading": "연",
+"reading": "욘",
 "y15": true,
 "y22": true
 },
@@ -1614,7 +1614,7 @@
 {
 "word": "gió",
 "ko": "바람",
-"reading": "여",
+"reading": "요",
 "y15": true,
 "y22": true
 },
@@ -1670,14 +1670,14 @@
 {
 "word": "giống",
 "ko": "닮다·같다",
-"reading": "영",
+"reading": "용",
 "y15": true,
 "y22": true
 },
 {
 "word": "giới thiệu",
 "ko": "소개하다",
-"reading": "이어이 티에우",
+"reading": "여이 티에우",
 "y15": true,
 "y22": true
 },
@@ -2048,21 +2048,21 @@
 {
 "word": "học",
 "ko": "배우다",
-"reading": "헙",
+"reading": "혹",
 "y15": true,
 "y22": true
 },
 {
 "word": "học sinh",
 "ko": "학생",
-"reading": "헙 씬",
+"reading": "혹 씬",
 "y15": true,
 "y22": true
 },
 {
 "word": "học trò",
 "ko": "제자 · 학생",
-"reading": "헙 쪼",
+"reading": "혹 쪼",
 "y15": true,
 "y22": false
 },
@@ -2188,7 +2188,7 @@
 {
 "word": "khoa học",
 "ko": "과학",
-"reading": "코아 헙",
+"reading": "코아 혹",
 "y15": true,
 "y22": true
 },
@@ -2377,7 +2377,7 @@
 {
 "word": "khởi hành/xuất phát",
 "ko": "출발하다",
-"reading": "커이 한 / 쑷 팟",
+"reading": "커이 한 / 쑤엇 팟",
 "y15": false,
 "y22": true
 },
@@ -2397,7 +2397,7 @@
 },
 {
 "word": "kinh",
-"ko": "경 · 놀라다",
+"ko": "경전 · 놀라다",
 "reading": "낀",
 "y15": false,
 "y22": true
@@ -2405,7 +2405,7 @@
 {
 "word": "kinh doanh",
 "ko": "사업하다",
-"reading": "낀 야인",
+"reading": "낀 요안",
 "y15": true,
 "y22": true
 },
@@ -2545,7 +2545,7 @@
 {
 "word": "kịch",
 "ko": "연극",
-"reading": "낏",
+"reading": "끽",
 "y15": true,
 "y22": true
 },
@@ -3384,7 +3384,7 @@
 },
 {
 "word": "ngày",
-"ko": "날·일",
+"ko": "날",
 "reading": "응아이",
 "y15": true,
 "y22": true
@@ -4050,7 +4050,7 @@
 {
 "word": "phục vụ",
 "ko": "서비스하다·봉사하다",
-"reading": "풉 부",
+"reading": "푹 부",
 "y15": true,
 "y22": true
 },
@@ -4099,7 +4099,7 @@
 {
 "word": "quà",
 "ko": "선물",
-"reading": "꾸아",
+"reading": "꽈",
 "y15": true,
 "y22": true
 },
@@ -4700,7 +4700,7 @@
 },
 {
 "word": "tháng",
-"ko": "달 · 월",
+"ko": "월 · 달 (달력)",
 "reading": "탕",
 "y15": true,
 "y22": true
@@ -4952,7 +4952,7 @@
 },
 {
 "word": "thế/vậy",
-"ko": "그렇게 · 세상",
+"ko": "그렇게",
 "reading": "테 / 버이",
 "y15": true,
 "y22": false
@@ -5106,7 +5106,7 @@
 },
 {
 "word": "tiếng",
-"ko": "언어·소리·시간",
+"ko": "언어 · 소리 · 시간 (한 시간)",
 "reading": "띠엥",
 "y15": true,
 "y22": true
@@ -5135,7 +5135,7 @@
 {
 "word": "tiểu học",
 "ko": "초등학교",
-"reading": "띠에우 헙",
+"reading": "띠에우 혹",
 "y15": false,
 "y22": true
 },
@@ -5177,7 +5177,7 @@
 {
 "word": "trang phục",
 "ko": "의상",
-"reading": "짱 풉",
+"reading": "짱 푹",
 "y15": false,
 "y22": true
 },
@@ -5212,7 +5212,7 @@
 {
 "word": "trung học",
 "ko": "중학교 · 중등",
-"reading": "쭝 헙",
+"reading": "쭝 혹",
 "y15": true,
 "y22": true
 },
@@ -5239,7 +5239,7 @@
 },
 {
 "word": "trà",
-"ko": "차",
+"ko": "차 (마시는 것)",
 "reading": "짜",
 "y15": false,
 "y22": true
@@ -5428,7 +5428,7 @@
 },
 {
 "word": "tuổi",
-"ko": "살 · 나이",
+"ko": "나이 · 살 (몇 살)",
 "reading": "뚜오이",
 "y15": true,
 "y22": true
@@ -5485,7 +5485,7 @@
 {
 "word": "tác phẩm",
 "ko": "작품",
-"reading": "딱 팜",
+"reading": "딱 펌",
 "y15": false,
 "y22": true
 },
@@ -5534,7 +5534,7 @@
 {
 "word": "tóc",
 "ko": "머리카락",
-"reading": "떡",
+"reading": "똑",
 "y15": true,
 "y22": true
 },
@@ -5933,7 +5933,7 @@
 {
 "word": "văn học",
 "ko": "문학",
-"reading": "반 헙",
+"reading": "반 혹",
 "y15": true,
 "y22": true
 },
@@ -6241,7 +6241,7 @@
 {
 "word": "âu phục",
 "ko": "양복",
-"reading": "어우 풉",
+"reading": "어우 푹",
 "y15": true,
 "y22": false
 },
@@ -6444,7 +6444,7 @@
 {
 "word": "đòi",
 "ko": "요구하다",
-"reading": "더이",
+"reading": "도이",
 "y15": true,
 "y22": false
 },
@@ -6577,7 +6577,7 @@
 {
 "word": "đại học",
 "ko": "대학교",
-"reading": "다이 헙",
+"reading": "다이 혹",
 "y15": true,
 "y22": true
 },
@@ -6681,7 +6681,7 @@
 },
 {
 "word": "đều",
-"ko": "고르다 · 모두",
+"ko": "고르게 · 모두",
 "reading": "데우",
 "y15": true,
 "y22": true
@@ -6724,7 +6724,7 @@
 {
 "word": "đọc",
 "ko": "읽다",
-"reading": "덥",
+"reading": "독",
 "y15": true,
 "y22": true
 },

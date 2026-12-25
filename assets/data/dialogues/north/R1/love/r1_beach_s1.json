@@ -206,7 +206,7 @@
    "num": 6,
    "speaker": "A",
    "tl": "Khoan! Chân anh bị vọp bẻ, tại mê nhìn em đấy!",
-   "rd": "코안! 쩐 안 비 벅 배, 따이 메 년 엠 더이!",
+   "rd": "코안! 쩐 안 비 벅 배, 따이 메 닌 엠 더이!",
    "ko": "잠깐! 다리에 쥐 났어, 너 보느라!",
    "tags": [
     "expr:vọp bẻ"
@@ -246,12 +246,12 @@
     [
      "nhìn",
      "nhìn",
-     "년"
+     "닌"
     ]
    ],
    "emotion": "flustered",
    "tl_f": "Khoan anh! Chân em bị vọp bẻ, tại mê nhìn anh đấy!",
-   "rd_f": "코안 안! 쩐 엠 비 벅 배, 따이 메 년 안 더이!",
+   "rd_f": "코안 안! 쩐 엠 비 벅 배, 따이 메 닌 안 더이!",
    "ko_f": "잠깐요! 다리에 쥐 났어요, 오빠 보느라요!",
    "emoji": "😅"
   },

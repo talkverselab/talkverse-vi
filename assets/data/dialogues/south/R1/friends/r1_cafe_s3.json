@@ -295,7 +295,7 @@
    "num": 7,
    "speaker": "B",
    "tl": "Em biết. Nhưng mà anh khóc nhìn dễ thương ghê.",
-   "rd": "엠 비엣. 니응 마 안 콕 년 예 트엉 게.",
+   "rd": "엠 비엣. 니응 마 안 콕 닌 예 트엉 게.",
    "ko": "알아요. 근데 우는 모습 귀여웠어요.",
    "note": "nhưng mà = 근데",
    "tags": [],
@@ -319,7 +319,7 @@
     [
      "nhìn",
      "nhìn",
-     "년"
+     "닌"
     ],
     [
      "dễ thương",
@@ -329,7 +329,7 @@
    ],
    "emotion": "gentle",
    "tl_f": "Anh biết. Nhưng mà em khóc nhìn dễ thương ghê.",
-   "rd_f": "안 비엣. 니응 마 엠 콕 년 예 트엉 게.",
+   "rd_f": "안 비엣. 니응 마 엠 콕 닌 예 트엉 게.",
    "emoji": "🥰"
   },
   {

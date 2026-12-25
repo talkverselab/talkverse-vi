@@ -54,7 +54,7 @@
    "num": 2,
    "speaker": "B",
    "tl": "Dạ anh bấm một hai ba bốn nhé.",
-   "rd": "자 안 밤 못 하이 바 본 녜.",
+   "rd": "자 안 범 못 하이 바 본 녜.",
    "ko": "1234 누르세요.",
    "tags": [
     "expr:bấm"
@@ -64,19 +64,19 @@
     [
      "bấm",
      "bấm",
-     "밤"
+     "범"
     ]
    ],
    "emotion": "polite",
    "tl_f": "Dạ chị bấm một hai ba bốn nhé.",
-   "rd_f": "자 찌 밤 못 하이 바 본 녜.",
+   "rd_f": "자 찌 범 못 하이 바 본 녜.",
    "emoji": "🙏"
   },
   {
    "num": 3,
    "speaker": "A",
    "tl": "Em ơi, anh bấm không được. Chó sủa lắm luôn.",
-   "rd": "엠 어이, 안 밤 콩 득. 쪼 쑤어 람 루온.",
+   "rd": "엠 어이, 안 범 콩 득. 쪼 쑤어 람 루온.",
    "ko": "저기요, 눌러도 안 돼요. 개가 엄청 짖어요.",
    "tags": [
     "expr:bấm"
@@ -86,7 +86,7 @@
     [
      "bấm",
      "bấm",
-     "밤"
+     "범"
     ],
     [
      "Chó",
@@ -101,7 +101,7 @@
    ],
    "emotion": "flustered",
    "tl_f": "Em ơi, chị bấm không được. Chó sủa lắm luôn.",
-   "rd_f": "엠 어이, 찌 밤 콩 득. 쪼 쑤어 람 루온."
+   "rd_f": "엠 어이, 찌 범 콩 득. 쪼 쑤어 람 루온."
   },
   {
    "num": 4,
@@ -141,7 +141,7 @@
    "num": 5,
    "speaker": "A",
    "tl": "Có chú nào đi ra nhìn anh kìa.",
-   "rd": "꼬 쭈 나오 디 자 년 안 끼어.",
+   "rd": "꼬 쭈 나오 디 자 닌 안 끼어.",
    "ko": "웬 아저씨가 나와서 저를 봐요.",
    "tags": [],
    "twist": false,
@@ -154,12 +154,12 @@
     [
      "nhìn",
      "nhìn",
-     "년"
+     "닌"
     ]
    ],
    "emotion": "surprised",
    "tl_f": "Có chú nào đi ra nhìn chị kìa.",
-   "rd_f": "꼬 쭈 나오 디 자 년 찌 끼어."
+   "rd_f": "꼬 쭈 나오 디 자 닌 찌 끼어."
   },
   {
    "num": 6,
@@ -209,7 +209,7 @@
    "num": 7,
    "speaker": "A",
    "tl": "Số mười một. Trời ơi anh bấm nhầm nhà rồi!",
-   "rd": "쏘 므어이 못. 쩌이 어이 안 밤 념 냐 조이!",
+   "rd": "쏘 므어이 못. 쩌이 어이 안 범 념 냐 조이!",
    "ko": "11번지요. 세상에, 다른 집을 눌렀어요!",
    "tags": [
     "expr:bấm"
@@ -224,7 +224,7 @@
     [
      "bấm",
      "bấm",
-     "밤"
+     "범"
     ],
     [
      "nhầm",
@@ -239,7 +239,7 @@
    ],
    "emotion": "flustered",
    "tl_f": "Số mười một. Trời ơi chị bấm nhầm nhà rồi!",
-   "rd_f": "쏘 므어이 못. 쩌이 어이 찌 밤 념 냐 조이!"
+   "rd_f": "쏘 므어이 못. 쩌이 어이 찌 범 념 냐 조이!"
   },
   {
    "num": 8,

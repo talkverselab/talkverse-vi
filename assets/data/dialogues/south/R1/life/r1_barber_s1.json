@@ -112,7 +112,7 @@
    "num": 3,
    "speaker": "B",
    "tl": "Dạ để em lo hết cho, anh cứ yên tâm nha.",
-   "rd": "야 데 엠 로 헷 쪼, 안 끄 옌 땀 냐.",
+   "rd": "야 데 엠 로 헷 쪼, 안 끄 옌 떰 냐.",
    "ko": "네 제가 알아서 할게요. 걱정 마세요.",
    "note": "",
    "tags": [],
@@ -131,19 +131,19 @@
     [
      "yên tâm",
      "yên tâm",
-     "옌 땀"
+     "옌 떰"
     ]
    ],
    "emotion": "gentle",
    "tl_f": "Dạ để em lo hết cho, chị cứ yên tâm nha.",
-   "rd_f": "야 데 엠 로 헷 쪼, 찌 끄 옌 땀 냐.",
+   "rd_f": "야 데 엠 로 헷 쪼, 찌 끄 옌 떰 냐.",
    "emoji": "🥰"
   },
   {
    "num": 4,
    "speaker": "A",
    "tl": "Ủa sao tóc anh ngắn dữ vậy em?",
-   "rd": "우어 싸오 똑 안 응안 여 버이 엠?",
+   "rd": "우어 싸오 똑 안 응안 유 버이 엠?",
    "ko": "어 왜 머리가 이렇게 짧아요?",
    "note": "",
    "tags": [],
@@ -162,12 +162,12 @@
     [
      "dữ",
      "dữ",
-     "여"
+     "유"
     ]
    ],
    "emotion": "surprised",
    "tl_f": "Ủa sao tóc chị ngắn dữ vậy em?",
-   "rd_f": "우어 싸오 똑 찌 응안 여 버이 엠?"
+   "rd_f": "우어 싸오 똑 찌 응안 유 버이 엠?"
   },
   {
    "num": 5,

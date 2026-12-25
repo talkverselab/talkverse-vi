@@ -233,7 +233,7 @@ class _WordCard extends StatelessWidget {
                   Text(w.reading, textAlign: TextAlign.center, style: const TextStyle(color: AppTheme.accentInk, fontSize: 16, fontWeight: FontWeight.w700)),
                 ],
                 const SizedBox(height: 12),
-                Text(w.ko, textAlign: TextAlign.center, style: const TextStyle(color: AppTheme.ink2, fontSize: 18, fontWeight: FontWeight.w700, height: 1.35)),
+                Text(UiLang.trWord(w.ko), textAlign: TextAlign.center, style: const TextStyle(color: AppTheme.ink2, fontSize: 18, fontWeight: FontWeight.w700, height: 1.35)),
                 const SizedBox(height: 14),
                 const Row(mainAxisSize: MainAxisSize.min, children: [
                   Icon(Icons.touch_app_rounded, size: 14, color: AppTheme.muted),

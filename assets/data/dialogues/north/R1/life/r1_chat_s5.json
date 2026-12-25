@@ -60,7 +60,7 @@
    "num": 2,
    "speaker": "A",
    "tl": "Dạ! Ơ bà biết nhắn tin rồi à bà?",
-   "rd": "자! 어 바 비엣 냑 띤 조이 아 바?",
+   "rd": "자! 어 바 비엣 냔 띤 조이 아 바?",
    "ko": "네! 어 할머니 문자 하실 줄 아세요?",
    "tags": [
     "expr:nhắn tin"
@@ -75,7 +75,7 @@
     [
      "nhắn tin",
      "nhắn tin",
-     "냑 띤"
+     "냔 띤"
     ]
    ],
    "emotion": "surprised"

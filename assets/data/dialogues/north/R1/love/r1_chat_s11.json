@@ -32,7 +32,7 @@
    "num": 1,
    "speaker": "B",
    "tl": "Anh nghe tin nhắn voice của em chưa thế?",
-   "rd": "안 응에 띤 냑 보이스 꾸어 엠 쯔어 테?",
+   "rd": "안 응에 띤 냔 보이스 꾸어 엠 쯔어 테?",
    "ko": "제 음성 메시지 들었어요?",
    "tags": [
     "expr:tin nhắn voice"
@@ -42,7 +42,7 @@
     [
      "nhắn voice",
      "nhắn voice",
-     "냑 보이스"
+     "냔 보이스"
     ],
     [
      "chưa",
@@ -52,7 +52,7 @@
    ],
    "emotion": "cheerful",
    "tl_f": "Em nghe tin nhắn voice của anh chưa thế?",
-   "rd_f": "엠 응에 띤 냑 보이스 꾸어 안 쯔어 테?",
+   "rd_f": "엠 응에 띤 냔 보이스 꾸어 안 쯔어 테?",
    "ko_f": "내 음성 메시지 들었어?",
    "emoji": "😄"
   },

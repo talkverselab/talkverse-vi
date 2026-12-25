@@ -115,7 +115,7 @@
    "num": 3,
    "speaker": "B",
    "tl": "Dạ để em lo hết cho, anh cứ yên tâm nhé.",
-   "rd": "자 데 엠 로 헷 쪼, 안 끄 옌 땀 녜.",
+   "rd": "자 데 엠 로 헷 쪼, 안 끄 옌 떰 녜.",
    "ko": "네 제가 알아서 할게요. 걱정 마세요.",
    "tags": [],
    "twist": false,
@@ -133,12 +133,12 @@
     [
      "yên tâm",
      "yên tâm",
-     "옌 땀"
+     "옌 떰"
     ]
    ],
    "emotion": "gentle",
    "tl_f": "Dạ để em lo hết cho, chị cứ yên tâm nhé.",
-   "rd_f": "자 데 엠 로 헷 쪼, 찌 끄 옌 땀 녜.",
+   "rd_f": "자 데 엠 로 헷 쪼, 찌 끄 옌 떰 녜.",
    "emoji": "🥰"
   },
   {

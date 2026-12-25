@@ -293,7 +293,7 @@
    "num": 8,
    "speaker": "A",
    "tl": "Mai anh đến sớm, giữ bàn cho em nhé.",
-   "rd": "마이 안 덴 썸, 저 반 쪼 엠 녜.",
+   "rd": "마이 안 덴 썸, 즈 반 쪼 엠 녜.",
    "ko": "내일 일찍 와서 자리 맡아 둘게요.",
    "tags": [
     "expr:giữ bàn"
@@ -308,7 +308,7 @@
     [
      "giữ",
      "giữ",
-     "저"
+     "즈"
     ],
     [
      "bàn",
@@ -318,7 +318,7 @@
    ],
    "emotion": "gentle",
    "tl_f": "Dạ mai em đến sớm, giữ bàn cho anh nhé.",
-   "rd_f": "자 마이 엠 덴 썸, 저 반 쪼 안 녜.",
+   "rd_f": "자 마이 엠 덴 썸, 즈 반 쪼 안 녜.",
    "emoji": "😌"
   }
  ],

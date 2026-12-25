@@ -76,7 +76,7 @@
    "num": 3,
    "speaker": "A",
    "tl": "Ơ, sao trong giỏ gọi cục tác thế chú?",
-   "rd": "어, 싸오 쫑 조 고이 꿉 딱 테 쭈?",
+   "rd": "어, 싸오 쫑 조 고이 꾹 딱 테 쭈?",
    "ko": "어, 왜 바구니에서 꼬꼬 소리가 나요?",
    "tags": [
     "expr:giỏ"
@@ -96,7 +96,7 @@
     [
      "cục tác",
      "cục tác",
-     "꿉 딱"
+     "꾹 딱"
     ]
    ],
    "emotion": "surprised"

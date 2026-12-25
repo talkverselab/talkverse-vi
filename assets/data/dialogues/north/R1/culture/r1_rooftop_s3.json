@@ -218,7 +218,7 @@
    "num": 6,
    "speaker": "A",
    "tl": "Mình không phải ca sĩ đâu! Đừng nhìn mình thế!",
-   "rd": "민 콩 파이 까 씨 더우! 등 년 민 테!",
+   "rd": "민 콩 파이 까 씨 더우! 등 닌 민 테!",
    "ko": "나는 가수 아니야! 그렇게 보지 마!",
    "tags": [
     "expr:không",
@@ -249,7 +249,7 @@
     [
      "nhìn",
      "nhìn",
-     "년"
+     "닌"
     ]
    ],
    "emotion": "flustered",

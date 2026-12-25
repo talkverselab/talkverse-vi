@@ -175,7 +175,7 @@
    "num": 8,
    "speaker": "B",
    "tl": "Được nha, tui giữ chỗ cho anh.",
-   "rd": "득 냐, 뚜이 여 쪼 쪼 안.",
+   "rd": "득 냐, 뚜이 이으 쪼 쪼 안.",
    "ko": "괜찮아, 자리 맡아둘게.",
    "note": "",
    "tags": [],
@@ -184,7 +184,7 @@
     [
      "giữ",
      "giữ",
-     "여"
+     "이으"
     ],
     [
      "chỗ",
@@ -194,7 +194,7 @@
    ],
    "emotion": "cheerful",
    "tl_f": "Được nha, tui giữ chỗ cho chị.",
-   "rd_f": "득 냐, 뚜이 여 쪼 쪼 찌."
+   "rd_f": "득 냐, 뚜이 이으 쪼 쪼 찌."
   }
  ],
  "f_written": true,

@@ -49,7 +49,7 @@
    "num": 2,
    "speaker": "B",
    "tl": "Ơ sao gấp thế con?",
-   "rd": "어 싸오 갑 테 꼰?",
+   "rd": "어 싸오 겁 테 꼰?",
    "ko": "어, 왜 이렇게 급해?",
    "tags": [],
    "twist": false,
@@ -62,7 +62,7 @@
     [
      "gấp",
      "gấp",
-     "갑"
+     "겁"
     ]
    ],
    "emotion": "surprised"

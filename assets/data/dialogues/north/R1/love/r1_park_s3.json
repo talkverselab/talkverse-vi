@@ -283,7 +283,7 @@
    "num": 8,
    "speaker": "A",
    "tl": "Anh chỉ muốn chụp một kiểu. Giờ thành họp chó rồi!",
-   "rd": "안 찌 무온 쭙 못 끼에우. 저 탄 헙 쪼 조이!",
+   "rd": "안 찌 무온 쭙 못 끼에우. 저 탄 홉 쪼 조이!",
    "ko": "사진 한 장만 찍고 싶었는데. 지금 강아지 모임이 됐어!",
    "tags": [],
    "twist": false,
@@ -321,7 +321,7 @@
     [
      "họp",
      "họp",
-     "헙"
+     "홉"
     ],
     [
      "chó",
@@ -331,7 +331,7 @@
    ],
    "emotion": "flustered",
    "tl_f": "Em chỉ muốn chụp một kiểu. Giờ thành họp chó rồi!",
-   "rd_f": "엠 찌 무온 쭙 못 끼에우. 저 탄 헙 쪼 조이!"
+   "rd_f": "엠 찌 무온 쭙 못 끼에우. 저 탄 홉 쪼 조이!"
   }
  ],
  "b_gender": "female",

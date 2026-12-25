@@ -38,7 +38,7 @@
    "cat": "cafe",
    "vi": "Cho anh xem menu với.",
    "ko": "메뉴 좀 보여줘요.",
-   "read": "쩌 안 셈 메뉴 버이.",
+   "read": "쪼 안 셈 메뉴 버이.",
    "focus": "cho·với"
   },
   {
@@ -116,7 +116,7 @@
    "cat": "cafe",
    "vi": "Anh chụp cho em tấm hình nha.",
    "ko": "사진 찍어줄게.",
-   "read": "안 쭙 쩌 엠 떰 힌 냐.",
+   "read": "안 쭙 쪼 엠 떰 힌 냐.",
    "focus": "cho",
    "hidden": true
   },
@@ -167,7 +167,7 @@
    "cat": "cafe",
    "vi": "Lần sau anh dẫn em đi quán khác.",
    "ko": "다음엔 다른 데 데려갈게.",
-   "read": "런 사우 안 연 엠 디 꽌 칵.",
+   "read": "런 싸우 안 연 엠 디 꽌 칵.",
    "focus": "lần sau"
   },
   {
@@ -181,7 +181,7 @@
    "cat": "cafe",
    "vi": "Anh thấy em quen quen.",
    "ko": "너 낯이 익어.",
-   "read": "안 터이 엠 꾸언 꾸언.",
+   "read": "안 터이 엠 꾸엔 꾸엔.",
    "focus": "thấy",
    "hidden": true
   },
@@ -189,7 +189,7 @@
    "cat": "cafe",
    "vi": "Ở đây view đẹp nha.",
    "ko": "여기 뷰 예쁘다.",
-   "read": "어 더이 뷰 데쁘 냐.",
+   "read": "어 더이 뷰 뎁 냐.",
    "focus": "nha"
   },
   {
@@ -203,7 +203,7 @@
    "cat": "cafe",
    "vi": "Anh order cho em cà phê sữa nha.",
    "ko": "연유커피 시켜줄게.",
-   "read": "안 오더 쩌 엠 까 페 스어 냐.",
+   "read": "안 오더 쪼 엠 까 페 스어 냐.",
    "focus": "cho"
   },
   {
@@ -238,7 +238,7 @@
    "cat": "cafe",
    "vi": "Anh kể em nghe chuyện này nha.",
    "ko": "이 얘기 해줄게.",
-   "read": "안 케 엠 응에 쭈옌 나이 냐.",
+   "read": "안 께 엠 응에 쭈옌 나이 냐.",
    "focus": "nghe"
   },
   {
@@ -259,7 +259,7 @@
    "cat": "cafe",
    "vi": "Anh ngồi đối diện cho dễ nói.",
    "ko": "얘기하기 편하게 맞은편에 앉을게.",
-   "read": "안 응오이 도이 이엔 쩌 예 노이.",
+   "read": "안 응오이 도이 이엔 쪼 예 노이.",
    "focus": "cho"
   },
   {
@@ -273,7 +273,7 @@
    "cat": "cafe",
    "vi": "Em muốn ngồi trong hay ngoài?",
    "ko": "안쪽 아니면 바깥쪽?",
-   "read": "엠 무온 응오이 쫑 하이 응와이?",
+   "read": "엠 무온 응오이 쫑 하이 응오아이?",
    "focus": "선택 hay"
   },
   {
@@ -287,7 +287,7 @@
    "cat": "cafe",
    "vi": "Uống xong mình đi dạo nha?",
    "ko": "다 마시고 산책할까?",
-   "read": "우옹 송 민 디 야오 냐?",
+   "read": "우옹 쏭 민 디 야오 냐?",
    "focus": "xong"
   },
   {
@@ -323,7 +323,7 @@
    "cat": "pub",
    "vi": "Cho anh hai chai bia nha.",
    "ko": "맥주 두 병 주세요.",
-   "read": "쩌 안 하이 짜이 비아 냐.",
+   "read": "쪼 안 하이 짜이 비아 냐.",
    "focus": "수 hai"
   },
   {
@@ -372,7 +372,7 @@
    "cat": "pub",
    "vi": "Anh lo em say đó.",
    "ko": "너 취할까 봐 걱정돼.",
-   "read": "안 로 엠 사이 도.",
+   "read": "안 로 엠 싸이 도.",
    "focus": "환기 đó"
   },
   {
@@ -428,7 +428,7 @@
    "cat": "pub",
    "vi": "Em ngồi gần anh cho ấm.",
    "ko": "옆에 앉아, 따뜻하게.",
-   "read": "엠 응오이 건 안 쩌 엄.",
+   "read": "엠 응오이 건 안 쪼 엄.",
    "focus": "cho"
   },
   {
@@ -442,7 +442,7 @@
    "cat": "pub",
    "vi": "Say rồi anh đưa em về.",
    "ko": "취하면 데려다줄게.",
-   "read": "사이 로이 안 드어 엠 베.",
+   "read": "싸이 로이 안 드어 엠 베.",
    "focus": "rồi"
   },
   {
@@ -470,14 +470,14 @@
    "cat": "pub",
    "vi": "Em kể chuyện đi, anh nghe.",
    "ko": "얘기해봐, 들을게.",
-   "read": "엠 케 쭈옌 디, 안 응에.",
+   "read": "엠 께 쭈옌 디, 안 응에.",
    "focus": "đi"
   },
   {
    "cat": "pub",
    "vi": "Mình ra ngoài hóng gió chút nha.",
    "ko": "나가서 바람 좀 쐬자.",
-   "read": "민 라 응와이 홍 이오 쭛 냐.",
+   "read": "민 라 응오아이 홍 요 쭛 냐.",
    "focus": "chút"
   },
   {
@@ -491,7 +491,7 @@
    "cat": "pub",
    "vi": "Anh chưa say đâu, yên tâm.",
    "ko": "나 아직 안 취했어, 걱정 마.",
-   "read": "안 쯔어 사이 더우, 옌 떰.",
+   "read": "안 쯔어 싸이 더우, 옌 떰.",
    "focus": "chưa…đâu"
   },
   {
@@ -505,7 +505,7 @@
    "cat": "pub",
    "vi": "Tối nay em xinh hơn mọi khi.",
    "ko": "오늘 평소보다 예뻐.",
-   "read": "또이 나이 엠 신 헌 모이 키.",
+   "read": "또이 나이 엠 씬 헌 모이 키.",
    "focus": "비교 hơn"
   },
   {
@@ -519,21 +519,21 @@
    "cat": "pub",
    "vi": "Uống chút cho vui thôi mà.",
    "ko": "그냥 기분 좋게 한 잔.",
-   "read": "우옹 쭛 쩌 부이 토이 마.",
+   "read": "우옹 쭛 쪼 부이 토이 마.",
    "focus": "mà"
   },
   {
    "cat": "pub",
    "vi": "Em giữ đồ uống của mình nha.",
    "ko": "네 잔 잘 챙겨.",
-   "read": "엠 으 도 우옹 꾸어 민 냐.",
+   "read": "엠 이으 도 우옹 꾸어 민 냐.",
    "focus": "của"
   },
   {
    "cat": "pub",
    "vi": "Anh gọi taxi cho em nha.",
    "ko": "택시 불러줄게.",
-   "read": "안 고이 딱시 쩌 엠 냐.",
+   "read": "안 고이 딱시 쪼 엠 냐.",
    "focus": "cho"
   },
   {
@@ -568,7 +568,7 @@
    "cat": "pub",
    "vi": "Em say là anh biết liền.",
    "ko": "너 취하면 바로 알아.",
-   "read": "엠 사이 라 안 비엣 리엔.",
+   "read": "엠 싸이 라 안 비엣 리엔.",
    "focus": "là"
   },
   {
@@ -589,7 +589,7 @@
    "cat": "pub",
    "vi": "Về sớm không em, mai còn làm?",
    "ko": "일찍 갈까? 내일 일하잖아.",
-   "read": "베 섬 콩 엠, 마이 꼰 람?",
+   "read": "베 썸 콩 엠, 마이 꼰 람?",
    "focus": "còn"
   },
   {
@@ -610,14 +610,14 @@
    "cat": "club",
    "vi": "Em nhảy đẹp quá!",
    "ko": "너 춤 잘 춘다!",
-   "read": "엠 냐이 데쁘 꽈!",
+   "read": "엠 냐이 뎁 꽈!",
    "focus": "quá"
   },
   {
    "cat": "club",
    "vi": "Ở đây ồn quá, ra ngoài nha?",
    "ko": "너무 시끄러, 나갈까?",
-   "read": "어 더이 온 꽈, 라 응와이 냐?",
+   "read": "어 더이 온 꽈, 라 응오아이 냐?",
    "focus": "quá"
   },
   {
@@ -631,7 +631,7 @@
    "cat": "club",
    "vi": "Em tên gì? Nói vào tai anh nè.",
    "ko": "이름 뭐야? 귀에 대고 말해.",
-   "read": "엠 텐 이? 노이 바오 따이 안 네.",
+   "read": "엠 뗀 이? 노이 바오 따이 안 네.",
    "focus": "nè"
   },
   {
@@ -645,7 +645,7 @@
    "cat": "club",
    "vi": "Anh giữ đồ cho em nha.",
    "ko": "짐 봐줄게.",
-   "read": "안 으 도 쩌 엠 냐.",
+   "read": "안 이으 도 쪼 엠 냐.",
    "focus": "cho"
   },
   {
@@ -743,7 +743,7 @@
    "cat": "club",
    "vi": "Anh chưa thấy ai quẩy như em.",
    "ko": "너처럼 노는 사람 처음 봐.",
-   "read": "안 쯔어 터이 아이 꿔이 니으 엠.",
+   "read": "안 쯔어 터이 아이 꿔이 느 엠.",
    "focus": "chưa"
   },
   {
@@ -855,7 +855,7 @@
    "cat": "club",
    "vi": "Sắp đóng cửa rồi, quẩy bài cuối nha.",
    "ko": "곧 닫아, 마지막 곡 놀자.",
-   "read": "삽 동 끄어 로이, 꿔이 바이 꾸오이 냐.",
+   "read": "쌉 동 끄어 로이, 꿔이 바이 꾸오이 냐.",
    "focus": "sắp·rồi"
   },
   {
@@ -869,14 +869,14 @@
    "cat": "club",
    "vi": "Số em bao nhiêu, anh nhắn sau.",
    "ko": "번호 뭐야? 나중에 문자할게.",
-   "read": "소 엠 바오 니에우, 안 냔 사우?",
+   "read": "쏘 엠 바오 니에우, 안 냔 싸우?",
    "focus": "bao nhiêu"
   },
   {
    "cat": "praise",
    "vi": "Em xinh thật đó.",
    "ko": "너 진짜 예뻐.",
-   "read": "엠 신 텃 도.",
+   "read": "엠 씬 텃 도.",
    "focus": "thật·đó"
   },
   {
@@ -904,7 +904,7 @@
    "cat": "praise",
    "vi": "Da em đẹp thật.",
    "ko": "피부 좋다.",
-   "read": "야 엠 데쁘 텃.",
+   "read": "야 엠 뎁 텃.",
    "focus": "thật"
   },
   {
@@ -946,7 +946,7 @@
    "cat": "praise",
    "vi": "Anh chưa gặp ai như em.",
    "ko": "너 같은 사람 처음이야.",
-   "read": "안 쯔어 갑 아이 니으 엠.",
+   "read": "안 쯔어 갑 아이 느 엠.",
    "focus": "chưa"
   },
   {
@@ -967,7 +967,7 @@
    "cat": "praise",
    "vi": "Em càng nhìn càng xinh.",
    "ko": "볼수록 예뻐.",
-   "read": "엠 깡 닌 깡 신.",
+   "read": "엠 깡 닌 깡 씬.",
    "focus": "càng…càng"
   },
   {
@@ -988,7 +988,7 @@
    "cat": "praise",
    "vi": "Sao em duyên vậy trời.",
    "ko": "왜 이렇게 매력적이야.",
-   "read": "사오 엠 유옌 버이 쩌이.",
+   "read": "싸오 엠 유옌 버이 쩌이.",
    "focus": "sao"
   },
   {
@@ -1023,7 +1023,7 @@
    "cat": "praise",
    "vi": "Em vừa xinh vừa hiền.",
    "ko": "예쁘고 착해.",
-   "read": "엠 브어 신 브어 히엔.",
+   "read": "엠 브어 씬 브어 히엔.",
    "focus": "vừa…vừa"
   },
   {
@@ -1051,7 +1051,7 @@
    "cat": "praise",
    "vi": "Em làm tim anh đập nhanh.",
    "ko": "심장 빨리 뛰게 해.",
-   "read": "엠 람 띰 안 답 냐인.",
+   "read": "엠 람 띰 안 덥 냐인.",
    "focus": "사역 làm"
   },
   {
@@ -1086,7 +1086,7 @@
    "cat": "praise",
    "vi": "Em càng cười càng xinh.",
    "ko": "웃을수록 예뻐.",
-   "read": "엠 깡 끄어이 깡 신.",
+   "read": "엠 깡 끄어이 깡 씬.",
    "focus": "càng…càng"
   },
   {
@@ -1142,21 +1142,21 @@
    "cat": "praise",
    "vi": "Em là kiểu người anh thích.",
    "ko": "내 이상형이야.",
-   "read": "엠 라 키우 응어이 안 틱.",
+   "read": "엠 라 끼에우 응어이 안 틱.",
    "focus": "là"
   },
   {
    "cat": "praise",
    "vi": "Được quen em anh may mắn ghê.",
    "ko": "널 알게 돼서 운이 좋아.",
-   "read": "득 꾸언 엠 안 마이 만 게.",
+   "read": "득 꾸엔 엠 안 마이 만 게.",
    "focus": "được"
   },
   {
    "cat": "date",
    "vi": "Cho anh xin số em nha.",
    "ko": "번호 알려줘.",
-   "read": "쩌 안 신 소 엠 냐.",
+   "read": "쪼 안 씬 쏘 엠 냐.",
    "focus": "cho",
    "hidden": true
   },
@@ -1164,7 +1164,7 @@
    "cat": "date",
    "vi": "Em cho anh Facebook được không?",
    "ko": "페북 알려줄 수 있어?",
-   "read": "엠 쩌 안 페이스북 득 콩?",
+   "read": "엠 쪼 안 페이스북 득 콩?",
    "focus": "được không"
   },
   {
@@ -1207,7 +1207,7 @@
    "cat": "date",
    "vi": "Anh đón em lúc mấy giờ?",
    "ko": "몇 시에 데리러 갈까?",
-   "read": "안 던 엠 룩 머이 여?",
+   "read": "안 돈 엠 룩 머이 여?",
    "focus": "mấy giờ"
   },
   {
@@ -1245,7 +1245,7 @@
    "cat": "date",
    "vi": "Anh đưa em về cho an toàn.",
    "ko": "안전하게 데려다줄게.",
-   "read": "안 드어 엠 베 쩌 안 또안.",
+   "read": "안 드어 엠 베 쪼 안 또안.",
    "focus": "cho",
    "hidden": true
   },
@@ -1260,7 +1260,7 @@
    "cat": "date",
    "vi": "Lần sau anh mời em ăn nha.",
    "ko": "다음엔 밥 살게.",
-   "read": "런 사우 안 머이 엠 안 냐.",
+   "read": "런 싸우 안 머이 엠 안 냐.",
    "focus": "lần sau"
   },
   {
@@ -1297,7 +1297,7 @@
    "cat": "date",
    "vi": "Em cho anh cơ hội nha.",
    "ko": "기회 좀 줘.",
-   "read": "엠 쩌 안 꺼 호이 냐.",
+   "read": "엠 쪼 안 꺼 호이 냐.",
    "focus": "cho",
    "hidden": true
   },
@@ -1328,7 +1328,7 @@
    "cat": "date",
    "vi": "Mình gặp lại sớm nha.",
    "ko": "곧 또 보자.",
-   "read": "민 갑 라이 섬 냐.",
+   "read": "민 갑 라이 썸 냐.",
    "focus": "gặp lại"
   },
   {
@@ -1343,14 +1343,14 @@
    "cat": "date",
    "vi": "Cho anh số rồi anh đặt bàn.",
    "ko": "번호 주면 예약할게.",
-   "read": "쩌 안 소 로이 안 닷 반.",
+   "read": "쪼 안 쏘 로이 안 닷 반.",
    "focus": "rồi"
   },
   {
    "cat": "date",
    "vi": "Tuần sau mình đi xem phim nha.",
    "ko": "다음 주에 영화 보자.",
-   "read": "뚜언 사우 민 디 셈 핌 냐.",
+   "read": "뚜언 싸우 민 디 셈 핌 냐.",
    "focus": "nha"
   },
   {
@@ -1379,7 +1379,7 @@
    "cat": "date",
    "vi": "Anh giữ liên lạc với em nha.",
    "ko": "계속 연락하자.",
-   "read": "안 으 리엔 락 버이 엠 냐.",
+   "read": "안 이으 리엔 락 버이 엠 냐.",
    "focus": "với"
   },
   {
@@ -1416,14 +1416,14 @@
    "cat": "date",
    "vi": "Mai nhớ dậy sớm, đừng thức khuya nha.",
    "ko": "내일 일찍 일어나, 밤새지 마.",
-   "read": "마이 녀 여이 섬, 등 특 쿠야 냐.",
+   "read": "마이 녀 여이 썸, 등 특 쿠야 냐.",
    "focus": "đừng"
   },
   {
    "cat": "date",
    "vi": "Anh sẽ nhắn em mỗi ngày.",
    "ko": "매일 문자할게.",
-   "read": "안 세 냔 엠 모이 응아이.",
+   "read": "안 쎄 냔 엠 모이 응아이.",
    "focus": "미래 sẽ",
    "hidden": true
   },
@@ -1431,7 +1431,7 @@
    "cat": "date",
    "vi": "Em cười lần nữa cho anh xem đi.",
    "ko": "한 번 더 웃어봐.",
-   "read": "엠 끄어이 런 느어 쩌 안 셈 디.",
+   "read": "엠 끄어이 런 느어 쪼 안 셈 디.",
    "focus": "đi",
    "hidden": true
   },

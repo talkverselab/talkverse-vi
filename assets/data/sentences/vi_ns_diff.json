@@ -1057,13 +1057,13 @@
      "set": "l0fill",
      "vi": "Anh sẽ đi.",
      "ko": "나 갈게.",
-     "south": "안 쌔 디.",
-     "north": "안 쌔 디.",
+     "south": "안 쎄 디.",
+     "north": "안 쎄 디.",
      "diffs": [
       {
        "syl": "sẽ",
-       "south": "쌔",
-       "north": "쌔",
+       "south": "쎄",
+       "north": "쎄",
        "why": [
         "nga"
        ]
@@ -2316,13 +2316,13 @@
      "set": "l0fill",
      "vi": "Chị sẽ đi.",
      "ko": "나 갈게.",
-     "south": "찌 쌔 디.",
-     "north": "찌 쌔 디.",
+     "south": "찌 쎄 디.",
+     "north": "찌 쎄 디.",
      "diffs": [
       {
        "syl": "sẽ",
-       "south": "쌔",
-       "north": "쌔",
+       "south": "쎄",
+       "north": "쎄",
        "why": [
         "nga"
        ]
@@ -3611,13 +3611,13 @@
      "set": "l0fill",
      "vi": "Em sẽ đi.",
      "ko": "저 갈게요.",
-     "south": "엠 쌔 디.",
-     "north": "엠 쌔 디.",
+     "south": "엠 쎄 디.",
+     "north": "엠 쎄 디.",
      "diffs": [
       {
        "syl": "sẽ",
-       "south": "쌔",
-       "north": "쌔",
+       "south": "쎄",
+       "north": "쎄",
        "why": [
         "nga"
        ]
@@ -4906,13 +4906,13 @@
      "set": "l0fill",
      "vi": "Tôi sẽ đi.",
      "ko": "저 갈게요.",
-     "south": "또이 쌔 디.",
-     "north": "또이 쌔 디.",
+     "south": "또이 쎄 디.",
+     "north": "또이 쎄 디.",
      "diffs": [
       {
        "syl": "sẽ",
-       "south": "쌔",
-       "north": "쌔",
+       "south": "쎄",
+       "north": "쎄",
        "why": [
         "nga"
        ]

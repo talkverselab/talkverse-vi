@@ -31,10 +31,19 @@ def main():
     ui = set(json.loads((ROOT / 'data/i18n/ui_src.json').read_text(encoding='utf-8'))['s'])
     # 낱말 뜻(절벽 단어·빈도 단어) — 화면 문구와 한국어가 겹치면 "c" 칸에 따로 실어 낱말 화면에서 먼저 쓴다(「이」= Teeth / this)
     words = {'말'}  # 깔린 앱의 옛 낱말표가 아직 찾는 열쇠(2026-12-26 「말 (하는 말)」「말 (동물)」로 가름)
-    for f in ('assets/data/cliff/words_vi.json', 'assets/data/freq/freq_vi.json', 'assets/data/freq/conv_words_vi.json'):
-        j = json.loads((ROOT / f).read_text(encoding='utf-8'))
-        for w in (j.get('words') or j.get('items') or []) if isinstance(j, dict) else j:
+    for f in ('cliff/words_vi.json', 'freq/freq_vi.json', 'freq/conv_words_vi.json', 'words/vi_conv_words.json', 'wordsets/csat_vi.json', 'wordsets/opi_vi.json'):
+        j = json.loads((ROOT / 'assets/data' / f).read_text(encoding='utf-8'))
+        for w in (j.get('words') or j.get('entries') or [w for u in j.get('units') or [] for w in u['words']]):
             if isinstance(w, dict) and w.get('ko'): words.add(w['ko'])
+
+    def dig(o):  # 글자·성조 연습 낱말
+        if isinstance(o, dict):
+            if isinstance(o.get('ko'), str) and isinstance(o.get('w') or o.get('vi'), str): words.add(o['ko'])
+            for v in o.values(): dig(v)
+        elif isinstance(o, list):
+            for v in o: dig(v)
+    for f in ('alphabet/vi_sounds.json', 'tone_drill.json'):
+        dig(json.loads((ROOT / 'assets/data' / f).read_text(encoding='utf-8')))
     out_dir = ROOT / 'build/i18n_content'
     out_dir.mkdir(parents=True, exist_ok=True)
     for d in sorted((ROOT / 'data/i18n/content_tr').iterdir()):

@@ -120,7 +120,7 @@
    "num": 5,
    "speaker": "B",
    "tl": "Thêm cục sạc với gậy chụp hình nha anh?",
-   "rd": "템 꿉 싹 버이 거이 쭙 힌 냐 안?",
+   "rd": "템 꾹 싹 버이 거이 쭙 힌 냐 안?",
    "ko": "충전기랑 셀카봉도 같이 하실래요?",
    "note": "cục sạc = 충전기(남부) · gậy chụp hình = 셀카봉",
    "tags": [],
@@ -134,7 +134,7 @@
     [
      "cục",
      "cục",
-     "꿉"
+     "꾹"
     ],
     [
      "sạc",
@@ -159,7 +159,7 @@
    ],
    "emotion": "amused",
    "tl_f": "Thêm cục sạc với gậy chụp hình nha chị?",
-   "rd_f": "템 꿉 싹 버이 거이 쭙 힌 냐 찌?"
+   "rd_f": "템 꾹 싹 버이 거이 쭙 힌 냐 찌?"
   },
   {
    "num": 6,

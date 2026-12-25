@@ -32,7 +32,7 @@
    "num": 1,
    "speaker": "B",
    "tl": "Anh ngủ chưa vậy? Nhìn lên trời coi nha.",
-   "rd": "안 응우 쯔어 버이? 년 렌 쩌이 꼬이 냐.",
+   "rd": "안 응우 쯔어 버이? 닌 렌 쩌이 꼬이 냐.",
    "ko": "자요? 하늘 좀 봐요.",
    "note": "",
    "tags": [],
@@ -51,12 +51,12 @@
     [
      "Nhìn",
      "nhìn",
-     "년"
+     "닌"
     ]
    ],
    "emotion": "gentle",
    "tl_f": "Em ngủ chưa vậy? Nhìn lên trời coi nha.",
-   "rd_f": "엠 응우 쯔어 버이? 년 렌 쩌이 꼬이 냐.",
+   "rd_f": "엠 응우 쯔어 버이? 닌 렌 쩌이 꼬이 냐.",
    "emoji": "🥰"
   },
   {

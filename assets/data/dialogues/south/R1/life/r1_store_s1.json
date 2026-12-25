@@ -88,7 +88,7 @@
    "num": 3,
    "speaker": "B",
    "tl": "Thêm món này luôn hông anh? Đang mua một tặng một nè.",
-   "rd": "템 먼 나이 루온 홍 안? 당 무어 못 땅 못 네.",
+   "rd": "템 몬 나이 루온 홍 안? 당 무어 못 땅 못 네.",
    "ko": "이것도 추가하실래요? 원플러스원 중이네요.",
    "note": "",
    "tags": [],
@@ -102,7 +102,7 @@
     [
      "món",
      "món",
-     "먼"
+     "몬"
     ],
     [
      "tặng",
@@ -112,7 +112,7 @@
    ],
    "emotion": "teasing",
    "tl_f": "Thêm món này luôn hông chị? Đang mua một tặng một nè.",
-   "rd_f": "템 먼 나이 루온 홍 찌? 당 무어 못 땅 못 네.",
+   "rd_f": "템 몬 나이 루온 홍 찌? 당 무어 못 땅 못 네.",
    "emoji": "😏"
   },
   {

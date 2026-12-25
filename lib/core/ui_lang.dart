@@ -135,8 +135,10 @@ class UiLang {
     final cw = <String, String>{};
     final s = <String, String>{};
     final t = <(RegExp, String)>[];
+    final late = <(RegExp, String)>[]; // 영어 뜻풀이의 틀 — 먼저 맞는 틀을 쓰므로 고른 언어 틀 뒤에 둔다
     // 화면 문구 묶음(앱 안 + 서버 원고) → 학습 자료 뜻풀이 묶음(기기에 받아 둔 것, 고른 언어 것만)
     final texts = <String>[];
+    var enAt = -1;
     try {
       texts.add(await ScriptSync.instance.load('i18n/$code.json'));
     } catch (_) {}
@@ -146,12 +148,14 @@ class UiLang {
       try {
         final f = await _contentFile(c);
         if (f.existsSync()) {
-          texts.add(await f.readAsString());
+          final body = await f.readAsString();
+          if (c == 'en' && code != 'en') enAt = texts.length;
+          texts.add(body);
           content = true;
         }
       } catch (_) {}
     }
-    for (final text in texts) {
+    for (final (at, text) in texts.indexed) {
       try {
         final j = json.decode(text) as Map<String, dynamic>;
         (j['s'] as Map<String, dynamic>? ?? const {}).forEach((k, v) {
@@ -171,7 +175,7 @@ class UiLang {
           for (var i = 0; i < order.length; i++) {
             out = out.replaceAll('{${order[i]}}', '\u0001$i\u0002');
           }
-          t.add((re, out));
+          (at == enAt ? late : t).add((re, out));
         }
       } catch (_) {/* 묶음이 없으면 한국어 그대로 */}
     }
@@ -180,7 +184,7 @@ class UiLang {
       _memo.clear();
       _s = s;
       _c = cw;
-      _t = t;
+      _t = [...t, ...late];
       _content = content;
     }
     if (fetch) {

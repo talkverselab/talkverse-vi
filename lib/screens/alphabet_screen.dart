@@ -323,7 +323,7 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
           child: Column(mainAxisSize: MainAxisSize.min, mainAxisAlignment: MainAxisAlignment.center, children: [
             if (label != null) Text(label, style: const TextStyle(fontSize: 10.5, fontWeight: FontWeight.w800, color: AppTheme.accentInk)),
             FittedBox(fit: BoxFit.scaleDown, child: Text(w.w, maxLines: 1, style: TextStyle(fontSize: dense ? 13.5 : 18, fontWeight: FontWeight.w800, color: AppTheme.ink))),
-            Text(w.ko, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: dense ? 9.5 : 11.5, color: AppTheme.ink2)),
+            Text(UiLang.trWord(w.ko), maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: dense ? 9.5 : 11.5, color: AppTheme.ink2)),
           ]),
         ),
       );

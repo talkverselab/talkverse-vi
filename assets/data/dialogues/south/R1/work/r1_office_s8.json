@@ -27,7 +27,7 @@
    "num": 1,
    "speaker": "B",
    "tl": "Anh ơi, tắt mic đi nha anh!",
-   "rd": "안 어이, 딱 믹 디 냐 안!",
+   "rd": "안 어이, 땃 믹 디 냐 안!",
    "ko": "선배, 마이크 좀 꺼요!",
    "note": "",
    "tags": [],
@@ -36,12 +36,12 @@
     [
      "tắt",
      "tắt",
-     "딱"
+     "땃"
     ]
    ],
    "emotion": "worried",
    "tl_f": "Chị ơi, tắt mic đi nha!",
-   "rd_f": "찌 어이, 딱 믹 디 냐!",
+   "rd_f": "찌 어이, 땃 믹 디 냐!",
    "emotion_f": "teasing",
    "emoji_f": "😟"
   },
@@ -293,7 +293,7 @@
    "num": 7,
    "speaker": "B",
    "tl": "Sếp cười rồi nha. Sếp kêu họp thêm một tiếng nữa.",
-   "rd": "쎕 끄어이 로이 냐. 쎕 께우 헙 템 못 띠엥 느어.",
+   "rd": "쎕 끄어이 로이 냐. 쎕 께우 홉 템 못 띠엥 느어.",
    "ko": "웃으셨어요. 회의 한 시간 더 하신대요.",
    "note": "",
    "tags": [],
@@ -322,7 +322,7 @@
     [
      "họp",
      "họp",
-     "헙"
+     "홉"
     ],
     [
      "thêm",
@@ -337,14 +337,14 @@
    ],
    "emotion": "amused",
    "tl_f": "Sếp cười rồi nè chị. Sếp kêu họp thêm một tiếng.",
-   "rd_f": "쎕 끄어이 로이 네 찌. 쎕 께우 헙 템 못 띠엥.",
+   "rd_f": "쎕 끄어이 로이 네 찌. 쎕 께우 홉 템 못 띠엥.",
    "ko_f": "웃으셨어요. 한 시간 더 하자고 하세요."
   },
   {
    "num": 8,
    "speaker": "A",
    "tl": "Anh xin lỗi nha, anh tắt mic liền.",
-   "rd": "안 씬 로이 냐, 안 딱 믹 리엔.",
+   "rd": "안 씬 로이 냐, 안 땃 믹 리엔.",
    "ko": "미안, 바로 마이크 끌게.",
    "note": "",
    "tags": [],
@@ -358,7 +358,7 @@
     [
      "tắt",
      "tắt",
-     "딱"
+     "땃"
     ],
     [
      "liền",
@@ -368,7 +368,7 @@
    ],
    "emotion": "shy",
    "tl_f": "Chị xin lỗi nha, chị tắt mic liền.",
-   "rd_f": "찌 씬 로이 냐, 찌 딱 믹 리엔.",
+   "rd_f": "찌 씬 로이 냐, 찌 땃 믹 리엔.",
    "emotion_f": "flustered"
   }
  ],

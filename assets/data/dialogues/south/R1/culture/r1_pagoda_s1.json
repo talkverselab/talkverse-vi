@@ -72,7 +72,7 @@
    "num": 2,
    "speaker": "B",
    "tl": "Để bà coi nè. Năm nay con có duyên đó.",
-   "rd": "데 바 꼬이 네. 남 나이 꼰 꼬 유이엔 도.",
+   "rd": "데 바 꼬이 네. 남 나이 꼰 꼬 유옌 도.",
    "ko": "어디 보자. 올해 인연이 있구나.",
    "note": "",
    "tags": [],
@@ -86,12 +86,12 @@
     [
      "duyên",
      "duyên",
-     "유이엔"
+     "유옌"
     ]
    ],
    "emotion": "cheerful",
    "tl_f": "Để bà coi. Năm nay con có duyên đó.",
-   "rd_f": "데 바 꼬이. 남 나이 꼰 꼬 유이엔 도.",
+   "rd_f": "데 바 꼬이. 남 나이 꼰 꼬 유옌 도.",
    "ko_f": "어디 보자. 올해 인연이 있네.",
    "emotion_f": "gentle",
    "emoji": "😄"
@@ -100,7 +100,7 @@
    "num": 3,
    "speaker": "A",
    "tl": "Dạ, duyên là gì vậy bà?",
-   "rd": "야, 유이엔 라 이 버이 바?",
+   "rd": "야, 유옌 라 이 버이 바?",
    "ko": "인연이 뭐예요, 할머니?",
    "note": "",
    "tags": [],
@@ -109,7 +109,7 @@
     [
      "duyên",
      "duyên",
-     "유이엔"
+     "유옌"
     ],
     [
      "gì",
@@ -119,13 +119,13 @@
    ],
    "emotion": "polite",
    "tl_f": "Dạ, duyên là sao vậy bà?",
-   "rd_f": "야, 유이엔 라 싸오 버이 바?",
+   "rd_f": "야, 유옌 라 싸오 버이 바?",
    "emotion_f": "surprised",
    "lemmas_f": [
     [
      "duyên",
      "duyên",
-     "유이엔"
+     "유옌"
     ]
    ]
   },

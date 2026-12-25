@@ -273,7 +273,7 @@ class _OpiScreenState extends State<OpiScreen> {
           child: Text(group ?? '', style: const TextStyle(color: AppTheme.muted, fontSize: 12.5, fontWeight: FontWeight.w700, letterSpacing: 0.5)),
         ));
       }
-      final ws = [for (final w in (u['words'] as List).cast<Map<String, dynamic>>()) (w['word'] as String, (w['reading'] as String?) ?? '', w['ko'] as String)];
+      final ws = [for (final w in (u['words'] as List).cast<Map<String, dynamic>>()) if (w['x'] == null) (w['word'] as String, (w['reading'] as String?) ?? '', w['ko'] as String)];
       final parts = (ws.length / unit).ceil();
       for (var i = 0; i < parts; i++) {
         final part = ws.sublist(i * unit, ((i + 1) * unit).clamp(0, ws.length));

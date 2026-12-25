@@ -33,7 +33,7 @@
    "num": 1,
    "speaker": "A",
    "tl": "Tối qua sao em không trả lời tin nhắn của anh?",
-   "rd": "또이 꽈 싸오 엠 콩 짜 러이 띤 냑 꾸어 안?",
+   "rd": "또이 꽈 싸오 엠 콩 짜 러이 띤 냔 꾸어 안?",
    "ko": "어젯밤에 왜 내 문자에 답을 안 했어요?",
    "note": "",
    "tags": [],
@@ -52,12 +52,12 @@
     [
      "tin nhắn",
      "tin nhắn",
-     "띤 냑"
+     "띤 냔"
     ]
    ],
    "emotion": "gentle",
    "tl_f": "Tối qua sao anh không trả lời tin nhắn của em?",
-   "rd_f": "또이 꽈 싸오 안 콩 짜 러이 띤 냑 꾸어 엠?"
+   "rd_f": "또이 꽈 싸오 안 콩 짜 러이 띤 냔 꾸어 엠?"
   },
   {
    "num": 2,

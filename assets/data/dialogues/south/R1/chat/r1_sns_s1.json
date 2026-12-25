@@ -27,7 +27,7 @@
    "num": 1,
    "speaker": "A",
    "tl": "Bánh mì nhìn ngon quá vậy nha.",
-   "rd": "반 미 년 응온 꽈 버이 냐.",
+   "rd": "반 미 닌 응온 꽈 버이 냐.",
    "ko": "반미 진짜 맛있어 보이네.",
    "note": "",
    "tags": [],
@@ -41,7 +41,7 @@
     [
      "nhìn",
      "nhìn",
-     "년"
+     "닌"
     ]
    ],
    "emotion": "cheerful",
@@ -186,7 +186,7 @@
    "num": 7,
    "speaker": "A",
    "tl": "Nhìn ngon ghê, muốn ăn thử quá.",
-   "rd": "년 응온 게, 무온 안 트 꽈.",
+   "rd": "닌 응온 게, 무온 안 트 꽈.",
    "ko": "진짜 맛있어 보여, 먹어보고 싶어.",
    "note": "",
    "tags": [],
@@ -195,7 +195,7 @@
     [
      "Nhìn",
      "nhìn",
-     "년"
+     "닌"
     ],
     [
      "muốn",
@@ -219,7 +219,7 @@
    "num": 8,
    "speaker": "B",
    "tl": "Ok nha, nhắn tin tui nè.",
-   "rd": "오케이 냐, 냑 띤 뚜이 네.",
+   "rd": "오케이 냐, 냔 띤 뚜이 네.",
    "ko": "알겠어, 디엠 보내.",
    "note": "",
    "tags": [],
@@ -228,7 +228,7 @@
     [
      "nhắn tin",
      "nhắn tin",
-     "냑 띤"
+     "냔 띤"
     ]
    ],
    "emotion": "cheerful",

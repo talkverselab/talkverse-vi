@@ -194,7 +194,7 @@
    "num": 6,
    "speaker": "A",
    "tl": "Ủa em, sao cả quán nhìn anh vậy?",
-   "rd": "우어 엠, 싸오 까 꽌 년 안 버이?",
+   "rd": "우어 엠, 싸오 까 꽌 닌 안 버이?",
    "ko": "어, 왜 다들 날 쳐다봐요?",
    "note": "cả quán = 가게 전체",
    "tags": [
@@ -215,12 +215,12 @@
     [
      "nhìn",
      "nhìn",
-     "년"
+     "닌"
     ]
    ],
    "emotion": "surprised",
    "tl_f": "Ủa em, sao cả quán nhìn chị vậy?",
-   "rd_f": "우어 엠, 싸오 까 꽌 년 찌 버이?",
+   "rd_f": "우어 엠, 싸오 까 꽌 닌 찌 버이?",
    "emoji": "😮"
   },
   {

@@ -32,7 +32,7 @@
    "num": 1,
    "speaker": "B",
    "tl": "Anh ơi nhìn kìa, pháo hoa sắp bắn rồi đấy!",
-   "rd": "안 어이 년 끼어, 파오 화 쌉 반 조이 더이!",
+   "rd": "안 어이 닌 끼어, 파오 화 쌉 반 조이 더이!",
    "ko": "저기 봐요, 불꽃놀이 곧 터져요!",
    "tags": [],
    "twist": false,
@@ -40,7 +40,7 @@
     [
      "nhìn",
      "nhìn",
-     "년"
+     "닌"
     ],
     [
      "pháo hoa",
@@ -60,7 +60,7 @@
    ],
    "emotion": "cheerful",
    "tl_f": "Em ơi nhìn kìa, pháo hoa sắp bắn rồi đấy!",
-   "rd_f": "엠 어이 년 끼어, 파오 화 쌉 반 조이 더이!",
+   "rd_f": "엠 어이 닌 끼어, 파오 화 쌉 반 조이 더이!",
    "emoji": "😄"
   },
   {

@@ -219,7 +219,7 @@
    "num": 8,
    "speaker": "B",
    "tl": "Đi thôi, em chỉ anh món ngon nhất quán nhé.",
-   "rd": "디 토이, 엠 찌 안 먼 응온 녓 꽌 녜.",
+   "rd": "디 토이, 엠 찌 안 몬 응온 녓 꽌 녜.",
    "ko": "어서 가자, 내가 제일 맛있는 메뉴 알려 줄게.",
    "note": "",
    "tags": [],
@@ -233,7 +233,7 @@
     [
      "món",
      "món",
-     "먼"
+     "몬"
     ],
     [
      "nhất quán",
@@ -243,7 +243,7 @@
    ],
    "emotion": "cheerful",
    "tl_f": "Đi thôi, anh chỉ em món ngon nhất quán nhé.",
-   "rd_f": "디 토이, 안 찌 엠 먼 응온 녓 꽌 녜.",
+   "rd_f": "디 토이, 안 찌 엠 몬 응온 녓 꽌 녜.",
    "emoji": "😊"
   }
  ],

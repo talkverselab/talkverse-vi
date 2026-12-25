@@ -152,7 +152,7 @@
    "num": 3,
    "speaker": "B",
    "tl": "Anh kéo màn nhìn xuống đường đi nhé.",
-   "rd": "안 깨오 만 년 쑤옹 드엉 디 녜.",
+   "rd": "안 깨오 만 닌 쑤옹 드엉 디 녜.",
    "ko": "커튼 열고 아래 좀 봐요.",
    "tags": [
     "expr:màn"
@@ -172,7 +172,7 @@
     [
      "nhìn",
      "nhìn",
-     "년"
+     "닌"
     ],
     [
      "xuống đường",
@@ -182,7 +182,7 @@
    ],
    "emotion": "teasing",
    "tl_f": "Em kéo màn nhìn xuống đường đi nhé.",
-   "rd_f": "엠 깨오 만 년 쑤옹 드엉 디 녜.",
+   "rd_f": "엠 깨오 만 닌 쑤옹 드엉 디 녜.",
    "emoji": "😜"
   },
   {

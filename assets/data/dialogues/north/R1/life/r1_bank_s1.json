@@ -85,7 +85,7 @@
    "num": 2,
    "speaker": "B",
    "tl": "Con bấm cái nút xanh chưa thế?",
-   "rd": "꼰 밤 까이 눗 싼 쯔어 테?",
+   "rd": "꼰 범 까이 눗 싼 쯔어 테?",
    "ko": "파란 버튼 눌러봤어?",
    "tags": [
     "expr:bấm"
@@ -95,7 +95,7 @@
     [
      "bấm",
      "bấm",
-     "밤"
+     "범"
     ],
     [
      "nút",
@@ -110,14 +110,14 @@
    ],
    "emotion": "cheerful",
    "tl_f": "Con bấm nút xanh chưa thế?",
-   "rd_f": "꼰 밤 눗 싼 쯔어 테?",
+   "rd_f": "꼰 범 눗 싼 쯔어 테?",
    "emoji": "😊"
   },
   {
    "num": 3,
    "speaker": "A",
    "tl": "Dạ bấm rồi. Máy hiện chữ gì thế cô?",
-   "rd": "자 밤 조이. 마이 히엔 쯔 지 테 꼬?",
+   "rd": "자 범 조이. 마이 히엔 쯔 지 테 꼬?",
    "ko": "네 눌렀어요. 화면에 뭐라고 떠요?",
    "tags": [
     "expr:bấm"
@@ -127,7 +127,7 @@
     [
      "bấm",
      "bấm",
-     "밤"
+     "범"
     ],
     [
      "Máy",
@@ -152,7 +152,7 @@
    ],
    "emotion": "stiff",
    "tl_f": "Dạ con bấm rồi. Máy hiện chữ gì thế cô?",
-   "rd_f": "자 꼰 밤 조이. 마이 히엔 쯔 지 테 꼬?"
+   "rd_f": "자 꼰 범 조이. 마이 히엔 쯔 지 테 꼬?"
   },
   {
    "num": 4,

@@ -74,7 +74,7 @@ class _Chip extends StatelessWidget {
               const SizedBox(width: 5),
               ConstrainedBox(
                 constraints: const BoxConstraints(maxWidth: 110),
-                child: Text(gloss!.split(RegExp(r'[,;·/]')).first.trim(), maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: compact ? 10 : 11, color: AppTheme.ink2)),
+                child: Text(UiLang.trWord(gloss!).split(RegExp(r'[,;·/]')).first.trim(), maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: compact ? 10 : 11, color: AppTheme.ink2)),
               ),
             ],
           ]),
@@ -106,7 +106,7 @@ Future<void> showWordSheet(BuildContext context, WordArt w) => showModalBottomSh
                 icon: const Icon(Icons.volume_up, color: AppTheme.langVi),
               ),
             ]),
-            if (w.ko.isNotEmpty) Text(w.ko, textAlign: TextAlign.center, style: const TextStyle(fontSize: 16, color: AppTheme.ink2, fontWeight: FontWeight.w700)),
+            if (w.ko.isNotEmpty) Text(UiLang.trWord(w.ko), textAlign: TextAlign.center, style: const TextStyle(fontSize: 16, color: AppTheme.ink2, fontWeight: FontWeight.w700)),
             const SizedBox(height: 6),
             Text(AppPrefs.label, style: const TextStyle(fontSize: 11, color: AppTheme.muted)),
           ]),

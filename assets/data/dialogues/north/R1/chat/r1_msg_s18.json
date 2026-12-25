@@ -80,7 +80,7 @@
    "num": 3,
    "speaker": "A",
    "tl": "Dám chứ, cho nên anh nhắn đấy.",
-   "rd": "잠 쯔, 쪼 넨 안 냑 더이.",
+   "rd": "잠 쯔, 쪼 넨 안 냔 더이.",
    "ko": "물론이지, 그래서 연락한 거야.",
    "note": "",
    "tags": [],
@@ -99,12 +99,12 @@
     [
      "nhắn",
      "nhắn",
-     "냑"
+     "냔"
     ]
    ],
    "emotion": "gentle",
    "tl_f": "Dám chứ, cho nên em nhắn đấy.",
-   "rd_f": "잠 쯔, 쪼 넨 엠 냑 더이.",
+   "rd_f": "잠 쯔, 쪼 넨 엠 냔 더이.",
    "emoji": "😌"
   },
   {

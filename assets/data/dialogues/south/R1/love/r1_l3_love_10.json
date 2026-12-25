@@ -221,7 +221,7 @@
    "num": 6,
    "speaker": "A",
    "tl": "Vậy mỗi lần nhìn lên là em nhớ tới anh hả?",
-   "rd": "버이 모이 런 년 렌 라 엠 녀 떠이 안 하?",
+   "rd": "버이 모이 런 닌 렌 라 엠 녀 떠이 안 하?",
    "ko": "그럼 올려다볼 때마다 제 생각을 하는 거예요?",
    "note": "",
    "tags": [],
@@ -240,7 +240,7 @@
     [
      "nhìn",
      "nhìn",
-     "년"
+     "닌"
     ],
     [
      "nhớ",
@@ -250,14 +250,14 @@
    ],
    "emotion": "gentle",
    "tl_f": "Vậy mỗi lần nhìn lên là anh nhớ tới em hả?",
-   "rd_f": "버이 모이 런 년 렌 라 안 녀 떠이 엠 하?",
+   "rd_f": "버이 모이 런 닌 렌 라 안 녀 떠이 엠 하?",
    "emoji": "😌"
   },
   {
    "num": 7,
    "speaker": "B",
    "tl": "Ừ. Cho dù anh ở xa, mình vẫn nhìn chung một bầu trời mà.",
-   "rd": "으. 쪼 유 안 어 싸, 민 번 년 쭝 못 버우 쩌이 마.",
+   "rd": "으. 쪼 유 안 어 싸, 민 번 닌 쭝 못 버우 쩌이 마.",
    "ko": "네. 멀리 계셔도 우리는 같은 하늘을 보고 있잖아요.",
    "note": "",
    "tags": [],
@@ -281,7 +281,7 @@
     [
      "nhìn chung",
      "nhìn chung",
-     "년 쭝"
+     "닌 쭝"
     ],
     [
      "bầu",
@@ -291,7 +291,7 @@
    ],
    "emotion": "gentle",
    "tl_f": "Ừ. Cho dù em ở xa, mình vẫn nhìn chung một bầu trời mà.",
-   "rd_f": "으. 쪼 유 엠 어 싸, 민 번 년 쭝 못 버우 쩌이 마.",
+   "rd_f": "으. 쪼 유 엠 어 싸, 민 번 닌 쭝 못 버우 쩌이 마.",
    "emoji": "😌"
   },
   {
@@ -388,7 +388,7 @@
    "num": 10,
    "speaker": "A",
    "tl": "Anh cũng vậy. Hiện tại anh chưa hứa được nhiều, nhưng anh thề là sẽ quay lại.",
-   "rd": "안 꿍 버이. 히엔 따이 안 쯔어 흐어 득 니에우, 니응 안 테 라 쌔 꽈이 라이.",
+   "rd": "안 꿍 버이. 히엔 따이 안 쯔어 흐어 득 니에우, 니응 안 테 라 쎄 꽈이 라이.",
    "ko": "저도 그래요. 지금은 많은 걸 약속할 수 없지만 꼭 돌아오겠다고 맹세해요.",
    "note": "",
    "tags": [],
@@ -427,7 +427,7 @@
    ],
    "emotion": "gentle",
    "tl_f": "Em cũng vậy. Hiện tại em chưa hứa được nhiều, nhưng em thề là sẽ quay lại.",
-   "rd_f": "엠 꿍 버이. 히엔 따이 엠 쯔어 흐어 득 니에우, 니응 엠 테 라 쌔 꽈이 라이."
+   "rd_f": "엠 꿍 버이. 히엔 따이 엠 쯔어 흐어 득 니에우, 니응 엠 테 라 쎄 꽈이 라이."
   },
   {
    "num": 11,
@@ -608,7 +608,7 @@
    "num": 16,
    "speaker": "A",
    "tl": "Xin lỗi em. Tình yêu mà, ai cũng có lúc hơi khờ. Tết anh đền cho em gấp đôi nha!",
-   "rd": "씬 로이 엠. 띤 이에우 마, 아이 꿍 꼬 룩 허이 커. 뗏 안 덴 쪼 엠 갑 도이 냐!",
+   "rd": "씬 로이 엠. 띤 이에우 마, 아이 꿍 꼬 룩 허이 커. 뗏 안 덴 쪼 엠 겁 도이 냐!",
    "ko": "미안해요. 사랑이잖아요, 누구나 조금 바보 같을 때가 있죠. 설에 두 배로 갚을게요!",
    "note": "",
    "tags": [],
@@ -652,7 +652,7 @@
     [
      "gấp",
      "gấp",
-     "갑"
+     "겁"
     ],
     [
      "đôi",
@@ -662,7 +662,7 @@
    ],
    "emotion": "cheerful",
    "tl_f": "Xin lỗi anh. Tình yêu mà, ai cũng có lúc hơi khờ. Tết em đền cho anh gấp đôi nha!",
-   "rd_f": "씬 로이 안. 띤 이에우 마, 아이 꿍 꼬 룩 허이 커. 뗏 엠 덴 쪼 안 갑 도이 냐!",
+   "rd_f": "씬 로이 안. 띤 이에우 마, 아이 꿍 꼬 룩 허이 커. 뗏 엠 덴 쪼 안 겁 도이 냐!",
    "emoji": "😄"
   }
  ],

@@ -602,7 +602,7 @@ class _ToneRoundScreenState extends State<ToneRoundScreen> {
         ),
       ),
       Center(child: Text(w.rd, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: AppTheme.accentInk))),
-      Center(child: Text(w.ko, style: const TextStyle(fontSize: 13, color: AppTheme.ink2))),
+      Center(child: Text(UiLang.trWord(w.ko), style: const TextStyle(fontSize: 13, color: AppTheme.ink2))),
       if (note != null)
         Padding(
           padding: const EdgeInsets.only(top: 6),
