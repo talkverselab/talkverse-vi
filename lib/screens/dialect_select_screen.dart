@@ -3,6 +3,7 @@ import '../core/tr_text.dart';
 
 import '../core/app_prefs.dart';
 import '../core/theme.dart';
+import '../core/embed_env.dart';
 import '../widgets/dream_sky.dart';
 import 'home_shell_screen.dart';
 import 'ui_lang_select_screen.dart';
@@ -152,6 +153,7 @@ class _RegionCard extends StatelessWidget {
               isSouth
                   ? 'assets/images/dialect_hcmc.jpg'
                   : 'assets/images/dialect_hanoi.jpg',
+              package: assetPackage, // 통합 앱에서는 패키지 안의 그림(없으면 옛 스카이라인이 나왔다)
               fit: BoxFit.cover,
               alignment: const Alignment(0.3, 1),
               errorBuilder: (_, _, _) =>

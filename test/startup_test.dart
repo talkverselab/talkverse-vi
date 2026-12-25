@@ -57,6 +57,31 @@ void main() {
     });
   }
 
+  test('기기 상태를 읽는 중에 서버 확인을 시작해도 건너뛰지 않는다', () async {
+    var asked = 0;
+    final s = ScriptSync.forTest(dir: dir, baseline: {'rev': 1, 'files': {}}, fetch: (_) async {
+      asked++;
+      return json.encode({'rev': 1, 'files': {}});
+    });
+    File('${dir.path}/state.json').writeAsStringSync(json.encode({'rev': 5, 'files': {}, 'removed': []}));
+    final first = s.init(); // 아직 읽는 중
+    await s.init();
+    expect(s.rev, 5); // 두 번째 호출도 다 읽힌 뒤에 돌아온다
+    await first;
+    await s.refresh();
+    expect(asked, 1);
+  });
+
+  test('앱 안 그림은 모두 통합 앱 경로를 쓴다', () {
+    for (final f in Directory('lib').listSync(recursive: true).whereType<File>().where((f) => f.path.endsWith('.dart'))) {
+      final s = f.readAsStringSync();
+      for (final m in RegExp(r'Image\.asset\(|AssetImage\(').allMatches(s)) {
+        final call = s.substring(m.start, (m.start + 420).clamp(0, s.length));
+        expect(call.contains('package: assetPackage') || call.contains('assetPath('), isTrue, reason: '${f.path}: $call');
+      }
+    }
+  });
+
   test('늦게 온 새 원고 — 떠 있는 목록에 알리고 번역도 다시 읽는다', () async {
     const text = '{"s":{"늦게 온 말":"late words"}}';
     final sha = sha1.convert(utf8.encode(text)).toString().substring(0, 12);
