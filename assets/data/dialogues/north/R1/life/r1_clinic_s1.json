@@ -14,7 +14,7 @@
  "scene": "동네 의원. 내가 성조를 틀려 엉뚱한 곳이 아프다고 말한다",
  "speakers": {
   "A": "{name}",
-  "B": "chị(의원 간호사)"
+  "B": "chị(의원 간호사 투)"
  },
  "register": "polite",
  "twist": 5,

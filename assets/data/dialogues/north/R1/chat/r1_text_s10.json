@@ -14,7 +14,7 @@
  "scene": "문자. 친구가 원하는 게 비싼 거였는데 내가 이미 샀음",
  "speakers": {
   "A": "{name}",
-  "B": "문자하는 친구"
+  "B": "문자하는 친구 옌"
  },
  "register": "casual",
  "twist": 7,
@@ -249,7 +249,7 @@
  "cliff": "L2",
  "speakers_f": {
   "A": "{name}",
-  "B": "문자하는 친구(남자)"
+  "B": "문자하는 친구 끄엉"
  },
  "b_gender_f": "male",
  "scene_temp": {

@@ -14,7 +14,7 @@
  "scene": "문자. 사고 싶은 게 비싸서 포기 — 사 주겠다고 하자 사실 그렇게 마음에 들진 않았다고 한다",
  "speakers": {
   "A": "{name}",
-  "B": "문자하는 친구"
+  "B": "문자하는 친구 옌"
  },
  "register": "casual",
  "twist": 7,
@@ -234,7 +234,7 @@
  "cliff": "L1",
  "speakers_f": {
   "A": "{name}",
-  "B": "문자하는 친구(남자)"
+  "B": "문자하는 친구 끄엉"
  },
  "b_gender_f": "male",
  "scene_temp": {

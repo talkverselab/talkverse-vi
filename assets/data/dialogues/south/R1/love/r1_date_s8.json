@@ -15,7 +15,7 @@
  "scene": "누가 먼저 사과하는지 실랑이하다 그녀가 간식을 들고 와서 화해",
  "speakers": {
   "A": "{name}",
-  "B": "em(베트남 여자)"
+  "B": "em(베트남 여자 응옥)"
  },
  "register": "casual",
  "twist": 0,
@@ -377,7 +377,7 @@
  "cliff": "L2",
  "speakers_f": {
   "A": "{name}",
-  "B": "em(베트남 여자)(남자)"
+  "B": "anh(베트남 남자 롱)"
  },
  "b_gender_f": "male",
  "written_by": "x"

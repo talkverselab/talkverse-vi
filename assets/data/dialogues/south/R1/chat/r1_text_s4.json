@@ -14,7 +14,7 @@
  "scene": "문자. 추천한 드라마가 로맨스라 분위기가 설렘",
  "speakers": {
   "A": "{name}",
-  "B": "문자하는 친구"
+  "B": "문자하는 친구 프엉"
  },
  "register": "casual",
  "twist": 7,
@@ -187,7 +187,7 @@
  "cliff": "L1",
  "speakers_f": {
   "A": "{name}",
-  "B": "문자하는 친구(남자)"
+  "B": "문자하는 친구 바오"
  },
  "b_gender_f": "male",
  "scene_temp": {

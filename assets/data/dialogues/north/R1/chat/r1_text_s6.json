@@ -14,7 +14,7 @@
  "scene": "문자. 내가 추천한 메뉴가 너무 매워서 친구가 물을 계속 마시게 됨",
  "speakers": {
   "A": "{name}",
-  "B": "문자하는 친구"
+  "B": "문자하는 친구 하"
  },
  "register": "casual",
  "twist": 7,
@@ -241,7 +241,7 @@
  "cliff": "L4",
  "speakers_f": {
   "A": "{name}",
-  "B": "문자하는 친구(남자)"
+  "B": "문자하는 친구 후이"
  },
  "b_gender_f": "male",
  "scene_temp": {

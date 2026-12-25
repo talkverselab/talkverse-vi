@@ -14,7 +14,7 @@
  "scene": "잊어버린 척하다가 주머니에서 작은 선물을 꺼내며 심쿵",
  "speakers": {
   "A": "{name}",
-  "B": "em(베트남 여자)"
+  "B": "em(베트남 여자 짱)"
  },
  "register": "casual",
  "twist": 0,
@@ -401,7 +401,7 @@
  "cliff": "L2",
  "speakers_f": {
   "A": "{name}",
-  "B": "em(베트남 여자)(남자)"
+  "B": "anh(베트남 남자 호앙)"
  },
  "b_gender_f": "male",
  "written_by": "x"

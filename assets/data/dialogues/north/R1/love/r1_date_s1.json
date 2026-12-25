@@ -15,7 +15,7 @@
  "scene": "남자가 계속 연습한 칭찬을 그대로 해서 여자가 눈치채고 놀림",
  "speakers": {
   "A": "{name}",
-  "B": "em(베트남 여자)"
+  "B": "em(베트남 여자 하)"
  },
  "register": "casual",
  "twist": 0,
@@ -365,7 +365,7 @@
  "cliff": "L2",
  "speakers_f": {
   "A": "{name}",
-  "B": "em(베트남 여자)(남자)"
+  "B": "anh(베트남 남자 후이)"
  },
  "b_gender_f": "male",
  "written_by": "x"

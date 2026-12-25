@@ -14,7 +14,7 @@
  "scene": "떠나기 전날 인사. 함께 나오는 사람은 정이 든 사람.",
  "speakers": {
   "A": "{name}",
-  "B": "정이 든 사람"
+  "B": "정이 든 사람 하"
  },
  "register": "casual",
  "twist": 12,
@@ -375,7 +375,7 @@
  "written_by": "c",
  "speakers_f": {
   "A": "{name}",
-  "B": "정이 든 사람(남자)"
+  "B": "정이 든 사람 후이"
  },
  "b_gender_f": "male"
 }

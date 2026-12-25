@@ -14,7 +14,7 @@
  "scene": "문자. 가려던 카페가 닫혀서 다른 곳으로 바꿈, 칭찬에 부끄러워함",
  "speakers": {
   "A": "{name}",
-  "B": "문자하는 친구"
+  "B": "문자하는 친구 하"
  },
  "register": "casual",
  "twist": 7,
@@ -251,7 +251,7 @@
  "cliff": "L2",
  "speakers_f": {
   "A": "{name}",
-  "B": "문자하는 친구(남자)"
+  "B": "문자하는 친구 후이"
  },
  "b_gender_f": "male",
  "scene_temp": {

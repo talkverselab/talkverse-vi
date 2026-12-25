@@ -15,7 +15,7 @@
  "scene": "채팅. 요리 기계가 고장 나서 채소가 다 타 버렸다.",
  "speakers": {
   "A": "{name}",
-  "B": "채팅 상대"
+  "B": "채팅 상대 하"
  },
  "register": "casual",
  "twist": 0,
@@ -265,7 +265,7 @@
  "cliff": "L1",
  "speakers_f": {
   "A": "{name}",
-  "B": "채팅 상대(남자)"
+  "B": "채팅 상대 롱"
  },
  "b_gender_f": "male",
  "written_by": "x",

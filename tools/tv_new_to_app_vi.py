@@ -11,7 +11,7 @@ import finalize_vi as F  # noqa: E402
 from add_lemmas_vi import lemmas_of  # noqa: E402
 from tv_rewrite_apply_vi import READ as READ0, emoji_tools  # noqa: E402
 
-READ = {**READ0, 'a': '아', 'bin': '빈', 'bát': '밧', 'bọ': '보', 'cân': '껀', 'giời': '여이', 'muỗi': '무오이'}
+READ = {**READ0, 'nhỉ': '니', 'a': '아', 'bin': '빈', 'bát': '밧', 'bọ': '보', 'cân': '껀', 'giời': '여이', 'muỗi': '무오이'}
 MALE = {'tv_06': {'C': False, 'D': True}}  # 셋째·넷째 화자의 성별(목소리 고르기)
 
 

@@ -15,7 +15,7 @@
  "scene": "문자. 추천한 영화가 무서워서 친구가 중간에 꺼버림",
  "speakers": {
   "A": "{name}",
-  "B": "문자하는 친구"
+  "B": "문자하는 친구 응옥"
  },
  "register": "casual",
  "twist": 7,
@@ -211,7 +211,7 @@
  "cliff": "L1",
  "speakers_f": {
   "A": "{name}",
-  "B": "문자하는 친구(남자)"
+  "B": "문자하는 친구 롱"
  },
  "b_gender_f": "male",
  "scene_temp": {

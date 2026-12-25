@@ -14,7 +14,7 @@
  "scene": "먹여 주다가 그가 사레들려 웃고, 그녀가 닦아 주며 심쿵",
  "speakers": {
   "A": "{name}",
-  "B": "em(베트남 여자)"
+  "B": "em(베트남 여자 옌)"
  },
  "register": "casual",
  "twist": 0,
@@ -389,7 +389,7 @@
  "cliff": "L2",
  "speakers_f": {
   "A": "{name}",
-  "B": "em(베트남 여자)(남자)"
+  "B": "anh(베트남 남자 끄엉)"
  },
  "b_gender_f": "male",
  "written_by": "x"

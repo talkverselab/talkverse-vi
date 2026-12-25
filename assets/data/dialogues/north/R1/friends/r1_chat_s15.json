@@ -14,7 +14,7 @@
  "scene": "채팅. 내가 10만 동을 100만 동으로 잘못 보내고, 친구는 벌써 반 전체 전골을 시켰다",
  "speakers": {
   "A": "{name}",
-  "B": "ông(베트남 친구)"
+  "B": "ông(베트남 친구 후이)"
  },
  "register": "polite",
  "twist": 6,
@@ -300,7 +300,7 @@
  ],
  "speakers_f": {
   "A": "{name}",
-  "B": "bà(베트남 친구)"
+  "B": "bà(베트남 친구 옌)"
  },
  "b_gender_f": "female",
  "f_written": true,

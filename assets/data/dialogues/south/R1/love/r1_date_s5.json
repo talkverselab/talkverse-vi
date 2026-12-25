@@ -15,7 +15,7 @@
  "scene": "영화가 별로였는데 둘이 서로 어깨에 기대서 시간이 빨리 감",
  "speakers": {
   "A": "{name}",
-  "B": "em(베트남 여자)"
+  "B": "em(베트남 여자 옌)"
  },
  "register": "casual",
  "twist": 0,
@@ -258,7 +258,7 @@
  "cliff": "L2",
  "speakers_f": {
   "A": "{name}",
-  "B": "em(베트남 여자)(남자)"
+  "B": "anh(베트남 남자 끄엉)"
  },
  "b_gender_f": "male",
  "written_by": "x"

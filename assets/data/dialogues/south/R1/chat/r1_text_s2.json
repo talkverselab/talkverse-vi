@@ -14,7 +14,7 @@
  "scene": "문자. 보낸 사진이 매운 음식이라 내가 당황",
  "speakers": {
   "A": "{name}",
-  "B": "문자하는 친구"
+  "B": "문자하는 친구 짱"
  },
  "register": "casual",
  "twist": 7,
@@ -241,7 +241,7 @@
  "cliff": "L2",
  "speakers_f": {
   "A": "{name}",
-  "B": "문자하는 친구(남자)"
+  "B": "문자하는 친구 호앙"
  },
  "b_gender_f": "male",
  "scene_temp": {

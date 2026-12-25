@@ -14,7 +14,7 @@
  "scene": "문자 답이 늦은 까닭. 함께 나오는 사람은 좋아하는 사람.",
  "speakers": {
   "A": "{name}",
-  "B": "좋아하는 사람"
+  "B": "좋아하는 사람 짱"
  },
  "register": "casual",
  "twist": 16,
@@ -705,7 +705,7 @@
  "written_by": "c",
  "speakers_f": {
   "A": "{name}",
-  "B": "좋아하는 사람(남자)"
+  "B": "좋아하는 사람 호앙"
  },
  "b_gender_f": "male"
 }

@@ -14,7 +14,7 @@
  "scene": "공원. 그녀가 강아지 산책을 핑계로 매일 같은 시간에 나온다는 걸 내가 알게 된다",
  "speakers": {
   "A": "{name}",
-  "B": "em(여자 주인공)"
+  "B": "em(여자 주인공 옌)"
  },
  "register": "polite",
  "twist": 7,
@@ -266,7 +266,7 @@
  "b_gender": "female",
  "speakers_f": {
   "A": "{name}",
-  "B": "anh(남자 주인공)"
+  "B": "anh(남자 주인공 끄엉)"
  },
  "scene_f": "공원. 그가 강아지 산책을 핑계로 매일 같은 시간에 나온다는 걸 내가 알게 된다",
  "b_gender_f": "male",

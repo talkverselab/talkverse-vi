@@ -15,7 +15,7 @@
  "scene": "채팅. 둘 다 잠 못 들어서 채팅 중인 걸 알게 됨",
  "speakers": {
   "A": "{name}",
-  "B": "채팅 상대"
+  "B": "채팅 상대 옌"
  },
  "register": "casual",
  "twist": 0,
@@ -255,7 +255,7 @@
  "cliff": "L1",
  "speakers_f": {
   "A": "{name}",
-  "B": "채팅 상대(남자)"
+  "B": "채팅 상대 호앙"
  },
  "b_gender_f": "male",
  "written_by": "x"

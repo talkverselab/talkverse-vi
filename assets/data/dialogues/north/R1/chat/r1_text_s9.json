@@ -14,7 +14,7 @@
  "scene": "문자. 내가 틀린 단어를 써서 친구가 웃으며 고쳐줌",
  "speakers": {
   "A": "{name}",
-  "B": "문자하는 친구"
+  "B": "문자하는 친구 프엉"
  },
  "register": "casual",
  "twist": 7,
@@ -257,7 +257,7 @@
  "cliff": "L1",
  "speakers_f": {
   "A": "{name}",
-  "B": "문자하는 친구(남자)"
+  "B": "문자하는 친구 바오"
  },
  "b_gender_f": "male",
  "free": true,

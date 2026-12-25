@@ -14,7 +14,7 @@
  "scene": "문자. 비가 와서 집에 있기로 했는데, 파스타를 해 준다는 말에 바로 택시를 잡는다",
  "speakers": {
   "A": "{name}",
-  "B": "문자하는 친구"
+  "B": "문자하는 친구 응옥"
  },
  "register": "casual",
  "twist": 7,
@@ -218,7 +218,7 @@
  "cliff": "L2",
  "speakers_f": {
   "A": "{name}",
-  "B": "문자하는 친구(남자)"
+  "B": "문자하는 친구 롱"
  },
  "b_gender_f": "male",
  "scene_temp": {

@@ -15,7 +15,7 @@
  "scene": "채팅. 생일인 줄 알고 준비했는데 강아지 생일이었다.",
  "speakers": {
   "A": "{name}",
-  "B": "채팅 상대"
+  "B": "채팅 상대 프엉"
  },
  "register": "casual",
  "twist": 0,
@@ -254,7 +254,7 @@
  "cliff": "L1",
  "speakers_f": {
   "A": "{name}",
-  "B": "채팅 상대(남자)"
+  "B": "채팅 상대 후이"
  },
  "b_gender_f": "male",
  "written_by": "x",

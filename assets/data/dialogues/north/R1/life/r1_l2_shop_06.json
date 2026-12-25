@@ -14,7 +14,7 @@
  "scene": "카페 주문이 바뀜. 함께 나오는 사람은 카페 점원.",
  "speakers": {
   "A": "{name}",
-  "B": "카페 점원"
+  "B": "카페 점원 투"
  },
  "register": "polite",
  "twist": 12,

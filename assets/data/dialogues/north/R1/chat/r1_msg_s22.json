@@ -14,7 +14,7 @@
  "scene": "채팅. 둘 다 야식으로 치킨 먹고 있던 중",
  "speakers": {
   "A": "{name}",
-  "B": "채팅 상대"
+  "B": "채팅 상대 짱"
  },
  "register": "casual",
  "twist": 0,
@@ -238,7 +238,7 @@
  "cliff": "L1",
  "speakers_f": {
   "A": "{name}",
-  "B": "채팅 상대(남자)"
+  "B": "채팅 상대 바오"
  },
  "b_gender_f": "male",
  "written_by": "x"

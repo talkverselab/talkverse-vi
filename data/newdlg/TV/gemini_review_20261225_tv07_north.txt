@@ -1,0 +1,14 @@
+<!-- Gemini 모델: 모드 선택 도구 열기, 현재 자동 모드 모드 사용 중 Gemini
+자동 모드 -->
+1. 8~12번 자연스러움 및 9번 말장난 검토
+9번: A: Thế… Minh ơi, mình với bạn là bạn bè rồi nhỉ! — bạn이 두 번 겹치면 말장난보다는 문장이 덜 다듬어진 느낌이라, 「친구」 뜻으로 bạn bè를 쓰거나 làm bạn으로 풀어주는 쪽이 하노이 구어에서 자연스럽습니다.
+12번: B: Mình tháng một. Lớn hơn tận mười một tháng đấy. Gọi lại "anh" đi! — Gọi "anh" lại đi!보다 Gọi lại "anh" đi!가 어순상 더 자연스럽습니다.
+2. 앞뒤 호칭 연결 및 15·16번 반전
+8번에서 mình–bạn으로 정리한 뒤 9~12번이 mình–bạn을 유지하므로 15번의 anh Minh 농담과 16번의 mình bằng tuổi mà! 반전은 그대로 통합니다.
+3. 8번 설명 검토
+8번 설명은 mình–bạn의 무난함과 북부 친한 사이 tớ–cậu 대조가 맞지만, 앞 대사(1·3·4·5·6번)가 이미 mình–bạn과 em/anh를 섞어 쓰고 있어 입문(A1) 기준으로는 2·4·6번 호칭 통일도 함께 점검하는 편이 좋습니다.
+B: Đừng gọi "anh" nữa. Bằng tuổi thì nói "mình" với "bạn" thôi.
+A: Thế… Minh ơi, mình với bạn là bạn bè rồi nhỉ!
+B: Ừ! Mà khoan đã, bạn sinh tháng mấy?
+A: Mình sinh tháng mười hai.
+B: Mình tháng một. Lớn hơn tận mười một tháng đấy. Gọi lại "anh" đi!

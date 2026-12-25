@@ -14,7 +14,7 @@
  "scene": "영상 지연 때문에 웃기다가 “보고 싶다”며 심쿵",
  "speakers": {
   "A": "{name}",
-  "B": "em(베트남 여자)"
+  "B": "em(베트남 여자 프엉)"
  },
  "register": "casual",
  "twist": 0,
@@ -406,7 +406,7 @@
  "cliff": "L2",
  "speakers_f": {
   "A": "{name}",
-  "B": "em(베트남 여자)(남자)"
+  "B": "anh(베트남 남자 바오)"
  },
  "b_gender_f": "male",
  "written_by": "x"

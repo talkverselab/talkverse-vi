@@ -1,0 +1,456 @@
+{
+ "id": "tv_07",
+ "region": "R1",
+ "variant": "south",
+ "place": "",
+ "purpose": [
+  "essential"
+ ],
+ "domain": [
+  "essential"
+ ],
+ "title": "나이 묻기 · 하루만 빨라도 형",
+ "emoji": "🎂",
+ "scene": "카페에서 열린 언어 교환 모임. 처음 만난 민이 인사하자마자 나이를 묻는다. 동갑인 것을 알고 말을 놓았는데, 민이 태어난 달까지 따지기 시작한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "anh → bạn(모임에서 처음 만난 민)"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [],
+ "b_gender": "male",
+ "f_written": true,
+ "cliff": "L1",
+ "series": "토크버스 필수 회화",
+ "free": true,
+ "written_by": "fable+gemini-1221",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Chào anh. Em tên là {name}.",
+   "rd": "짜오 안. 엠 뗀 라 {name}.",
+   "ko": "안녕하세요. 저는 {name}입니다.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Chào",
+     "chào",
+     "짜오"
+    ],
+    [
+     "tên",
+     "tên",
+     "뗀"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Chào bạn, mình tên Minh. Mà bạn bao nhiêu tuổi rồi?",
+   "rd": "짜오 반, 민 뗀 민. 마 반 바오 니에우 뚜오이 로이?",
+   "ko": "안녕하세요, 저는 민이에요. 그런데 나이가 어떻게 돼요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Chào",
+     "chào",
+     "짜오"
+    ],
+    [
+     "tên",
+     "tên",
+     "뗀"
+    ],
+    [
+     "bao nhiêu",
+     "bao nhiêu",
+     "바오 니에우"
+    ],
+    [
+     "tuổi",
+     "tuổi",
+     "뚜오이"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ, em hai mươi bảy tuổi. Còn anh?",
+   "rd": "야, 엠 하이 므어이 바이 뚜오이. 꼰 안?",
+   "ko": "저는 스물일곱 살이에요. 그쪽은요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "mươi",
+     "mươi",
+     "므어이"
+    ],
+    [
+     "tuổi",
+     "tuổi",
+     "뚜오이"
+    ],
+    [
+     "Còn",
+     "còn",
+     "꼰"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Ủa, mình cũng hai mươi bảy! Bạn sinh năm mấy?",
+   "rd": "우어, 민 꿍 하이 므어이 바이! 반 씬 남 머이?",
+   "ko": "어, 저도 스물일곱이에요! 몇 년생이에요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "mươi",
+     "mươi",
+     "므어이"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Em sinh năm chín chín.",
+   "rd": "엠 씬 남 찐 찐.",
+   "ko": "저는 구십구 년생이에요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Mình cũng chín chín nè! Vậy là bằng tuổi rồi!",
+   "rd": "민 꿍 찐 찐 네! 버이 라 방 뚜오이 로이!",
+   "ko": "저도 구십구 년생이에요! 그럼 우리는 동갑이네요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "bằng",
+     "bằng",
+     "방"
+    ],
+    [
+     "tuổi",
+     "tuổi",
+     "뚜오이"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Bằng tuổi hả? Vậy em gọi anh là gì?",
+   "rd": "방 뚜오이 하? 버이 엠 고이 안 라 이?",
+   "ko": "동갑이라고요? 그럼 제가 뭐라고 불러야 해요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Bằng",
+     "bằng",
+     "방"
+    ],
+    [
+     "tuổi",
+     "tuổi",
+     "뚜오이"
+    ],
+    [
+     "gọi",
+     "gọi",
+     "고이"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Đừng gọi \"anh\" nữa. Bằng tuổi thì nói \"mình\" với \"bạn\" thôi.",
+   "rd": "등 고이 \"안\" 느어. 방 뚜오이 티 노이 \"민\" 버이 \"반\" 토이.",
+   "ko": "이제 「형」이라고 부르지 마. 동갑끼리는 그냥 「나」, 「너」라고 해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "gọi",
+     "gọi",
+     "고이"
+    ],
+    [
+     "Bằng",
+     "bằng",
+     "방"
+    ],
+    [
+     "tuổi",
+     "tuổi",
+     "뚜오이"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ]
+   ],
+   "ko_f": "이제 「오빠」라고 부르지 마. 동갑끼리는 그냥 「나」, 「너」라고 해."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Vậy… Minh ơi, mình với bạn là bạn rồi ha!",
+   "rd": "버이… 민 어이, 민 버이 반 라 반 로이 하!",
+   "ko": "그럼… 민, 나랑 너는 이제 친구네!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "cheerful",
+   "lemmas": [],
+   "emoji": "😊"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Ừ! Mà khoan, bạn sinh tháng mấy?",
+   "rd": "으! 마 코안, 반 씬 탕 머이?",
+   "ko": "응! 그런데 잠깐, 너는 몇 월에 태어났어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "tháng",
+     "tháng",
+     "탕"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Mình sinh tháng mười hai.",
+   "rd": "민 씬 탕 므어이 하이.",
+   "ko": "나는 십이월에 태어났어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "tháng",
+     "tháng",
+     "탕"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Mình tháng một. Lớn hơn tới mười một tháng lận đó. Gọi \"anh\" lại đi!",
+   "rd": "민 탕 못. 런 헌 떠이 므어이 못 탕 런 도. 고이 \"안\" 라이 디!",
+   "ko": "나는 일월이야. 내가 열한 달이나 빠르네. 다시 「형」이라고 불러!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "tháng",
+     "tháng",
+     "탕"
+    ],
+    [
+     "Lớn",
+     "lớn",
+     "런"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ],
+    [
+     "tháng",
+     "tháng",
+     "탕"
+    ],
+    [
+     "lận",
+     "lận",
+     "런"
+    ],
+    [
+     "Gọi",
+     "gọi",
+     "고이"
+    ]
+   ],
+   "ko_f": "나는 일월이야. 내가 열한 달이나 빠르네. 다시 「오빠」라고 불러!"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Hả? Mới nói đừng gọi mà!",
+   "rd": "하? 머이 노이 등 고이 마!",
+   "ko": "뭐? 방금 부르지 말라고 했잖아!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "gọi",
+     "gọi",
+     "고이"
+    ]
+   ],
+   "emoji": "😮"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Lớn hơn một ngày cũng là anh.",
+   "rd": "런 헌 못 응아이 꿍 라 안.",
+   "ko": "하루만 빨라도 형이야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Lớn",
+     "lớn",
+     "런"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ],
+    [
+     "ngày",
+     "ngày",
+     "응아이"
+    ]
+   ],
+   "ko_f": "하루만 빨라도 오빠야."
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "Dạ được, anh Minh. Anh lớn thì anh trả tiền cà phê nha!",
+   "rd": "야 득, 안 민. 안 런 티 안 짜 띠엔 까 페 냐!",
+   "ko": "네, 알겠어요, 민 형. 형이 나이가 많으니까 커피값은 형이 내세요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "lớn",
+     "lớn",
+     "런"
+    ],
+    [
+     "trả",
+     "trả",
+     "짜"
+    ],
+    [
+     "tiền",
+     "tiền",
+     "띠엔"
+    ],
+    [
+     "cà phê",
+     "cà phê",
+     "까 페"
+    ]
+   ],
+   "ko_f": "네, 알겠어요, 민 오빠. 오빠가 나이가 많으니까 커피값은 오빠가 내세요!",
+   "emoji": "😜"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "tl": "…Thôi thôi, mình bằng tuổi mà!",
+   "rd": "…토이 토이, 민 방 뚜오이 마!",
+   "ko": "…아니야, 아니야, 우리는 동갑이잖아!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "bằng",
+     "bằng",
+     "방"
+    ],
+    [
+     "tuổi",
+     "tuổi",
+     "뚜오이"
+    ]
+   ],
+   "emoji": "😟"
+  }
+ ]
+}

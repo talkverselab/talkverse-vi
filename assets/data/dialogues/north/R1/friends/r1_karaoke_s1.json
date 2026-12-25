@@ -14,7 +14,7 @@
  "scene": "노래방. 내가 베트남어 노래를 크게 부르자 경비 아저씨가 달려와서 같이 부르겠다고 한다",
  "speakers": {
   "A": "{name}",
-  "B": "ông(베트남 친구)"
+  "B": "ông(베트남 친구 후이)"
  },
  "register": "polite",
  "twist": 5,
@@ -268,7 +268,7 @@
  ],
  "speakers_f": {
   "A": "{name}",
-  "B": "bà(베트남 친구)"
+  "B": "bà(베트남 친구 옌)"
  },
  "b_gender_f": "female",
  "f_written": true,

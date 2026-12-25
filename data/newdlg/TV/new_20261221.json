@@ -18,7 +18,7 @@
   "speakers": {
    "A": "{name}",
    "B": "em(민박집 딸 비)",
-   "C": "cô(비의 어머니)",
+   "C": "cô(비의 어머니 흐엉)",
    "D": "bé(비의 어린 조카 빈)"
   },
   "b_gender": "female",
@@ -282,17 +282,17 @@
     "num": 8,
     "speaker": "B",
     "south": "Đừng gọi \"anh\" nữa. Bằng tuổi thì nói \"mình\" với \"bạn\" thôi.",
-    "north": "Đừng gọi \"anh\" nữa. Bằng tuổi thì nói \"tớ\" với \"cậu\" thôi.",
+    "north": "Đừng gọi \"anh\" nữa. Bằng tuổi thì nói \"mình\" với \"bạn\" thôi.",
     "ko": "이제 「형」이라고 부르지 마. 동갑끼리는 그냥 「나」, 「너」라고 해.",
     "ko_f": "이제 「오빠」라고 부르지 마. 동갑끼리는 그냥 「나」, 「너」라고 해.",
-    "note": "동갑 친구끼리는 남부에서는 mình(나)·bạn(너), 북부에서는 tớ(나)·cậu(너)를 씁니다. 나이를 아는 순간 호칭이 바뀝니다.",
+    "note": "동갑끼리는 mình(나)·bạn(너)을 쓰면 어디서나 무난합니다. 북부에서 아주 친한 또래끼리는 tớ(나)·cậu(너)도 씁니다. 나이를 아는 순간 호칭이 바뀝니다.",
     "emotion": "cheerful"
    },
    {
     "num": 9,
     "speaker": "A",
     "south": "Vậy… Minh ơi, mình với bạn là bạn rồi ha!",
-    "north": "Thế… Minh ơi, tớ với cậu là bạn rồi nhỉ!",
+    "north": "Thế… Minh ơi, mình với bạn là bạn bè rồi nhỉ!",
     "ko": "그럼… 민, 나랑 너는 이제 친구네!",
     "note": "",
     "emotion": "cheerful"
@@ -301,7 +301,7 @@
     "num": 10,
     "speaker": "B",
     "south": "Ừ! Mà khoan, bạn sinh tháng mấy?",
-    "north": "Ừ! Mà khoan đã, cậu sinh tháng mấy?",
+    "north": "Ừ! Mà khoan đã, bạn sinh tháng mấy?",
     "ko": "응! 그런데 잠깐, 너는 몇 월에 태어났어?",
     "note": "",
     "emotion": "teasing"
@@ -310,7 +310,7 @@
     "num": 11,
     "speaker": "A",
     "south": "Mình sinh tháng mười hai.",
-    "north": "Tớ sinh tháng mười hai.",
+    "north": "Mình sinh tháng mười hai.",
     "ko": "나는 십이월에 태어났어.",
     "note": "",
     "emotion": "neutral"
@@ -319,7 +319,7 @@
     "num": 12,
     "speaker": "B",
     "south": "Mình tháng một. Lớn hơn tới mười một tháng lận đó. Gọi \"anh\" lại đi!",
-    "north": "Tớ tháng một. Lớn hơn tận mười một tháng đấy. Gọi \"anh\" lại đi!",
+    "north": "Mình tháng một. Lớn hơn tận mười một tháng đấy. Gọi lại \"anh\" đi!",
     "ko": "나는 일월이야. 내가 열한 달이나 빠르네. 다시 「형」이라고 불러!",
     "ko_f": "나는 일월이야. 내가 열한 달이나 빠르네. 다시 「오빠」라고 불러!",
     "note": "",
@@ -376,7 +376,7 @@
   "register": "polite",
   "speakers": {
    "A": "{name}",
-   "B": "chị(쌀국수 가게 주인)"
+   "B": "chị(쌀국수 가게 주인 투)"
   },
   "b_gender": "female",
   "twist": 10,
@@ -539,7 +539,7 @@
   "register": "polite",
   "speakers": {
    "A": "{name}",
-   "B": "em(아침 가게 점원)"
+   "B": "em(아침 가게 점원 찌)"
   },
   "b_gender": "female",
   "twist": 9,

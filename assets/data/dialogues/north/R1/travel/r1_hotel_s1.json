@@ -14,7 +14,7 @@
  "scene": "호텔 복도. 내가 잠옷 차림으로 잠긴 방 앞에 서 있고, 지나가던 그녀가 도와준다",
  "speakers": {
   "A": "{name}",
-  "B": "em(여자 주인공)"
+  "B": "em(여자 주인공 옌)"
  },
  "register": "polite",
  "twist": 6,
@@ -325,7 +325,7 @@
  "b_gender": "female",
  "speakers_f": {
   "A": "{name}",
-  "B": "anh(남자 주인공)"
+  "B": "anh(남자 주인공 호앙)"
  },
  "scene_f": "호텔 복도. 내가 잠옷 차림으로 잠긴 방 앞에 서 있고, 지나가던 그가 도와준다",
  "b_gender_f": "male",
