@@ -5,6 +5,8 @@ import 'dart:io' show Platform;
 import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
 import 'package:in_app_purchase/in_app_purchase.dart';
+import 'package:in_app_purchase_android/billing_client_wrappers.dart' show ReplacementMode;
+import 'package:in_app_purchase_android/in_app_purchase_android.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'account.dart';
@@ -42,6 +44,8 @@ class Purchase {
   static final status = ValueNotifier<String?>(null);
   static StreamSubscription<List<PurchaseDetails>>? _sub;
   static bool _restoring = false, _restoredAny = false;
+  /// 안드로이드: 상품 ID → 스토어가 돌려준 지금 가진 구독. 구독을 바꿀 때(월→연) 넘겨야 옛 구독이 끝나고 두 번 결제되지 않는다(12-25).
+  static final _gp = <String, GooglePlayPurchaseDetails>{};
   /// 옛 평생 상품 ID(2026-11-02 첫 판) — 복원·영수증에 오면 `lang_<코드>_life` 로 친다.
   static const _legacy = {'com.talkverse.vietnameseUniverse.lifetime': 'lang_vi_life', 'lang_vi': 'lang_vi_life'};
 
@@ -102,6 +106,13 @@ class Purchase {
   /// 스토어 표시 가격(예 ₩3,900). 상품을 못 받았으면 null.
   static String? price(String id) => products.value[id]?.price;
 
+  /// [id] 를 살 때 대신 끝내야 할 구독 — 가진 것([have]) 가운데 이 언어의 다른 구독. 평생을 살 때나 가진 구독이 없으면 null.
+  @visibleForTesting
+  static String? subToReplace(String id, Iterable<String> have) {
+    if ((plan(id)?.months ?? 0) == 0) return null;
+    return have.where((k) => k != id && k.startsWith('lang_${lang}_') && (plan(k)?.months ?? 0) > 0).firstOrNull;
+  }
+
   static Future<bool> buy(String id) async {
     final d = products.value[id];
     if (d == null) {
@@ -110,8 +121,15 @@ class Purchase {
     }
     status.value = 'pending';
     // 자동 갱신 구독도 이 호출로 산다(in_app_purchase 는 구독·비소모성을 같은 경로로 처리).
+    // 안드로이드에서 이 언어의 다른 구독을 가졌으면 「구독 바꾸기」로 넘긴다(iOS 는 구독 그룹이 알아서 바꾼다).
+    var param = PurchaseParam(productDetails: d);
+    final old = !kIsWeb && Platform.isAndroid ? _gp[subToReplace(id, _gp.keys)] : null;
+    if (old != null) {
+      param = GooglePlayPurchaseParam(
+          productDetails: d, changeSubscriptionParam: ChangeSubscriptionParam(oldPurchaseDetails: old, replacementMode: ReplacementMode.withTimeProration));
+    }
     try {
-      final ok = await InAppPurchase.instance.buyNonConsumable(purchaseParam: PurchaseParam(productDetails: d));
+      final ok = await InAppPurchase.instance.buyNonConsumable(purchaseParam: param);
       if (!ok) status.value = 'error';
       return ok;
     } catch (_) {
@@ -169,6 +187,11 @@ class Purchase {
         case PurchaseStatus.purchased:
         case PurchaseStatus.restored:
           if (id != null) {
+            if (pd is GooglePlayPurchaseDetails) {
+              // 새로 산 구독이 옛 구독을 대신했으면 옛 것은 잊는다(다음에 바꿀 때 끝난 구독을 넘기지 않게)
+              if (pd.status == PurchaseStatus.purchased) _gp.remove(subToReplace(id, _gp.keys));
+              _gp[id] = pd;
+            }
             final exp = await _grant(id, pd);
             final live = exp == 0 || exp > DateTime.now().millisecondsSinceEpoch;
             if (pd.status == PurchaseStatus.purchased) {

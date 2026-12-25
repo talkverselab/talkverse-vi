@@ -19,6 +19,7 @@ dependencies:
   crypto: ^3.0.8
   in_app_purchase: ^3.3.1
   in_app_purchase_storekit: ^0.4.16
+  in_app_purchase_android: ^0.5.5 # 구독 바꾸기(옛 구독 넘기기)
   url_launcher: ^6.3.3
   cupertino_icons: ^1.0.8
 
