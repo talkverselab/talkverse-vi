@@ -43,10 +43,11 @@ jobs:
 
       - run: flutter pub get
 
-      # 빌드 번호 = 워크플로 실행 번호 + 100 → 앱이 자기 빌드와 견주어 새 빌드를 판단한다.
+      # (12-25 로컬 빌드 268 을 냈으므로 +101 로 올림. 로컬로 또 내면 그만큼 더 올린다)
+      # 빌드 번호 = 워크플로 실행 번호 + 101 → 앱이 자기 빌드와 견주어 새 빌드를 판단한다.
       # +100: CI 를 처음 붙인 2026-10-26 폰에는 로컬 빌드 41 이 깔려 있어, 그보다 커야 덮어 설치된다.
       - name: Build number
-        run: echo "BUILD=$(( ${{ github.run_number }} + 100 ))" >> "$GITHUB_ENV"
+        run: echo "BUILD=$(( ${{ github.run_number }} + 101 ))" >> "$GITHUB_ENV"
 
       - name: Build APK
         run: flutter build apk --release --build-number=$BUILD
