@@ -1,6 +1,56 @@
 {
- "build": 202,
+ "build": 268,
  "pages": [
+  {
+   "page": "tv_01",
+   "tier": "free",
+   "title": "숫자 외우기 · 번호 좀 주세요"
+  },
+  {
+   "page": "tv_02",
+   "tier": "free",
+   "title": "시간 읽기 · 오 분만!"
+  },
+  {
+   "page": "tv_03",
+   "tier": "free",
+   "title": "요일 · 일요일에 만나요"
+  },
+  {
+   "page": "tv_04",
+   "tier": "free",
+   "title": "돈 세기 · 삼만 달러요?"
+  },
+  {
+   "page": "tv_05",
+   "tier": "free",
+   "title": "큰 숫자 · 삼십억 동이요?"
+  },
+  {
+   "page": "tv_06",
+   "tier": "free",
+   "title": "호칭 · 저를 부르는 말이 세 개예요"
+  },
+  {
+   "page": "tv_07",
+   "tier": "free",
+   "title": "나이 묻기 · 하루만 빨라도 형"
+  },
+  {
+   "page": "tv_08",
+   "tier": "free",
+   "title": "성조 · 친구 하나 주세요"
+  },
+  {
+   "page": "tv_09",
+   "tier": "free",
+   "title": "분류사 · 쌀국수 한 잔이요?"
+  },
+  {
+   "page": "tv_10",
+   "tier": "free",
+   "title": "시제 · 밥 먹었어요?"
+  },
   {
    "page": "r1_cafe_s1",
    "tier": "free",
@@ -19,7 +69,7 @@
   {
    "page": "r1_rooftop_s1",
    "tier": "pro",
-   "title": "'요!'는 원샷"
+   "title": "고둥은 처음이야"
   },
   {
    "page": "r1_park_s1",
@@ -99,7 +149,7 @@
   {
    "page": "r1_rooftop_s3",
    "tier": "pro",
-   "title": "한국 가수인 줄"
+   "title": "외국 가수인 줄"
   },
   {
    "page": "r1_park_s3",
@@ -279,7 +329,7 @@
   {
    "page": "r1_home_s7",
    "tier": "pro",
-   "title": "한국 배우"
+   "title": "외국 배우"
   },
   {
    "page": "r1_home_s8",
@@ -614,7 +664,7 @@
   {
    "page": "r1_office_s6",
    "tier": "pro",
-   "title": "회식"
+   "title": "회사 저녁"
   },
   {
    "page": "r1_office_s7",
@@ -698,7 +748,7 @@
   },
   {
    "page": "r1_sns_s5",
-   "tier": "pro",
+   "tier": "free",
    "title": "커피 사진 댓글"
   },
   {
@@ -743,12 +793,12 @@
   },
   {
    "page": "r1_text_s4",
-   "tier": "pro",
+   "tier": "free",
    "title": "드라마 추천"
   },
   {
    "page": "r1_text_s5",
-   "tier": "pro",
+   "tier": "free",
    "title": "쇼핑 이야기"
   },
   {
@@ -777,354 +827,769 @@
    "title": "선물 고민"
   },
   {
-   "page": "r1_1",
+   "page": "r1_date_s1",
+   "tier": "pro",
+   "title": "카페에서 첫 데이트"
+  },
+  {
+   "page": "r1_date_s2",
+   "tier": "pro",
+   "title": "같이 국 끓이기"
+  },
+  {
+   "page": "r1_date_s3",
+   "tier": "pro",
+   "title": "비 오는 날 우산"
+  },
+  {
+   "page": "r1_date_s4",
+   "tier": "pro",
+   "title": "야시장에서 아이스크림"
+  },
+  {
+   "page": "r1_date_s5",
+   "tier": "pro",
+   "title": "영화 보고 나서"
+  },
+  {
+   "page": "r1_date_s6",
+   "tier": "pro",
+   "title": "비 오는 날 우산 하나"
+  },
+  {
+   "page": "r1_date_s7",
+   "tier": "pro",
+   "title": "한 달 기념일 깜짝 선물"
+  },
+  {
+   "page": "r1_date_s8",
+   "tier": "pro",
+   "title": "다툰 뒤 화해하기"
+  },
+  {
+   "page": "r1_date_s9",
+   "tier": "pro",
+   "title": "장거리 영상 통화"
+  },
+  {
+   "page": "r1_date_s10",
+   "tier": "pro",
+   "title": "야시장에서 간식 먹기"
+  },
+  {
+   "page": "r1_msg_s1",
    "tier": "free",
-   "title": "첫인사·자기소개"
+   "title": "베트남 음식 레시피"
   },
   {
-   "page": "r1_2",
+   "page": "r1_msg_s2",
    "tier": "free",
-   "title": "주문하고 계산하기"
+   "title": "응원 팀 이야기"
   },
   {
-   "page": "r1_3",
+   "page": "r1_msg_s3",
    "tier": "free",
-   "title": "길 묻고 그랩 타기"
+   "title": "친구 구하기"
   },
   {
-   "page": "r1_4",
+   "page": "r1_msg_s4",
    "tier": "free",
-   "title": "시장에서 흥정하기"
+   "title": "개 생일 파티"
   },
   {
-   "page": "r1_5",
+   "page": "r1_msg_s5",
    "tier": "free",
-   "title": "약속 잡기"
+   "title": "넘어지고 울다"
   },
   {
-   "page": "r1_6",
+   "page": "r1_msg_s6",
    "tier": "free",
-   "title": "오랜만에 안부 묻기"
+   "title": "채소 요리 실패"
   },
   {
-   "page": "r1_7",
+   "page": "r1_msg_s7",
    "tier": "free",
-   "title": "부탁·도움 요청"
+   "title": "영화 장면 이야기"
   },
   {
-   "page": "r1_8",
+   "page": "r1_msg_s8",
    "tier": "free",
-   "title": "약속 거절하고 사과하기"
+   "title": "산 여행 꿈"
   },
   {
-   "page": "r1_9",
+   "page": "r1_msg_s9",
    "tier": "free",
-   "title": "취미 묻고 칭찬하기"
+   "title": "언어교류앱에서 오늘 뭐 해?"
   },
   {
-   "page": "r1_10",
-   "tier": "free",
-   "title": "작별·연락처 주고받기"
-  },
-  {
-   "page": "flirt_1",
+   "page": "r1_msg_s10",
    "tier": "pro",
-   "title": "축제에서 첫 인사"
+   "title": "음식 이야기 중 반전"
   },
   {
-   "page": "flirt_2",
+   "page": "r1_msg_s11",
    "tier": "pro",
-   "title": "카페에서 말 걸기"
+   "title": "언어 공부 제안"
   },
   {
-   "page": "flirt_3",
+   "page": "r1_msg_s12",
    "tier": "pro",
-   "title": "언어교류앱 첫 메시지"
+   "title": "꽃 사진 올리기"
   },
   {
-   "page": "flirt_4",
+   "page": "r1_msg_s13",
    "tier": "pro",
-   "title": "칭찬 주고받기"
+   "title": "도전 이야기"
   },
   {
-   "page": "flirt_5",
+   "page": "r1_msg_s14",
    "tier": "pro",
-   "title": "번호 물어보기"
+   "title": "발음 연습하다 심쿵"
   },
   {
-   "page": "flirt_6",
+   "page": "r1_msg_s15",
    "tier": "pro",
-   "title": "음료·춤 권유"
+   "title": "주말 약속 잡다 반전"
   },
   {
-   "page": "flirt_7",
+   "page": "r1_msg_s16",
    "tier": "pro",
-   "title": "어디 살아·뭐 해"
+   "title": "반려동물 얘기하다 웃음"
   },
   {
-   "page": "flirt_8",
+   "page": "r1_msg_s17",
    "tier": "pro",
-   "title": "데이트 신청"
+   "title": "프로필 사진 색깔"
   },
   {
-   "page": "flirt_9",
+   "page": "r1_msg_s18",
    "tier": "pro",
-   "title": "밀당·장난"
+   "title": "춤 영상 댓글"
   },
   {
-   "page": "flirt_10",
+   "page": "r1_msg_s19",
    "tier": "pro",
-   "title": "작별·다음 약속"
+   "title": "프로그램 저장"
   },
   {
-   "page": "r2_1",
+   "page": "r1_msg_s20",
    "tier": "pro",
-   "title": "프로필 보고 첫 메시지"
+   "title": "늦은 밤 혼자 있는 기분"
   },
   {
-   "page": "r2_2",
+   "page": "r1_msg_s21",
    "tier": "pro",
-   "title": "언어 교환 첫 인사"
+   "title": "바다 가고 싶은 마음"
   },
   {
-   "page": "r2_3",
+   "page": "r1_msg_s22",
    "tier": "pro",
-   "title": "오늘 저녁에 만나요"
+   "title": "치킨 이야기하다 웃음"
   },
   {
-   "page": "r2_4",
+   "page": "r1_msg_s23",
    "tier": "pro",
-   "title": "미리 말할게요"
+   "title": "다음 주 약속 같은 말"
   },
   {
-   "page": "r2_5",
+   "page": "r1_l2_friend_01",
    "tier": "pro",
-   "title": "왜 답이 뜸해"
+   "title": "주말 계획 짜기"
   },
   {
-   "page": "r2_6",
+   "page": "r1_l2_friend_02",
    "tier": "pro",
-   "title": "이제야 연락해요?"
+   "title": "친구 집에 초대받은 날"
   },
   {
-   "page": "r2_7",
+   "page": "r1_l2_friend_03",
    "tier": "pro",
-   "title": "영상통화로 연습해요"
+   "title": "생일 깜짝 준비"
   },
   {
-   "page": "r2_8",
+   "page": "r1_l2_friend_04",
    "tier": "pro",
-   "title": "수상한 사람"
+   "title": "빌린 물건 돌려주기"
   },
   {
-   "page": "r2_9",
+   "page": "r1_l2_friend_05",
    "tier": "pro",
-   "title": "얼굴 한번 봐요"
+   "title": "고민 들어 주기"
   },
   {
-   "page": "r2_10",
+   "page": "r1_l2_friend_06",
    "tier": "pro",
-   "title": "어, 우리 연결됐네"
+   "title": "같이 장 보기"
   },
   {
-   "page": "r2_11",
+   "page": "r1_l2_friend_07",
    "tier": "pro",
-   "title": "엄마가 아프시대요"
+   "title": "사진 보며 수다"
   },
   {
-   "page": "r2_12",
+   "page": "r1_l2_friend_08",
    "tier": "pro",
-   "title": "경제적 자유 얻고 싶어요?"
+   "title": "비가 와서 바뀐 계획"
   },
   {
-   "page": "r2_13",
+   "page": "r1_l2_friend_09",
    "tier": "pro",
-   "title": "몇 년생이에요?"
+   "title": "서로 말 가르쳐 주기"
   },
   {
-   "page": "r2_14",
+   "page": "r1_l2_friend_10",
    "tier": "pro",
-   "title": "나 투자 쪽 일해"
+   "title": "약속을 깜빡한 친구"
   },
   {
-   "page": "r2_15",
+   "page": "r1_l2_greet_01",
    "tier": "pro",
-   "title": "첫 선물 뭐 해줄까"
+   "title": "숙소 이웃과 아침 인사"
   },
   {
-   "page": "r2_16",
+   "page": "r1_l2_greet_02",
    "tier": "pro",
-   "title": "밤늦은 연락"
+   "title": "카페에서 또 마주친 사람"
   },
   {
-   "page": "r2_17",
+   "page": "r1_l2_greet_03",
    "tier": "pro",
-   "title": "전 여친이 그랬는데"
+   "title": "언어 교환 모임 첫날"
   },
   {
-   "page": "r2_18",
+   "page": "r1_l2_greet_04",
    "tier": "pro",
-   "title": "거의 다 왔어요"
+   "title": "투어 버스 옆자리"
   },
   {
-   "page": "r2_19",
+   "page": "r1_l2_greet_05",
    "tier": "pro",
-   "title": "우리 잘 맞는 것 같아"
+   "title": "길을 묻다가 친해짐"
   },
   {
-   "page": "r2_20",
+   "page": "r1_l2_greet_06",
    "tier": "pro",
-   "title": "주말엔 모임 가요"
+   "title": "공원에서 아침 운동"
   },
   {
-   "page": "r2_21",
+   "page": "r1_l2_greet_07",
    "tier": "pro",
-   "title": "어디서 일해요?"
+   "title": "단골이 된 반미 가게"
   },
   {
-   "page": "r2_22",
+   "page": "r1_l2_greet_08",
    "tier": "pro",
-   "title": "베트남 사람이에요?"
+   "title": "요리 수업 짝꿍"
   },
   {
-   "page": "r2_23",
+   "page": "r1_l2_greet_09",
    "tier": "pro",
-   "title": "일주일째 잠수"
+   "title": "호스텔 공용 주방"
   },
   {
-   "page": "r2_24",
+   "page": "r1_l2_greet_10",
    "tier": "pro",
-   "title": "돈 걱정 말고 시켜"
+   "title": "영어를 배우는 대학생"
   },
   {
-   "page": "r2_25",
+   "page": "r1_l2_hobby_01",
    "tier": "pro",
-   "title": "키 180에 의사"
+   "title": "요즘 듣는 음악"
   },
   {
-   "page": "r2_26",
+   "page": "r1_l2_hobby_02",
    "tier": "pro",
-   "title": "어느 학교 다녀?"
+   "title": "드라마 추천"
   },
   {
-   "page": "r2_27",
+   "page": "r1_l2_hobby_03",
    "tier": "pro",
-   "title": "우리 둘만 봐요"
+   "title": "아침 달리기 모임"
   },
   {
-   "page": "r2_28",
+   "page": "r1_l2_hobby_04",
    "tier": "pro",
-   "title": "MBTI 뭐예요?"
+   "title": "베트남 요리 배우기"
   },
   {
-   "page": "r2_29",
+   "page": "r1_l2_hobby_05",
    "tier": "pro",
-   "title": "커피 한잔 해요"
+   "title": "사진 찍기 좋은 곳"
   },
   {
-   "page": "r2_30",
+   "page": "r1_l2_hobby_06",
    "tier": "pro",
-   "title": "다 맞춰줄게"
+   "title": "커피 취향 이야기"
   },
   {
-   "page": "r2_31",
+   "page": "r1_l2_hobby_07",
    "tier": "pro",
-   "title": "누구랑 친해요?"
+   "title": "기타를 배우는 친구"
   },
   {
-   "page": "r2_32",
+   "page": "r1_l2_hobby_08",
    "tier": "pro",
-   "title": "넌 나한테 특별해"
+   "title": "축구 중계 보는 날"
   },
   {
-   "page": "r2_33",
+   "page": "r1_l2_hobby_09",
    "tier": "pro",
-   "title": "달랏에서 찍은 사진"
+   "title": "식물 키우기"
   },
   {
-   "page": "r2_34",
+   "page": "r1_l2_hobby_10",
    "tier": "pro",
-   "title": "돈 관리 좀 알려줘"
+   "title": "다녀온 여행 이야기"
   },
   {
-   "page": "r2_35",
+   "page": "r1_l2_love_01",
    "tier": "pro",
-   "title": "진지하게 친해져요"
+   "title": "같이 저녁 먹자고 말 꺼내기"
   },
   {
-   "page": "r2_36",
+   "page": "r1_l2_love_02",
    "tier": "pro",
-   "title": "곧 회사 차려"
+   "title": "첫 데이트 장소 정하기"
   },
   {
-   "page": "r2_37",
+   "page": "r1_l2_love_03",
    "tier": "pro",
-   "title": "우리 동네 놀러 와"
+   "title": "약속에 늦은 날"
   },
   {
-   "page": "r2_38",
+   "page": "r1_l2_love_04",
    "tier": "pro",
-   "title": "주말에 만나자"
+   "title": "선물 고르는 걸 도와줌"
   },
   {
-   "page": "r2_39",
+   "page": "r1_l2_love_05",
    "tier": "pro",
-   "title": "영상통화로 봐요"
+   "title": "사진을 찍어 주다 가까워짐"
   },
   {
-   "page": "r2_40",
+   "page": "r1_l2_love_06",
    "tier": "pro",
-   "title": "내가 매니저야"
+   "title": "오토바이 뒤에 처음 탄 날"
   },
   {
-   "page": "r2_41",
+   "page": "r1_l2_love_07",
    "tier": "pro",
-   "title": "이름 나이 직업이 뭐야"
+   "title": "문자 답이 늦은 까닭"
   },
   {
-   "page": "r2_42",
+   "page": "r1_l2_love_08",
    "tier": "pro",
-   "title": "너 생각만 해"
+   "title": "친구에게 좋아하는 사람 털어놓기"
   },
   {
-   "page": "r2_43",
+   "page": "r1_l2_love_09",
    "tier": "pro",
-   "title": "진지한 사람 찾아요"
+   "title": "사소한 오해 풀기"
   },
   {
-   "page": "r2_44",
+   "page": "r1_l2_love_10",
    "tier": "pro",
-   "title": "이번 주말에 만나자"
+   "title": "떠나기 전날 인사"
   },
   {
-   "page": "r2_45",
+   "page": "r1_l2_shop_01",
    "tier": "pro",
-   "title": "아가씨 참 예쁘네"
+   "title": "시장에서 값 깎기"
   },
   {
-   "page": "r2_46",
+   "page": "r1_l2_shop_02",
    "tier": "pro",
-   "title": "난 진실함을 중요시해"
+   "title": "옷 치수 바꾸기"
   },
   {
-   "page": "r2_47",
+   "page": "r1_l2_shop_03",
    "tier": "pro",
-   "title": "반가워요"
+   "title": "기념품 고르기"
   },
   {
-   "page": "r2_48",
+   "page": "r1_l2_shop_04",
    "tier": "pro",
-   "title": "내가 운동 도와줄게"
+   "title": "길거리 음식 주문"
   },
   {
-   "page": "r2_49",
+   "page": "r1_l2_shop_05",
    "tier": "pro",
-   "title": "무슨 책 읽어요?"
+   "title": "맛집 앞에서 줄 서기"
   },
   {
-   "page": "r2_50",
+   "page": "r1_l2_shop_06",
    "tier": "pro",
-   "title": "말주변은 없지만"
+   "title": "카페 주문이 바뀜"
+  },
+  {
+   "page": "r1_l2_shop_07",
+   "tier": "pro",
+   "title": "배달 음식 시키기"
+  },
+  {
+   "page": "r1_l2_shop_08",
+   "tier": "pro",
+   "title": "편의점 계산대"
+  },
+  {
+   "page": "r1_l2_shop_09",
+   "tier": "pro",
+   "title": "과일 가게에서 맛보기"
+  },
+  {
+   "page": "r1_l2_shop_10",
+   "tier": "pro",
+   "title": "밥값 나눠 내기"
+  },
+  {
+   "page": "r1_l2_work_01",
+   "tier": "pro",
+   "title": "어학원 첫 수업"
+  },
+  {
+   "page": "r1_l2_work_02",
+   "tier": "pro",
+   "title": "숙제 도와주기"
+  },
+  {
+   "page": "r1_l2_work_03",
+   "tier": "pro",
+   "title": "발표 전 긴장"
+  },
+  {
+   "page": "r1_l2_work_04",
+   "tier": "pro",
+   "title": "화상 회의 연결"
+  },
+  {
+   "page": "r1_l2_work_05",
+   "tier": "pro",
+   "title": "점심 메뉴 정하기"
+  },
+  {
+   "page": "r1_l2_work_06",
+   "tier": "pro",
+   "title": "새 동료와 인사"
+  },
+  {
+   "page": "r1_l2_work_07",
+   "tier": "pro",
+   "title": "실수하고 사과하기"
+  },
+  {
+   "page": "r1_l2_work_08",
+   "tier": "pro",
+   "title": "시험이 끝난 날"
+  },
+  {
+   "page": "r1_l2_work_09",
+   "tier": "pro",
+   "title": "사무실 에어컨 온도"
+  },
+  {
+   "page": "r1_l2_work_10",
+   "tier": "pro",
+   "title": "퇴근길"
+  },
+  {
+   "page": "r1_l3_friend_01",
+   "tier": "pro",
+   "title": "주말 계획 짜기"
+  },
+  {
+   "page": "r1_l3_friend_02",
+   "tier": "pro",
+   "title": "친구 집에 초대받은 날"
+  },
+  {
+   "page": "r1_l3_friend_03",
+   "tier": "pro",
+   "title": "생일 깜짝 준비"
+  },
+  {
+   "page": "r1_l3_friend_05",
+   "tier": "pro",
+   "title": "고민 들어 주기"
+  },
+  {
+   "page": "r1_l3_friend_07",
+   "tier": "pro",
+   "title": "사진 보며 수다"
+  },
+  {
+   "page": "r1_l3_friend_08",
+   "tier": "pro",
+   "title": "비가 와서 바뀐 계획"
+  },
+  {
+   "page": "r1_l3_friend_10",
+   "tier": "pro",
+   "title": "약속을 깜빡한 친구"
+  },
+  {
+   "page": "r1_l3_greet_01",
+   "tier": "pro",
+   "title": "숙소 이웃과 아침 인사"
+  },
+  {
+   "page": "r1_l3_greet_03",
+   "tier": "pro",
+   "title": "언어 교환 모임 첫날"
+  },
+  {
+   "page": "r1_l3_greet_04",
+   "tier": "pro",
+   "title": "투어 버스 옆자리"
+  },
+  {
+   "page": "r1_l3_greet_06",
+   "tier": "pro",
+   "title": "공원에서 아침 운동"
+  },
+  {
+   "page": "r1_l3_greet_07",
+   "tier": "pro",
+   "title": "단골이 된 반미 가게"
+  },
+  {
+   "page": "r1_l3_greet_09",
+   "tier": "pro",
+   "title": "호스텔 공용 주방"
+  },
+  {
+   "page": "r1_l3_hobby_01",
+   "tier": "pro",
+   "title": "요즘 듣는 음악"
+  },
+  {
+   "page": "r1_l3_hobby_02",
+   "tier": "pro",
+   "title": "드라마 추천"
+  },
+  {
+   "page": "r1_l3_hobby_03",
+   "tier": "pro",
+   "title": "아침 달리기 모임"
+  },
+  {
+   "page": "r1_l3_hobby_04",
+   "tier": "pro",
+   "title": "베트남 요리 배우기"
+  },
+  {
+   "page": "r1_l3_hobby_05",
+   "tier": "pro",
+   "title": "사진 찍기 좋은 곳"
+  },
+  {
+   "page": "r1_l3_hobby_08",
+   "tier": "pro",
+   "title": "축구 중계 보는 날"
+  },
+  {
+   "page": "r1_l3_hobby_10",
+   "tier": "pro",
+   "title": "다녀온 여행 이야기"
+  },
+  {
+   "page": "r1_l3_love_01",
+   "tier": "pro",
+   "title": "같이 저녁 먹자고 말 꺼내기"
+  },
+  {
+   "page": "r1_l3_love_03",
+   "tier": "pro",
+   "title": "약속에 늦은 날"
+  },
+  {
+   "page": "r1_l3_love_05",
+   "tier": "pro",
+   "title": "사진을 찍어 주다 가까워짐"
+  },
+  {
+   "page": "r1_l3_love_06",
+   "tier": "pro",
+   "title": "오토바이 뒤에 처음 탄 날"
+  },
+  {
+   "page": "r1_l3_love_07",
+   "tier": "pro",
+   "title": "문자 답이 늦은 까닭"
+  },
+  {
+   "page": "r1_l3_love_09",
+   "tier": "pro",
+   "title": "사소한 오해 풀기"
+  },
+  {
+   "page": "r1_l3_love_10",
+   "tier": "pro",
+   "title": "떠나기 전날 인사"
+  },
+  {
+   "page": "r1_l3_shop_01",
+   "tier": "pro",
+   "title": "시장에서 값 깎기"
+  },
+  {
+   "page": "r1_l3_shop_03",
+   "tier": "pro",
+   "title": "기념품 고르기"
+  },
+  {
+   "page": "r1_l3_shop_04",
+   "tier": "pro",
+   "title": "길거리 음식 주문"
+  },
+  {
+   "page": "r1_l3_shop_05",
+   "tier": "pro",
+   "title": "맛집 앞에서 줄 서기"
+  },
+  {
+   "page": "r1_l3_shop_09",
+   "tier": "pro",
+   "title": "과일 가게에서 맛보기"
+  },
+  {
+   "page": "r1_l3_shop_10",
+   "tier": "pro",
+   "title": "밥값 나눠 내기"
+  },
+  {
+   "page": "r1_l3_work_02",
+   "tier": "pro",
+   "title": "숙제 도와주기"
+  },
+  {
+   "page": "r1_l3_work_03",
+   "tier": "pro",
+   "title": "발표 전 긴장"
+  },
+  {
+   "page": "r1_l3_work_04",
+   "tier": "pro",
+   "title": "화상 회의 연결"
+  },
+  {
+   "page": "r1_l3_work_05",
+   "tier": "pro",
+   "title": "점심 메뉴 정하기"
+  },
+  {
+   "page": "r1_l3_work_07",
+   "tier": "pro",
+   "title": "실수하고 사과하기"
+  },
+  {
+   "page": "r1_l3_work_08",
+   "tier": "pro",
+   "title": "시험이 끝난 날"
+  },
+  {
+   "page": "r1_l3_work_10",
+   "tier": "pro",
+   "title": "퇴근길"
+  },
+  {
+   "page": "r1_l3_friend_04",
+   "tier": "pro",
+   "title": "빌린 물건 돌려주기"
+  },
+  {
+   "page": "r1_l3_friend_06",
+   "tier": "pro",
+   "title": "같이 장 보기"
+  },
+  {
+   "page": "r1_l3_friend_09",
+   "tier": "pro",
+   "title": "서로 말 가르쳐 주기"
+  },
+  {
+   "page": "r1_l3_greet_02",
+   "tier": "pro",
+   "title": "카페에서 또 마주친 사람"
+  },
+  {
+   "page": "r1_l3_greet_05",
+   "tier": "pro",
+   "title": "길을 묻다가 친해짐"
+  },
+  {
+   "page": "r1_l3_greet_08",
+   "tier": "pro",
+   "title": "요리 수업 짝꿍"
+  },
+  {
+   "page": "r1_l3_greet_10",
+   "tier": "pro",
+   "title": "영어를 배우는 대학생"
+  },
+  {
+   "page": "r1_l3_hobby_06",
+   "tier": "pro",
+   "title": "커피 취향 이야기"
+  },
+  {
+   "page": "r1_l3_hobby_07",
+   "tier": "pro",
+   "title": "기타를 배우는 친구"
+  },
+  {
+   "page": "r1_l3_hobby_09",
+   "tier": "pro",
+   "title": "식물 키우기"
+  },
+  {
+   "page": "r1_l3_love_02",
+   "tier": "pro",
+   "title": "첫 데이트 장소 정하기"
+  },
+  {
+   "page": "r1_l3_love_04",
+   "tier": "pro",
+   "title": "선물 고르는 걸 도와줌"
+  },
+  {
+   "page": "r1_l3_love_08",
+   "tier": "pro",
+   "title": "친구에게 좋아하는 사람 털어놓기"
+  },
+  {
+   "page": "r1_l3_shop_02",
+   "tier": "pro",
+   "title": "옷 치수 바꾸기"
+  },
+  {
+   "page": "r1_l3_shop_06",
+   "tier": "pro",
+   "title": "카페 주문이 바뀜"
+  },
+  {
+   "page": "r1_l3_shop_07",
+   "tier": "pro",
+   "title": "배달 음식 시키기"
+  },
+  {
+   "page": "r1_l3_shop_08",
+   "tier": "pro",
+   "title": "편의점 계산대"
+  },
+  {
+   "page": "r1_l3_work_01",
+   "tier": "pro",
+   "title": "어학원 첫 수업"
+  },
+  {
+   "page": "r1_l3_work_06",
+   "tier": "pro",
+   "title": "새 동료와 인사"
+  },
+  {
+   "page": "r1_l3_work_09",
+   "tier": "pro",
+   "title": "사무실 에어컨 온도"
   },
   {
    "page": "sense/L1-talk",

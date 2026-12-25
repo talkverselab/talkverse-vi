@@ -13,12 +13,18 @@ J = lambda p: json.load(open(f'{A}/{p}', encoding='utf-8'))
 pages = []
 add = lambda page, tier, title: pages.append({'page': page, 'tier': tier, 'title': title})
 
-for rel in J('dialogues/south/index.json')['episodes']:
+# 앱에서 숨긴 편·묶음은 열어 볼 수 없으므로 열람률의 분모에서도 뺀다(12-25)
+idx = J('dialogues/south/index.json')
+for rel in idx['episodes']:
+    if rel in (idx.get('hidden') or []): continue
     e = J(f'dialogues/south/{rel}')
     add(e['id'], 'free' if e.get('free') else 'pro', e.get('title_ko') or e.get('title') or e['id'])   # 편 파일의 free(2026-12-02: L1 절반 · L2·L3·L4 여행 다섯 편씩)
 for key, f, tier in (('r1', 'vi_r1_dialogues', 'free'), ('flirt', 'vi_flirt_dialogues', 'pro'), ('r2', 'vi_r2_dialogues', 'pro')):
     d = J(f'dialogues/{f}.json')
+    hid = d.get('hidden') if isinstance(d, dict) else None
+    if hid is True: continue
     for x in (d['dialogues'] if isinstance(d, dict) else d):
+        if x.get('id') in (hid or []): continue
         add(x.get('key') or f"{key}_{x['id']}", tier, x.get('title', ''))
 
 free_sense = J('curriculum_vi.json').get('freeSenseLevels', 1)
