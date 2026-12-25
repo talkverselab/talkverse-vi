@@ -111,6 +111,97 @@ void main() {
     expect(got.length, lessThan(40));
   });
 
+  testWidgets('받기→멈춤→받기→멈춤을 빨리 누르면 멈춘 채로 있고, 마지막이 받기면 받는다', (t) async {
+    await t.runAsync(() async {
+      final gates = <Completer<bool>>[];
+      onFile = (_) {
+        gates.add(Completer<bool>());
+        return gates.last.future;
+      };
+      final c = ContentSync.instance;
+      await c.init();
+      Future<void> settle() => Future<void>.delayed(const Duration(milliseconds: 50));
+      final a = c.download();
+      await settle();
+      final l1 = c.later();
+      final b = c.download();
+      final l2 = c.later();
+      final n = got.length;
+      for (final g in gates) {
+        g.complete(false);
+      }
+      await Future.wait([a, b, l1, l2]);
+      await settle();
+      expect(got.length, n);
+      expect(c.progress.value.running, isFalse);
+      ContentSync.instance = make();
+      expect(await ContentSync.instance.init(), isFalse); // 「나중에」가 남아 있다
+
+      gates.clear();
+      final d = ContentSync.instance;
+      final e = d.download();
+      await settle();
+      final l3 = d.later();
+      final f = d.download();
+      onFile = (_) async => true;
+      for (final g in gates) {
+        g.complete(false);
+      }
+      await Future.wait([e, l3, f]);
+      expect(d.progress.value.phase, 'done');
+      expect((await SharedPreferences.getInstance()).getBool('vi_art_later_v1'), isNull);
+    });
+  });
+
+  testWidgets('설정에서 멈추고 바로 다시 받아도 「못 받은 것이 있어요」가 뜨지 않는다', (t) async {
+    var gate = Completer<bool>();
+    onFile = (_) => gate.future;
+    await open(t, settings: true);
+    await tap(t, '지금 받기');
+    final old = gate;
+    await t.tap(find.text('멈추기'));
+    await t.pump();
+    expect(find.text('아직 못 받은 것이 있어요'), findsNothing);
+    final again = ContentSync.instance.download(); // 화면이 바뀌기 전에 다시
+    gate = Completer<bool>();
+    old.complete(false);
+    for (var i = 0; i < 10; i++) {
+      await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 20)));
+      await t.pump();
+      expect(find.text('아직 못 받은 것이 있어요'), findsNothing);
+      expect(find.text('그림과 음성을 내려받는 중'), findsOneWidget);
+    }
+    gate.complete(true);
+    for (var i = 0; i < 10; i++) {
+      await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 20)));
+      await t.pump();
+    }
+    await again;
+    expect(find.text('그림과 음성을 모두 받았어요'), findsOneWidget);
+  });
+
+  test('다 받은 뒤 성별·방언을 바꿔도 켤 때 다시 묻지 않고, 설정에는 남은 것이 보인다', () async {
+    ContentSync mk() => ContentSync.forTest(
+          dir: dir,
+          fetch: (url) async => json.encode({
+            'items': [
+              if (ContentSync.audioManifestUrls.values.contains(url))
+                for (final v in ['m', 'f']) {'episode': 'e', 'turn': 1, 'voice': v, 'key': 'audio/${url.hashCode}/$v.mp4?v=1'},
+            ],
+          }),
+          fetchFile: (_) async => true,
+        );
+    final a = mk();
+    expect(await a.init(), isTrue);
+    await a.download();
+    for (final (r, f) in [('south', true), ('north', false)]) {
+      final b = mk();
+      expect(await b.init(region: r, female: f), isFalse, reason: '$r $f');
+      expect(b.estimate.$1, 1);
+      expect(b.progress.value.phase, 'download');
+    }
+  });
+
   testWidgets('묻는 화면·설정 화면이 모든 화면 언어로 나오고 작은 폰에서도 넘치지 않는다', (t) async {
     t.view.physicalSize = const Size(320, 568);
     t.view.devicePixelRatio = 1;

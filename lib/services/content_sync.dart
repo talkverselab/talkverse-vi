@@ -68,6 +68,7 @@ class ContentSync {
   Directory? _dir;
   final Map<String, String> _index = {}; // 키(?v 뺀 것) → v
   final Map<String, String> _wanted = {}; // 키 → v (이번 버전 목록)
+  final Set<String> _all = {}; // 판 번호용 — 방언·성별과 상관없이 목록 전체(골랐다고 판이 바뀌어 또 묻지 않게)
   String _base = 'https://auth.talkverse.uk/art';
   String? _wantedVersion;
   bool _large = false;
@@ -110,8 +111,8 @@ class ContentSync {
     final missing = _missing.length;
     final stored = prefs.getString(_prefVersion);
     final need = missing > 0 && stored != _wantedVersion;
-    progress.value = SyncProgress(need ? 'download' : 'done', _wanted.length - missing, _wanted.length, false);
-    if (!need && stored != _wantedVersion) await prefs.setString(_prefVersion, _wantedVersion!);
+    progress.value = SyncProgress(missing > 0 ? 'download' : 'done', _wanted.length - missing, _wanted.length, false);
+    if (missing == 0 && stored != _wantedVersion) await prefs.setString(_prefVersion, _wantedVersion!);
     return need && !(prefs.getBool(_prefLater) ?? false);
   }
 
@@ -124,7 +125,8 @@ class ContentSync {
   /// 「나중에」·「멈추기」 — 받기를 정말 멈추고, 다음에 켤 때도 묻지 않는다.
   Future<void> later() async {
     cancel();
-    await (await SharedPreferences.getInstance()).setBool(_prefLater, true);
+    final prefs = await SharedPreferences.getInstance();
+    if (!_want) await prefs.setBool(_prefLater, true); // 그사이 다시 받기를 눌렀으면 두지 않는다
   }
 
   Iterable<MapEntry<String, String>> get _missing => _wanted.entries.where((e) => _index[e.key] != e.value);
@@ -142,6 +144,7 @@ class ContentSync {
       final (w, s) = await (_get(wordsManifestUrl), _get(sceneManifestUrl)).wait;
       if (w == null || s == null) return false;
       _wanted.clear();
+      _all.clear();
       final wj = json.decode(w) as Map<String, dynamic>;
       _base = (wj['base'] as String? ?? _base).replaceAll(RegExp(r'/$'), '');
       for (final it in (wj['items'] as List? ?? const [])) {
@@ -159,7 +162,7 @@ class ContentSync {
           if (old != null) _applyAudio(e.key, old); // _wanted 를 비웠으니 저장본으로 다시 채운다
         }
       }
-      final keys = _wanted.entries.map((e) => '${e.key}@${e.value}').toList()..sort();
+      final keys = _all.toList()..sort();
       _wantedVersion = sha1.convert(utf8.encode(keys.join('\n'))).toString().substring(0, 16);
       return true;
     } catch (e) {
@@ -181,6 +184,7 @@ class ContentSync {
         if (ep == null || k == null || voice == null || turn is! int) continue;
         String s(String f) => m[f] is String ? m[f] as String : '';
         idx.putIfAbsent(ep, () => {}).putIfAbsent(turn, () => {})[voice] = AudioLine(k, (m['ms'] as num?)?.toInt() ?? 0, s('text'), s('rd'), s('ko'));
+        _all.add(k);
         if (region == _region && voice == mine) _put(k);
       }
       audioIndex[region] = idx;
@@ -212,6 +216,7 @@ class ContentSync {
   }
 
   void _put(String keyWithV) {
+    _all.add(keyWithV);
     final i = keyWithV.indexOf('?v=');
     final key = i < 0 ? keyWithV : keyWithV.substring(0, i);
     final v = i < 0 ? '0' : keyWithV.substring(i + 3);
@@ -220,8 +225,13 @@ class ContentSync {
 
   /// 모자란 파일을 내려받는다(여러 번 불러도 한 번만 돈다). 끝나면 버전을 저장. 사용자가 「받기」를 눌렀을 때만 부른다.
   Future<void>? _running;
+  bool _want = false; // 마지막에 누른 것 — 받기 true, 멈춤 false
   Future<void> download() async {
-    if (_running != null && _cancel) await _running; // 멈추는 중이면 다 멈춘 뒤 새로
+    _want = true;
+    if (_running != null && _cancel) {
+      await _running; // 멈추는 중이면 다 멈춘 뒤 새로
+      if (!_want) return; // 기다리는 사이 또 멈췄다
+    }
     await (_running ??= _download().whenComplete(() => _running = null));
   }
 
@@ -256,7 +266,7 @@ class ContentSync {
     await _saveIndex();
     final left = _missing.length;
     if (left == 0 && _wantedVersion != null) await prefs.setString(_prefVersion, _wantedVersion!);
-    progress.value = SyncProgress(left == 0 ? 'done' : 'download', _wanted.length - left, _wanted.length, false);
+    progress.value = SyncProgress(left == 0 ? 'done' : 'download', _wanted.length - left, _wanted.length, _cancel && _want); // 멈춘 뒤 바로 다시 눌렀으면 곧 새로 받는다
   }
 
   /// 잇달아 이만큼 실패하면 인터넷이 끊긴 것으로 보고 그만둔다(수천 개를 하나씩 기다리지 않게).
@@ -265,6 +275,7 @@ class ContentSync {
   final Set<HttpClient> _clients = {};
   void cancel() {
     _cancel = true;
+    _want = false;
     for (final c in _clients.toList()) {
       c.close(force: true); // 받던 파일도 끊는다
     }

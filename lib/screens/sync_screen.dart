@@ -23,7 +23,8 @@ class SyncScreen extends StatefulWidget {
 class _SyncScreenState extends State<SyncScreen> {
   final _sync = ContentSync.instance;
   bool _left = false;
-  bool _tried = false; // 이 화면에서 받기를 눌렀다
+  bool _failed = false; // 끝까지 받으려 했으나 남은 것이 있다(멈춘 것은 아님)
+  int _run = 0; // 받기·멈추기를 누를 때마다 오름 — 앞서 누른 받기가 늦게 끝나도 화면을 바꾸지 않게
   bool _checking = false;
   bool get _inSettings => widget.next == null;
 
@@ -41,21 +42,20 @@ class _SyncScreenState extends State<SyncScreen> {
   }
 
   Future<void> _start() async {
-    setState(() => _tried = true);
+    final run = ++_run;
+    setState(() => _failed = false);
     await _sync.download();
-    if (!mounted || _left) return;
-    if (!_inSettings && _sync.progress.value.phase == 'done') return _go();
-    setState(() {});
+    if (!mounted || _left || run != _run) return;
+    final done = _sync.progress.value.phase == 'done';
+    if (!_inSettings && done) return _go();
+    setState(() => _failed = !done);
   }
 
   Future<void> _later() async {
+    _run++;
+    setState(() => _failed = false);
     await _sync.later();
-    if (!mounted) return;
-    if (_inSettings) {
-      setState(() => _tried = false);
-    } else {
-      _go();
-    }
+    if (mounted && !_inSettings) _go();
   }
 
   void _go() {
@@ -116,12 +116,12 @@ class _SyncScreenState extends State<SyncScreen> {
     }
     if (n == 0) return [_title('그림과 음성을 모두 받았어요')];
     return [
-      _title(_tried ? '아직 못 받은 것이 있어요' : '그림과 음성 내려받기'),
+      _title(_failed ? '아직 못 받은 것이 있어요' : '그림과 음성 내려받기'),
       const SizedBox(height: 14),
       Text('파일 $n개 · 약 ${mb}MB', textAlign: TextAlign.center, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppTheme.ink)),
-      _note(_tried ? '인터넷 연결을 확인하고 다시 눌러 주세요.' : '받아 두면 그림과 회화 음성이 기다리지 않고 바로 나와요. 와이파이에서 받기를 권해요.'),
+      _note(_failed ? '인터넷 연결을 확인하고 다시 눌러 주세요.' : '받아 두면 그림과 회화 음성이 기다리지 않고 바로 나와요. 와이파이에서 받기를 권해요.'),
       if (!_inSettings) _note('「나중에」를 고르면 받지 않고 앱을 열어요. 설정에서 언제든 받을 수 있어요.'),
-      _main(_tried ? '다시 받기' : '지금 받기', _start),
+      _main(_failed ? '다시 받기' : '지금 받기', _start),
       if (!_inSettings) _sub('나중에', _later),
     ];
   }
