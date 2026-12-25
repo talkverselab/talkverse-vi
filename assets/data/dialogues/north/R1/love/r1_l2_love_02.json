@@ -179,9 +179,9 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Trời nắng lắm, em sợ đen.",
-   "rd": "쩌이 낭 람, 엠 써 댄.",
-   "ko": "햇볕이 너무 세서 탈까 봐요.",
+   "tl": "Trời nắng lắm, em sợ say nắng.",
+   "rd": "쩌이 낭 람, 엠 써 싸이 낭.",
+   "ko": "햇볕이 너무 세서 더위 먹을까 봐요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -197,14 +197,14 @@
      "써"
     ],
     [
-     "đen",
-     "đen",
-     "댄"
+     "nắng",
+     "nắng",
+     "낭"
     ]
    ],
    "emotion": "gentle",
-   "tl_f": "Trời nắng lắm, anh sợ đen.",
-   "rd_f": "쩌이 낭 람, 안 써 댄."
+   "tl_f": "Trời nắng lắm, anh sợ say nắng.",
+   "rd_f": "쩌이 낭 람, 안 써 싸이 낭."
   },
   {
    "num": 9,

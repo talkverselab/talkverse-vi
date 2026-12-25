@@ -37,7 +37,7 @@ void main() {
     final love = l2['love'] ?? const <DomainItem>[];
     // 옛 묶음은 장면 그림이 붙을 때까지 묶음째 숨김 — 풀리면 플러팅 10·챗 대화 50
     expect(love.where((x) => x.repo == DialogueRepository.flirt).length, anyOf(0, 10));
-    expect(love.where((x) => x.cardCat != null).map((x) => x.cardCat).toSet(), {'praise', 'date'});
+    expect(love.where((x) => x.cardCat != null).map((x) => x.cardCat).toSet(), {'date'}); // 칭찬 묶음은 접근 문장이라 감춤(2026-12-25)
     expect(l2.values.expand((x) => x).where((x) => x.repo == DialogueRepository.r2).length, anyOf(0, 50)); // 옛 챗 대화(친구·문화 등에 묶임)
     expect(l2.values.expand((x) => x).any((x) => x.cardCat == 'pub' || x.cardCat == 'club'), isFalse); // 술자리·클럽 묶음은 감춤
     for (final k in [0, 2, 3]) {

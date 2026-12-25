@@ -325,9 +325,9 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Khỏi mua, trong chùa có sẵn. Con thắp một cây nhang, lạy Phật ba cái là được.",
-   "rd": "코이 무어, 쫑 쭈어 꼬 산. 꼰 탑 못 꺼이 낭, 라이 펏 바 까이 라 득.",
-   "ko": "살 필요 없어, 사원 안에 준비돼 있어. 향을 하나 피우고 부처님께 세 번 절하면 돼.",
+   "tl": "Khỏi mua, trong chùa có sẵn. Con muốn thì thắp một nén nhang, không thì đứng xem cũng được.",
+   "rd": "코이 무어, 쫑 쭈어 꼬 산. 꼰 무온 티 탑 못 낸 낭, 콩 티 등 쌤 꿍 득.",
+   "ko": "살 필요 없어, 사원 안에 준비돼 있어. 하고 싶으면 향을 하나 피우고, 아니면 서서 구경만 해도 돼.",
    "note": "",
    "tags": [
     "expr:chùa"
@@ -350,19 +350,24 @@
      "산"
     ],
     [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
      "thắp",
      "thắp",
      "탑"
     ],
     [
-     "cây",
-     "cây",
-     "꺼이"
+     "nén",
+     "nén",
+     "낸"
     ],
     [
-     "lạy Phật",
-     "lạy phật",
-     "라이 펏"
+     "đứng",
+     "đứng",
+     "등"
     ]
    ],
    "emotion": "gentle"

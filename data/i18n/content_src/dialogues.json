@@ -1130,8 +1130,8 @@
 "vi": "Mình tên Lan. Bạn tên gì?"
 },
 {
-"ko": "나 민이야. 너 어디 살아?",
-"vi": "Mình tên Min. Bạn ở đâu?"
+"ko": "내 이름은 {name}. 너 어디 살아?",
+"vi": "Mình tên {name}. Bạn ở đâu?"
 },
 {
 "ko": "나 사이공에 살아. 너 베트남 언제 와?",
@@ -2441,7 +2441,7 @@
 },
 {
 "ko": "그럼 시장이 첫 번째 선택이지.",
-"vi": "Thế ra chợ là chọn chọn số một."
+"vi": "Thế ra chợ là lựa chọn số một."
 },
 {
 "ko": "근데 시장은 사람이 너무 많아서 집중이 안 돼.",
@@ -5137,7 +5137,7 @@
 },
 {
 "ko": "뭐? 란이 어떻게 알아?",
-"vi": "À? Sao Lan biết?"
+"vi": "Hả? Sao Lan biết?"
 },
 {
 "ko": "아이고… 아까 케이크 사진을 란한테 잘못 보냈어.",
@@ -6478,35 +6478,35 @@
 },
 {
 "ko": "곤 오리알 한번 먹어 볼래? 진짜 맛있어!",
-"vi": "Con thử trứng vịt nhầm không này? Ngon lắm đấy!"
+"vi": "Con thử trứng vịt lộn không này? Ngon lắm đấy!"
 },
 {
 "ko": "곤 오리알 먹어 볼래? 진짜 맛있어!",
-"vi": "Con thử trứng vịt nhầm không này? Ngon lắm đấy!"
+"vi": "Con thử trứng vịt lộn không này? Ngon lắm đấy!"
 },
 {
 "ko": "아주머니, 이건 무슨 알이에요? 신기하게 생겼네요!",
-"vi": "Dạ cô ơi, hột gì thế cô? Nhìn lạ ghê!"
+"vi": "Dạ cô ơi, trứng gì thế cô? Nhìn lạ ghê!"
 },
 {
 "ko": "아주머니, 이건 무슨 알이에요? 진짜 신기하게 생겼어요!",
-"vi": "Dạ cô ơi, hột gì thế cô? Nhìn lạ ghê!"
+"vi": "Dạ cô ơi, trứng gì thế cô? Nhìn lạ ghê!"
 },
 {
 "ko": "곤 오리알이야! 몸에 엄청 좋아, 든든하게 먹어.",
-"vi": "Trứng vịt nhầm con ơi! Bổ lắm, ăn cho chắc bụng nhé."
+"vi": "Trứng vịt lộn con ơi! Bổ lắm, ăn cho chắc bụng nhé."
 },
 {
 "ko": "곤 오리알이야! 몸에 엄청 좋아.",
-"vi": "Trứng vịt nhầm con ơi! Bổ lắm, ăn cho chắc bụng nhé."
+"vi": "Trứng vịt lộn con ơi! Bổ lắm, ăn cho chắc bụng nhé."
 },
 {
 "ko": "네, 하나 먹어 볼게요. 괜찮죠?",
-"vi": "Dạ con thử một hột nhé cô. Được không cô?"
+"vi": "Dạ con thử một quả nhé cô. Được không cô?"
 },
 {
 "ko": "네, 하나 먹어 봐도 돼요?",
-"vi": "Dạ con thử một hột nhé cô. Được không cô?"
+"vi": "Dạ con thử một quả nhé cô. Được không cô?"
 },
 {
 "ko": "살살 깨고, 국물부터 마시고 먹어.",
@@ -6518,15 +6518,15 @@
 },
 {
 "ko": "어, 아주머니! 알 속에 왜 새끼 오리가 있어요? 깜짝이야!",
-"vi": "Ơ cô! Sao trong hột có con vịt con thế? Hết hồn!"
+"vi": "Ơ cô! Sao trong trứng có con vịt con thế? Hết hồn!"
 },
 {
 "ko": "그러니까 곤 오리알이지! 봐, 너한테 인사하잖아!",
-"vi": "Thì trứng vịt nhầm đấy con! Nó đang chào con này!"
+"vi": "Thì trứng vịt lộn đấy con! Nó đang chào con này!"
 },
 {
 "ko": "곤 오리알이잖아! 봐, 너 보고 웃고 있어!",
-"vi": "Thì trứng vịt nhầm đấy con! Nó đang chào con này!"
+"vi": "Thì trứng vịt lộn đấy con! Nó đang chào con này!"
 },
 {
 "ko": "네… 제가 먼저 인사할게요. 미안하다고 좀 할게요.",
@@ -7186,7 +7186,7 @@
 },
 {
 "ko": "뭐? 뭘 누른 거야?",
-"vi": "À? Con bấm cái gì thế con?"
+"vi": "Hả? Con bấm cái gì thế con?"
 },
 {
 "ko": "온 동네도 정전됐어요, 할머니!",
@@ -7473,7 +7473,7 @@
 },
 {
 "ko": "네? 진짜요? 큰일 났네!",
-"vi": "À? Thật không? Chết rồi!"
+"vi": "Hả? Thật không? Chết rồi!"
 },
 {
 "ko": "장난이에요, 무이네 가요.",
@@ -7664,7 +7664,7 @@
 },
 {
 "ko": "네? 그럼 저는 내일 뭘 먹어요?",
-"vi": "À? Thế mai con ăn gì bây giờ?"
+"vi": "Hả? Thế mai con ăn gì bây giờ?"
 },
 {
 "ko": "쌀국수도 먹고 껌땀도 먹고. 사이공에 먹을 게 얼마나 많은데.",
@@ -8127,7 +8127,7 @@
 },
 {
 "ko": "네? 우리 이제 20분 기다렸는데요.",
-"vi": "À? Mình mới chờ hai mươi phút mà."
+"vi": "Hả? Mình mới chờ hai mươi phút mà."
 },
 {
 "ko": "됐어요, 내일 더 일찍 와요. 내가 자리를 맡아 줄게요, 우리가 첫 번째로요.",
@@ -8699,8 +8699,8 @@
 "vi": "Dạ. Con thấy người ta cầm nhang đi vào. Con có cần mua không chú?"
 },
 {
-"ko": "살 필요 없어, 사원 안에 준비돼 있어. 향을 하나 피우고 부처님께 세 번 절하면 돼.",
-"vi": "Khỏi mua, trong chùa có sẵn. Con thắp một cây nhang, lạy Phật ba cái là được."
+"ko": "살 필요 없어, 사원 안에 준비돼 있어. 하고 싶으면 향을 하나 피우고, 아니면 서서 구경만 해도 돼.",
+"vi": "Khỏi mua, trong chùa có sẵn. Con muốn thì thắp một nén nhang, không thì đứng xem cũng được."
 },
 {
 "ko": "네. 이 동네는 정말 조용하네요. 시내하고는 아주 달라요.",
@@ -10269,8 +10269,8 @@
 "vi": "Dạ… mai con lấy được không cô?"
 },
 {
-"ko": "되지! 근데 내일까지 굶어.",
-"vi": "Được! Mà con nhịn ăn đến mai nhé."
+"ko": "되지! 대신 나는 오늘 밤에 잠은 다 잤네.",
+"vi": "Được! Mà tối nay cô khỏi ngủ luôn rồi."
 },
 {
 "ko": "부표까지"
@@ -10602,32 +10602,32 @@
 "vi": "Xóa đi em ơi! Xấu hổ lắm luôn!"
 },
 {
-"ko": "안 지울래요. 배경화면으로 저장했어요.",
-"vi": "Không xóa đâu. Em lưu làm hình nền rồi này."
+"ko": "지웠어요. 근데 사진이 귀여웠어요.",
+"vi": "Em xóa rồi này. Mà ảnh dễ thương ghê."
 },
 {
-"ko": "안 지울래. 배경화면으로 저장했어.",
-"vi": "Không xóa đâu. Em lưu làm hình nền rồi này."
+"ko": "지웠어. 근데 사진이 귀엽더라.",
+"vi": "Em xóa rồi này. Mà ảnh dễ thương ghê."
 },
 {
-"ko": "왜 저장해요? 사진 엄청 못 나왔는데!",
-"vi": "Lưu chi thế trời? Hình xấu lắm mà!"
+"ko": "귀엽긴요? 머리가 산발이었는데!",
+"vi": "Dễ thương gì chứ? Tóc anh rối bù mà!"
 },
 {
-"ko": "왜 저장해요? 사진 엄청 못 나왔는데요!",
-"vi": "Lưu chi thế trời? Hình xấu lắm mà!"
+"ko": "귀엽긴요? 머리가 산발이었는데요!",
+"vi": "Dễ thương gì chứ? Tóc anh rối bù mà!"
 },
 {
-"ko": "매일 보고 싶어서 그런 건데요.",
-"vi": "Tại em muốn ngắm anh mỗi ngày mà."
+"ko": "진짜예요. 보고 나서 계속 웃었어요.",
+"vi": "Thật mà. Xem xong em cứ cười mãi."
 },
 {
-"ko": "매일 보고 싶어서 그렇지.",
-"vi": "Tại em muốn ngắm anh mỗi ngày mà."
+"ko": "진짜야. 보고 나서 계속 웃었어.",
+"vi": "Thật mà. Xem xong em cứ cười mãi."
 },
 {
 "ko": "네? 진심이에요, 농담이에요?",
-"vi": "À? Em nói thật hay đùa thế?"
+"vi": "Hả? Em nói thật hay đùa thế?"
 },
 {
 "ko": "오늘 밤 만나요, 그럼 대답할게요.",
@@ -10987,11 +10987,15 @@
 "ko": "창밖을 봐요"
 },
 {
-"ko": "채팅. 그녀가 아침 안부를 묻더니 내가 묵는 숙소 앞까지 와 있다"
+"ko": "채팅. 아침을 같이 먹기로 한 날, 그녀가 벌써 내가 묵는 숙소 앞까지 와 있다"
 },
 {
-"ko": "일어났어요? 기다리고 있어요.",
-"vi": "Anh ơi anh dậy chưa thế? Em chờ này."
+"ko": "일어났어요? 여덟 시에 같이 아침 먹기로 했잖아요.",
+"vi": "Anh ơi, anh dậy chưa thế? Tám giờ mình hẹn ăn sáng đấy nhé."
+},
+{
+"ko": "일어났어? 여덟 시에 같이 아침 먹기로 했잖아.",
+"vi": "Anh ơi, anh dậy chưa thế? Tám giờ mình hẹn ăn sáng đấy nhé."
 },
 {
 "ko": "방금 일어났어요. 아직 졸려요. 왜요?",
@@ -11018,15 +11022,19 @@
 "vi": "Trời ơi anh chưa rửa mặt. Tóc rối ghê luôn!"
 },
 {
-"ko": "봤어요. 커튼 열었잖아요.",
-"vi": "Em thấy rồi này. Anh kéo màn ra rồi mà."
+"ko": "괜찮아요, 기다릴게요. 천천히 해요.",
+"vi": "Không sao, em chờ được. Anh cứ từ từ nhé."
+},
+{
+"ko": "괜찮아, 기다릴게. 천천히 해.",
+"vi": "Không sao, em chờ được. Anh cứ từ từ nhé."
 },
 {
 "ko": "알았어요 바로 내려갈게요. 사진 찍지 마요!",
-"vi": "Thôi anh xuống liền. Đừng chụp ảnh anh nhé!"
+"vi": "Thôi anh xuống ngay. Đừng chụp ảnh anh nhé!"
 },
 {
-"ko": "채팅. 그가 아침 안부를 묻더니 내가 묵는 숙소 앞까지 와 있다"
+"ko": "채팅. 아침을 같이 먹기로 한 날, 그가 벌써 내가 묵는 숙소 앞까지 와 있다"
 },
 {
 "ko": "부탁해요?"
@@ -11863,24 +11871,24 @@
 "vi": "Viết gì giờ em? “Chạy tốt” à?"
 },
 {
-"ko": "아니요, “기사님 예뻐요”라고 써 주세요. 그게 좋아요.",
-"vi": "Không, viết “tài xế đẹp” đi anh, em thích lắm."
+"ko": "아니요, “기사님이 재미있어요”라고 써 주세요. 그게 좋아요.",
+"vi": "Không, viết “tài xế vui tính” đi anh, em thích lắm."
 },
 {
-"ko": "“기사님 잘생겼어요”라고 써 주세요. 그게 좋아요.",
-"vi": "Không, viết “tài xế đẹp” đi anh, em thích lắm."
+"ko": "“기사님이 재미있어요”라고 써 주세요. 그게 좋아요.",
+"vi": "Không, viết “tài xế vui tính” đi anh, em thích lắm."
 },
 {
 "ko": "썼어요. 어, 앱이 다시 만나고 싶냐고 묻는데요?",
-"vi": "Rồi này. Ơ, app hỏi có muốn gặp lại không á?"
+"vi": "Rồi này. Ơ, app hỏi có muốn gặp lại không này?"
 },
 {
-"ko": "그럼 ‘예’ 눌러 주세요… 저도 다시 만나고 싶어요.",
-"vi": "Dạ bấm có đi anh… em cũng muốn gặp lại."
+"ko": "그럼 ‘예’를 눌러 주세요. 다음에도 제가 태워 드릴게요.",
+"vi": "Dạ bấm có đi anh, lần sau em lại chở anh nhé."
 },
 {
-"ko": "‘예’ 눌러요… 나도 다시 만나고 싶어요.",
-"vi": "Dạ bấm có đi anh… em cũng muốn gặp lại."
+"ko": "‘예’를 눌러요. 다음에도 내가 태워 줄게요.",
+"vi": "Dạ bấm có đi anh, lần sau em lại chở anh nhé."
 },
 {
 "ko": "같이 저녁 먹자고 말 꺼내기"
@@ -11980,8 +11988,8 @@
 "vi": "Thế đi sở thú?"
 },
 {
-"ko": "햇볕이 너무 세서 탈까 봐요.",
-"vi": "Trời nắng lắm, em sợ đen."
+"ko": "햇볕이 너무 세서 더위 먹을까 봐요.",
+"vi": "Trời nắng lắm, em sợ say nắng."
 },
 {
 "ko": "어, 그러면서 아무 데나 좋다고 했어요?",
@@ -12389,7 +12397,7 @@
 },
 {
 "ko": "네? 나한테요?",
-"vi": "À? Cho em à?"
+"vi": "Hả? Cho em à?"
 },
 {
 "ko": "네. 깜짝 놀라게 내일 주려고 했는데요.",
@@ -12923,7 +12931,7 @@
 },
 {
 "ko": "네? 국 냄비요? 어쩌다 거기에 빠져요?",
-"vi": "À? Nồi canh? Sao lại rơi vào đấy được?"
+"vi": "Hả? Nồi canh? Sao lại rơi vào đấy được?"
 },
 {
 "ko": "요리하면서 보내신 문자를 읽다가 웃는 바람에 손에서 미끄러졌어요.",
@@ -13579,7 +13587,7 @@
 "ko": "같이 타요"
 },
 {
-"ko": "비 오는 날 차량 호출. 그녀가 합승을 청하더니 기사에게 내 여자친구라고 말해 버린다"
+"ko": "비 오는 날 차량 호출. 그녀가 합승을 청하더니 기사에게 내 직장 동료라고 말해 버린다"
 },
 {
 "ko": "1군으로 가는 차 부르셨어요?",
@@ -13610,19 +13618,15 @@
 "vi": "Ơ, rồi em nói sao?"
 },
 {
-"ko": "당황해서 그냥 여자친구라고 해 버렸어요.",
-"vi": "Em hoảng quá, nói đại là bạn gái anh."
-},
-{
-"ko": "당황해서 그냥 남자친구라고 해 버렸어요.",
-"vi": "Em hoảng quá, nói đại là bạn gái anh."
+"ko": "당황해서 그냥 직장 동료라고 해 버렸어요.",
+"vi": "Em hoảng quá, nói đại là đồng nghiệp của anh."
 },
 {
 "ko": "세상에! 이제 기사님이 진짜로 믿겠어요.",
 "vi": "Trời! Giờ chú tưởng thật rồi đấy em."
 },
 {
-"ko": "비 오는 날 차량 호출. 그가 합승을 청하더니 기사에게 내 여자친구라고 말해 버린다"
+"ko": "비 오는 날 차량 호출. 그가 합승을 청하더니 기사에게 내 직장 동료라고 말해 버린다"
 },
 {
 "ko": "마지막 단어"
@@ -15020,8 +15024,8 @@
 "vi": "Dạ bên nhà em mặc size M thôi à chị."
 },
 {
-"ko": "진짜요? 여기선 아마 XXL 입으셔야 할 거예요.",
-"vi": "Ơ thật à? Bên đây chắc em phải mặc XXL ấy."
+"ko": "진짜요? 여기는 사이즈가 달라서 아마 XXL을 입으셔야 할 거예요.",
+"vi": "Ơ thật à? Size bên này khác, chắc em mặc XXL đấy."
 },
 {
 "ko": "에이, 저 그렇게 안 뚱뚱해요!",
@@ -15084,7 +15088,7 @@
 "ko": "호떠이? 하떠이?"
 },
 {
-"ko": "그랩 오토바이 픽업. 여행 온 내가 호떠이(서호)를 하떠이(시 외곽 옛 지역)로 잘못 말한다"
+"ko": "호출 오토바이 픽업. 여행 온 내가 호떠이(서호)를 하떠이(시 외곽 옛 지역)로 잘못 말한다"
 },
 {
 "ko": "chú(그랩 기사 흥)"
@@ -15424,8 +15428,8 @@
 "vi": "Chị ơi! Sao chị leo lề thế chị?"
 },
 {
-"ko": "길이 막히잖아! 가만히 앉아, 소리치지 마!",
-"vi": "Kẹt xe mà! Ngồi yên nhé, đừng la!"
+"ko": "길이 막혀서 그랬어! 다시 차도로 내려갈게, 미안해.",
+"vi": "Tắc đường mà! Thôi để chị quay xuống đường, xin lỗi em nhé."
 },
 {
 "ko": "다행이다! 늦지 않았어요, 고마워요 누나!",
@@ -15685,7 +15689,7 @@
 },
 {
 "ko": "잘한다! 왼쪽이야, 오른쪽이야?",
-"vi": "Giỏi thật! Rẽ quả hay rẽ phải thế con?"
+"vi": "Giỏi thật! Rẽ trái hay rẽ phải thế con?"
 },
 {
 "ko": "오른쪽이요, 그다음 직진이요.",
@@ -15726,7 +15730,7 @@
 },
 {
 "ko": "네? 닭도 진짜 표가 있어요?",
-"vi": "À? Con gà có vé thật không chú?"
+"vi": "Hả? Con gà có vé thật không chú?"
 },
 {
 "ko": "있지! 얘 표가 12번이야.",
@@ -15762,8 +15766,8 @@
 "vi": "Dạ, hồi ấy em béo hơn nhiều lắm."
 },
 {
-"ko": "엄청 뚱뚱했네요! 완전 다른 사람 같아요.",
-"vi": "Béo ghê! Như hai người khác nhau luôn."
+"ko": "많이 다르네요! 완전 다른 사람 같아요.",
+"vi": "Khác ghê! Như hai người khác nhau luôn."
 },
 {
 "ko": "여기 와서 많이 걸어서요.",
@@ -15778,8 +15782,8 @@
 "vi": "Dạ như thế này được không chị?"
 },
 {
-"ko": "똑같네요! 못생기게 웃는 게 완전 똑같아요!",
-"vi": "Giống rồi! Cười xấu y hệt luôn!"
+"ko": "똑같네요! 웃는 모습이 완전 똑같아요!",
+"vi": "Giống rồi! Cười y hệt luôn!"
 },
 {
 "ko": "읽씹의 이유"
@@ -15849,7 +15853,7 @@
 },
 {
 "ko": "네. 어제는 말싸움까지 했어요.",
-"vi": "Dạ được. Hôm qua em còn cãi nhầm được luôn."
+"vi": "Dạ được. Hôm qua em còn cãi nhau được luôn."
 },
 {
 "ko": "누구랑 싸우셨어요?",
@@ -16756,7 +16760,7 @@
 },
 {
 "ko": "뭐? 들어온 지 일주일인데!",
-"vi": "À? Em mới vào có một tuần mà!"
+"vi": "Hả? Em mới vào có một tuần mà!"
 },
 {
 "ko": "달랏에 이틀만 다녀오려고요.",
@@ -18641,7 +18645,7 @@
 "ko": "벤탄? 벤째?"
 },
 {
-"ko": "그랩 오토바이 픽업. 여행 온 내가 벤탄 시장을 벤째(두 시간 거리 지방)로 잘못 말한다"
+"ko": "호출 오토바이 픽업. 여행 온 내가 벤탄 시장을 벤째(두 시간 거리 지방)로 잘못 말한다"
 },
 {
 "ko": "오토바이 부른 거지? 헬멧 써.",
@@ -18660,12 +18664,12 @@
 "vi": "Dạ, cảm ơn chú. Mà nón này hơi nhỏ quá chú ơi."
 },
 {
-"ko": "일단 그냥 써! 근데 앱에 목적지가 안 떠, 어디 가?",
-"vi": "Đội đỡ đi! Mà app hông hiện điểm đến, đi đâu con?"
+"ko": "맞는 걸로 바꿔 줄게. 근데 앱에 목적지가 안 떠, 어디 가?",
+"vi": "Để chú đổi cái khác cho vừa. Mà app hông hiện điểm đến, đi đâu con?"
 },
 {
 "ko": "đi đâu = 어디 가",
-"vi": "Đội đỡ đi! Mà app hông hiện điểm đến, đi đâu con?"
+"vi": "Để chú đổi cái khác cho vừa. Mà app hông hiện điểm đến, đi đâu con?"
 },
 {
 "ko": "시장… 벤째 시장이요, 아저씨.",
@@ -19070,10 +19074,6 @@
 {
 "ko": "아이고 언니, 좀 작게 읽어요! 너무 부끄러워요.",
 "vi": "Trời ơi, chị đọc nhỏ nhỏ thôi! Em ngại ghê."
-},
-{
-"ko": "안녕하세요! 저 준이에요, 신입이에요.",
-"vi": "Dạ chào chị! Em là Jun, mới vô làm."
 },
 {
 "ko": "플러팅 상황에서 종결사·기능어를 맥락으로 익히고 한글→베트남어 산출"

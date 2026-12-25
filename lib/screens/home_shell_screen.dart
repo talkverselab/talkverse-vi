@@ -577,7 +577,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
         '🗂️',
         AppTheme.pink,
         '문장 카드',
-        '카페·칭찬·약속 문장 · 한글 보고 말하기',
+        '카페·약속 문장 · 한글 보고 말하기',
         (_) => const SceneFlashcardScreen(),
         full: true,
       ),
@@ -685,7 +685,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
                 ),
                 const SizedBox(height: 4),
                 Text(
-                  '자주 쓰는 한마디 299문장',
+                  '인사 · 질문 · 약속 한마디',
                   style: TextStyle(
                     color: AppTheme.ink.withValues(alpha: 0.78),
                     fontSize: 12.5,

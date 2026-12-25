@@ -1,4 +1,5 @@
 import '../../core/app_prefs.dart';
+import '../../core/ui_lang.dart';
 import '../../services/dialogue_audio.dart';
 import '../../services/content_sync.dart' show AudioLine;
 
@@ -106,6 +107,16 @@ class Dialogue {
   final String series;
   bool get essential => series.isNotEmpty;
 
+  /// 화자 이름표(편 파일의 speakers·speakers_f, 2026-12-25 사용자 「이름 보이기」). 「em(카페 점원 린)」처럼 호칭이 앞에 붙은 것은
+  /// 괄호 안의 역할·이름만 보여 준다. 번역본도 같은 꼴(괄호는 언어마다 (…)·（…）)이라 옮긴 뒤에 자른다.
+  final Map<String, String> speakersM, speakersF;
+  String speakerLabel(String sp) {
+    final raw = (AppPrefs.isFemale ? speakersF[sp] : null) ?? speakersM[sp] ?? '';
+    if (raw.isEmpty || raw.contains('{name}')) return '';
+    final t = UiLang.tr(raw).trim();
+    return RegExp(r'^[^(（]*[(（](.+)[)）]$').firstMatch(t)?.group(1)?.trim() ?? t;
+  }
+
   /// 이용권 없이 열리는 편(편 파일의 `free`). L1 의 절반과 L2·L3·L4(여행) 다섯 편씩 — 서버 원고로 바꿀 수 있다.
   final bool free;
 
@@ -126,7 +137,11 @@ class Dialogue {
     this.cliff = '',
     this.series = '',
     this.free = false,
+    this.speakersM = const {},
+    this.speakersF = const {},
   }) : sceneM = scene;
+
+  static Map<String, String> _names(dynamic v) => v is Map ? {for (final e in v.entries) '${e.key}'.toUpperCase(): '${e.value}'} : const {};
 
   static List<Lemma>? _lemmas(dynamic v) =>
       v is List ? [for (final l in v) if (l is List && l.length >= 2) Lemma('${l[0]}', '${l[1]}', l.length > 2 ? '${l[2]}' : '')] : null;
@@ -145,6 +160,8 @@ class Dialogue {
       cliff: j['cliff'] as String? ?? '',
       series: j['series'] as String? ?? '',
       free: j['free'] == true,
+      speakersM: _names(j['speakers']),
+      speakersF: _names(j['speakers_f']),
       key: j['id'] as String,
       scene: j['scene'] as String? ?? '',
       sceneF: j['scene_f'] as String?,

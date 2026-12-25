@@ -309,26 +309,30 @@
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Được! Mà con nhịn ăn tới mai nha.",
-   "rd": "득! 마 꼰 닌 안 떠이 마이 냐.",
-   "ko": "되지! 근데 내일까지 굶어.",
+   "tl": "Được! Mà tối nay cô khỏi ngủ luôn rồi.",
+   "rd": "득! 마 또이 나이 꼬 코이 응우 루온 로이.",
+   "ko": "되지! 대신 나는 오늘 밤에 잠은 다 잤네.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "nhịn",
-     "nhịn",
-     "닌"
+     "tối",
+     "tối",
+     "또이"
     ],
     [
-     "ăn",
-     "ăn",
-     "안"
+     "khỏi",
+     "khỏi",
+     "코이"
+    ],
+    [
+     "ngủ",
+     "ngủ",
+     "응우"
     ]
    ],
-   "emotion": "teasing",
-   "emoji": "😏"
+   "emotion": "teasing"
   }
  ],
  "f_written": true,

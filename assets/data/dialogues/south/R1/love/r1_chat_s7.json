@@ -12,7 +12,7 @@
  ],
  "title": "창밖을 봐요",
  "emoji": "💬",
- "scene": "채팅. 그녀가 아침 안부를 묻더니 내가 묵는 숙소 앞까지 와 있다",
+ "scene": "채팅. 아침을 같이 먹기로 한 날, 그녀가 벌써 내가 묵는 숙소 앞까지 와 있다",
  "speakers": {
   "A": "{name}",
   "B": "em(여자 주인공 하)"
@@ -32,9 +32,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Anh ơi anh dậy chưa vậy? Em chờ nè.",
-   "rd": "안 어이 안 여이 쯔어 버이? 엠 쩌 네.",
-   "ko": "일어났어요? 기다리고 있어요.",
+   "tl": "Anh ơi, anh dậy chưa vậy? Tám giờ mình hẹn ăn sáng đó nha.",
+   "rd": "안 어이, 안 여이 쯔어 버이? 땀 여 민 핸 안 쌍 도 냐.",
+   "ko": "일어났어요? 여덟 시에 같이 아침 먹기로 했잖아요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -50,15 +50,31 @@
      "쯔어"
     ],
     [
-     "chờ",
-     "chờ",
-     "쩌"
+     "Tám giờ",
+     "tám giờ",
+     "땀 여"
+    ],
+    [
+     "hẹn",
+     "hẹn",
+     "핸"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "sáng",
+     "sáng",
+     "쌍"
     ]
    ],
    "emotion": "cheerful",
-   "tl_f": "Em ơi em dậy chưa vậy? Anh chờ nè.",
-   "rd_f": "엠 어이 엠 여이 쯔어 버이? 안 쩌 네.",
-   "emoji": "😄"
+   "tl_f": "Em ơi, em dậy chưa vậy? Tám giờ mình hẹn ăn sáng đó nha.",
+   "rd_f": "엠 어이, 엠 여이 쯔어 버이? 땀 여 민 핸 안 쌍 도 냐.",
+   "emoji": "😄",
+   "ko_f": "일어났어? 여덟 시에 같이 아침 먹기로 했잖아."
   },
   {
    "num": 2,
@@ -256,33 +272,39 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Em thấy rồi nè. Anh kéo màn ra rồi mà.",
-   "rd": "엠 터이 로이 네. 안 깨오 만 라 로이 마.",
-   "ko": "봤어요. 커튼 열었잖아요.",
+   "tl": "Hổng sao, em chờ được. Anh cứ từ từ nha.",
+   "rd": "홍 싸오, 엠 쩌 득. 안 끄 뜨 뜨 냐.",
+   "ko": "괜찮아요, 기다릴게요. 천천히 해요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "thấy",
-     "thấy",
-     "터이"
+     "Hổng",
+     "hổng",
+     "홍"
     ],
     [
-     "kéo",
-     "kéo",
-     "깨오"
+     "chờ",
+     "chờ",
+     "쩌"
     ],
     [
-     "màn",
-     "màn",
-     "만"
+     "cứ",
+     "cứ",
+     "끄"
+    ],
+    [
+     "từ từ",
+     "từ từ",
+     "뜨 뜨"
     ]
    ],
    "emotion": "amused",
-   "tl_f": "Anh thấy rồi nè. Em kéo màn ra rồi mà.",
-   "rd_f": "안 터이 로이 네. 엠 깨오 만 라 로이 마.",
-   "emoji": "😆"
+   "tl_f": "Hổng sao, anh chờ được. Em cứ từ từ nha.",
+   "rd_f": "홍 싸오, 안 쩌 득. 엠 끄 뜨 뜨 냐.",
+   "emoji": "😆",
+   "ko_f": "괜찮아, 기다릴게. 천천히 해."
   },
   {
    "num": 8,
@@ -325,7 +347,7 @@
   "A": "{name}",
   "B": "anh(남자 주인공 호앙)"
  },
- "scene_f": "채팅. 그가 아침 안부를 묻더니 내가 묵는 숙소 앞까지 와 있다",
+ "scene_f": "채팅. 아침을 같이 먹기로 한 날, 그가 벌써 내가 묵는 숙소 앞까지 와 있다",
  "b_gender_f": "male",
  "f_written": true,
  "cliff": "L4",

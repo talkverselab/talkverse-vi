@@ -142,128 +142,102 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "Hổng xóa đâu. Em lưu làm hình nền rồi nè.",
-   "rd": "홍 쏘아 더우. 엠 르우 람 힌 넨 로이 네.",
-   "ko": "안 지울래요. 배경화면으로 저장했어요.",
+   "tl": "Em xóa rồi nè. Mà hình dễ thương ghê.",
+   "rd": "엠 쏘아 로이 네. 마 힌 예 트엉 게.",
+   "ko": "지웠어요. 근데 사진이 귀여웠어요.",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
-    [
-     "Hổng",
-     "hổng",
-     "홍"
-    ],
     [
      "xóa",
      "xóa",
      "쏘아"
     ],
     [
-     "đâu",
-     "đâu",
-     "더우"
+     "Mà hình",
+     "mà hình",
+     "마 힌"
     ],
     [
-     "lưu",
-     "lưu",
-     "르우"
-    ],
-    [
-     "làm",
-     "làm",
-     "람"
-    ],
-    [
-     "hình",
-     "hình",
-     "힌"
-    ],
-    [
-     "nền",
-     "nền",
-     "넨"
+     "dễ thương",
+     "dễ thương",
+     "예 트엉"
     ]
    ],
    "emotion": "teasing",
-   "tl_f": "Hổng xóa đâu. Anh lưu làm hình nền rồi nè.",
-   "rd_f": "홍 쏘아 더우. 안 르우 람 힌 넨 로이 네.",
-   "ko_f": "안 지울래. 배경화면으로 저장했어.",
-   "emoji": "😏"
+   "tl_f": "Anh xóa rồi nè. Mà hình dễ thương ghê.",
+   "rd_f": "안 쏘아 로이 네. 마 힌 예 트엉 게.",
+   "emoji": "😏",
+   "ko_f": "지웠어. 근데 사진이 귀엽더라."
   },
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Lưu chi vậy trời? Hình xấu lắm mà!",
-   "rd": "르우 찌 버이 쩌이? 힌 써우 람 마!",
-   "ko": "왜 저장해요? 사진 엄청 못 나왔는데!",
+   "tl": "Dễ thương gì trời? Tóc anh rối bù luôn mà!",
+   "rd": "예 트엉 이 쩌이? 똑 안 로이 부 루온 마!",
+   "ko": "귀엽긴요? 머리가 산발이었는데!",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Lưu chi",
-     "lưu chi",
-     "르우 찌"
+     "Dễ thương",
+     "dễ thương",
+     "예 트엉"
     ],
     [
-     "Hình",
-     "hình",
-     "힌"
+     "gì",
+     "gì",
+     "이"
     ],
     [
-     "xấu",
-     "xấu",
-     "써우"
+     "Tóc",
+     "tóc",
+     "똑"
+    ],
+    [
+     "rối bù",
+     "rối bù",
+     "로이 부"
     ]
    ],
    "emotion": "annoyed",
-   "tl_f": "Lưu chi vậy anh? Hình xấu lắm mà!",
-   "rd_f": "르우 찌 버이 안? 힌 써우 람 마!",
-   "ko_f": "왜 저장해요? 사진 엄청 못 나왔는데요!",
-   "emoji": "😤"
+   "tl_f": "Dễ thương gì anh? Tóc em rối bù luôn mà!",
+   "rd_f": "예 트엉 이 안? 똑 엠 로이 부 루온 마!",
+   "emoji": "😤",
+   "ko_f": "귀엽긴요? 머리가 산발이었는데요!"
   },
   {
    "num": 6,
    "speaker": "B",
-   "tl": "Tại em muốn ngắm anh mỗi ngày mà.",
-   "rd": "따이 엠 무온 응암 안 모이 응아이 마.",
-   "ko": "매일 보고 싶어서 그런 건데요.",
+   "tl": "Thiệt mà. Coi xong em cười hoài luôn.",
+   "rd": "티엣 마. 꼬이 쏭 엠 끄어이 호아이 루온.",
+   "ko": "진짜예요. 보고 나서 계속 웃었어요.",
    "note": "",
    "tags": [],
    "twist": true,
    "lemmas": [
     [
-     "Tại",
-     "tại",
-     "따이"
+     "Thiệt",
+     "thiệt",
+     "티엣"
     ],
     [
-     "muốn",
-     "muốn",
-     "무온"
+     "cười",
+     "cười",
+     "끄어이"
     ],
     [
-     "ngắm",
-     "ngắm",
-     "응암"
-    ],
-    [
-     "mỗi",
-     "mỗi",
-     "모이"
-    ],
-    [
-     "ngày",
-     "ngày",
-     "응아이"
+     "hoài",
+     "hoài",
+     "호아이"
     ]
    ],
    "emotion": "gentle",
-   "tl_f": "Tại anh muốn ngắm em mỗi ngày mà.",
-   "rd_f": "따이 안 무온 응암 엠 모이 응아이 마.",
-   "ko_f": "매일 보고 싶어서 그렇지.",
-   "emoji": "😌"
+   "tl_f": "Thiệt mà. Coi xong anh cười hoài luôn.",
+   "rd_f": "티엣 마. 꼬이 쏭 안 끄어이 호아이 루온.",
+   "ko_f": "진짜야. 보고 나서 계속 웃었어."
   },
   {
    "num": 7,

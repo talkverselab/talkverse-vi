@@ -33,12 +33,12 @@ def main():
     n = 0; miss = set()
     for lv in j['levels']:
         for ls in lv['lessons']:
-            talk = ls.get('sentences', []); rough = any(re.search(r'\bm[àầ]y\b', x['tl'].lower()) for x in talk)
+            talk = ls.get('sentences', []); rough = any(re.search(r'\bbạn\b', x['tl'].lower()) for x in talk)
             for s in talk + [y for q in ls.get('points', []) for y in q['sentences']]:
                 s.pop('tl_n', None); s.pop('rd_n', None)
                 tl = s['tl']
-                if rough and s in talk:   # mày 와 짝이 되는 말은 북부에서 tao
-                    tl = re.sub(r'\btui\b', 'tao', tl); tl = re.sub(r'\bTui\b', 'Tao', tl)
+                if rough and s in talk:   # 또래 bạn·tui 는 북부에서 cậu·tớ(거친 mày·tao 는 쓰지 않음, 2026-12-25)
+                    tl = re.sub(r'\btui\b', 'tớ', tl); tl = re.sub(r'\bTui\b', 'Tớ', tl); tl = re.sub(r'\bbạn\b', 'cậu', tl); tl = re.sub(r'\bBạn\b', 'Cậu', tl)
                 for a, b in FIX:
                     tl = tl.replace(a, b)
                 tl = north(tl); m = set()

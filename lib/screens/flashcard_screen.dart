@@ -10,7 +10,7 @@ import '../data/repositories/sentence_repository.dart';
 import '../widgets/dream_sky.dart';
 
 /// R1 회화 플래시카드 — 1·2단계=기능어+종결사 통합(빈도순), 3·4단계=응용,
-/// 5~8단계=플러팅(첫만남, anh→em 고정).
+/// 5~8단계=첫인사·칭찬·질문·약속(anh→em 고정). 외모 평가·접근 문장은 자료에서 hidden(2026-12-25).
 /// 앞=한국어(뜻) → 탭하면 3D 플립 → 뒤=베트남어(정답). 빈도순·난이도순.
 class FlashcardScreen extends StatefulWidget {
   final int initialStage; // 여정에서 장애물 단계로 진입
@@ -37,7 +37,7 @@ class _FlashcardScreenState extends State<FlashcardScreen>
     (5, '5단계 · 첫인사'),
     (6, '6단계 · 칭찬'),
     (7, '7단계 · 질문'),
-    (8, '8단계 · 데이트'),
+    (8, '8단계 · 약속'),
   ];
 
   // 호칭 관계 프리셋(코어 5종). vi_r1_sentences.json 의 variants.rel 과 일치.

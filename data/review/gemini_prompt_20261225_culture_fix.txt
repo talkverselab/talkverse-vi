@@ -1,0 +1,204 @@
+Bạn là người bản ngữ tiếng Việt, rành cả giọng Sài Gòn lẫn giọng Hà Nội. 베트남어 회화 앱의 대사를 몇 줄 고쳤습니다. 각 묶음은 편의 앞뒤 줄(남부 S / 북부 N)이고 ★ 가 고친 줄입니다. ‖ 뒤는 학습자가 여자일 때의 줄입니다.
+★ 줄마다 봐 주세요: (1) 그 지역 사람이 실제로 쓰는 말인가 (2) 앞뒤와 이어지는가 (3) 한국어 뜻과 맞는가 (4) 무례하거나 성희롱·차별로 들리지 않는가.
+고칠 것이 있는 줄만 「편 번호 S/N | 지금 | 고칠 말 | 까닭(한국어 한 줄)」로 적고, 나머지는 「나머지 괜찮음」이라고만 적으세요. 고치지 않은 줄은 말하지 마세요. 꼭 고쳐야 하는 것과 취향인 것을 나눠 적으세요. 맨 마지막 줄에는 OK 만 적으세요.
+
+## r1_chat_s1 — 잘못 보낸 사진. 채팅. 내가 친구에게 보내려던 민망한 셀카를 어제 만난 그녀에게 잘못 보낸다. 그녀가 먼저 훅 들어온다
+ 2B S: Hình gì vậy anh? Anh mặc đồ ngủ hả? ‖ Hình gì vậy em? Em mặc đồ ngủ hả?  = 무슨 사진이에요? 잠옷 입은 거예요?
+ 2B N: Hình gì thế anh? Anh mặc đồ ngủ à? ‖ Hình gì thế em? Em mặc đồ ngủ à?
+ 3A S: Xóa đi em ơi! Mắc cỡ quá trời luôn! ‖ Xóa đi anh ơi! Mắc cỡ quá trời luôn!  = 지워 줘요! 너무 창피해요!
+ 3A N: Xóa đi em ơi! Xấu hổ lắm luôn! ‖ Xóa đi anh ơi! Xấu hổ lắm luôn!
+★4B S: Em xóa rồi nè. Mà hình dễ thương ghê. ‖ Anh xóa rồi nè. Mà hình dễ thương ghê.  = 지웠어요. 근데 사진이 귀여웠어요.
+★4B N: Em xóa rồi này. Mà ảnh dễ thương ghê. ‖ Anh xóa rồi này. Mà ảnh dễ thương ghê.
+★5A S: Dễ thương gì trời? Tóc anh rối bù luôn mà! ‖ Dễ thương gì anh? Tóc em rối bù luôn mà!  = 귀엽긴요? 머리가 산발이었는데!
+★5A N: Dễ thương gì chứ? Tóc anh rối bù mà! ‖ Dễ thương gì chứ anh? Tóc em rối bù mà!
+★6B S: Thiệt mà. Coi xong em cười hoài luôn. ‖ Thiệt mà. Coi xong anh cười hoài luôn.  = 진짜예요. 보고 나서 계속 웃었어요.
+★6B N: Thật mà. Xem xong em cứ cười mãi. ‖ Thật mà. Xem xong anh cứ cười mãi.
+ 7A S: Hả? Em nói thiệt hay giỡn vậy? ‖ Hả? Anh nói thiệt hay giỡn vậy?  = 네? 진심이에요, 농담이에요?
+★7A N: Hả? Em nói thật hay đùa thế? ‖ Hả? Anh nói thật hay đùa thế?
+ 8B S: Tối nay gặp nha, rồi em trả lời. ‖ Tối nay gặp nha, rồi anh trả lời.  = 오늘 밤 만나요, 그럼 대답할게요.
+ 8B N: Tối nay gặp nhé, rồi em trả lời. ‖ Tối nay gặp nhé, rồi anh trả lời.
+
+## r1_chat_s7 — 창밖을 봐요. 채팅. 아침을 같이 먹기로 한 날, 그녀가 벌써 내가 묵는 숙소 앞까지 와 있다
+★1B S: Anh ơi, anh dậy chưa vậy? Tám giờ mình hẹn ăn sáng đó nha. ‖ Em ơi, em dậy chưa vậy? Tám giờ mình hẹn ăn sáng đó nha.  = 일어났어요? 여덟 시에 같이 아침 먹기로 했잖아요.
+★1B N: Anh ơi, anh dậy chưa thế? Tám giờ mình hẹn ăn sáng đấy nhé. ‖ Em ơi, em dậy chưa thế? Tám giờ mình hẹn ăn sáng đấy nhé.
+ 2A S: Mới dậy nè em. Còn buồn ngủ ghê. Sao vậy? ‖ Dạ mới dậy nè anh. Còn buồn ngủ ghê. Sao vậy anh?  = 방금 일어났어요. 아직 졸려요. 왜요?
+ 2A N: Mới dậy này em. Còn buồn ngủ ghê. Sao thế? ‖ Dạ mới dậy này anh. Còn buồn ngủ ghê. Sao thế anh?
+ 5B S: Dạ em mua bánh mì cho anh nè. ‖ Ừ anh mua bánh mì cho em nè.  = 네 반미 사 왔어요.
+ 5B N: Dạ em mua bánh mì cho anh này. ‖ Ừ anh mua bánh mì cho em này.
+ 6A S: Trời ơi anh chưa rửa mặt. Tóc rối ghê luôn! ‖ Trời ơi em chưa rửa mặt. Tóc rối ghê luôn!  = 세상에 세수도 안 했고 머리도 산발인데!
+ 6A N: Trời ơi anh chưa rửa mặt. Tóc rối ghê luôn! ‖ Trời ơi em chưa rửa mặt. Tóc rối ghê luôn!
+★7B S: Hổng sao, em chờ được. Anh cứ từ từ nha. ‖ Hổng sao, anh chờ được. Em cứ từ từ nha.  = 괜찮아요, 기다릴게요. 천천히 해요.
+★7B N: Không sao, em chờ được. Anh cứ từ từ nhé. ‖ Không sao, anh chờ được. Em cứ từ từ nhé.
+ 8A S: Thôi anh xuống liền. Đừng chụp hình anh nha! ‖ Thôi em xuống liền. Đừng chụp hình em nha!  = 알았어요 바로 내려갈게요. 사진 찍지 마요!
+ 8A N: Thôi anh xuống liền. Đừng chụp ảnh anh nhé! ‖ Thôi em xuống liền. Đừng chụp ảnh em nhé!
+
+## r1_visa_s1 — 여권 사진. 출입국 사무소. 여권 사진과 지금 얼굴이 너무 달라 직원이 사진처럼 웃어 보라고 한다
+ 2B S: Đưa hộ chiếu chị coi. Ủa, hình này em thiệt hả?  = 여권 좀 볼게요. 어, 이 사진 본인 맞아요?
+ 2B N: Đưa hộ chiếu chị xem. Ơ, hình này em thật à?
+ 3A S: Dạ, hồi đó em mập hơn nhiều lắm.  = 네, 그때는 훨씬 더 뚱뚱했어요.
+ 3A N: Dạ, hồi ấy em béo hơn nhiều lắm.
+★4B S: Khác ghê! Như hai người khác nhau luôn.  = 많이 다르네요! 완전 다른 사람 같아요.
+★4B N: Khác ghê! Như hai người khác nhau luôn.
+ 5A S: Dạ tại qua đây em đi bộ nhiều quá.  = 여기 와서 많이 걸어서요.
+ 5A N: Dạ tại qua đây em đi bộ nhiều quá.
+ 6B S: Thôi, em cười giống trong hình coi nha.  = 자, 사진처럼 웃어 보세요.
+ 6B N: Thôi, em cười giống trong hình xem nhé.
+ 7A S: Dạ như vầy được hông chị?  = 이렇게요?
+ 7A N: Dạ như thế này được không chị?
+★8B S: Giống rồi! Cười y chang luôn!  = 똑같네요! 웃는 모습이 완전 똑같아요!
+★8B N: Giống rồi! Cười y hệt luôn!
+
+## r1_tailor_s1 — 아오자이. 양장점. 아오자이를 맞추는데 치수를 재던 아주머니가 천이 모자라다며 일이 커진다
+ 6B S: Tại vải hông đủ, cô kêu người ta giao thêm luôn.  = 천이 모자라서 더 갖다 달라고 했어.
+ 6B N: Tại vải không đủ, cô gọi người ta giao thêm luôn.
+ 7A S: Dạ… mai con lấy được hông cô?  = 저기… 내일 찾을 수 있어요?
+ 7A N: Dạ… mai con lấy được không cô?
+★8B S: Được! Mà tối nay cô khỏi ngủ luôn rồi.  = 되지! 대신 나는 오늘 밤에 잠은 다 잤네.
+★8B N: Được! Mà tối nay cô khỏi ngủ luôn rồi.
+
+## r1_market_s6 — 옷 사이즈. 옷가게. 고향에서 M을 입는 나에게 베트남 점원이 XXL을 권하고, 입어 보니 숨을 못 쉰다
+ 2B S: Có nè! Em mặc size nào vậy?  = 있어요! 사이즈 뭐 입으세요?
+ 2B N: Có này! Em mặc size nào thế?
+ 3A S: Dạ bên nhà em mặc size M thôi à chị.  = 고향에선 M밖에 안 입어요.
+ 3A N: Dạ bên nhà em mặc size M thôi à chị.
+★4B S: Ủa thiệt hả? Size bên đây khác, chắc em mặc XXL á.  = 진짜요? 여기는 사이즈가 달라서 아마 XXL을 입으셔야 할 거예요.
+★4B N: Ơ thật à? Size bên này khác, chắc em mặc XXL đấy.
+ 5A S: Trời, em hông mập dữ vậy đâu chị!  = 에이, 저 그렇게 안 뚱뚱해요!
+ 5A N: Trời, em không béo thế đâu chị!
+
+## r1_l2_love_02 — 첫 데이트 장소 정하기. 첫 데이트 장소 정하기. 함께 나오는 사람은 처음 데이트하기로 한 사람.
+ 6B S: Cà phê thì bữa nào cũng đi rồi.  = 카페는 맨날 가잖아요.
+ 6B N: Cà phê thì hôm nào cũng đi rồi.
+ 7A S: Vậy đi sở thú?  = 그럼 동물원은요?
+ 7A N: Thế đi sở thú?
+★8B S: Trời nắng lắm, em sợ say nắng. ‖ Trời nắng lắm, anh sợ say nắng.  = 햇볕이 너무 세서 더위 먹을까 봐요.
+★8B N: Trời nắng lắm, em sợ say nắng. ‖ Trời nắng lắm, anh sợ say nắng.
+ 9A S: Ủa, vậy mà nói sao cũng được hả?  = 어, 그러면서 아무 데나 좋다고 했어요?
+ 9A N: Ơ, thế mà nói sao cũng được à?
+
+## r1_rain_s2 — 같이 타요. 비 오는 날 차량 호출. 그녀가 합승을 청하더니 기사에게 내 직장 동료라고 말해 버린다
+ 5B S: Tới rồi nè! Chú tài xế hỏi em là ai. ‖ Tới rồi nè! Chú tài xế hỏi anh là ai.  = 왔어요! 기사님이 제가 누구냐고 해요.
+ 5B N: Đến rồi này! Chú tài xế hỏi em là ai. ‖ Đến rồi này! Chú tài xế hỏi anh là ai.
+ 6A S: Ủa, rồi em nói sao? ‖ Ủa, rồi anh nói sao?  = 어, 그래서 뭐라고 했어요?
+ 6A N: Ơ, rồi em nói sao? ‖ Ơ, rồi anh nói sao?
+★7B S: Em hoảng quá, nói đại là đồng nghiệp của anh. ‖ Anh hoảng quá, nói đại là đồng nghiệp của em.  = 당황해서 그냥 직장 동료라고 해 버렸어요.
+★7B N: Em hoảng quá, nói đại là đồng nghiệp của anh. ‖ Anh hoảng quá, nói đại là đồng nghiệp của em.
+ 8A S: Trời! Giờ chú tưởng thiệt rồi đó em. ‖ Trời! Giờ chú tưởng thiệt rồi đó anh.  = 세상에! 이제 기사님이 진짜로 믿겠어요.
+ 8A N: Trời! Giờ chú tưởng thật rồi đấy em. ‖ Trời! Giờ chú tưởng thật rồi đấy anh.
+
+## r1_grab_s1 — 별점 다섯 개. 오토바이 호출. 여성 기사가 별점과 후기를 부탁하더니 다시 만날지를 앱으로 묻는다
+ 4B S: Vậy anh viết khen em xíu đi nha. ‖ Vậy em viết khen anh một câu đi nha.  = 그럼 칭찬도 한 줄 써 주세요.
+ 4B N: Thế anh viết khen em tí đi nhé. ‖ Thế em viết khen anh một câu đi nhé.
+ 5A S: Viết gì giờ em? “Chạy tốt” hả? ‖ Dạ viết gì bây giờ anh? “Chạy giỏi” hả?  = 뭐라고 쓸까요? “잘 달려요”?
+ 5A N: Viết gì giờ em? “Chạy tốt” à? ‖ Dạ viết gì bây giờ anh? “Chạy giỏi” à?
+★6B S: Hông, viết “tài xế vui tính” đi anh, em thích lắm. ‖ Viết “tài xế vui tính” đi em, anh thích vậy.  = 아니요, “기사님이 재미있어요”라고 써 주세요. 그게 좋아요.
+★6B N: Không, viết “tài xế vui tính” đi anh, em thích lắm. ‖ Viết “tài xế vui tính” đi em, anh thích thế.
+ 7A S: Rồi nè. Ủa, app hỏi có muốn gặp lại hông á?  = 썼어요. 어, 앱이 다시 만나고 싶냐고 묻는데요?
+ 7A N: Rồi này. Ơ, app hỏi có muốn gặp lại không á?
+★8B S: Dạ bấm có đi anh, lần sau em chở anh nữa nha. ‖ Bấm có đi em, lần sau anh chở em nữa nha.  = 그럼 ‘예’를 눌러 주세요. 다음에도 제가 태워 드릴게요.
+★8B N: Dạ bấm có đi anh, lần sau em lại chở anh nhé. ‖ Bấm có đi em, lần sau anh lại chở em nhé.
+
+## r1_moto_s7 — 공항까지. 오토바이 택시. 여성 기사가 비행기 시간에 맞추려 인도까지 달렸는데, 표를 보니 내일 비행기다
+ 4B S: Trời ơi! Vịn chặt nha, chị chạy lẹ đây! ‖ Trời ơi! Ôm chặt nha, chị chạy lẹ đây!  = 세상에! 꽉 잡아, 누나가 빨리 달릴게!
+ 4B N: Trời ơi! Vịn chặt nhé, chị chạy nhanh đây! ‖ Trời ơi! Ôm chặt nhé, chị chạy nhanh đây!
+ 5A S: Chị ơi! Sao chị leo lề vậy chị?  = 누나! 왜 인도로 올라가요?
+ 5A N: Chị ơi! Sao chị leo lề thế chị?
+★6B S: Kẹt xe mà! Thôi để chị quay xuống đường, xin lỗi em nha.  = 길이 막혀서 그랬어! 다시 차도로 내려갈게, 미안해.
+★6B N: Tắc đường mà! Thôi để chị quay xuống đường, xin lỗi em nhé.
+ 7A S: May quá! Tới kịp rồi, cảm ơn chị nhiều!  = 다행이다! 늦지 않았어요, 고마워요 누나!
+ 7A N: May quá! Đến kịp rồi, cảm ơn chị nhiều!
+
+## r1_moto_s1 — 벤탄? 벤째?. 호출 오토바이 픽업. 여행 온 내가 벤탄 시장을 벤째(두 시간 거리 지방)로 잘못 말한다
+ 1B S: Con đặt xe hả? Đội nón vô nè.  = 오토바이 부른 거지? 헬멧 써.
+ 2A S: Dạ, cảm ơn chú. Mà nón này hơi nhỏ quá chú ơi.  = 고맙습니다 아저씨. 근데 헬멧이 좀 작아요.
+★3B S: Để chú đổi cái khác cho vừa. Mà app hông hiện điểm đến, đi đâu con?  = 맞는 걸로 바꿔 줄게. 근데 앱에 목적지가 안 떠, 어디 가?
+ 4A S: Dạ, chợ… chợ Bến Tre nha chú.  = 시장… 벤째 시장이요, 아저씨.
+
+## r1_l3_greet_05 — 길을 묻다가 친해짐. 길을 묻다가 친해짐. 함께 나오는 사람은 길을 알려 주는 동네 사람.
+ 6B S: Được chứ. Ai vô cũng được, miễn là con ăn mặc gọn gàng, đừng nói lớn tiếng.  = 되고말고. 누구든지 들어가도 돼. 옷을 단정하게 입고 큰 소리로 말하지만 않으면 돼.
+ 6B N: Được chứ. Ai vào cũng được, miễn là con ăn mặc gọn gàng, đừng nói lớn tiếng.
+ 7A S: Dạ. Con thấy người ta cầm nhang đi vô. Con có cần mua hông chú?  = 네. 사람들이 향을 들고 들어가던데 저도 사야 해요?
+ 7A N: Dạ. Con thấy người ta cầm nhang đi vào. Con có cần mua không chú?
+★8B S: Khỏi mua, trong chùa có sẵn. Con muốn thì thắp một cây nhang, hông thì đứng coi cũng được.  = 살 필요 없어, 사원 안에 준비돼 있어. 하고 싶으면 향을 하나 피우고, 아니면 서서 구경만 해도 돼.
+★8B N: Khỏi mua, trong chùa có sẵn. Con muốn thì thắp một nén nhang, không thì đứng xem cũng được.
+ 9A S: Dạ. Khu vực này yên tĩnh ghê chú, khác hẳn trung tâm.  = 네. 이 동네는 정말 조용하네요. 시내하고는 아주 달라요.
+ 9A N: Dạ. Khu vực này yên tĩnh ghê chú, khác hẳn trung tâm.
+
+## r1_balut_s1 — 오리알. 길거리. 내가 달걀인 줄 알고 곤 오리알을 먹으려다 속을 보고 놀란다
+ 1B S: Con thử hột vịt lộn hông nè? Ngon lắm đó! ‖ Con ăn hột vịt lộn hông nè? Ngon lắm luôn đó!  = 곤 오리알 한번 먹어 볼래? 진짜 맛있어!
+ 1B N: Con thử trứng vịt nhầm không này? Ngon lắm đấy! ‖ Con ăn trứng vịt nhầm không này? Ngon lắm luôn đấy!
+ 2A S: Dạ cô ơi, hột gì vậy cô? Nhìn lạ ghê! ‖ Dạ cô ơi, đây là hột gì vậy? Nhìn lạ thiệt cô!  = 아주머니, 이건 무슨 알이에요? 신기하게 생겼네요!
+ 2A N: Dạ cô ơi, hột gì thế cô? Nhìn lạ ghê! ‖ Dạ cô ơi, đây là hột gì thế? Nhìn lạ thật cô!
+ 3B S: Hột vịt lộn con ơi! Bổ lắm, ăn cho chắc bụng nha. ‖ Hột vịt lộn con ơi! Bổ dữ lắm nha.  = 곤 오리알이야! 몸에 엄청 좋아, 든든하게 먹어.
+★3B N: Trứng vịt lộn con ơi! Bổ lắm, ăn cho chắc bụng nhé. ‖ Trứng vịt lộn con ơi! Bổ lắm nhé.
+ 4A S: Dạ con thử một hột nha cô. Được hông cô? ‖ Dạ con thử một hột được hông cô?  = 네, 하나 먹어 볼게요. 괜찮죠?
+ 4A N: Dạ con thử một hột nhé cô. Được không cô? ‖ Dạ con thử một hột được không cô?
+ 5B S: Đập nhẹ thôi nha, húp nước trước rồi ăn. ‖ Đập nhẹ thôi nha con, húp nước trước đi.  = 살살 깨고, 국물부터 마시고 먹어.
+ 5B N: Đập nhẹ thôi nhé, húp nước trước rồi ăn. ‖ Đập nhẹ thôi nhé con, húp nước trước đi.
+ 6A S: Ủa cô! Sao trong hột có con vịt con vậy? Hết hồn! ‖ Ủa cô! Sao có con vịt con trong hột vậy? Hết hồn!  = 어, 아주머니! 알 속에 왜 새끼 오리가 있어요? 깜짝이야!
+ 6A N: Ơ cô! Sao trong hột có con vịt con thế? Hết hồn! ‖ Ơ cô! Sao có con vịt con trong hột thế? Hết hồn!
+ 7B S: Thì hột vịt lộn đó con! Nó đang chào con nè! ‖ Hột vịt lộn mà con! Nhìn nè, nó đang cười với con!  = 그러니까 곤 오리알이지! 봐, 너한테 인사하잖아!
+★7B N: Thì trứng vịt lộn đấy con! Nó đang chào con này! ‖ Trứng vịt lộn mà con! Nhìn này, nó đang cười với con!
+ 8A S: Dạ con chào nó trước nha cô. Xin lỗi nó cái. ‖ Dạ… con nói chuyện với nó chút nha cô. Được hông?  = 네… 제가 먼저 인사할게요. 미안하다고 좀 할게요.
+ 8A N: Dạ con chào nó trước nhé cô. Xin lỗi nó cái. ‖ Dạ… con nói chuyện với nó chút nhé cô. Được không?
+
+## r1_taxi_s1 — 길 안내. 택시. 길을 모르는 기사를 내가 지도로 안내하고, 기사가 고맙다며 요금을 안 받는다
+ 3B S: Rồi. Mà đường này chú hông rành lắm.  = 알았어. 근데 이쪽 길은 잘 몰라.
+ 3B N: Rồi. Mà đường này chú không rành lắm.
+ 4A S: Dạ để con mở bản đồ cho chú coi nha.  = 제가 지도를 열어 드릴게요.
+ 4A N: Dạ để con mở bản đồ cho chú xem nhé.
+ 5B S: Giỏi thiệt! Quẹo trái hay quẹo phải vậy con?  = 잘한다! 왼쪽이야, 오른쪽이야?
+★5B N: Giỏi thật! Rẽ trái hay rẽ phải thế con?
+ 6A S: Dạ quẹo phải chú ơi, rồi chú đi thẳng nha.  = 오른쪽이요, 그다음 직진이요.
+ 6A N: Dạ rẽ phải chú ơi, rồi chú đi thẳng nhé.
+
+## r1_interview_s1 — 면접. 회사 면접. 내가 어제 주차 자리로 어떤 여자와 싸웠다고 자랑하는데, 그 사람이 면접관이다
+ 2A S: Dạ, em là người nước ngoài, hai mươi lăm tuổi.  = 네, 저는 외국인이고 스물다섯 살입니다.
+ 2A N: Dạ, em là người nước ngoài, hai mươi lăm tuổi.
+ 3B S: Em nói tiếng Việt rành hông?  = 베트남어는 잘하세요?
+ 3B N: Em nói tiếng Việt rành không?
+ 4A S: Dạ được. Hôm qua em còn cãi lộn được luôn.  = 네. 어제는 말싸움까지 했어요.
+★4A N: Dạ được. Hôm qua em còn cãi nhau được luôn.
+ 5B S: Cãi với ai vậy em?  = 누구랑 싸우셨어요?
+ 5B N: Cãi với ai thế em?
+
+## r1_l2_hobby_05 — 사진 찍기 좋은 곳. 사진 찍기 좋은 곳. 함께 나오는 사람은 사진이 취미인 친구.
+ 2B S: Nhiều lắm. Bạn thích chụp gì?  = 많지. 뭘 찍는 걸 좋아해?
+ 2B N: Nhiều lắm. Cậu thích chụp gì?
+ 3A S: Tui thích chụp người đi đường.  = 나는 길 가는 사람들을 찍는 게 좋아.
+ 3A N: Tớ thích chụp người đi đường.
+ 4B S: Vậy ra chợ là lựa chọn số một.  = 그럼 시장이 첫 번째 선택이지.
+★4B N: Thế ra chợ là lựa chọn số một.
+ 5A S: Mà ở chợ đông quá, tui hổng tập trung được.  = 근데 시장은 사람이 너무 많아서 집중이 안 돼.
+ 5A N: Mà ở chợ đông quá, tớ không tập trung được.
+
+## r1_l3_love_07 — 문자 답이 늦은 까닭. 문자 답이 늦은 까닭. 함께 나오는 사람은 좋아하는 사람.
+ 7A S: Đâu phải nghi ngờ. Tại anh hay lo, tâm lý anh yếu lắm. ‖ Đâu phải nghi ngờ. Tại em hay lo, tâm lý em yếu lắm.  = 의심한 게 아니에요. 제가 걱정이 많아서 그래요. 마음이 아주 약하거든요.
+ 7A N: Đâu phải nghi ngờ. Tại anh hay lo, tâm lý anh yếu lắm. ‖ Đâu phải nghi ngờ. Tại em hay lo, tâm lý em yếu lắm.
+ 8B S: Sự thật thì đơn giản lắm. Điện thoại em rớt vô nồi canh. ‖ Sự thật thì đơn giản lắm. Điện thoại anh rớt vô nồi canh.  = 사실은 아주 단순해요. 제 휴대폰이 국 냄비에 빠졌어요.
+ 8B N: Sự thật thì đơn giản lắm. Điện thoại em rơi vào nồi canh. ‖ Sự thật thì đơn giản lắm. Điện thoại anh rơi vào nồi canh.
+ 9A S: Hả? Nồi canh? Sao lại rớt vô đó được?  = 네? 국 냄비요? 어쩌다 거기에 빠져요?
+★9A N: Hả? Nồi canh? Sao lại rơi vào đấy được?
+ 10B S: Em vừa nấu ăn vừa đọc tin nhắn của anh, cười một cái là tuột tay. ‖ Anh vừa nấu ăn vừa đọc tin nhắn của em, cười một cái là tuột tay.  = 요리하면서 보내신 문자를 읽다가 웃는 바람에 손에서 미끄러졌어요.
+ 10B N: Em vừa nấu ăn vừa đọc tin nhắn của anh, cười một cái là tuột tay. ‖ Anh vừa nấu ăn vừa đọc tin nhắn của em, cười một cái là tuột tay.
+
+## r1_office_s3 — 첫 출근 인사. 회사 첫날. 내가 인사를 잘못 말해 사장을 후배로 착각한다
+★1A S: Dạ chào chị! Em là {name}, mới vô làm.  = 안녕하세요! 저 {name}, 신입이에요.
+ 1A N: Dạ chào chị! Em là {name}, mới vào làm.
+ 2B S: Chào em. Em đi theo chị nha.  = 안녕. 나 따라와.
+ 2B N: Chào em. Em đi theo chị nhé.
+
+## r1_rand_s5 — 심쿵 인사. 언어교류앱. 평범한 인사로 시작했는데 상대가 먼저 만나자고 한다
+ 1A S: Chào bạn, bạn tên gì vậy?  = 안녕, 너 이름이 뭐야?
+ 1A N: Chào bạn, bạn tên gì thế?
+ 2B S: Mình tên Lan. Bạn tên gì?  = 나 란이야. 너 이름은?
+ 2B N: Mình tên Lan. Bạn tên gì?
+★3A S: Mình tên {name}. Bạn ở đâu?  = 내 이름은 {name}. 너 어디 살아?
+★3A N: Mình tên {name}. Bạn ở đâu?
+ 4B S: Mình ở Sài Gòn. Bạn vô Việt khi nào?  = 나 사이공에 살아. 너 베트남 언제 와?
+ 4B N: Mình ở Sài Gòn. Bạn vào Việt khi nào?
+
+## 짧은 문장(또래 사이)
+★ S: Bạn đi đâu vậy? / N: Cậu đi đâu thế? = 너 어디 가?
+★ S: Tui thấy rồi. / N: Tớ thấy rồi. = 나 봤어.
+★ S: Ok, nếu tui tới sớm thì bạn phải trả tiền nha! / N: Ok, nếu tớ đến sớm thì cậu phải trả tiền nhé! = 오케이, 만약 나 일찍 오면 네가 사야 해!

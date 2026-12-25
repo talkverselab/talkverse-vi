@@ -79,7 +79,7 @@ def neutral(ko):
 # ── 북부판(사용자 2026-11-25 「북부까지 만들어서」「짧은 문장이니 니가 북부문장으로 잘 바꿀거야」) ──
 # 남부판에서 말끝·낱말이 북부와 다른 문장만 id 로 바꿔 적는다(나머지는 같은 문장). Claude 가 옮긴 것 — 북부 원어민 검수 전.
 NORTH = {
-    's302': 'Cô biết không?', 's303': 'Mày đi đâu thế?', 's304': 'Như thế hả?', 's309': 'Bố ơi, con về rồi.', 's313': 'Bà khỏe không?', 's315': 'Chúng mình đi nhé.', 's316': 'Cái này và cái kia.', 's318': 'Đi luôn nhé.', 's320': 'Thằng bé đâu rồi?', 's325': 'Chúng ta đi nhé.', 's326': 'Chúng tôi về trước nhé.', 's327': 'Cái ấy đắt quá.', 's328': 'Mọi người đến rồi.', 's331': 'Họ đi đâu thế?',  # 2026-12-01 보충 35문장 — Gemini 가 쓴 북부판
+    's302': 'Cô biết không?', 's303': 'Cậu đi đâu thế?', 's311': 'Tớ thấy rồi.', 's304': 'Như thế hả?', 's309': 'Bố ơi, con về rồi.', 's313': 'Bà khỏe không?', 's315': 'Chúng mình đi nhé.', 's316': 'Cái này và cái kia.', 's318': 'Đi luôn nhé.', 's320': 'Thằng bé đâu rồi?', 's325': 'Chúng ta đi nhé.', 's326': 'Chúng tôi về trước nhé.', 's327': 'Cái ấy đắt quá.', 's328': 'Mọi người đến rồi.', 's331': 'Họ đi đâu thế?',  # 2026-12-01 보충 35문장 — Gemini 가 쓴 북부판
     's87': 'Lát nữa gặp nhé.',  # 2026-11-29 Gemini 북부 검수 — Chút nữa gặp 은 하노이 구어가 아님(사용자 「고쳐」)
     's13': 'Vâng.', 's14': 'Không ạ.', 's24': 'Sao thế?', 's26': 'Ai thế?', 's31': 'Thế à?', 's43': 'Về nhé.', 's71': 'Đến chưa?', 's84': 'Đến rồi.',
     's23': 'Cái gì thế?', 's25': 'Ở đâu thế?', 's40': 'Đi đâu thế?', 's63': 'Của ai thế?', 's64': 'Làm gì thế?', 's75': 'Lại đây nào.', 's244': 'Em cũng thế.',

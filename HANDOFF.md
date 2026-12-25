@@ -7,7 +7,12 @@
 - Fable 하위 에이전트가 대사만 다시 씀 → 제미나이 검수(Opus 하위 에이전트, 다섯 곳 반영) → 서버 원고 rev 75. 장면·컷 37·줄 번호·사용자 두 줄(1편 7·2편 13) 그대로. 원고 data/newdlg/TV/rewrite_20261221.json, 검수 답 gemini_review_20261221.txt, 변환 tools/tv_rewrite_apply_vi.py(tv_to_app_vi.py 는 옛 12-13 원고용 — 다시 돌리면 덮어씀).
 - 음성: 남부 vbee 109조각, 북부 MOSS 146조각(12-21 문법 세션 3090, 1273c251) 모두 올림. 4편 6번 「k」→「ca」 받아쓰기 확인. 받아쓰기 미달 1조각: 1편 11번 남자판(일치도 0.69, 가장 나은 판).
 - 7편·조연 이름 12-25(사용자 지시, uk 전달): 7편 북부 동갑 호칭을 mình–bạn 으로 바꾸고(제미나이 확인) 남부·북부 올림. 역할로만 적힌 조연 314편에 베트남 흔한 이름을 지어 이름표에 넣음(tools/name_speakers_vi.py, 대사는 그대로). 서버 rev 79 → 80, 올리기 전 사본 data/newdlg/TV/server_before_20261225/rev79_dialogues.tgz. 번역 242줄 × 28개 언어(e6·e7.json). 지금 앱 화면은 이름표를 보여 주지 않고 「A · 나」「B」로만 나옴.
-- 문화 점검 12-25: 목록 ~/talkverse/READY/culture/vi.md(상 9·중 31·하 19). 고친 것 없음 — 사용자 결정 대기.
+- 문화 점검 고침 12-25(사용자가 고르는 창에서 정함): 목록 ~/talkverse/READY/culture/vi.md. 도구 tools/culture_fix_vi.py(고친 줄 표). 서버 rev 80 → 81.
+  · 회화 55줄(남·북 합침), 언어감각 20문장·L0 2문장의 mày·tao → 남부 bạn·tui / 북부 cậu·tớ, 뜻풀이 què·câm·mù, 12세 기준 낱말 제외 추가(hiếp·trinh·cút·thằng cha·xỉn). 접근·외모 칭찬 문장 카드는 hidden(다음 빌드부터 — 앱에 든 자료라 서버로 안 바뀜). 옛 회화 70편은 이미 rev 68 부터 숨김이었음.
+  · 회화 화면에 상대 이름표(Dialogue.speakerLabel). 다음 빌드부터. 화면을 띄워 보지는 않음.
+  · 그림 22장·장면 11컷: uk 가 vi 목록에서 숨김, 새 그림 대기(READY/vi_culture_art_request_20261225.md).
+  · **다시 녹음할 줄**(그때까지 앱은 기기 목소리로 새 글을 읽음) 남부(vbee): r1_moto_s1 3, r1_tailor_s1 8, r1_chat_s1 4·5·6, r1_chat_s7 1·7, r1_grab_s1 6·8, r1_rain_s2 7, r1_market_s6 4, r1_moto_s7 6, r1_visa_s1 4·8, r1_office_s3 1, r1_rand_s5 3, r1_l2_love_02 8, r1_l3_greet_05 8 / 북부(MOSS): r1_balut_s1 1·2·3·4·6·7, r1_home_s6 6, r1_tailor_s1 8, r1_chat_s1 4·5·6·7, r1_chat_s7 1·7·8, r1_grab_s1 6·7·8, r1_rain_s2 7, r1_market_s6 4, r1_moto_s7 6, r1_taxi_s1 5, r1_train_s1 5, r1_visa_s1 4·8, r1_interview_s1 4, r1_office_s4 2, r1_rand_s5 3, r1_l2_friend_03 9, r1_l2_greet_04 5, r1_l2_greet_07 10, r1_l2_hobby_05 4, r1_l2_love_02 8, r1_l2_love_09 9, r1_l2_shop_05 11, r1_l3_love_07 9, r1_l3_greet_05 8. 언어감각·L0 고친 문장도 녹음이 있으면 함께.
+  · 남은 것: 말하기 시험 연습(opi)이 한국 사람 기준(도시·음식·나라 소개) · 북부판의 남부식 「liền」 약 20줄(하노이는 ngay — 틀린 말은 아님, 다시 녹음할 때) · 북부판 원어민 확인 · 중·하 등급 장면 그림.
 - 결제 12-25: 안드로이드 구독 바꾸기·갱신 뒤 잠김 고침(54653c52, 5665263c). 실구매 확인 못 함, 빌드 없음.
 - 필수 회화 새 편 12-25(사용자 승인, uk 전달): 6·8·9·10편을 앱 원고로 바꿔(tools/tv_new_to_app_vi.py) 서버에 올림(rev 78 → 79, 올리기 전 편 목록 사본 data/newdlg/TV/server_before_20261225). 번역 89줄 × 28개 언어(Opus 5.6, content_tr/*/e5.json). 7편은 사용자 확인(북부 동갑 cậu–tớ)이 남아 뺌. 그림·음성 없음(요청도 안 함), 줄 풀이(note)는 앱이 안 보여 줘 싣지 않음. 앱에서 열어 본 적 없음.
 - 번역 12-25(정지 풀림): 20개 언어 남은 번역 0. 새 화면 언어 8개(간체·러·튀·폴·헝·그·아랍·페르시아, 듀엣 번역)를 합치고 뜻풀이 8개 언어·화면 문구를 서버에 올림(rev 78), 새 언어 이름 8개는 기존 20개 언어로 옮김(Opus 5.6). 코드 변경(언어 목록 29개·오른쪽→왼쪽 화면)은 빌드 없이 합치기만 — 다음 빌드에 실림, 아랍어·페르시아어 화면은 눈으로 본 적 없음. 필수 회화 6~10편은 앱에 넣을 때 번역.

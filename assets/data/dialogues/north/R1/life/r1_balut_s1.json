@@ -30,8 +30,8 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Con thử trứng vịt nhầm không này? Ngon lắm đấy!",
-   "rd": "꼰 트 쯩 빗 념 콩 나이? 응온 람 더이!",
+   "tl": "Con thử trứng vịt lộn không này? Ngon lắm đấy!",
+   "rd": "꼰 트 쯩 빗 롱 콩 나이? 응온 람 더이!",
    "ko": "곤 오리알 한번 먹어 볼래? 진짜 맛있어!",
    "tags": [
     "expr:thử"
@@ -49,20 +49,16 @@
      "쯩"
     ],
     [
-     "vịt",
-     "vịt",
-     "빗"
-    ],
-    [
-     "nhầm",
-     "nhầm",
-     "념"
+     "vịt lộn",
+     "vịt lộn",
+     "빗 롱"
     ]
    ],
    "emotion": "cheerful",
-   "tl_f": "Con ăn trứng vịt nhầm không này? Ngon lắm luôn đấy!",
-   "rd_f": "꼰 안 쯩 빗 념 콩 나이? 응온 람 루온 더이!",
+   "tl_f": "Con ăn trứng vịt lộn không này? Ngon lắm luôn đấy!",
+   "rd_f": "꼰 안 쯩 빗 롱 콩 나이? 응온 람 루온 더이!",
    "ko_f": "곤 오리알 먹어 볼래? 진짜 맛있어!",
+   "emoji": "😄",
    "lemmas_f": [
     [
      "ăn",
@@ -75,31 +71,25 @@
      "쯩"
     ],
     [
-     "vịt",
-     "vịt",
-     "빗"
-    ],
-    [
-     "nhầm",
-     "nhầm",
-     "념"
+     "vịt lộn",
+     "vịt lộn",
+     "빗 롱"
     ]
-   ],
-   "emoji": "😄"
+   ]
   },
   {
    "num": 2,
    "speaker": "A",
-   "tl": "Dạ cô ơi, hột gì thế cô? Nhìn lạ ghê!",
-   "rd": "자 꼬 어이, 홋 지 테 꼬? 년 라 게!",
+   "tl": "Dạ cô ơi, trứng gì thế cô? Nhìn lạ ghê!",
+   "rd": "자 꼬 어이, 쯩 지 테 꼬? 년 라 게!",
    "ko": "아주머니, 이건 무슨 알이에요? 신기하게 생겼네요!",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "hột",
-     "hột",
-     "홋"
+     "trứng",
+     "trứng",
+     "쯩"
     ],
     [
      "gì",
@@ -118,9 +108,10 @@
     ]
    ],
    "emotion": "surprised",
-   "tl_f": "Dạ cô ơi, đây là hột gì thế? Nhìn lạ thật cô!",
-   "rd_f": "자 꼬 어이, 더이 라 홋 지 테? 년 라 텃 꼬!",
+   "tl_f": "Dạ cô ơi, đây là trứng gì thế? Nhìn lạ thật cô!",
+   "rd_f": "자 꼬 어이, 더이 라 쯩 지 테? 년 라 텃 꼬!",
    "ko_f": "아주머니, 이건 무슨 알이에요? 진짜 신기하게 생겼어요!",
+   "emoji": "😮",
    "lemmas_f": [
     [
      "đây",
@@ -128,9 +119,9 @@
      "더이"
     ],
     [
-     "hột",
-     "hột",
-     "홋"
+     "trứng",
+     "trứng",
+     "쯩"
     ],
     [
      "gì",
@@ -152,15 +143,13 @@
      "thật",
      "텃"
     ]
-   ],
-   "emoji": "😮",
-   "emoji_f": ""
+   ]
   },
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Trứng vịt nhầm con ơi! Bổ lắm, ăn cho chắc bụng nhé.",
-   "rd": "쯩 빗 념 꼰 어이! 보 람, 안 쪼 짝 붕 녜.",
+   "tl": "Trứng vịt lộn con ơi! Bổ lắm, ăn cho chắc bụng nhé.",
+   "rd": "쯩 빗 롱 꼰 어이! 보 람, 안 쪼 짝 붕 녜.",
    "ko": "곤 오리알이야! 몸에 엄청 좋아, 든든하게 먹어.",
    "tags": [],
    "twist": false,
@@ -171,14 +160,9 @@
      "쯩"
     ],
     [
-     "vịt",
-     "vịt",
-     "빗"
-    ],
-    [
-     "nhầm",
-     "nhầm",
-     "념"
+     "vịt lộn",
+     "vịt lộn",
+     "빗 롱"
     ],
     [
      "Bổ",
@@ -202,9 +186,10 @@
     ]
    ],
    "emotion": "amused",
-   "tl_f": "Trứng vịt nhầm con ơi! Bổ lắm nhé.",
-   "rd_f": "쯩 빗 념 꼰 어이! 보 람 녜.",
+   "tl_f": "Trứng vịt lộn con ơi! Bổ lắm nhé.",
+   "rd_f": "쯩 빗 롱 꼰 어이! 보 람 녜.",
    "ko_f": "곤 오리알이야! 몸에 엄청 좋아.",
+   "emoji": "😆",
    "lemmas_f": [
     [
      "Trứng",
@@ -212,28 +197,22 @@
      "쯩"
     ],
     [
-     "vịt",
-     "vịt",
-     "빗"
-    ],
-    [
-     "nhầm",
-     "nhầm",
-     "념"
+     "vịt lộn",
+     "vịt lộn",
+     "빗 롱"
     ],
     [
      "Bổ",
      "bổ",
      "보"
     ]
-   ],
-   "emoji": "😆"
+   ]
   },
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Dạ con thử một hột nhé cô. Được không cô?",
-   "rd": "자 꼰 트 못 홋 녜 꼬. 득 콩 꼬?",
+   "tl": "Dạ con thử một quả nhé cô. Được không cô?",
+   "rd": "자 꼰 트 못 꽈 녜 꼬. 득 콩 꼬?",
    "ko": "네, 하나 먹어 볼게요. 괜찮죠?",
    "tags": [
     "expr:thử"
@@ -246,14 +225,14 @@
      "트"
     ],
     [
-     "hột",
-     "hột",
-     "홋"
+     "quả",
+     "quả",
+     "꽈"
     ]
    ],
    "emotion": "polite",
-   "tl_f": "Dạ con thử một hột được không cô?",
-   "rd_f": "자 꼰 트 못 홋 득 콩 꼬?",
+   "tl_f": "Dạ con thử một quả được không cô?",
+   "rd_f": "자 꼰 트 못 꽈 득 콩 꼬?",
    "ko_f": "네, 하나 먹어 봐도 돼요?"
   },
   {
@@ -331,8 +310,8 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Ơ cô! Sao trong hột có con vịt con thế? Hết hồn!",
-   "rd": "어 꼬! 싸오 쫑 홋 꼬 꼰 빗 꼰 테? 헷 혼!",
+   "tl": "Ơ cô! Sao trong trứng có con vịt con thế? Hết hồn!",
+   "rd": "어 꼬! 싸오 쫑 쯩 꼬 꼰 빗 꼰 테? 헷 혼!",
    "ko": "어, 아주머니! 알 속에 왜 새끼 오리가 있어요? 깜짝이야!",
    "tags": [
     "expr:hết hồn"
@@ -340,9 +319,9 @@
    "twist": true,
    "lemmas": [
     [
-     "hột",
-     "hột",
-     "홋"
+     "trứng",
+     "trứng",
+     "쯩"
     ],
     [
      "vịt",
@@ -365,8 +344,8 @@
      "Sao trong hột có con vịt con thế? Hết hồn!"
     ]
    ],
-   "tl_f": "Ơ cô! Sao có con vịt con trong hột thế? Hết hồn!",
-   "rd_f": "어 꼬! 싸오 꼬 꼰 빗 꼰 쫑 홋 테? 헷 혼!",
+   "tl_f": "Ơ cô! Sao có con vịt con trong trứng thế? Hết hồn!",
+   "rd_f": "어 꼬! 싸오 꼬 꼰 빗 꼰 쫑 쯩 테? 헷 혼!",
    "segs_f": [
     [
      "surprised",
@@ -384,9 +363,9 @@
      "빗"
     ],
     [
-     "hột",
-     "hột",
-     "홋"
+     "trứng",
+     "trứng",
+     "쯩"
     ],
     [
      "Hết hồn",
@@ -398,8 +377,8 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Thì trứng vịt nhầm đấy con! Nó đang chào con này!",
-   "rd": "티 쯩 빗 념 더이 꼰! 노 당 짜오 꼰 나이!",
+   "tl": "Thì trứng vịt lộn đấy con! Nó đang chào con này!",
+   "rd": "티 쯩 빗 롱 더이 꼰! 노 당 짜오 꼰 나이!",
    "ko": "그러니까 곤 오리알이지! 봐, 너한테 인사하잖아!",
    "tags": [],
    "twist": false,
@@ -410,14 +389,9 @@
      "쯩"
     ],
     [
-     "vịt",
-     "vịt",
-     "빗"
-    ],
-    [
-     "nhầm",
-     "nhầm",
-     "념"
+     "vịt lộn",
+     "vịt lộn",
+     "빗 롱"
     ],
     [
      "chào",
@@ -426,9 +400,10 @@
     ]
    ],
    "emotion": "teasing",
-   "tl_f": "Trứng vịt nhầm mà con! Nhìn này, nó đang cười với con!",
-   "rd_f": "쯩 빗 념 마 꼰! 년 나이, 노 당 끄어이 버이 꼰!",
+   "tl_f": "Trứng vịt lộn mà con! Nhìn này, nó đang cười với con!",
+   "rd_f": "쯩 빗 롱 마 꼰! 년 나이, 노 당 끄어이 버이 꼰!",
    "ko_f": "곤 오리알이잖아! 봐, 너 보고 웃고 있어!",
+   "emoji": "😜",
    "lemmas_f": [
     [
      "Trứng",
@@ -436,14 +411,9 @@
      "쯩"
     ],
     [
-     "vịt",
-     "vịt",
-     "빗"
-    ],
-    [
-     "nhầm",
-     "nhầm",
-     "념"
+     "vịt lộn",
+     "vịt lộn",
+     "빗 롱"
     ],
     [
      "Nhìn",
@@ -455,9 +425,7 @@
      "cười",
      "끄어이"
     ]
-   ],
-   "emoji": "😜",
-   "emoji_f": ""
+   ]
   },
   {
    "num": 8,

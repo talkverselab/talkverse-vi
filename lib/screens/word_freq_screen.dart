@@ -128,7 +128,7 @@ Future<List<_Word>> _loadCliffWords() async {
   return [
     for (final w in cliff)
       _Word(w['rank'] as int, w['word'] as String, w['reading'] as String? ?? '', w['x'] == null ? (w['ko'] as String? ?? '') : '제외 · ${w['x']}',
-          regionOf(w['rank'] as int), excluded: w['x'] != null, domain: dom['${w['rank']}'] as String? ?? 'etc'),
+          regionOf(w['rank'] as int), excluded: w['x'] != null, adult: '${w['x'] ?? ''}'.startsWith('12세'), domain: dom['${w['rank']}'] as String? ?? 'etc'),
   ];
 }
 
@@ -139,8 +139,9 @@ class _Word {
   final int rank;
   final String word, reading, ko, region;
   final bool excluded; // 가르치지 않는 낱말(영어 표기·이름 등) — 지우지 않고 까닭을 적어 보여 준다
+  final bool adult; // 12세 기준으로 뺀 말 — 접힌 목록에도 글자를 보이지 않는다
   final String domain;
-  const _Word(this.rank, this.word, this.reading, this.ko, this.region, {this.excluded = false, this.domain = 'etc'});
+  const _Word(this.rank, this.word, this.reading, this.ko, this.region, {this.excluded = false, this.adult = false, this.domain = 'etc'});
 }
 
 class _WordFreqScreenState extends State<WordFreqScreen> {
@@ -164,6 +165,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
     final raw = await _read('conv_words_vi');
     final conv = [
       for (var i = 0; i < raw.length; i++)
+        if (raw[i]['x'] == null) // 술자리 낱말 등 12세 기준으로 뺀 것
         _Word(i + 1, raw[i]['word'] as String, raw[i]['reading'] as String, raw[i]['ko'] as String, 'C'),
     ];
     if (!mounted) return;
@@ -433,7 +435,7 @@ class _Unit extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final words = unit.words;
-    final teach = words.where((w) => !w.excluded).toList(), skip = words.where((w) => w.excluded).toList();
+    final teach = words.where((w) => !w.excluded).toList(), skip = words.where((w) => w.excluded && !w.adult).toList(); // 12세 기준으로 뺀 말은 글자도 보이지 않는다(2026-12-25)
     final a = words.first;
     final conv = a.region == 'C';
     final color = _regionColors[a.region] ?? AppTheme.ink;

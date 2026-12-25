@@ -22,7 +22,7 @@
   },
   {
    "key": "date",
-   "label": "번호·데이트",
+   "label": "약속·연락",
    "emoji": "📱"
   }
  ],
@@ -102,7 +102,8 @@
    "vi": "Em tới đây thường không?",
    "ko": "여기 자주 와?",
    "read": "엠 떠이 더이 트엉 콩?",
-   "focus": "빈도 thường"
+   "focus": "빈도 thường",
+   "hidden": true
   },
   {
    "cat": "cafe",
@@ -116,14 +117,16 @@
    "vi": "Anh chụp cho em tấm hình nha.",
    "ko": "사진 찍어줄게.",
    "read": "안 쭙 쩌 엠 떰 힌 냐.",
-   "focus": "cho"
+   "focus": "cho",
+   "hidden": true
   },
   {
    "cat": "cafe",
    "vi": "Em cười tự nhiên đi.",
    "ko": "자연스럽게 웃어봐.",
    "read": "엠 끄어이 뜨 니엔 디.",
-   "focus": "명령 đi"
+   "focus": "명령 đi",
+   "hidden": true
   },
   {
    "cat": "cafe",
@@ -179,7 +182,8 @@
    "vi": "Anh thấy em quen quen.",
    "ko": "너 낯이 익어.",
    "read": "안 터이 엠 꾸언 꾸언.",
-   "focus": "thấy"
+   "focus": "thấy",
+   "hidden": true
   },
   {
    "cat": "cafe",
@@ -298,7 +302,8 @@
    "vi": "Anh vui khi ngồi với em.",
    "ko": "너랑 앉아 있으니 좋아.",
    "read": "안 부이 키 응오이 버이 엠.",
-   "focus": "với"
+   "focus": "với",
+   "hidden": true
   },
   {
    "cat": "cafe",
@@ -1152,7 +1157,8 @@
    "vi": "Cho anh xin số em nha.",
    "ko": "번호 알려줘.",
    "read": "쩌 안 신 소 엠 냐.",
-   "focus": "cho"
+   "focus": "cho",
+   "hidden": true
   },
   {
    "cat": "date",
@@ -1187,7 +1193,8 @@
    "vi": "Anh muốn gặp em nữa.",
    "ko": "또 보고 싶어.",
    "read": "안 무온 갑 엠 느어.",
-   "focus": "nữa"
+   "focus": "nữa",
+   "hidden": true
   },
   {
    "cat": "date",
@@ -1208,21 +1215,24 @@
    "vi": "Cuối tuần đi biển với anh nha.",
    "ko": "주말에 바다 가자.",
    "read": "꾸오이 뚜언 디 비엔 버이 안 냐.",
-   "focus": "với"
+   "focus": "với",
+   "hidden": true
   },
   {
    "cat": "date",
    "vi": "Em thích đi đâu, anh chiều.",
    "ko": "어디 가고 싶어? 맞춰줄게.",
    "read": "엠 틱 디 더우, 안 찌에우.",
-   "focus": "의문 đâu"
+   "focus": "의문 đâu",
+   "hidden": true
   },
   {
    "cat": "date",
    "vi": "Anh nhớ em rồi đó.",
    "ko": "벌써 보고 싶어.",
    "read": "안 녀 엠 로이 도.",
-   "focus": "rồi·đó"
+   "focus": "rồi·đó",
+   "hidden": true
   },
   {
    "cat": "date",
@@ -1236,7 +1246,8 @@
    "vi": "Anh đưa em về cho an toàn.",
    "ko": "안전하게 데려다줄게.",
    "read": "안 드어 엠 베 쩌 안 또안.",
-   "focus": "cho"
+   "focus": "cho",
+   "hidden": true
   },
   {
    "cat": "date",
@@ -1271,28 +1282,32 @@
    "vi": "Anh chờ tin em đó.",
    "ko": "연락 기다릴게.",
    "read": "안 쩌 띤 엠 도.",
-   "focus": "đó"
+   "focus": "đó",
+   "hidden": true
   },
   {
    "cat": "date",
    "vi": "Mình hẹn hò thử nha?",
    "ko": "우리 사귀어볼까?",
    "read": "민 헨 호 트 냐?",
-   "focus": "시도 thử"
+   "focus": "시도 thử",
+   "hidden": true
   },
   {
    "cat": "date",
    "vi": "Em cho anh cơ hội nha.",
    "ko": "기회 좀 줘.",
    "read": "엠 쩌 안 꺼 호이 냐.",
-   "focus": "cho"
+   "focus": "cho",
+   "hidden": true
   },
   {
    "cat": "date",
    "vi": "Anh thích em thật lòng.",
    "ko": "진심으로 좋아해.",
    "read": "안 틱 엠 텃 롱.",
-   "focus": "thật"
+   "focus": "thật",
+   "hidden": true
   },
   {
    "cat": "date",
@@ -1306,7 +1321,8 @@
    "vi": "Anh không muốn tối nay kết thúc.",
    "ko": "오늘 밤 끝나기 싫어.",
    "read": "안 콩 무온 또이 나이 껫 툭.",
-   "focus": "부정 không"
+   "focus": "부정 không",
+   "hidden": true
   },
   {
    "cat": "date",
@@ -1320,7 +1336,8 @@
    "vi": "Em là người anh muốn tìm hiểu.",
    "ko": "알아가고 싶은 사람이야.",
    "read": "엠 라 응어이 안 무온 띰 히에우.",
-   "focus": "là"
+   "focus": "là",
+   "hidden": true
   },
   {
    "cat": "date",
@@ -1341,7 +1358,8 @@
    "vi": "Anh rảnh cả cuối tuần đó.",
    "ko": "주말 내내 한가해.",
    "read": "안 라인 까 꾸오이 뚜언 도.",
-   "focus": "đó"
+   "focus": "đó",
+   "hidden": true
   },
   {
    "cat": "date",
@@ -1369,7 +1387,8 @@
    "vi": "Đừng để anh chờ lâu nha.",
    "ko": "오래 기다리게 하지 마.",
    "read": "등 데 안 쩌 러우 냐.",
-   "focus": "đừng"
+   "focus": "đừng",
+   "hidden": true
   },
   {
    "cat": "date",
@@ -1383,7 +1402,8 @@
    "vi": "Anh muốn biết thêm về em.",
    "ko": "너에 대해 더 알고 싶어.",
    "read": "안 무온 비엣 템 베 엠.",
-   "focus": "thêm"
+   "focus": "thêm",
+   "hidden": true
   },
   {
    "cat": "date",
@@ -1404,14 +1424,16 @@
    "vi": "Anh sẽ nhắn em mỗi ngày.",
    "ko": "매일 문자할게.",
    "read": "안 세 냔 엠 모이 응아이.",
-   "focus": "미래 sẽ"
+   "focus": "미래 sẽ",
+   "hidden": true
   },
   {
    "cat": "date",
    "vi": "Em cười lần nữa cho anh xem đi.",
    "ko": "한 번 더 웃어봐.",
    "read": "엠 끄어이 런 느어 쩌 안 셈 디.",
-   "focus": "đi"
+   "focus": "đi",
+   "hidden": true
   },
   {
    "cat": "date",
@@ -1425,7 +1447,8 @@
    "vi": "Gặp được em là điều tuyệt nhất tối nay.",
    "ko": "널 만난 게 오늘 밤 최고야.",
    "read": "갑 득 엠 라 디에우 뚜옛 녓 또이 나이.",
-   "focus": "nhất"
+   "focus": "nhất",
+   "hidden": true
   }
  ]
 }

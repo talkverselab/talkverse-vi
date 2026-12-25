@@ -1117,10 +1117,10 @@
     {
      "id": "s311",
      "set": "l0fill",
-     "vi": "Tao thấy rồi.",
+     "vi": "Tui thấy rồi.",
      "ko": "나 봤어.",
-     "south": "따오 터이 로이.",
-     "north": "따오 터이 조이.",
+     "south": "뚜이 터이 로이.",
+     "north": "뚜이 터이 조이.",
      "diffs": [
       {
        "syl": "rồi",
@@ -2376,10 +2376,10 @@
     {
      "id": "s311",
      "set": "l0fill",
-     "vi": "Tao thấy rồi.",
+     "vi": "Tui thấy rồi.",
      "ko": "나 봤어.",
-     "south": "따오 터이 로이.",
-     "north": "따오 터이 조이.",
+     "south": "뚜이 터이 로이.",
+     "north": "뚜이 터이 조이.",
      "diffs": [
       {
        "syl": "rồi",
@@ -3671,10 +3671,10 @@
     {
      "id": "s311",
      "set": "l0fill",
-     "vi": "Tao thấy rồi.",
+     "vi": "Tui thấy rồi.",
      "ko": "나 봤어.",
-     "south": "따오 터이 로이.",
-     "north": "따오 터이 조이.",
+     "south": "뚜이 터이 로이.",
+     "north": "뚜이 터이 조이.",
      "diffs": [
       {
        "syl": "rồi",
@@ -4966,10 +4966,10 @@
     {
      "id": "s311",
      "set": "l0fill",
-     "vi": "Tao thấy rồi.",
+     "vi": "Tui thấy rồi.",
      "ko": "나 봤어.",
-     "south": "따오 터이 로이.",
-     "north": "따오 터이 조이.",
+     "south": "뚜이 터이 로이.",
+     "north": "뚜이 터이 조이.",
      "diffs": [
       {
        "syl": "rồi",

@@ -83,9 +83,9 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Mình tên Min. Bạn ở đâu?",
-   "rd": "민 뗀 민. 반 어 더우?",
-   "ko": "나 민이야. 너 어디 살아?",
+   "tl": "Mình tên {name}. Bạn ở đâu?",
+   "rd": "민 뗀 {name}. 반 어 더우?",
+   "ko": "내 이름은 {name}. 너 어디 살아?",
    "note": "",
    "tags": [],
    "twist": false,

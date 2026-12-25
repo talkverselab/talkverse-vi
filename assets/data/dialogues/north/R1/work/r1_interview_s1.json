@@ -123,8 +123,8 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "Dạ được. Hôm qua em còn cãi nhầm được luôn.",
-   "rd": "자 득. 홈 꽈 엠 꼰 까이 념 득 루온.",
+   "tl": "Dạ được. Hôm qua em còn cãi nhau được luôn.",
+   "rd": "자 득. 홈 꽈 엠 꼰 까이 냐우 득 루온.",
    "ko": "네. 어제는 말싸움까지 했어요.",
    "tags": [],
    "twist": false,
@@ -140,9 +140,9 @@
      "꼰"
     ],
     [
-     "cãi nhầm",
-     "cãi nhầm",
-     "까이 념"
+     "cãi",
+     "cãi",
+     "까이"
     ]
    ],
    "emotion": "cheerful"

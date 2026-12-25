@@ -217,10 +217,11 @@ class _Script extends StatelessWidget {
                   child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
                     Text('${i + 1}', style: TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: on ? AppTheme.langVi : AppTheme.muted, height: 1.5)),
                     const SizedBox(width: 8),
-                    _SpeakerDot(me: l.isA),
+                    _SpeakerDot(sp: l.sp),
                     const SizedBox(width: 8),
                     Expanded(
                       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                        if (d.speakerLabel(l.sp).isNotEmpty) Text(d.speakerLabel(l.sp), style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w700, color: AppTheme.muted, height: 1.4)),
                         ToneText(text: l.viShow, lemmas: l.lemmas, style: TextStyle(fontSize: on ? 16.5 : 15, fontWeight: FontWeight.w800, color: AppTheme.ink, height: 1.35)),
                         if (showRead && l.read.isNotEmpty) Text(l.readText, style: const TextStyle(fontSize: 11.5, color: AppTheme.muted)),
                         if (showKo) Text(l.koText, style: const TextStyle(fontSize: 12.5, color: AppTheme.ink2, height: 1.35)),
@@ -243,15 +244,15 @@ class _Script extends StatelessWidget {
 }
 
 class _SpeakerDot extends StatelessWidget {
-  final bool me;
-  const _SpeakerDot({required this.me});
+  final String sp;
+  const _SpeakerDot({required this.sp});
   @override
   Widget build(BuildContext context) => Container(
         width: 22,
         height: 22,
         alignment: Alignment.center,
-        decoration: BoxDecoration(shape: BoxShape.circle, color: me ? AppTheme.accent : AppTheme.ink),
-        child: Text(me ? 'A' : 'B', style: const TextStyle(fontSize: 10, fontWeight: FontWeight.w900, color: Colors.white)),
+        decoration: BoxDecoration(shape: BoxShape.circle, color: sp == 'A' ? AppTheme.accent : AppTheme.ink),
+        child: Text(sp, style: const TextStyle(fontSize: 10, fontWeight: FontWeight.w900, color: Colors.white)),
       );
 }
 
@@ -284,7 +285,7 @@ class _CutPanel extends StatelessWidget {
           ),
         Expanded(child: SceneCut(dialogue: d, line: line, index: index, emoji: emoji)), // 문장은 아래 캡션에(그림을 덮지 않음)
         const SizedBox(height: 10),
-        _Caption(line: line, showRead: showRead, showKo: showKo, onSpeak: onSpeak),
+        _Caption(line: line, name: d.speakerLabel(line.sp), showRead: showRead, showKo: showKo, onSpeak: onSpeak),
       ]),
     );
   }
@@ -293,9 +294,10 @@ class _CutPanel extends StatelessWidget {
 /// 현재 문장 캡션(성조 글자를 누르면 성조 팝업).
 class _Caption extends StatelessWidget {
   final DialogueLine line;
+  final String name; // 상대 이름표(학습자 줄은 빈 문자열)
   final bool showRead, showKo;
   final VoidCallback onSpeak;
-  const _Caption({required this.line, required this.showRead, required this.showKo, required this.onSpeak});
+  const _Caption({required this.line, required this.name, required this.showRead, required this.showKo, required this.onSpeak});
 
   @override
   Widget build(BuildContext context) {
@@ -310,6 +312,7 @@ class _Caption extends StatelessWidget {
         child: Row(crossAxisAlignment: CrossAxisAlignment.center, children: [
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              if (name.isNotEmpty) Text(name, style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w700, color: AppTheme.muted)),
               ToneText(text: line.viShow, lemmas: line.lemmas, style: TextStyle(fontSize: wide ? 20 : 17, fontWeight: FontWeight.w800, color: AppTheme.ink, height: 1.35)),
               if (showRead && line.read.isNotEmpty) Text(line.readText, style: const TextStyle(fontSize: 12.5, color: AppTheme.muted)),
               if (showKo) Padding(padding: const EdgeInsets.only(top: 2), child: Text(line.koText, style: const TextStyle(fontSize: 13.5, color: AppTheme.ink2, height: 1.35))),
@@ -477,7 +480,7 @@ class SceneCut extends StatelessWidget {
               child: bubble
                   ? Column(children: [
                       Expanded(child: pic),
-                      _LineStrip(speaker: me ? 'A · 나' : 'B', me: me, text: line.viShow, small: c.maxHeight < 220),
+                      _LineStrip(speaker: me ? 'A · 나' : line.sp, me: me, text: line.viShow, small: c.maxHeight < 220),
                     ])
                   : pic,
             ),

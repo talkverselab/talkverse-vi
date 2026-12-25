@@ -10,7 +10,7 @@ class SceneCardRepository {
   SceneCardRepository._();
 
   static const _assetPath = 'assets/data/sentences/vi_scene_cards.json';
-  static const hidden = {'pub', 'club'};
+  static const hidden = {'pub', 'club', 'praise'};
 
   SceneDeck? _cache;
   Future<SceneDeck>? _inflight;
@@ -28,6 +28,8 @@ class SceneCardRepository {
         .map((e) => SceneCat.fromJson(e as Map<String, dynamic>))
         .toList(growable: false);
     final cards = ((map['cards'] as List<dynamic>?) ?? const [])
+        // 상대에게 접근·재촉하는 문장은 자료의 hidden 표시로 뺀다(문화 점검, 사용자 2026-12-25 「모두 내리기」)
+        .where((e) => (e as Map<String, dynamic>)['hidden'] != true)
         .map((e) => SceneCard.fromJson(e as Map<String, dynamic>))
         .toList(growable: false);
     // 12세 이용가: 술자리·클럽 묶음(pub·club)은 문장을 바꿀 때까지 앱에서 감춘다(사용자 2026-11-25 「12세버전으로」 — 자료는 그대로 둠)
