@@ -665,7 +665,15 @@
 "매달 자동 갱신 · 언제든 해지": "Diperbaharui secara automatik setiap bulan · Batal bila-bila masa",
 "매년 자동 갱신 · 언제든 해지": "Diperbaharui secara automatik setiap tahun · Batal bila-bila masa",
 "가르치지 않는 말 {0}개": "Perkataan yang tidak diajar: {0}",
-"고르기": "Pilih"
+"고르기": "Pilih",
+"그리스어": "Bahasa Greek",
+"러시아어": "Bahasa Rusia",
+"아랍어": "Bahasa Arab",
+"중국어 간체": "Bahasa Cina Ringkas",
+"튀르키예어": "Bahasa Turki",
+"페르시아어": "Bahasa Parsi",
+"폴란드어": "Bahasa Poland",
+"헝가리어": "Bahasa Hungary"
 },
 "t": {
 "언어교류앱 채팅 {0}편": "{0} episod sembang aplikasi pertukaran bahasa",

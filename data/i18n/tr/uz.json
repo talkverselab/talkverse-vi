@@ -664,7 +664,15 @@
 "매달 자동 갱신 · 언제든 해지": "Har oy avtomatik yangilanadi · Istalgan vaqtda bekor qilish mumkin",
 "매년 자동 갱신 · 언제든 해지": "Har yili avtomatik yangilanadi · Istalgan vaqtda bekor qilish mumkin",
 "가르치지 않는 말 {0}개": "O‘rgatilmaydigan so‘zlar: {0}",
-"고르기": "Tanlash"
+"고르기": "Tanlash",
+"그리스어": "Yunon tili",
+"러시아어": "Rus tili",
+"아랍어": "Arab tili",
+"중국어 간체": "Xitoy tili (soddalashtirilgan)",
+"튀르키예어": "Turk tili",
+"페르시아어": "Fors tili",
+"폴란드어": "Polyak tili",
+"헝가리어": "Venger tili"
 },
 "t": {
 "언어교류앱 채팅 {0}편": "Til almashish ilovasidagi chat {0} ta qism",

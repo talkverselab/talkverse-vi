@@ -665,7 +665,15 @@
 "매달 자동 갱신 · 언제든 해지": "Verlängert sich automatisch jeden Monat · Jederzeit kündbar",
 "매년 자동 갱신 · 언제든 해지": "Verlängert sich automatisch jedes Jahr · Jederzeit kündbar",
 "가르치지 않는 말 {0}개": "Nicht gelehrte Wörter: {0}",
-"고르기": "Wählen"
+"고르기": "Wählen",
+"그리스어": "Griechisch",
+"러시아어": "Russisch",
+"아랍어": "Arabisch",
+"중국어 간체": "Chinesisch (vereinfacht)",
+"튀르키예어": "Türkisch",
+"페르시아어": "Persisch",
+"폴란드어": "Polnisch",
+"헝가리어": "Ungarisch"
 },
 "t": {
 "언어교류앱 채팅 {0}편": "{0} Chats aus der Sprachtausch-App",
