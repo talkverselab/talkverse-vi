@@ -52,6 +52,7 @@ class Domains {
     '언어교류앱': 'friends', '채팅': 'friends', '약속': 'love', '직장': 'work',
   };
   static bool _loaded = false;
+  static void clear() => _loaded = false;
 
   static String of(String raw) => merge[raw] ?? raw;
 
@@ -171,6 +172,9 @@ class EssentialBadge extends StatelessWidget {
       );
 }
 
+/// 방언을 바꾸거나 서버에서 새 원고가 오면 목록을 다시 읽는다.
+final _reread = Listenable.merge([AppPrefs.dialectNotifier, ScriptSync.applied]);
+
 AppBar _bar(BuildContext context, String title, {String? sub}) => AppBar(
       backgroundColor: AppTheme.washed,
       foregroundColor: AppTheme.ink,
@@ -200,9 +204,9 @@ class DialogueHomeScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: AppTheme.washed,
       appBar: _bar(context, '회화'),
-      body: ValueListenableBuilder<Dialect>(
-        valueListenable: AppPrefs.dialectNotifier,
-        builder: (context, _, _) => ListView(
+      body: ListenableBuilder(
+        listenable: _reread,
+        builder: (context, _) => ListView(
           padding: EdgeInsets.fromLTRB(16, 8, 16, 24 + bottomInset(context)),
           children: [
             const TodayCut(),
@@ -280,9 +284,9 @@ class DialogueLevelScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: AppTheme.washed,
       appBar: _bar(context, level.title, sub: level.sub),
-      body: ValueListenableBuilder<Dialect>(
-        valueListenable: AppPrefs.dialectNotifier,
-        builder: (context, _, _) => FutureBuilder<Map<String, List<DomainItem>>>(
+      body: ListenableBuilder(
+        listenable: _reread,
+        builder: (context, _) => FutureBuilder<Map<String, List<DomainItem>>>(
           key: ValueKey(AppPrefs.regionKey),
           future: loadDomains(level),
           builder: (context, snap) {
@@ -363,9 +367,9 @@ class DialogueDomainScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: AppTheme.washed,
       appBar: _bar(context, '${domainEmoji(domain)} ${domainLabel(domain)}'.trim(), sub: level.title),
-      body: ValueListenableBuilder<Dialect>(
-        valueListenable: AppPrefs.dialectNotifier,
-        builder: (context, _, _) => FutureBuilder<Map<String, List<DomainItem>>>(
+      body: ListenableBuilder(
+        listenable: _reread,
+        builder: (context, _) => FutureBuilder<Map<String, List<DomainItem>>>(
           key: ValueKey(AppPrefs.regionKey),
           future: loadDomains(level),
           builder: (context, snap) {

@@ -104,8 +104,15 @@ class ContentSync {
 
   Future<bool> _fetchManifests(SharedPreferences prefs) async {
     try {
-      final w = await _get(wordsManifestUrl);
-      final s = await _get(sceneManifestUrl);
+      // 넷을 함께 받는다(차례로 받으면 그만큼 시작이 늦다)
+      final audio = {
+        for (final e in audioManifestUrls.entries)
+          e.key: _get(e.value).then<String?>((v) => v, onError: (Object err) {
+            debugPrint('ContentSync: 음성 매니페스트 없음 ${e.key} $err');
+            return null;
+          }),
+      };
+      final (w, s) = await (_get(wordsManifestUrl), _get(sceneManifestUrl)).wait;
       if (w == null || s == null) return false;
       _wanted.clear();
       final wj = json.decode(w) as Map<String, dynamic>;
@@ -117,12 +124,7 @@ class ContentSync {
       _applyScene(s);
       await prefs.setString(_prefScene, s);
       for (final e in audioManifestUrls.entries) {
-        String? a;
-        try {
-          a = await _get(e.value);
-        } catch (err) {
-          debugPrint('ContentSync: 음성 매니페스트 없음 ${e.key} $err');
-        }
+        final a = await audio[e.key];
         if (a != null && _applyAudio(e.key, a)) {
           await prefs.setString('$_prefAudio${e.key}', a);
         } else {
@@ -282,7 +284,7 @@ class ContentSync {
       req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-vi/0.1');
       final res = await req.close().timeout(const Duration(seconds: 12));
       if (res.statusCode != 200) return null;
-      return await res.transform(utf8.decoder).join();
+      return await res.transform(utf8.decoder).join().timeout(const Duration(seconds: 30));
     } finally {
       client.close(force: true);
     }

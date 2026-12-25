@@ -60,12 +60,14 @@ class DialogueRepository {
 
   /// 서버에서 새 원고를 받았으면 읽어 둔 회화를 버린다(다음 load 때 다시 읽음).
   static void clearAll() {
+    _gen++;
     for (final r in all) {
       r._cache.clear();
       r._inflight.clear();
     }
   }
 
+  static int _gen = 0; // clearAll 전에 읽기 시작한 옛 원고가 뒤늦게 저장되지 않게
   final Map<Dialect, List<Dialogue>> _cache = {};
   final Map<Dialect, Future<List<Dialogue>>> _inflight = {};
 
@@ -80,7 +82,13 @@ class DialogueRepository {
     return _inflight[d] ??= _load(d);
   }
 
+  List<Dialogue> _keep(int gen, Dialect d, List<Dialogue> list) {
+    if (gen == _gen) _cache[d] = list;
+    return list;
+  }
+
   Future<List<Dialogue>> _loadIndex(Dialect d) async {
+    final gen = _gen;
     // 북부판 = assets/data/dialogues/north/index.json(같은 편 id·같은 장면 컷). 없으면 남부판으로 대신
     String raw;
     var base = 'assets/data/dialogues/south/';
@@ -108,12 +116,12 @@ class DialogueRepository {
       final seg = files[i].split('/');
       out.add(Dialogue.fromEpisode(e, i + 1, domain: seg.length >= 3 ? seg[seg.length - 2] : ''));
     }
-    _cache[d] = out;
-    return out;
+    return _keep(gen, d, out);
   }
 
   Future<List<Dialogue>> _load(Dialect d) async {
     if (_assetPath.endsWith('index.json')) return _loadIndex(d);
+    final gen = _gen;
     String raw;
     if (d == Dialect.north) {
       try {
@@ -129,13 +137,12 @@ class DialogueRepository {
     final map = json.decode(raw) as Map<String, dynamic>;
     // 묶음 전체 숨김(hidden: true) 또는 편 번호 목록 — 장면 그림이 붙으면 서버 원고에서 푼다
     final h = map['hidden'];
-    if (h == true) return _cache[d] = const [];
+    if (h == true) return _keep(gen, d, const []);
     final hiddenIds = (h is List ? h : const []).map((e) => (e as num).toInt()).toSet();
     final list = ((map['dialogues'] as List<dynamic>?) ?? const [])
         .where((e) => !hiddenIds.contains(((e as Map<String, dynamic>)['id'] as num?)?.toInt()))
         .map((e) => Dialogue.fromJson(e as Map<String, dynamic>))
         .toList(growable: false);
-    _cache[d] = list;
-    return list;
+    return _keep(gen, d, list);
   }
 }

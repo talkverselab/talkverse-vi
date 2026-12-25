@@ -111,12 +111,27 @@ class UiLang {
 
   static Future<void> _load() => _load0();
 
+  /// 서버 원고를 새로 받은 뒤 묶음을 다시 읽는다(기기에 있는 것만 — 인터넷 없음).
+  static Future<void> reload() async {
+    await _load0(fetch: false);
+    contentRev.value++;
+  }
+
+  static int _loadNo = 0, _appliedNo = 0; // 겹쳐 읽을 때 늦게 끝난 옛 읽기가 새것을 덮지 않게
+
+  /// 다 읽은 뒤 한 번에 바꾼다 — 떠 있는 화면이 읽는 사이 한국어로 깜박이지 않게.
   static Future<void> _load0({bool fetch = true}) async {
-    _memo.clear();
-    _s = const {};
-    _t = const [];
-    _c = const {};
-    if (code == 'ko') return;
+    final no = ++_loadNo;
+    final code = UiLang.code;
+    if (code == 'ko') {
+      _appliedNo = no;
+      _memo.clear();
+      _s = const {};
+      _t = const [];
+      _c = const {};
+      _content = false;
+      return;
+    }
     final cw = <String, String>{};
     final s = <String, String>{};
     final t = <(RegExp, String)>[];
@@ -136,7 +151,6 @@ class UiLang {
         }
       } catch (_) {}
     }
-    _content = content;
     for (final text in texts) {
       try {
         final j = json.decode(text) as Map<String, dynamic>;
@@ -161,9 +175,14 @@ class UiLang {
         }
       } catch (_) {/* 묶음이 없으면 한국어 그대로 */}
     }
-    _s = s;
-    _c = cw;
-    _t = t;
+    if (no > _appliedNo && code == UiLang.code) {
+      _appliedNo = no;
+      _memo.clear();
+      _s = s;
+      _c = cw;
+      _t = t;
+      _content = content;
+    }
     if (fetch) {
       if (code != 'en') _fetchContent('en').ignore();
       _fetchContent(code).ignore();

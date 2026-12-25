@@ -3,6 +3,7 @@
 - 서버 rev 82: ① 필수 회화 1편 11·12번 — 전화번호 끝자리를 말하지 않게(사용자 결정, 옛 번호는 번역 묶음에서도 지움) ② 말하기 시험 실전연습 원고 몇 문장 고침(nấu → làm 등).
 - 말하기 시험 실전연습 「나라를 고르게 하기」(사용자 12-25 고르는 창): 화면 언어가 한국어가 아니면 한국 기준 8개 주제를 opi/practice_world_vi.json 으로 바꿔 끼움(나라·지역 56곳, 도시, 직접 쓰기). 원고 data/opi/practice_world_src.py → tools/build_opi_practice_vi.py, 화면 lib/screens/opi_practice_screen.dart, 시험 test/opi_world_test.dart. **다음 빌드부터**(268 에는 없음).
 - 다시 녹음할 줄 = ~/talkverse/READY/rerecord/vi.tsv (필수 회화 1편 11·12번 남·북 포함 — 서버에 옛 번호를 말하는 녹음 8개가 있으나 글이 달라 앱은 쓰지 않음. 필수 6~10편은 녹음 없음).
+- 켤 때 첫 화면(12-25, 다음 빌드부터): 언어 이름+도는 표시(lib/screens/boot_screen.dart)를 바로 그리고, 서버 원고(3초)·그림 목록(8초)은 함께 뒤에서. 늦게 온 원고는 ScriptSync.applied 로 떠 있는 회화 목록·커리큘럼이 다시 읽음. 시험 test/startup_test.dart(단독·통합). 기기에서는 아직 안 봄.
 - 필수 1편 11·12번의 옛 음성 8개(아래)는 이름이 줄 번호라, 새 녹음을 같은 이름으로 올리면 덮여서 따로 지울 것이 없음. 이름이 달라졌을 때만 uk 에 지워 달라고 하기. 올린 뒤 8개 모두 새 글인지 목록에서 확인하고 uk 에 알리기:
     vi 11 f audio/vi/tv_01/11_f.mp4
     vi 11 m audio/vi/tv_01/11_m.mp4

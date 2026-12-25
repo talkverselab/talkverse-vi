@@ -35,6 +35,7 @@ class MapPlace {
       );
 
   static Future<List<MapPlace>>? _cache;
+  static void clear() => _cache = null;
   // 서버 원고가 있으면 그것(장소별 편 목록을 새 빌드 없이 바꿈, 2026-11-23)
   static Future<List<MapPlace>> load() => _cache ??= ScriptSync.instance.load('map_places.json').then(
         (raw) => [for (final p in (json.decode(raw)['places'] as List)) MapPlace.fromJson(p as Map<String, dynamic>)],

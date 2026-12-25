@@ -13,6 +13,7 @@ import '../data/repositories/dialogue_repository.dart';
 import '../services/curriculum_config.dart';
 import '../services/curriculum_store.dart';
 import '../services/dialogue_audio.dart';
+import '../services/script_sync.dart';
 import '../widgets/episode_play_pane.dart';
 
 /// 토크버스 커리큘럼 — 기준 `~/talkverse/CURRICULUM_SPEC.md`(전 언어 같은 메뉴).
@@ -118,6 +119,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
     super.initState();
     st.changed.addListener(_rebuild);
     AppPrefs.dialectNotifier.addListener(_reload);
+    ScriptSync.applied.addListener(_reload);
     _init();
   }
 
@@ -125,6 +127,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
   void dispose() {
     st.changed.removeListener(_rebuild);
     AppPrefs.dialectNotifier.removeListener(_reload);
+    ScriptSync.applied.removeListener(_reload);
     super.dispose();
   }
 
