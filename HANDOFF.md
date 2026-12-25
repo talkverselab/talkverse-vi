@@ -7,6 +7,7 @@
 - Fable 하위 에이전트가 대사만 다시 씀 → 제미나이 검수(Opus 하위 에이전트, 다섯 곳 반영) → 서버 원고 rev 75. 장면·컷 37·줄 번호·사용자 두 줄(1편 7·2편 13) 그대로. 원고 data/newdlg/TV/rewrite_20261221.json, 검수 답 gemini_review_20261221.txt, 변환 tools/tv_rewrite_apply_vi.py(tv_to_app_vi.py 는 옛 12-13 원고용 — 다시 돌리면 덮어씀).
 - 음성: 남부 vbee 109조각, 북부 MOSS 146조각(12-21 문법 세션 3090, 1273c251) 모두 올림. 4편 6번 「k」→「ca」 받아쓰기 확인. 받아쓰기 미달 1조각: 1편 11번 남자판(일치도 0.69, 가장 나은 판).
 - 7편·조연 이름 12-25(사용자 지시, uk 전달): 7편 북부 동갑 호칭을 mình–bạn 으로 바꾸고(제미나이 확인) 남부·북부 올림. 역할로만 적힌 조연 314편에 베트남 흔한 이름을 지어 이름표에 넣음(tools/name_speakers_vi.py, 대사는 그대로). 서버 rev 79 → 80, 올리기 전 사본 data/newdlg/TV/server_before_20261225/rev79_dialogues.tgz. 번역 242줄 × 28개 언어(e6·e7.json). 지금 앱 화면은 이름표를 보여 주지 않고 「A · 나」「B」로만 나옴.
+- 첫 실행 언어 12-25(uk 부탁): 화면 언어를 아직 안 골랐으면 UiLang.init 이 기기 언어(guess, 없는 말은 영어)로 묶음을 읽는다 — 내려받기·언어 고르기 화면이 한국어로 나오던 것. chosen 은 false 그대로. 시험 test/ui_lang_first_run_test.dart. 다음 빌드부터, 화면은 띄워 보지 않음.
 - 문화 점검 고침 12-25(사용자가 고르는 창에서 정함): 목록 ~/talkverse/READY/culture/vi.md. 도구 tools/culture_fix_vi.py(고친 줄 표). 서버 rev 80 → 81.
   · 회화 55줄(남·북 합침), 언어감각 20문장·L0 2문장의 mày·tao → 남부 bạn·tui / 북부 cậu·tớ, 뜻풀이 què·câm·mù, 12세 기준 낱말 제외 추가(hiếp·trinh·cút·thằng cha·xỉn). 접근·외모 칭찬 문장 카드는 hidden(다음 빌드부터 — 앱에 든 자료라 서버로 안 바뀜). 옛 회화 70편은 이미 rev 68 부터 숨김이었음.
   · 회화 화면에 상대 이름표(Dialogue.speakerLabel). 다음 빌드부터. 화면을 띄워 보지는 않음.
