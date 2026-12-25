@@ -30,7 +30,7 @@ ONLY = next((a.split('=', 1)[1].split(',') for a in sys.argv if a.startswith('--
 def main():
     ui = set(json.loads((ROOT / 'data/i18n/ui_src.json').read_text(encoding='utf-8'))['s'])
     # 낱말 뜻(절벽 단어·빈도 단어) — 화면 문구와 한국어가 겹치면 "c" 칸에 따로 실어 낱말 화면에서 먼저 쓴다(「이」= Teeth / this)
-    words = set()
+    words = {'말'}  # 깔린 앱의 옛 낱말표가 아직 찾는 열쇠(2026-12-26 「말 (하는 말)」「말 (동물)」로 가름)
     for f in ('assets/data/cliff/words_vi.json', 'assets/data/freq/freq_vi.json', 'assets/data/freq/conv_words_vi.json'):
         j = json.loads((ROOT / f).read_text(encoding='utf-8'))
         for w in (j.get('words') or j.get('items') or []) if isinstance(j, dict) else j:

@@ -23,6 +23,7 @@ class EpisodeWordIntro extends StatefulWidget {
   static const _soundKey = 'word_intro_sound';
   static const l0End = 120;
   static Map<String, int>? _rank;
+  static final Set<String> _adult = {}; // 12세 기준으로 뺀 낱말 — 새 낱말 카드에 넣지 않는다
 
   /// 절벽 낱말 순위(낱말 → 순위). 서버 원고가 새것이면 그것을 쓴다.
   static Future<Map<String, int>> ranks() async {
@@ -32,6 +33,7 @@ class EpisodeWordIntro extends StatefulWidget {
       final j = jsonDecode(await ScriptSync.instance.load('cliff/words_vi.json')) as Map<String, dynamic>;
       for (final w in (j['words'] as List).cast<Map<String, dynamic>>()) {
         m[(w['word'] as String).toLowerCase()] = w['rank'] as int;
+        if ('${w['x'] ?? ''}'.startsWith('12세')) _adult.add((w['word'] as String).toLowerCase());
       }
     } catch (_) {}
     return _rank = m;
@@ -47,7 +49,7 @@ class EpisodeWordIntro extends StatefulWidget {
       final j = jsonDecode(await ScriptSync.instance.load('cliff/words_vi.json')) as Map<String, dynamic>;
       for (final w in (j['words'] as List).cast<Map<String, dynamic>>()) {
         final ko = w['ko'] as String? ?? '';
-        if (ko.isEmpty || w['excluded'] == true) continue;
+        if (ko.isEmpty || w['x'] != null) continue; // 「제외」(이름·12세 기준 등)
         final k = (w['word'] as String).toLowerCase();
         m[k] = WordArt(k, ko, w['reading'] as String? ?? '', null);
       }
@@ -63,7 +65,7 @@ class EpisodeWordIntro extends StatefulWidget {
     for (final line in d.lines) {
       for (final l in line.lemmas) {
         final base = l.base.toLowerCase();
-        if (base.isEmpty || !seen.add(base) || (rank[base] ?? 99999) <= l0End) continue;
+        if (base.isEmpty || !seen.add(base) || _adult.contains(base) || (rank[base] ?? 99999) <= l0End) continue;
         final w = await ArtService.instance.word(base);
         if (w == null || w.ko.isEmpty) continue;
         out.add(WordArt(base, w.ko, w.reading.isNotEmpty ? w.reading : l.read, w.url));

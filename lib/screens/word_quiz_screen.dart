@@ -76,7 +76,7 @@ Future<List<QWord>> loadQuizWords() async {
   final j = jsonDecode(await loadAssetString('assets/data/freq/freq_vi.json')) as Map<String, dynamic>;
   return [
     for (final w in (j['words'] as List).cast<Map<String, dynamic>>())
-      if (!const {'', '(이름)'}.contains((w['ko'] as String).trim())) QWord(w['rank'] as int, w['word'] as String, (w['reading'] as String?) ?? '', w['ko'] as String),
+      if (w['x'] == null && !const {'', '(이름)'}.contains((w['ko'] as String).trim())) QWord(w['rank'] as int, w['word'] as String, (w['reading'] as String?) ?? '', w['ko'] as String),
   ];
 }
 
