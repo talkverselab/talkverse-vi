@@ -271,7 +271,7 @@ class _CliffPainter extends CustomPainter {
       final p = at(to, cum);
       c.drawCircle(p, 4.2, Paint()..color = Colors.white);
       c.drawCircle(p, 3.2, Paint()..color = col);
-      final label = '${levels[i]['key']} ${_n(to.toInt())}개 · ${cum.round()}%';
+      final label = UiLang.tr('${levels[i]['key']} ${_n(to.toInt())}개 · ${cum.round()}%');
       // 이름표는 곡선 아래 빈 자리에 한 줄씩(점 옆에 두면 서로 겹친다)
       final at0 = Offset(l + w * 0.46, t + h * 0.36 + i * 17.0);
       c.drawCircle(at0 + const Offset(4, 7), 3.2, Paint()..color = col);

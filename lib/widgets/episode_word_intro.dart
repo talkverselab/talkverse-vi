@@ -154,7 +154,7 @@ class _EpisodeWordIntroState extends State<EpisodeWordIntro> {
           const Spacer(),
           IconButton(
             key: const ValueKey('word-intro-sound'),
-            tooltip: _sound ? '소리 끄기' : '소리 켜기',
+            tooltip: UiLang.tr(_sound ? '소리 끄기' : '소리 켜기'),
             onPressed: _toggleSound,
             icon: Icon(_sound ? Icons.volume_up_rounded : Icons.volume_off_rounded, color: _sound ? AppTheme.accent : AppTheme.muted),
           ),

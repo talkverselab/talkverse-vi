@@ -7,6 +7,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:vietnamese_universe/core/embed_env.dart';
 import 'package:vietnamese_universe/core/ui_lang.dart';
 import 'package:vietnamese_universe/services/art_service.dart';
+import 'package:vietnamese_universe/widgets/lemma_chips.dart';
 
 /// 낱말 뜻이 엉뚱하게 나오지 않게(2026-12-26) — 화면 문구 번역·두 번 찾기·그림 목록의 옛 뜻.
 void main() {
@@ -115,6 +116,47 @@ void main() {
       dig(jsonDecode(f.readAsStringSync()), f.path);
     }
     expect(n, greaterThan(20000));
+    expect(bad, isEmpty);
+  });
+
+  test('칩의 짧은 뜻은 괄호 안에서 잘리지 않는다', () {
+    expect(shortGloss('만(10,000)'), '만(10,000)');
+    expect(shortGloss('nail (finger, toe) · foundation'), 'nail (finger, toe)');
+    expect(shortGloss('(그림·편지 단위) · 압박'), '(그림·편지 단위)');
+    expect(shortGloss('食べ物、料理'), '食べ物');
+    expect(shortGloss(' 물 '), '물');
+  });
+
+  test('「이 편의 핵심 표현」은 모두 그 편의 대사에 있다(남자·여자 판)', () {
+    final word = RegExp(r"[\p{L}\p{M}\p{N}]+(?:[-'][\p{L}\p{M}\p{N}]+)*", unicode: true);
+    String w(String s) => ' ${[for (final m in word.allMatches(s.replaceAll(RegExp(r'\{[^}]*\}'), ' ').toLowerCase())) m[0]!].join(' ')} ';
+    final bad = <String>[];
+    var n = 0;
+    for (final f in Directory('assets/data/dialogues').listSync(recursive: true).whereType<File>().where((f) => f.path.endsWith('.json'))) {
+      final j = jsonDecode(f.readAsStringSync()) as Map<String, dynamic>;
+      for (final d in (j['turns'] != null ? [j] : (j['dialogues'] as List? ?? const [])).cast<Map<String, dynamic>>()) {
+        final turns = ((d['turns'] ?? d['lines']) as List).cast<Map<String, dynamic>>();
+        final m = [for (final t in turns) w((t['tl'] ?? t['vi']) as String)];
+        final fe = [for (final t in turns) w((t['tl_f'] ?? t['tl'] ?? t['vi']) as String)];
+        for (final e in ((d['expressions'] ?? d['targets'] ?? const []) as List).cast<String>()) {
+          n++;
+          // 「A … B」 꼴은 앞뒤를 차례로 찾는다
+          final parts = [for (final p in e.split(RegExp(r'\.{2,}|…|~|\+'))) if (w(p).trim().isNotEmpty) w(p)];
+          bool has(String t) {
+            var at = 0;
+            for (final p in parts) {
+              at = t.indexOf(p, at);
+              if (at < 0) return false;
+              at += p.length - 1;
+            }
+            return true;
+          }
+
+          if (!m.any(has) || !fe.any(has)) bad.add('${d['id']} $e');
+        }
+      }
+    }
+    expect(n, greaterThan(2000));
     expect(bad, isEmpty);
   });
 }

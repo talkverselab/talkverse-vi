@@ -35,7 +35,7 @@ class DialectToggle extends StatelessWidget {
     return Semantics(
       button: true,
       selected: on,
-      label: '$label 방언',
+      label: UiLang.tr('$label 방언'),
       child: GestureDetector(
         behavior: HitTestBehavior.opaque,
         onTap: on ? null : () => AppPrefs.setDialect(value),

@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 
 import '../core/embed_env.dart';
 import '../core/theme.dart';
+import '../core/ui_lang.dart';
 
 /// 추상어 그림 — 점토 그림으로 그리기 어려운 기능어(là·của·thì·đã…)를 선·화살표 도식으로 보여 준다
 /// (사용자 지시 2026-11-25 「추상화 단어는 줄과 화살표로 그려봐」). 원고 = `assets/data/words/abstract_glyphs.json`:
@@ -108,10 +109,14 @@ class GlyphPainter extends CustomPainter {
             _head(canvas, from, tip, stroke, k);
           case 'text':
             final big = '${s[3]}'.length <= 1;
-            final tp = TextPainter(
-              text: TextSpan(text: '${s[3]}', style: TextStyle(color: color, fontSize: (big ? 26 : 11) * k, fontWeight: FontWeight.w800, height: 1)),
-              textDirection: TextDirection.ltr,
-            )..layout();
+            final word = UiLang.trWord('${s[3]}').split(' · ').first; // 「지금·원인·결과·한도」도 화면 언어로
+            TextPainter make(double fs) => TextPainter(
+                  text: TextSpan(text: word, style: TextStyle(color: color, fontSize: fs, fontWeight: FontWeight.w800, height: 1)),
+                  textDirection: TextDirection.ltr,
+                )..layout();
+            var tp = make((big ? 26 : 11) * k);
+            final room = 2 * math.min(n(s[1]), size.width - n(s[1])); // 가운데 맞춤이라 가까운 쪽 가장자리까지
+            if (tp.width > room) tp = make((big ? 26 : 11) * k * room / tp.width);
             tp.paint(canvas, Offset(n(s[1]) - tp.width / 2, n(s[2]) - tp.height / 2));
         }
       } catch (_) {} // 원고 한 줄이 틀려도 나머지는 그린다

@@ -82,7 +82,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                   Row(children: [
                     const Expanded(child: Text('Talkverse', style: TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppTheme.langVi))),
                     // 닫기 단추는 언제나 보이게(스토어 심사)
-                    IconButton(tooltip: '닫기', icon: const Icon(Icons.close, color: AppTheme.ink), onPressed: () => Navigator.maybePop(context)),
+                    IconButton(tooltip: UiLang.tr('닫기'), icon: const Icon(Icons.close, color: AppTheme.ink), onPressed: () => Navigator.maybePop(context)),
                   ]),
                   const Text('이용권 선택', style: TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: AppTheme.ink)),
                   const SizedBox(height: 10),
@@ -194,7 +194,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
       child: Semantics(
         selected: on,
         button: true,
-        label: '${title(p)} $price ${terms(p)}',
+        label: '${UiLang.tr(title(p))} $price ${UiLang.tr(terms(p))}',
         child: InkWell(
           borderRadius: BorderRadius.circular(12),
           onTap: busy ? null : () => setState(() => _sel = p.id),

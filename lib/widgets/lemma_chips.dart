@@ -46,6 +46,21 @@ class LemmaChips extends StatelessWidget {
   }
 }
 
+/// 칩에 보일 첫 뜻 — 옮긴 글에서 자르고(먼저 자르면 번역을 못 찾는다), 괄호 안의 쉼표에서는 끊지 않는다.
+String shortGloss(String t) {
+  var depth = 0;
+  for (var i = 0; i < t.length; i++) {
+    final c = t[i];
+    if ('(（'.contains(c)) depth++;
+    if (')）'.contains(c) && depth > 0) depth--;
+    if (depth == 0 && ',;·/、，；،؛'.contains(c)) {
+      final head = t.substring(0, i).trim();
+      if (head.isNotEmpty) return head;
+    }
+  }
+  return t.trim();
+}
+
 class _Chip extends StatelessWidget {
   final String label;
   final String? gloss;
@@ -74,7 +89,7 @@ class _Chip extends StatelessWidget {
               const SizedBox(width: 5),
               ConstrainedBox(
                 constraints: const BoxConstraints(maxWidth: 110),
-                child: Text(UiLang.trWord(gloss!).split(RegExp(r'[,;·/]')).first.trim(), maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: compact ? 10 : 11, color: AppTheme.ink2)),
+                child: Text(shortGloss(UiLang.trWord(gloss!)), maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: compact ? 10 : 11, color: AppTheme.ink2)),
               ),
             ],
           ]),

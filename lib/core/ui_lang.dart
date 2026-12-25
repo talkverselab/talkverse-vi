@@ -66,11 +66,47 @@ class UiLang {
 
   static final _key = pk('ui_lang');
   static Map<String, String> _s = const {};
-  static List<(RegExp, String)> _t = const [];
+  static List<(RegExp, RegExp, String)> _t = const []; // 틀 — 빈칸을 짧게 잡는 식, 길게 잡는 식(「{0} · {1}단계」의 제목 안에도 「 · 」가 있다)
   static Map<String, String> _c = const {}; // 화면 문구와 한국어가 겹치는 낱말 뜻(「이」= Teeth / this, 「번」= No. / time)
   static final Map<String, String> _memo = {};
   static final _hangul = RegExp('[가-힣]');
   static final _lead = RegExp(r'^([^\p{L}\p{N}]+)(\p{L}[\s\S]*)$', unicode: true);
+
+  // 앞에 그림 글자·기호와 빈칸이 붙은 글(「💡 「…」 질문」「☕ 5번 테이블」) — 뒤가 숫자·따옴표로 시작해도 뗀다
+  static final _mark = RegExp(r'^([^\p{L}\p{N}\s]+\s+)(\S[\s\S]*)$', unicode: true);
+
+  /// 남김없이 옮겨지는 것만 — 표에 있거나, 앞 기호를 떼면 있거나, 틀의 빈칸이 모두 옮겨지는 글. 아니면 null.
+  /// 「💡 chuyện = 일」이 「{0}일」 틀에, 「별점 다섯 개」가 든 제목이 「{0}개」 틀에 먼저 걸려 깨지던 것(2026-12-26).
+  static String? _whole(String ko, [int depth = 0]) {
+    if (!_hangul.hasMatch(ko)) return ko;
+    final hit = _s[ko];
+    if (hit != null) return hit;
+    final t = ko.trim();
+    if (t.length != ko.length) {
+      final r = _whole(t, depth);
+      return r == null ? null : ko.replaceFirst(t, r);
+    }
+    final mark = _mark.firstMatch(ko) ?? _lead.firstMatch(ko);
+    final bare = mark == null ? null : _s[mark[2]!];
+    if (bare != null) return '${mark![1]}$bare';
+    if (depth > 2) return null;
+    for (final (re, greedy, tpl) in _t) {
+      for (final x in [re, greedy]) {
+        final m = x.firstMatch(ko);
+        if (m == null) break; // 한쪽이 안 맞으면 다른 쪽도 안 맞는다
+        final parts = [for (var i = 1; i <= m.groupCount; i++) _whole(m[i]!, depth + 1)];
+        if (parts.contains(null)) continue;
+        return tpl.replaceAllMapped(_slot, (s) => parts[int.parse(s[1]!)] ?? '');
+      }
+    }
+    if (mark != null) {
+      final r = _whole(mark[2]!, depth + 1);
+      if (r != null) return '${mark[1]}$r';
+    }
+    return null;
+  }
+
+  static final _slot = RegExp('\u0001(\\d+)\u0002');
 
   static String nameOf(String c) => langs.firstWhere((l) => l.$1 == c, orElse: () => langs.first).$2;
 
@@ -134,8 +170,8 @@ class UiLang {
     }
     final cw = <String, String>{};
     final s = <String, String>{};
-    final t = <(RegExp, String)>[];
-    final late = <(RegExp, String)>[]; // 영어 뜻풀이의 틀 — 먼저 맞는 틀을 쓰므로 고른 언어 틀 뒤에 둔다
+    final t = <(RegExp, RegExp, String)>[];
+    final late = <(RegExp, RegExp, String)>[]; // 영어 뜻풀이의 틀 — 먼저 맞는 틀을 쓰므로 고른 언어 틀 뒤에 둔다
     // 화면 문구 묶음(앱 안 + 서버 원고) → 학습 자료 뜻풀이 묶음(기기에 받아 둔 것, 고른 언어 것만)
     final texts = <String>[];
     var enAt = -1;
@@ -170,12 +206,13 @@ class UiLang {
           // 「{0}편 남음」 → ^(.+?)편 남음$
           final parts = ko.split(RegExp(r'\{\d+\}'));
           final order = RegExp(r'\{(\d+)\}').allMatches(ko).map((m) => m[1]!).toList();
-          final re = RegExp('^${parts.map(RegExp.escape).join('(.+?)')}\$', dotAll: true);
+          final body = parts.map(RegExp.escape);
+          final re = RegExp('^${body.join('(.+?)')}\$', dotAll: true), greedy = RegExp('^${body.join('(.+)')}\$', dotAll: true);
           var out = tr;
           for (var i = 0; i < order.length; i++) {
             out = out.replaceAll('{${order[i]}}', '\u0001$i\u0002');
           }
-          (at == enAt ? late : t).add((re, out));
+          (at == enAt ? late : t).add((re, greedy, out));
         }
       } catch (_) {/* 묶음이 없으면 한국어 그대로 */}
     }
@@ -243,13 +280,16 @@ class UiLang {
     var out = ko;
     final trimmed = ko.trim();
     final h2 = trimmed.length != ko.length ? _s[trimmed] : null;
+    final whole = h2 == null ? _whole(ko) : null;
     if (h2 != null) {
       out = ko.replaceFirst(trimmed, h2);
+    } else if (whole != null) {
+      out = whole;
     } else {
-      for (final (re, tpl) in _t) {
+      for (final (re, _, tpl) in _t) {
         final mm = re.firstMatch(ko);
         if (mm == null) continue;
-        out = tpl.replaceAllMapped(RegExp('\u0001(\\d+)\u0002'), (x) => tr(mm.group(int.parse(x[1]!) + 1) ?? ''));
+        out = tpl.replaceAllMapped(_slot, (x) => tr(mm.group(int.parse(x[1]!) + 1) ?? ''));
         break;
       }
     }

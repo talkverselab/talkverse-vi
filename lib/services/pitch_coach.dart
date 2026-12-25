@@ -6,6 +6,7 @@ import 'package:talkverse_pitch/talkverse_pitch.dart';
 
 import '../core/app_prefs.dart';
 import '../core/embed_env.dart';
+import '../core/ui_lang.dart';
 import 'tone_recorder.dart';
 
 /// 성조연습(중국어앱 기준 구현을 베트남어 6성에 맞게, 2026-11-25 — ~/talkverse/TONE_DRILL_PORT.md).
@@ -37,7 +38,7 @@ List<double> idealTone(int tone, {required bool south, int n = 20}) {
 }
 
 /// 실제로 내는 성조 이름 — 남부의 ngã 는 hỏi 처럼 낸다는 것을 그대로 적는다.
-String surfaceLabel(int tone, {required bool south}) => tone == 5 && south ? 'ngã → hỏi처럼' : kToneNames[tone];
+String surfaceLabel(int tone, {required bool south}) => tone == 5 && south ? (UiLang.code == 'ko' ? 'ngã → hỏi처럼' : 'ngã → hỏi') : kToneNames[tone];
 
 /// 낱말 아래 한 줄 안내 — 방언에 따라 다르게 나는 성조가 있을 때만.
 String? dialectNote(List<int> tones, {required bool south}) {

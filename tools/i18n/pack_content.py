@@ -27,6 +27,39 @@ def ph_key(x):
 ONLY = next((a.split('=', 1)[1].split(',') for a in sys.argv if a.startswith('--only=')), None)  # 끝난 언어만 올릴 때 --only=en,ja
 
 
+# 깔린 앱(빌드 268 까지)의 tr() 는 앞의 그림 글자를 떼기 전에 넓은 틀(「{0}일」「{0}개」)을 먼저 봐서, 이런 글자로 끝나거나
+# 숫자·따옴표로 시작하는 제목·팁이 깨진다. 그 글만 화면에 나오는 꼴 그대로 열쇠로 실어 준다(2026-12-26, WORDCHECK2 「차」).
+WIDE = re.compile(r'개|일|편|점|줄|초|낱말|묶음|단계|끝|회화| · ')
+
+
+def composed_src():
+    titles, tips = set(), set()
+    for f in (ROOT / 'assets/data/dialogues').rglob('*.json'):
+        j = json.loads(f.read_text(encoding='utf-8'))
+        if 'turns' in j and j.get('title'): titles.add(j['title'])
+
+    def dig(o):
+        if isinstance(o, dict):
+            for k in ('tip', 'note'):
+                if isinstance(o.get(k), str) and o[k]: tips.add(o[k])
+            for v in o.values(): dig(v)
+        elif isinstance(o, list):
+            for v in o: dig(v)
+    dig(json.loads((ROOT / 'assets/data/grammar/sense_course.json').read_text(encoding='utf-8')))
+    bad = lambda x: WIDE.search(x) or not re.match(r'[가-힣A-Za-zÀ-ỹ]', x)
+    return sorted(filter(bad, titles)), sorted(filter(bad, tips))
+
+
+def composed(s, tpl, titles, tips):
+    for x in tips:
+        if x in s: s['💡 ' + x] = '💡 ' + s[x]
+    for x in titles:
+        if x not in s: continue
+        for e in ('🗣️', '💘', '🌟', '💬'): s[f'{e} {x}'] = f'{e} {s[x]}'
+        for i in (1, 2, 3):
+            if '{0} · {1}단계' in tpl: s[f'{x} · {i}단계'] = tpl['{0} · {1}단계'].replace('{0}', s[x]).replace('{1}', str(i))
+
+
 def main():
     ui = set(json.loads((ROOT / 'data/i18n/ui_src.json').read_text(encoding='utf-8'))['s'])
     # 낱말 뜻(절벽 단어·빈도 단어) — 화면 문구와 한국어가 겹치면 "c" 칸에 따로 실어 낱말 화면에서 먼저 쓴다(「이」= Teeth / this)
@@ -44,6 +77,8 @@ def main():
             for v in o: dig(v)
     for f in ('alphabet/vi_sounds.json', 'tone_drill.json'):
         dig(json.loads((ROOT / 'assets/data' / f).read_text(encoding='utf-8')))
+    titles, tips = composed_src()
+    ui_t = {p.stem: dict(json.loads(p.read_text(encoding='utf-8')).get('t') or []) for p in (ROOT / 'assets/data/i18n').glob('*.json')}
     out_dir = ROOT / 'build/i18n_content'
     out_dir.mkdir(parents=True, exist_ok=True)
     for d in sorted((ROOT / 'data/i18n/content_tr').iterdir()):
@@ -62,6 +97,7 @@ def main():
                     t.append([ko.replace('{name}', '{0}'), tr.replace('{name}', '{0}')])
                 else:
                     s[ko] = tr
+        composed(s, ui_t[d.name] if d.name in ui_t else {}, titles, tips)
         f = out_dir / f'{d.name}.json'
         f.write_text(json.dumps({'s': s, 't': t, 'c': c}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
         print(f'{d.name}: 문장 {len(s)} · 겹친 낱말 뜻 {len(c)} · 이름 틀 {len(t)} · 빈 값 {empty} · 한글 남아 뺌 {han} · 자리표 달라 뺌 {ph} · {f.stat().st_size // 1024}KB')

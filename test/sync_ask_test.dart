@@ -46,20 +46,31 @@ void main() {
     }
   }
 
-  Future<void> tap(WidgetTester t, String s) async {
+  /// 화면에 [f] 가 나올 때까지(최대 20초) — 정한 시간만 기다리면 기계가 바쁠 때 실패한다.
+  Future<void> until(WidgetTester t, Finder f) async {
+    for (var i = 0; i < 1000 && f.evaluate().isEmpty; i++) {
+      await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 20)));
+      await t.pump(const Duration(milliseconds: 20));
+    }
+  }
+
+  Future<void> tap(WidgetTester t, String s, {String? then}) async {
+    await until(t, find.text(s));
     await t.runAsync(() async {
       await t.tap(find.text(s));
       await Future<void>.delayed(const Duration(milliseconds: 200));
     });
     await t.pump();
+    if (then != null) await until(t, find.text(then));
     await t.pump(const Duration(seconds: 1));
   }
 
   testWidgets('묻기만 하고 받지 않는다 → 나중에 = 앱이 열리고, 다음에 켤 때 묻지 않는다', (t) async {
     await open(t);
+    await until(t, find.text('파일 40개 · 약 1MB'));
     expect(find.text('파일 40개 · 약 1MB'), findsOneWidget);
     expect(got, isEmpty);
-    await tap(t, '나중에');
+    await tap(t, '나중에', then: 'HOME');
     expect(find.text('HOME'), findsOneWidget);
     expect(got, isEmpty);
     ContentSync.instance = make();
@@ -69,7 +80,7 @@ void main() {
 
   testWidgets('지금 받기 → 다 받으면 앱이 열리고 다시 묻지 않는다', (t) async {
     await open(t);
-    await tap(t, '지금 받기');
+    await tap(t, '지금 받기', then: 'HOME');
     expect(got.length, 40);
     expect(find.text('HOME'), findsOneWidget);
     ContentSync.instance = make();
@@ -80,9 +91,9 @@ void main() {
     final gate = Completer<bool>();
     onFile = (k) => got.length <= 10 ? Future.value(true) : gate.future;
     await open(t);
-    await tap(t, '지금 받기');
+    await tap(t, '지금 받기', then: '그림과 음성을 내려받는 중');
     expect(find.text('그림과 음성을 내려받는 중'), findsOneWidget);
-    await tap(t, '멈추고 앱 열기');
+    await tap(t, '멈추고 앱 열기', then: 'HOME');
     expect(find.text('HOME'), findsOneWidget);
     final n = got.length;
     await t.runAsync(() async {
@@ -96,9 +107,10 @@ void main() {
     onFile = (_) async => true;
     await t.pumpWidget(const SizedBox());
     await open(t, settings: true);
+    await until(t, find.text('파일 30개 · 약 1MB'));
     expect(find.text('파일 30개 · 약 1MB'), findsOneWidget);
     expect(got, isEmpty);
-    await tap(t, '지금 받기');
+    await tap(t, '지금 받기', then: '그림과 음성을 모두 받았어요');
     expect(got.length, 30);
     expect(find.text('그림과 음성을 모두 받았어요'), findsOneWidget);
   });
@@ -106,7 +118,7 @@ void main() {
   testWidgets('인터넷이 끊기면 그만두고 다시 받기를 보인다', (t) async {
     onFile = (_) async => false;
     await open(t);
-    await tap(t, '지금 받기');
+    await tap(t, '지금 받기', then: '다시 받기');
     expect(find.text('다시 받기'), findsOneWidget);
     expect(got.length, lessThan(40));
   });

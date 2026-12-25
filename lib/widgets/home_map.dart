@@ -168,7 +168,7 @@ class _Pin extends StatelessWidget {
     final color = on ? AppTheme.accent : AppTheme.ink;
     return Semantics(
       button: true,
-      label: '${place.name} · ${place.topic}',
+      label: '${UiLang.tr(place.name)} · ${UiLang.tr(place.topic)}',
       child: GestureDetector(
         onTap: onTap,
         child: AnimatedScale(

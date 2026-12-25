@@ -118,7 +118,7 @@ class _MouthPainter extends CustomPainter {
       final on = e.key == place;
       final tp = TextPainter(
         text: TextSpan(
-          text: labels[e.key],
+          text: UiLang.tr(labels[e.key] ?? ''),
           style: TextStyle(fontSize: on ? 11 : 9, fontWeight: on ? FontWeight.w800 : FontWeight.w500, color: on ? color : AppTheme.muted),
         ),
         textDirection: TextDirection.ltr,
@@ -141,7 +141,7 @@ class VowelChart extends StatelessWidget {
   @override
   Widget build(BuildContext context) => AspectRatio(
         aspectRatio: 1.6,
-        child: CustomPaint(painter: _VowelPainter(vowel, color, '앞', '뒤', '높음', '낮음')),
+        child: CustomPaint(painter: _VowelPainter(vowel, color, UiLang.tr('앞'), UiLang.tr('뒤'), UiLang.tr('높음'), UiLang.tr('낮음'))),
       );
 }
 
