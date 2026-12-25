@@ -477,7 +477,7 @@ class _Unit extends StatelessWidget {
                       alignment: Alignment.centerLeft,
                       child: Padding(
                         padding: const EdgeInsets.symmetric(vertical: 2),
-                        child: Text('${w.word} — ${UiLang.tr(w.ko)}', style: const TextStyle(color: AppTheme.muted, fontSize: 12)),
+                        child: Text('${w.word} — ${UiLang.trWord(w.ko)}', style: const TextStyle(color: AppTheme.muted, fontSize: 12)),
                       ),
                     ),
                 ],

@@ -181,14 +181,9 @@
      "트"
     ],
     [
-     "chôm",
-     "chôm",
-     "쫌"
-    ],
-    [
-     "chôm",
-     "chôm",
-     "쫌"
+     "chôm chôm",
+     "chôm chôm",
+     "쫌 쫌"
     ]
    ],
    "emotion": "cheerful",
@@ -223,14 +218,14 @@
    "twist": false,
    "lemmas": [
     [
-     "Thử măng",
-     "thử măng",
-     "트 망"
+     "Thử",
+     "thử",
+     "트"
     ],
     [
-     "cụt",
-     "cụt",
-     "꿋"
+     "măng cụt",
+     "măng cụt",
+     "망 꿋"
     ],
     [
      "Mùa",
@@ -273,9 +268,9 @@
      "니에우"
     ],
     [
-     "con ngại",
-     "con ngại",
-     "꼰 응아이"
+     "ngại",
+     "ngại",
+     "응아이"
     ]
    ],
    "emotion": "gentle"

@@ -176,9 +176,9 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "Năm trăm",
-     "năm trăm",
-     "남 짬"
+     "trăm",
+     "trăm",
+     "짬"
     ],
     [
      "nghìn",
@@ -210,14 +210,9 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "Đặt",
-     "đặt",
-     "닷"
-    ],
-    [
-     "cọc",
-     "cọc",
-     "꼭"
+     "Đặt cọc",
+     "đặt cọc",
+     "닷 꼭"
     ],
     [
      "trước",
@@ -264,9 +259,9 @@
      "응인"
     ],
     [
-     "mười nghìn",
-     "mười nghìn",
-     "므어이 응인"
+     "nghìn",
+     "nghìn",
+     "응인"
     ],
     [
      "trăm nghìn",
@@ -498,9 +493,9 @@
      "퐁"
     ],
     [
-     "Năm trăm",
-     "năm trăm",
-     "남 짬"
+     "trăm",
+     "trăm",
+     "짬"
     ],
     [
      "nghìn",

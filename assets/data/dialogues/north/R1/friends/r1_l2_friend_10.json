@@ -260,9 +260,9 @@
      "쩌"
     ],
     [
-     "mười phút",
-     "mười phút",
-     "므어이 풋"
+     "phút",
+     "phút",
+     "풋"
     ],
     [
      "chạy",
@@ -288,9 +288,9 @@
      "코이"
     ],
     [
-     "tớ no",
-     "tớ no",
-     "떠 노"
+     "no",
+     "no",
+     "노"
     ]
    ],
    "emotion": "gentle"
@@ -341,9 +341,14 @@
    "twist": false,
    "lemmas": [
     [
-     "Thế hôm",
-     "thế hôm",
-     "테 홈"
+     "hôm sau",
+     "hôm sau",
+     "홈 싸우"
+    ],
+    [
+     "bao",
+     "bao",
+     "바오"
     ],
     [
      "bát",
@@ -366,9 +371,9 @@
    "twist": true,
    "lemmas": [
     [
-     "Ba bát",
-     "ba bát",
-     "바 밧"
+     "bát",
+     "bát",
+     "밧"
     ],
     [
      "điện thoại",

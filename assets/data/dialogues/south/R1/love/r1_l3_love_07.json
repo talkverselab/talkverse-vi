@@ -223,9 +223,9 @@
    "twist": false,
    "lemmas": [
     [
-     "đất",
-     "đất",
-     "덧"
+     "Trời đất",
+     "trời đất",
+     "쩌이 덧"
     ],
     [
      "nghi ngờ",
@@ -314,9 +314,14 @@
      "럿"
     ],
     [
-     "nồi canh",
-     "nồi canh",
-     "노이 깐"
+     "nồi",
+     "nồi",
+     "노이"
+    ],
+    [
+     "canh",
+     "canh",
+     "깐"
     ]
    ],
    "emotion": "gentle",
@@ -334,9 +339,14 @@
    "twist": false,
    "lemmas": [
     [
-     "Nồi canh",
-     "nồi canh",
-     "노이 깐"
+     "Nồi",
+     "nồi",
+     "노이"
+    ],
+    [
+     "canh",
+     "canh",
+     "깐"
     ],
     [
      "rớt",
@@ -377,9 +387,9 @@
      "독"
     ],
     [
-     "nhắn",
-     "nhắn",
-     "냔"
+     "tin nhắn",
+     "tin nhắn",
+     "띤 냔"
     ],
     [
      "cười",
@@ -449,9 +459,9 @@
      "따이"
     ],
     [
-     "nhắn",
-     "nhắn",
-     "냔"
+     "tin nhắn",
+     "tin nhắn",
+     "띤 냔"
     ]
    ],
    "emotion": "gentle",
@@ -623,9 +633,9 @@
    "rd_f": "토이 엠 띤 로이. 버이 마 안 꼬 호이 탐 이 베 엠 홍?",
    "lemmas_f": [
     [
-     "Vậy má",
-     "vậy má",
-     "버이 마"
+     "má",
+     "má",
+     "마"
     ],
     [
      "hỏi thăm",
@@ -691,9 +701,14 @@
      "흐"
     ],
     [
-     "nồi canh",
-     "nồi canh",
-     "노이 깐"
+     "nồi",
+     "nồi",
+     "노이"
+    ],
+    [
+     "canh",
+     "canh",
+     "깐"
     ]
    ],
    "emotion": "cheerful",

@@ -29,7 +29,7 @@
    "num": 1,
    "speaker": "B",
    "tl": "Anh sang Việt Nam lần này ở bao lâu?",
-   "rd": "안 상 비엣 남 런 나이 어 바오 러우?",
+   "rd": "안 쌍 비엣 남 런 나이 어 바오 러우?",
    "ko": "이번에 베트남 오셔서 얼마나 머무르실 건가요?",
    "tags": [
     "expr:sang"
@@ -60,7 +60,7 @@
    "note": "sang = (외국에서) 건너오다(북부)",
    "emotion": "polite",
    "tl_f": "Chị sang Việt Nam lần này ở bao lâu?",
-   "rd_f": "찌 상 비엣 남 런 나이 어 바오 러우?"
+   "rd_f": "찌 쌍 비엣 남 런 나이 어 바오 러우?"
   },
   {
    "num": 2,
@@ -98,9 +98,9 @@
    "twist": false,
    "lemmas": [
     [
-     "nào",
-     "nào",
-     "나오"
+     "Xem nào",
+     "xem nào",
+     "쌤 나오"
     ],
     [
      "hộ chiếu",

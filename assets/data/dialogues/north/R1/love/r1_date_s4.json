@@ -81,7 +81,7 @@
    "num": 3,
    "speaker": "A",
    "tl": "Được, anh mua hai que. Em cầm cái nào?",
-   "rd": "득, 안 무어 하이 꾸애. 엠 껌 까이 나오?",
+   "rd": "득, 안 무어 하이 꿰. 엠 껌 까이 나오?",
    "ko": "그래, 두 개 살게. 어느 거 먹을래?",
    "note": "",
    "tags": [],
@@ -100,13 +100,13 @@
    ],
    "emotion": "gentle",
    "tl_f": "Được, em mua hai que. Anh cầm cái nào?",
-   "rd_f": "득, 엠 무어 하이 꾸애. 안 껌 까이 나오?"
+   "rd_f": "득, 엠 무어 하이 꿰. 안 껌 까이 나오?"
   },
   {
    "num": 4,
    "speaker": "B",
    "tl": "Em cầm một que. Để em đút cho anh này.",
-   "rd": "엠 껌 못 꾸애. 데 엠 둣 쪼 안 나이.",
+   "rd": "엠 껌 못 꿰. 데 엠 둣 쪼 안 나이.",
    "ko": "나 하나 잡을게. 내가 먹여줄게.",
    "note": "",
    "tags": [],
@@ -130,7 +130,7 @@
    ],
    "emotion": "gentle",
    "tl_f": "Anh cầm một que. Để anh đút cho em này.",
-   "rd_f": "안 껌 못 꾸애. 데 안 둣 쪼 엠 나이.",
+   "rd_f": "안 껌 못 꿰. 데 안 둣 쪼 엠 나이.",
    "emoji": "😌"
   },
   {
@@ -179,11 +179,6 @@
    "tags": [],
    "twist": false,
    "lemmas": [
-    [
-     "cố",
-     "cố",
-     "꼬"
-    ],
     [
      "đâu",
      "đâu",

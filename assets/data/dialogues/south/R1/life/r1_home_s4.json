@@ -76,9 +76,14 @@
    "twist": false,
    "lemmas": [
     [
-     "chào má",
-     "chào má",
-     "짜오 마"
+     "chào",
+     "chào",
+     "짜오"
+    ],
+    [
+     "má",
+     "má",
+     "마"
     ]
    ],
    "emotion": "cheerful",
@@ -138,9 +143,9 @@
      "마"
     ],
     [
-     "dấu",
-     "dấu",
-     "여우"
+     "ra dấu",
+     "ra dấu",
+     "라 여우"
     ]
    ],
    "emotion": "amused"

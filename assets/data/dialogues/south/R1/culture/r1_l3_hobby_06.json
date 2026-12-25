@@ -489,14 +489,14 @@
    "twist": false,
    "lemmas": [
     [
-     "Hèn",
-     "hèn",
-     "핸"
+     "Hèn chi",
+     "hèn chi",
+     "핸 찌"
     ],
     [
-     "chi ly",
-     "chi ly",
-     "찌 리"
+     "ly",
+     "ly",
+     "리"
     ],
     [
      "nào",
@@ -599,14 +599,24 @@
      "텀"
     ],
     [
-     "hậu ngọt",
-     "hậu ngọt",
-     "허우 응옷"
+     "hậu",
+     "hậu",
+     "허우"
     ],
     [
-     "Ngon thiệt",
-     "ngon thiệt",
-     "응온 티엣"
+     "ngọt",
+     "ngọt",
+     "응옷"
+    ],
+    [
+     "Ngon",
+     "ngon",
+     "응온"
+    ],
+    [
+     "thiệt",
+     "thiệt",
+     "티엣"
     ]
    ],
    "emotion": "gentle"

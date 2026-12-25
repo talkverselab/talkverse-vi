@@ -1,5 +1,5 @@
 {
-  "art_review": "opus-1211",
+ "art_review": "opus-1211",
  "id": "r1_msg_s17",
  "region": "R1",
  "variant": "north",
@@ -102,11 +102,6 @@
    "twist": false,
    "lemmas": [
     [
-     "Chịu",
-     "chịu",
-     "찌우"
-    ],
-    [
      "Đồng nghiệp",
      "đồng nghiệp",
      "동 응이엡"
@@ -178,11 +173,6 @@
    "tags": [],
    "twist": false,
    "lemmas": [
-    [
-     "chúng",
-     "chúng",
-     "쭝"
-    ],
     [
      "chụp",
      "chụp",

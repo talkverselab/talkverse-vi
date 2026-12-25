@@ -1,5 +1,5 @@
 {
-  "art_review": "opus-1211",
+ "art_review": "opus-1211",
  "id": "r1_l2_friend_07",
  "region": "R1",
  "variant": "south",
@@ -229,14 +229,9 @@
      "하 미엥"
     ],
     [
-     "Mắc",
-     "mắc",
-     "막"
-    ],
-    [
-     "cười",
-     "cười",
-     "끄어이"
+     "Mắc cười",
+     "mắc cười",
+     "막 끄어이"
     ]
    ],
    "emotion": "gentle"
@@ -419,14 +414,9 @@
      "대오"
     ],
     [
-     "kính",
-     "kính",
-     "낀"
-    ],
-    [
-     "mát",
-     "mát",
-     "맛"
+     "kính mát",
+     "kính mát",
+     "낀 맛"
     ],
     [
      "chắc",

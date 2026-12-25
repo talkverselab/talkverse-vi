@@ -64,14 +64,9 @@
    "twist": false,
    "lemmas": [
     [
-     "Dễ",
-     "dễ",
-     "제"
-    ],
-    [
-     "ợt",
-     "ợt",
-     "엇"
+     "Dễ ợt",
+     "dễ ợt",
+     "제 엇"
     ],
     [
      "Hồi",
@@ -125,11 +120,6 @@
    ],
    "twist": false,
    "lemmas": [
-    [
-     "Ơ sao",
-     "ơ sao",
-     "어 싸오"
-    ],
     [
      "nhúc nhích",
      "nhúc nhích",
@@ -259,9 +249,9 @@
      "배"
     ],
     [
-     "năm tuổi",
-     "năm tuổi",
-     "남 뚜오이"
+     "tuổi",
+     "tuổi",
+     "뚜오이"
     ]
    ],
    "emotion": "teasing",

@@ -54,14 +54,9 @@
    "twist": false,
    "lemmas": [
     [
-     "Ơ sao",
-     "ơ sao",
-     "어 싸오"
-    ],
-    [
-     "Sao tắt",
-     "sao tắt",
-     "싸오 땃"
+     "tắt",
+     "tắt",
+     "땃"
     ],
     [
      "đèn",
@@ -184,11 +179,6 @@
    "twist": false,
    "lemmas": [
     [
-     "Cơ",
-     "cơ",
-     "꺼"
-    ],
-    [
      "trên",
      "trên",
      "쩬"
@@ -260,9 +250,14 @@
    "twist": false,
    "lemmas": [
     [
-     "thành quả",
-     "thành quả",
-     "탄 꾸아"
+     "thành",
+     "thành",
+     "탄"
+    ],
+    [
+     "quả",
+     "quả",
+     "꾸아"
     ],
     [
      "mít",

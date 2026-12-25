@@ -90,14 +90,9 @@
    "twist": false,
    "lemmas": [
     [
-     "ống",
-     "ống",
-     "옹"
-    ],
-    [
-     "hút",
-     "hút",
-     "훗"
+     "ống hút",
+     "ống hút",
+     "옹 훗"
     ]
    ],
    "emotion": "surprised"
@@ -112,9 +107,9 @@
    "twist": false,
    "lemmas": [
     [
-     "sạch",
-     "sạch",
-     "싹"
+     "Hết sạch",
+     "hết sạch",
+     "헷 싹"
     ],
     [
      "Uống",
@@ -232,19 +227,14 @@
    "twist": false,
    "lemmas": [
     [
-     "Thế ăn",
-     "thế ăn",
-     "테 안"
+     "ăn",
+     "ăn",
+     "안"
     ],
     [
-     "cơm",
-     "cơm",
-     "껌"
-    ],
-    [
-     "dừa",
-     "dừa",
-     "저어"
+     "cơm dừa",
+     "cơm dừa",
+     "껌 저어"
     ],
     [
      "khỏi",

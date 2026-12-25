@@ -1,5 +1,5 @@
 {
-  "art_review": "opus-1211",
+ "art_review": "opus-1211",
  "id": "r1_l2_greet_09",
  "region": "R1",
  "variant": "north",
@@ -167,9 +167,9 @@
    "twist": false,
    "lemmas": [
     [
-     "Thế lát",
-     "thế lát",
-     "테 랏"
+     "lát",
+     "lát",
+     "랏"
     ],
     [
      "ăn",
@@ -345,9 +345,9 @@
    "twist": true,
    "lemmas": [
     [
-     "như",
-     "như",
-     "느"
+     "xem như",
+     "xem như",
+     "쌤 느"
     ],
     [
      "quạt",

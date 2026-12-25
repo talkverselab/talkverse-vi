@@ -196,9 +196,9 @@
      "안"
     ],
     [
-     "ngon nghen",
-     "ngon nghen",
-     "응온 응엔"
+     "ngon",
+     "ngon",
+     "응온"
     ]
    ],
    "emotion": "shout",
@@ -273,14 +273,24 @@
      "꽌"
     ],
     [
-     "ăn quán",
-     "ăn quán",
-     "안 꽌"
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "quán",
+     "quán",
+     "꽌"
     ],
     [
      "nào",
      "nào",
      "나오"
+    ],
+    [
+     "ngon",
+     "ngon",
+     "응온"
     ]
    ],
    "emotion": "amused",

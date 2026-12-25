@@ -105,14 +105,9 @@
      "껀"
     ],
     [
-     "củ",
-     "củ",
-     "꾸"
-    ],
-    [
-     "sạc",
-     "sạc",
-     "싹"
+     "củ sạc",
+     "củ sạc",
+     "꾸 싹"
     ]
    ],
    "emotion": "polite",
@@ -145,9 +140,9 @@
    "twist": false,
    "lemmas": [
     [
-     "Thế gậy",
-     "thế gậy",
-     "테 거이"
+     "gậy selfie",
+     "gậy selfie",
+     "거이 셀피"
     ],
     [
      "tiện",

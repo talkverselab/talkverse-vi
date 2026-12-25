@@ -31,7 +31,7 @@
    "num": 1,
    "speaker": "B",
    "tl": "Anh check-in một mình à? Phòng đã sẵn sàng rồi ạ.",
-   "rd": "안 첵인 못 민 아? 퐁 다 산 상 조이 아.",
+   "rd": "안 첵인 못 민 아? 퐁 다 산 쌍 조이 아.",
    "ko": "혼자 체크인하시나요? 방 준비됐어요.",
    "tags": [],
    "twist": false,
@@ -49,12 +49,12 @@
     [
      "sẵn sàng",
      "sẵn sàng",
-     "산 상"
+     "산 쌍"
     ]
    ],
    "emotion": "cheerful",
    "tl_f": "Chị check-in một mình à? Phòng đã sẵn sàng rồi ạ.",
-   "rd_f": "찌 첵인 못 민 아? 퐁 다 산 상 조이 아.",
+   "rd_f": "찌 첵인 못 민 아? 퐁 다 산 쌍 조이 아.",
    "emoji": "😊"
   },
   {

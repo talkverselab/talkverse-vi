@@ -1,5 +1,5 @@
 {
-  "art_review": "opus-1211",
+ "art_review": "opus-1211",
  "id": "r1_l2_greet_03",
  "region": "R1",
  "variant": "north",
@@ -212,9 +212,9 @@
      "뗀"
     ],
     [
-     "Vy học",
-     "vy học",
-     "비 혹"
+     "học",
+     "học",
+     "혹"
     ]
    ],
    "emotion": "gentle",

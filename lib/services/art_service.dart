@@ -7,6 +7,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import '../core/app_prefs.dart';
 import 'content_sync.dart';
+import 'script_sync.dart';
 import '../core/embed_env.dart';
 
 /// 단어 그림 — talkverse.uk 공용 그림 저장소(2026-11-02 개통, 일본어앱 `art_service.dart` 와 같은 구조).
@@ -100,18 +101,39 @@ class ArtService {
     return _conv = m;
   }
 
-  /// 단어장 항목 — 레마 칩용. 그림 DB(그림 있음) → 번들 회화 단어장(그림 없음) 순. 없으면 null.
+  // 절벽 단어장(서버 원고) — 뜻·독음의 기준. 뺀 낱말(x)은 여기서 찾지 않는다
+  Map<String, ({String ko, String reading})>? _cards;
+  int _cardsAt = -1;
+  Future<Map<String, ({String ko, String reading})>> _cardWords() async {
+    final at = ScriptSync.applied.value; // 서버 원고가 늦게 오면 다시 읽는다
+    if (_cards != null && _cardsAt == at) return _cards!;
+    final m = <String, ({String ko, String reading})>{};
+    try {
+      final j = jsonDecode(await ScriptSync.instance.load('cliff/words_vi.json')) as Map<String, dynamic>;
+      for (final x in (j['words'] as List).cast<Map<String, dynamic>>()) {
+        if (x['x'] != null || (x['ko'] as String? ?? '').isEmpty) continue;
+        m[(x['word'] as String).toLowerCase()] = (ko: x['ko'] as String, reading: x['reading'] as String? ?? '');
+      }
+    } catch (e) {
+      debugPrint('card words: $e');
+      return m;
+    }
+    _cardsAt = at;
+    return _cards = m;
+  }
+
+  /// 단어장 항목 — 레마 칩용. 뜻·독음은 절벽 단어장 → 번들 회화 단어장 → 그림 목록 순(2026-12-26: 그림 목록의 옛 뜻이
+  /// 먼저 나와 단어장에서 고친 뜻이 회화에 안 보이던 것), 그림은 그림 목록에서. 없으면 null.
   Future<WordArt?> word(String base) async {
     await _ensure();
     final w = base.toLowerCase();
     final key = _byWord[w];
-    final c = (await _convWords())[w];
+    final c = (await _cardWords())[w] ?? (await _convWords())[w];
     if (key == null) {
       return c == null ? null : WordArt(w, c.ko, c.reading, null);
     }
-    // 그림 DB 는 뜻이 빈 항목이 많고 독음에 북부식이 섞여 있어 번들 값을 먼저 쓴다
     final g = _glossByWord[w];
-    final ko = (g?.ko.isNotEmpty ?? false) ? g!.ko : (c?.ko ?? '');
+    final ko = (c?.ko.isNotEmpty ?? false) ? c!.ko : (g?.ko ?? '');
     final reading = (c?.reading.isNotEmpty ?? false) ? c!.reading : (g?.reading ?? '');
     return WordArt(w, ko, reading, _base.isEmpty ? null : _url(key));
   }

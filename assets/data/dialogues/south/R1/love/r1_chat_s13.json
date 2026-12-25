@@ -300,7 +300,7 @@
    "twist": true,
    "lemmas": [
     [
-     "Quận",
+     "quận",
      "quận",
      "꾸언"
     ],
@@ -315,9 +315,14 @@
      "꾸언"
     ],
     [
-     "Nhất thiệt",
-     "nhất thiệt",
-     "녓 티엣"
+     "Nhất",
+     "nhất",
+     "녓"
+    ],
+    [
+     "thiệt",
+     "thiệt",
+     "티엣"
     ]
    ],
    "emotion": "surprised",

@@ -242,14 +242,9 @@
      "등"
     ],
     [
-     "khách",
-     "khách",
-     "칵"
-    ],
-    [
-     "sáo",
-     "sáo",
-     "싸오"
+     "khách sáo",
+     "khách sáo",
+     "칵 싸오"
     ],
     [
      "cứ",
@@ -290,9 +285,14 @@
    "twist": false,
    "lemmas": [
     [
-     "ăn thiệt",
-     "ăn thiệt",
-     "안 티엣"
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "thiệt",
+     "thiệt",
+     "티엣"
     ]
    ],
    "emotion": "cheerful",

@@ -41,9 +41,14 @@
    "twist": false,
    "lemmas": [
     [
-     "Cá tươi",
-     "cá tươi",
-     "까 뜨어이"
+     "Cá",
+     "cá",
+     "까"
+    ],
+    [
+     "tươi",
+     "tươi",
+     "뜨어이"
     ]
    ],
    "emotion": "cheerful",

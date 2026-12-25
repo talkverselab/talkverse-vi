@@ -98,9 +98,9 @@
    "twist": false,
    "lemmas": [
     [
-     "Ơ quán",
-     "ơ quán",
-     "어 꽌"
+     "quán",
+     "quán",
+     "꽌"
     ],
     [
      "đóng",
@@ -236,9 +236,14 @@
      "몬"
     ],
     [
-     "nhất quán",
-     "nhất quán",
-     "녓 꽌"
+     "nhất",
+     "nhất",
+     "녓"
+    ],
+    [
+     "quán",
+     "quán",
+     "꽌"
     ]
    ],
    "emotion": "cheerful",

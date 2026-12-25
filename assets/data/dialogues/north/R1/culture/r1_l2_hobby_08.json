@@ -1,5 +1,5 @@
 {
-  "art_review": "opus-1211",
+ "art_review": "opus-1211",
  "id": "r1_l2_hobby_08",
  "region": "R1",
  "variant": "north",
@@ -276,11 +276,6 @@
      "nói",
      "nói",
      "노이"
-    ],
-    [
-     "bàn",
-     "bàn",
-     "반"
     ]
    ],
    "emotion": "gentle"
@@ -327,9 +322,14 @@
    "twist": false,
    "lemmas": [
     [
-     "ghét thức",
-     "ghét thức",
-     "갯 특"
+     "ghét",
+     "ghét",
+     "갯"
+    ],
+    [
+     "thức khuya",
+     "thức khuya",
+     "특 쿠야"
     ]
    ],
    "emotion": "gentle"
@@ -344,11 +344,6 @@
    "tags": [],
    "twist": false,
    "lemmas": [
-    [
-     "sẵn",
-     "sẵn",
-     "산"
-    ],
     [
      "đồ ăn",
      "đồ ăn",

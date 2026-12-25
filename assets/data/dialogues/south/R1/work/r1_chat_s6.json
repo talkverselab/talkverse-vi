@@ -118,9 +118,9 @@
      "독"
     ],
     [
-     "nhắn",
-     "nhắn",
-     "냔"
+     "tin nhắn",
+     "tin nhắn",
+     "띤 냔"
     ]
    ],
    "emotion": "worried",
@@ -238,9 +238,14 @@
    "twist": false,
    "lemmas": [
     [
-     "lựa đồ",
-     "lựa đồ",
-     "르어 도"
+     "lựa",
+     "lựa",
+     "르어"
+    ],
+    [
+     "đồ",
+     "đồ",
+     "도"
     ]
    ],
    "emotion": "cheerful",

@@ -45,9 +45,9 @@
    "twist": false,
    "lemmas": [
     [
-     "nhắn",
-     "nhắn",
-     "냔"
+     "tin nhắn",
+     "tin nhắn",
+     "띤 냔"
     ],
     [
      "chưa",
@@ -100,9 +100,9 @@
    "twist": false,
    "lemmas": [
     [
-     "Thế buổi",
-     "thế buổi",
-     "테 부오이"
+     "buổi",
+     "buổi",
+     "부오이"
     ],
     [
      "chơi",
@@ -339,14 +339,9 @@
      "동"
     ],
     [
-     "còn",
-     "còn",
-     "꼰"
-    ],
-    [
-     "hơn",
-     "hơn",
-     "헌"
+     "còn hơn",
+     "còn hơn",
+     "꼰 헌"
     ],
     [
      "ngồi",
@@ -463,9 +458,9 @@
    "twist": false,
    "lemmas": [
     [
-     "bộ",
-     "bộ",
-     "보"
+     "đi bộ",
+     "đi bộ",
+     "디 보"
     ],
     [
      "phút",

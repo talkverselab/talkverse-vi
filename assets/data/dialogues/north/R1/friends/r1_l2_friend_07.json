@@ -1,5 +1,5 @@
 {
-  "art_review": "opus-1211",
+ "art_review": "opus-1211",
  "id": "r1_l2_friend_07",
  "region": "R1",
  "variant": "north",
@@ -235,14 +235,9 @@
      "하 미엥"
     ],
     [
-     "Buồn",
-     "buồn",
-     "부온"
-    ],
-    [
-     "cười",
-     "cười",
-     "끄어이"
+     "Buồn cười",
+     "buồn cười",
+     "부온 끄어이"
     ]
    ],
    "emotion": "gentle"
@@ -263,9 +258,9 @@
      "떰"
     ],
     [
-     "tớ thích",
-     "tớ thích",
-     "떠 틱"
+     "thích",
+     "thích",
+     "틱"
     ],
     [
      "nhất",
@@ -426,14 +421,9 @@
      "대오"
     ],
     [
-     "kính",
-     "kính",
-     "낀"
-    ],
-    [
-     "mát",
-     "mát",
-     "맛"
+     "kính mát",
+     "kính mát",
+     "낀 맛"
     ],
     [
      "chắc",

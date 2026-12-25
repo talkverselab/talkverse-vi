@@ -69,14 +69,14 @@
    "twist": false,
    "lemmas": [
     [
-     "bốn mươi",
-     "bốn mươi",
-     "본 므어이"
+     "bốn mươi lăm",
+     "bốn mươi lăm",
+     "본 므어이 람"
     ],
     [
-     "lăm ngàn",
-     "lăm ngàn",
-     "람 응안"
+     "ngàn",
+     "ngàn",
+     "응안"
     ]
    ],
    "emotion": "gentle",
@@ -246,14 +246,9 @@
      "두"
     ],
     [
-     "tiền",
-     "tiền",
-     "띠엔"
-    ],
-    [
-     "thối",
-     "thối",
-     "토이"
+     "tiền thối",
+     "tiền thối",
+     "띠엔 토이"
     ]
    ],
    "emotion": "gentle",

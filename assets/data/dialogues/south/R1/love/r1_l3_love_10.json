@@ -279,14 +279,19 @@
      "번"
     ],
     [
-     "nhìn chung",
-     "nhìn chung",
-     "닌 쭝"
+     "nhìn",
+     "nhìn",
+     "닌"
     ],
     [
-     "bầu",
-     "bầu",
-     "버우"
+     "chung",
+     "chung",
+     "쭝"
+    ],
+    [
+     "bầu trời",
+     "bầu trời",
+     "버우 쩌이"
     ]
    ],
    "emotion": "gentle",
@@ -440,14 +445,9 @@
    "twist": false,
    "lemmas": [
     [
-     "Chừng",
-     "chừng",
-     "쯩"
-    ],
-    [
-     "nào",
-     "nào",
-     "나오"
+     "Chừng nào",
+     "chừng nào",
+     "쯩 나오"
     ]
    ],
    "emotion": "gentle",
@@ -650,14 +650,9 @@
      "덴"
     ],
     [
-     "gấp",
-     "gấp",
-     "겁"
-    ],
-    [
-     "đôi",
-     "đôi",
-     "도이"
+     "gấp đôi",
+     "gấp đôi",
+     "겁 도이"
     ]
    ],
    "emotion": "cheerful",

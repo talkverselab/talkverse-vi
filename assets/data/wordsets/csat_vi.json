@@ -116,7 +116,7 @@
 {
 "word": "biểu diễn",
 "ko": "공연하다",
-"reading": "비에우 이엔",
+"reading": "비에우 옌",
 "y15": false,
 "y22": true
 },
@@ -143,7 +143,7 @@
 },
 {
 "word": "bài",
-"ko": "과제 · 곡 · 글",
+"ko": "과제 · 곡 · 글 · 과 (수업)",
 "reading": "바이",
 "y15": true,
 "y22": true
@@ -228,28 +228,28 @@
 {
 "word": "bé",
 "ko": "아기·작다",
-"reading": "베",
+"reading": "배",
 "y15": false,
 "y22": true
 },
 {
 "word": "bé/nhỏ",
 "ko": "아기·작다",
-"reading": "베 / 뇨",
+"reading": "배 / 뇨",
 "y15": true,
 "y22": false
 },
 {
 "word": "béo",
 "ko": "뚱뚱하다",
-"reading": "베오",
+"reading": "배오",
 "y15": false,
 "y22": true
 },
 {
 "word": "béo/mập",
 "ko": "뚱뚱하다",
-"reading": "베오 / 멉",
+"reading": "배오 / 멉",
 "y15": true,
 "y22": false
 },
@@ -452,7 +452,7 @@
 {
 "word": "canh",
 "ko": "국 · 지키다",
-"reading": "까인",
+"reading": "깐",
 "y15": true,
 "y22": true
 },
@@ -494,7 +494,7 @@
 {
 "word": "chia sẻ",
 "ko": "나누다·공유하다",
-"reading": "찌아 새",
+"reading": "찌어 쌔",
 "y15": false,
 "y22": true
 },
@@ -536,7 +536,7 @@
 {
 "word": "chua",
 "ko": "시다",
-"reading": "쭈아",
+"reading": "쭈어",
 "y15": true,
 "y22": true
 },
@@ -641,7 +641,7 @@
 {
 "word": "chùa",
 "ko": "절",
-"reading": "쭈아",
+"reading": "쭈어",
 "y15": false,
 "y22": true
 },
@@ -710,7 +710,7 @@
 },
 {
 "word": "chạy",
-"ko": "달리다",
+"ko": "달리다 · 작동하다",
 "reading": "짜이",
 "y15": true,
 "y22": true
@@ -752,14 +752,14 @@
 },
 {
 "word": "chết",
-"ko": "죽다",
+"ko": "죽다 · 큰일 났다!",
 "reading": "쩻",
 "y15": false,
 "y22": true
 },
 {
 "word": "chỉ",
-"ko": "단지 · 가리키다",
+"ko": "단지 · 가리키다 · 가르쳐 주다",
 "reading": "찌",
 "y15": true,
 "y22": true
@@ -851,7 +851,7 @@
 {
 "word": "chữa",
 "ko": "고치다",
-"reading": "쯔아",
+"reading": "쯔어",
 "y15": true,
 "y22": true
 },
@@ -928,7 +928,7 @@
 {
 "word": "cách",
 "ko": "방법",
-"reading": "까익",
+"reading": "깍",
 "y15": true,
 "y22": true
 },
@@ -941,21 +941,21 @@
 },
 {
 "word": "cân",
-"ko": "저울 · 무게를 재다",
+"ko": "킬로그램 · 저울 · 무게를 재다",
 "reading": "껀",
 "y15": true,
 "y22": true
 },
 {
 "word": "câu",
-"ko": "문장 · 낚다",
+"ko": "문장 · 문제 · 낚다",
 "reading": "꺼우",
 "y15": true,
 "y22": true
 },
 {
 "word": "cây",
-"ko": "나무 · 그루",
+"ko": "나무 · 긴 물건을 세는 말 · 킬로미터",
 "reading": "꺼이",
 "y15": true,
 "y22": true
@@ -983,7 +983,7 @@
 },
 {
 "word": "còn",
-"ko": "아직·남다",
+"ko": "아직 · 남다 · 그리고 ~은",
 "reading": "꼰",
 "y15": true,
 "y22": true
@@ -1278,7 +1278,7 @@
 {
 "word": "diễn viên",
 "ko": "배우",
-"reading": "이엔 비엔",
+"reading": "옌 비엔",
 "y15": true,
 "y22": true
 },
@@ -1383,7 +1383,7 @@
 {
 "word": "dưới",
 "ko": "아래",
-"reading": "유어이",
+"reading": "으어이",
 "y15": true,
 "y22": true
 },
@@ -1495,7 +1495,7 @@
 {
 "word": "dừa",
 "ko": "코코넛",
-"reading": "이아",
+"reading": "여어",
 "y15": true,
 "y22": true
 },
@@ -1572,7 +1572,7 @@
 {
 "word": "giàu",
 "ko": "부유하다",
-"reading": "여우",
+"reading": "야우",
 "y15": true,
 "y22": false
 },
@@ -1600,7 +1600,7 @@
 {
 "word": "giáo sư",
 "ko": "교수",
-"reading": "야오 스",
+"reading": "야오 쓰",
 "y15": true,
 "y22": true
 },
@@ -1642,7 +1642,7 @@
 {
 "word": "giấy",
 "ko": "종이",
-"reading": "이어이",
+"reading": "여이",
 "y15": true,
 "y22": true
 },
@@ -1698,7 +1698,7 @@
 {
 "word": "giữa",
 "ko": "가운데",
-"reading": "여아",
+"reading": "여어",
 "y15": true,
 "y22": true
 },
@@ -1760,7 +1760,7 @@
 },
 {
 "word": "gọi",
-"ko": "부르다·전화하다",
+"ko": "부르다 · 전화하다 · 주문하다",
 "reading": "고이",
 "y15": true,
 "y22": true
@@ -1782,7 +1782,7 @@
 {
 "word": "hay/hoặc",
 "ko": "재미있다·또는",
-"reading": "하이 / 호악",
+"reading": "하이 / 확",
 "y15": true,
 "y22": false
 },
@@ -1831,35 +1831,35 @@
 {
 "word": "hoa",
 "ko": "꽃",
-"reading": "호아",
+"reading": "화",
 "y15": true,
 "y22": true
 },
 {
 "word": "hoa quả/trái cây",
 "ko": "과일",
-"reading": "호아 꽈 / 짜이 꺼이",
+"reading": "화 꽈 / 짜이 꺼이",
 "y15": true,
 "y22": true
 },
 {
 "word": "hoà bình",
 "ko": "평화",
-"reading": "호아 빈",
+"reading": "화 빈",
 "y15": false,
 "y22": true
 },
 {
 "word": "hoạ sĩ",
 "ko": "화가",
-"reading": "호아 씨",
+"reading": "화 씨",
 "y15": false,
 "y22": true
 },
 {
 "word": "hoặc",
 "ko": "또는",
-"reading": "호악",
+"reading": "확",
 "y15": false,
 "y22": true
 },
@@ -1880,7 +1880,7 @@
 {
 "word": "hàng hóa",
 "ko": "상품 · 화물",
-"reading": "항 호아",
+"reading": "항 화",
 "y15": true,
 "y22": false
 },
@@ -1936,7 +1936,7 @@
 {
 "word": "hòa bình",
 "ko": "평화",
-"reading": "호아 빈",
+"reading": "화 빈",
 "y15": true,
 "y22": false
 },
@@ -1978,7 +1978,7 @@
 {
 "word": "hạnh phúc",
 "ko": "행복하다",
-"reading": "하인 푹",
+"reading": "한 푹",
 "y15": true,
 "y22": true
 },
@@ -2041,7 +2041,7 @@
 {
 "word": "họa sĩ",
 "ko": "화가",
-"reading": "호아 씨",
+"reading": "화 씨",
 "y15": true,
 "y22": false
 },
@@ -2125,7 +2125,7 @@
 {
 "word": "hứa",
 "ko": "약속하다",
-"reading": "흐아",
+"reading": "흐어",
 "y15": true,
 "y22": true
 },
@@ -2146,7 +2146,7 @@
 {
 "word": "kem",
 "ko": "크림 · 아이스크림",
-"reading": "깸",
+"reading": "껨",
 "y15": false,
 "y22": true
 },
@@ -2160,7 +2160,7 @@
 {
 "word": "khen",
 "ko": "칭찬하다",
-"reading": "켄",
+"reading": "캔",
 "y15": true,
 "y22": true
 },
@@ -2202,14 +2202,14 @@
 {
 "word": "khoảng",
 "ko": "약 · 사이",
-"reading": "코앙",
+"reading": "콰앙",
 "y15": true,
 "y22": true
 },
 {
 "word": "khoẻ",
 "ko": "튼튼하다",
-"reading": "쾌",
+"reading": "코에",
 "y15": false,
 "y22": true
 },
@@ -2391,7 +2391,7 @@
 {
 "word": "kia",
 "ko": "저 · 저쪽",
-"reading": "끼아",
+"reading": "끼어",
 "y15": true,
 "y22": true
 },
@@ -2503,7 +2503,7 @@
 {
 "word": "kĩ sư",
 "ko": "기술자 · 엔지니어",
-"reading": "끼 스",
+"reading": "끼 쓰",
 "y15": true,
 "y22": true
 },
@@ -2615,7 +2615,7 @@
 {
 "word": "luật sư",
 "ko": "변호사",
-"reading": "루엇 스",
+"reading": "루엇 쓰",
 "y15": true,
 "y22": true
 },
@@ -2734,7 +2734,7 @@
 {
 "word": "lạnh/rét",
 "ko": "춥다 · 차갑다",
-"reading": "라인 / 랫",
+"reading": "란 / 랫",
 "y15": true,
 "y22": true
 },
@@ -2965,7 +2965,7 @@
 {
 "word": "máy điều hoà",
 "ko": "에어컨",
-"reading": "마이 디에우 호아",
+"reading": "마이 디에우 화",
 "y15": true,
 "y22": true
 },
@@ -3020,7 +3020,7 @@
 },
 {
 "word": "món",
-"ko": "음식 · 요리",
+"ko": "음식 · 요리 · 물건",
 "reading": "몬",
 "y15": true,
 "y22": true
@@ -3042,14 +3042,14 @@
 {
 "word": "mùa",
 "ko": "계절",
-"reading": "무아",
+"reading": "무어",
 "y15": true,
 "y22": true
 },
 {
 "word": "múa",
 "ko": "춤추다",
-"reading": "무아",
+"reading": "무어",
 "y15": true,
 "y22": true
 },
@@ -3118,7 +3118,7 @@
 },
 {
 "word": "mất",
-"ko": "잃다",
+"ko": "잃다 · ~해 버리다 · (시간이) 걸리다",
 "reading": "멋",
 "y15": true,
 "y22": true
@@ -3188,7 +3188,7 @@
 },
 {
 "word": "mỗi",
-"ko": "~마다",
+"ko": "~마다 · 오직",
 "reading": "모이",
 "y15": true,
 "y22": true
@@ -3203,7 +3203,7 @@
 {
 "word": "một cách",
 "ko": "~하게(방식)",
-"reading": "못 까익",
+"reading": "못 깍",
 "y15": true,
 "y22": true
 },
@@ -3230,7 +3230,7 @@
 },
 {
 "word": "mới",
-"ko": "새로운·방금",
+"ko": "새로운 · 방금 · ~해야 비로소",
 "reading": "머이",
 "y15": true,
 "y22": true
@@ -3287,7 +3287,7 @@
 {
 "word": "nghèo",
 "ko": "가난한",
-"reading": "응에오",
+"reading": "응애오",
 "y15": true,
 "y22": true
 },
@@ -3378,7 +3378,7 @@
 {
 "word": "ngành",
 "ko": "분야",
-"reading": "응아인",
+"reading": "응안",
 "y15": true,
 "y22": true
 },
@@ -3622,7 +3622,7 @@
 },
 {
 "word": "nhận",
-"ko": "받다",
+"ko": "받다 · 인정하다",
 "reading": "년",
 "y15": true,
 "y22": true
@@ -3903,7 +3903,7 @@
 {
 "word": "nửa",
 "ko": "반",
-"reading": "느아",
+"reading": "느어",
 "y15": true,
 "y22": true
 },
@@ -4000,14 +4000,14 @@
 },
 {
 "word": "phải",
-"ko": "~해야 한다 · 옳다",
+"ko": "~해야 한다 · 옳다 · 오른쪽",
 "reading": "파이",
 "y15": true,
 "y22": true
 },
 {
 "word": "phần",
-"ko": "부분",
+"ko": "부분 · 몫 · ~인분",
 "reading": "펀",
 "y15": false,
 "y22": true
@@ -4141,14 +4141,14 @@
 {
 "word": "quên",
 "ko": "잊다",
-"reading": "꿴",
+"reading": "꾸엔",
 "y15": true,
 "y22": true
 },
 {
 "word": "quạt",
 "ko": "부채 · 선풍기",
-"reading": "꾸앗",
+"reading": "꽛",
 "y15": true,
 "y22": true
 },
@@ -4162,7 +4162,7 @@
 {
 "word": "quảng cáo",
 "ko": "광고",
-"reading": "꾸앙 까오",
+"reading": "꽝 까오",
 "y15": true,
 "y22": true
 },
@@ -4183,7 +4183,7 @@
 {
 "word": "quẹo/rẽ",
 "ko": "돌다(방향)",
-"reading": "꾸에오 / 레",
+"reading": "꾸애오 / 레",
 "y15": false,
 "y22": true
 },
@@ -4281,14 +4281,14 @@
 {
 "word": "rẻ",
 "ko": "싸다",
-"reading": "레",
+"reading": "래",
 "y15": true,
 "y22": true
 },
 {
 "word": "rẽ/quẹo",
 "ko": "꺾다 · 갈라지다",
-"reading": "레 / 꾸에오",
+"reading": "레 / 꾸애오",
 "y15": true,
 "y22": false
 },
@@ -4315,22 +4315,22 @@
 },
 {
 "word": "rửa",
-"ko": "씻다",
-"reading": "르아",
+"ko": "씻다 · (사진을) 뽑다",
+"reading": "르어",
 "y15": false,
 "y22": true
 },
 {
 "word": "sai",
 "ko": "틀리다",
-"reading": "사이",
+"reading": "싸이",
 "y15": true,
 "y22": true
 },
 {
 "word": "sang",
 "ko": "건너가다 · 고급이다",
-"reading": "상",
+"reading": "쌍",
 "y15": true,
 "y22": true
 },
@@ -4386,7 +4386,7 @@
 {
 "word": "siêu thị",
 "ko": "슈퍼마켓 · 마트",
-"reading": "시에우 티",
+"reading": "씨에우 티",
 "y15": true,
 "y22": true
 },
@@ -4456,7 +4456,7 @@
 {
 "word": "sông",
 "ko": "강",
-"reading": "송",
+"reading": "쏭",
 "y15": false,
 "y22": true
 },
@@ -4477,7 +4477,7 @@
 {
 "word": "sạch/sạch sẽ",
 "ko": "깨끗한",
-"reading": "싸익 / 싸익 쎄",
+"reading": "싹 / 싹 쎄",
 "y15": true,
 "y22": true
 },
@@ -4519,7 +4519,7 @@
 {
 "word": "sổ mũi",
 "ko": "콧물이 나다",
-"reading": "소 무이",
+"reading": "쏘 무이",
 "y15": true,
 "y22": false
 },
@@ -4547,7 +4547,7 @@
 {
 "word": "sức khoẻ",
 "ko": "건강",
-"reading": "쓱 쾌",
+"reading": "쓱 코에",
 "y15": false,
 "y22": true
 },
@@ -4561,7 +4561,7 @@
 {
 "word": "sửa",
 "ko": "고치다",
-"reading": "스아",
+"reading": "스어",
 "y15": true,
 "y22": true
 },
@@ -4575,14 +4575,14 @@
 {
 "word": "sự",
 "ko": "~것 · 일",
-"reading": "스",
+"reading": "쓰",
 "y15": true,
 "y22": true
 },
 {
 "word": "sự kiện",
 "ko": "행사·사건",
-"reading": "스 끼엔",
+"reading": "쓰 끼엔",
 "y15": true,
 "y22": true
 },
@@ -4624,7 +4624,7 @@
 {
 "word": "thanh toán",
 "ko": "결제하다",
-"reading": "타인 또안",
+"reading": "탄 또안",
 "y15": true,
 "y22": true
 },
@@ -4722,7 +4722,7 @@
 {
 "word": "thân yêu",
 "ko": "사랑하는",
-"reading": "턴 예우",
+"reading": "턴 이에우",
 "y15": true,
 "y22": false
 },
@@ -4903,7 +4903,7 @@
 },
 {
 "word": "thắng",
-"ko": "이기다",
+"ko": "이기다 · 브레이크(남부)",
 "reading": "탕",
 "y15": true,
 "y22": true
@@ -5142,7 +5142,7 @@
 {
 "word": "tiểu thuyết",
 "ko": "소설",
-"reading": "띠에우 투옛",
+"reading": "띠에우 투엣",
 "y15": false,
 "y22": true
 },
@@ -5184,7 +5184,7 @@
 {
 "word": "tranh",
 "ko": "그림 · 다투다",
-"reading": "짜인",
+"reading": "짠",
 "y15": false,
 "y22": true
 },
@@ -5401,21 +5401,21 @@
 {
 "word": "tuy",
 "ko": "비록",
-"reading": "뚜이",
+"reading": "뛰",
 "y15": true,
 "y22": true
 },
 {
 "word": "tuyết",
 "ko": "눈(雪)",
-"reading": "뚜옛",
+"reading": "뚜엣",
 "y15": true,
 "y22": true
 },
 {
 "word": "tuyệt vời",
 "ko": "훌륭하다·멋지다",
-"reading": "뚜옛 버이",
+"reading": "뚜엣 버이",
 "y15": true,
 "y22": true
 },
@@ -5450,28 +5450,28 @@
 {
 "word": "tàu hoả/xe lửa",
 "ko": "기차",
-"reading": "따우 호아 / 쎄 르아",
+"reading": "따우 화 / 쎄 르어",
 "y15": false,
 "y22": true
 },
 {
 "word": "tàu hỏa/xe lửa",
 "ko": "기차",
-"reading": "따우 호아 / 쎄 르아",
+"reading": "따우 화 / 쎄 르어",
 "y15": true,
 "y22": false
 },
 {
 "word": "tàu thuỷ/thuyền",
 "ko": "배 (탈것)",
-"reading": "따우 투이 / 투옌",
+"reading": "따우 튀 / 투옌",
 "y15": false,
 "y22": true
 },
 {
 "word": "tàu thủy/thuyền",
 "ko": "배 (탈것)",
-"reading": "따우 투이 / 투옌",
+"reading": "따우 튀 / 투옌",
 "y15": true,
 "y22": false
 },
@@ -5526,7 +5526,7 @@
 },
 {
 "word": "tính",
-"ko": "성격·계산하다",
+"ko": "성격 · 계산하다 · ~하려고 하다",
 "reading": "띤",
 "y15": true,
 "y22": true
@@ -5561,7 +5561,7 @@
 },
 {
 "word": "túi",
-"ko": "주머니",
+"ko": "주머니 · 가방 · 봉지",
 "reading": "뚜이",
 "y15": true,
 "y22": true
@@ -5617,7 +5617,7 @@
 },
 {
 "word": "tập",
-"ko": "연습하다",
+"ko": "연습하다 · 회 (드라마)",
 "reading": "떱",
 "y15": true,
 "y22": true
@@ -5737,7 +5737,7 @@
 {
 "word": "tủ lạnh",
 "ko": "냉장고",
-"reading": "뚜 라인",
+"reading": "뚜 란",
 "y15": true,
 "y22": true
 },
@@ -5828,7 +5828,7 @@
 {
 "word": "vua/vương",
 "ko": "왕",
-"reading": "부아 / 브엉",
+"reading": "부어 / 브엉",
 "y15": false,
 "y22": true
 },
@@ -5919,14 +5919,14 @@
 {
 "word": "văn hoá",
 "ko": "문화",
-"reading": "반 호아",
+"reading": "반 화",
 "y15": false,
 "y22": true
 },
 {
 "word": "văn hóa",
 "ko": "문화",
-"reading": "반 호아",
+"reading": "반 화",
 "y15": true,
 "y22": false
 },
@@ -6030,8 +6030,8 @@
 },
 {
 "word": "vừa",
-"ko": "~하면서 · 막",
-"reading": "브아",
+"ko": "~하면서 · 막 · 적당하다",
+"reading": "브어",
 "y15": true,
 "y22": true
 },
@@ -6045,7 +6045,7 @@
 {
 "word": "xanh",
 "ko": "푸른",
-"reading": "싸인",
+"reading": "싼",
 "y15": true,
 "y22": true
 },
@@ -6101,7 +6101,7 @@
 {
 "word": "xem",
 "ko": "보다",
-"reading": "쎔",
+"reading": "쌤",
 "y15": true,
 "y22": true
 },
@@ -6143,7 +6143,7 @@
 {
 "word": "xung quanh",
 "ko": "주변",
-"reading": "쑹 꽈인",
+"reading": "쑹 꽌",
 "y15": true,
 "y22": true
 },
@@ -6206,7 +6206,7 @@
 {
 "word": "yêu",
 "ko": "사랑하다",
-"reading": "예우",
+"reading": "이에우",
 "y15": true,
 "y22": true
 },
@@ -6325,7 +6325,7 @@
 {
 "word": "đeo",
 "ko": "착용하다 · 매다",
-"reading": "데오",
+"reading": "대오",
 "y15": true,
 "y22": true
 },
@@ -6423,7 +6423,7 @@
 {
 "word": "đèn",
 "ko": "등 · 전등",
-"reading": "덴",
+"reading": "댄",
 "y15": true,
 "y22": true
 },
@@ -6437,7 +6437,7 @@
 {
 "word": "đính kèm",
 "ko": "첨부하다",
-"reading": "딘 깸",
+"reading": "딘 껨",
 "y15": false,
 "y22": true
 },
@@ -6535,13 +6535,13 @@
 {
 "word": "đũa",
 "ko": "젓가락",
-"reading": "두아",
+"reading": "두어",
 "y15": true,
 "y22": true
 },
 {
 "word": "đơn",
-"ko": "홑 · 신청서",
+"ko": "홑 · 신청서 · 주문서",
 "reading": "던",
 "y15": true,
 "y22": true
@@ -6688,7 +6688,7 @@
 },
 {
 "word": "để",
-"ko": "~하기 위해 · 두다",
+"ko": "~하기 위해 · 두다 · ~하게 하다",
 "reading": "데",
 "y15": true,
 "y22": true
@@ -6696,21 +6696,21 @@
 {
 "word": "địa chỉ",
 "ko": "주소",
-"reading": "디아 찌",
+"reading": "디어 찌",
 "y15": true,
 "y22": true
 },
 {
 "word": "địa lí",
 "ko": "지리",
-"reading": "디아 리",
+"reading": "디어 리",
 "y15": true,
 "y22": true
 },
 {
 "word": "địa điểm",
 "ko": "장소",
-"reading": "디아 디엠",
+"reading": "디어 디엠",
 "y15": true,
 "y22": true
 },

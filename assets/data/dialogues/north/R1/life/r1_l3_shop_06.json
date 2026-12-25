@@ -224,9 +224,9 @@
    "twist": false,
    "lemmas": [
     [
-     "Thế ly",
-     "thế ly",
-     "테 리"
+     "ly",
+     "ly",
+     "리"
     ],
     [
      "trà",
@@ -635,9 +635,14 @@
    "twist": false,
    "lemmas": [
     [
-     "Uống mát",
-     "uống mát",
-     "우옹 맛"
+     "Uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "mát",
+     "mát",
+     "맛"
     ],
     [
      "Hôm",

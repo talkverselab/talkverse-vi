@@ -90,7 +90,7 @@
    "num": 3,
    "speaker": "A",
    "tl": "Nhưng cháu không có tiền lẻ chú ạ.",
-   "rd": "니응 짜우 콩 꼬 띠엔 레 쭈 아.",
+   "rd": "니응 짜우 콩 꼬 띠엔 래 쭈 아.",
    "ko": "근데 잔돈이 없어서요.",
    "tags": [
     "expr:tiền lẻ"
@@ -105,7 +105,7 @@
     [
      "tiền lẻ",
      "tiền lẻ",
-     "띠엔 레"
+     "띠엔 래"
     ]
    ],
    "emotion": "flustered",

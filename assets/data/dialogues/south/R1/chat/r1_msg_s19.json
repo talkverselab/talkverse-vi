@@ -1,5 +1,5 @@
 {
-  "art_review": "opus-1211",
+ "art_review": "opus-1211",
  "id": "r1_msg_s19",
  "region": "R1",
  "variant": "south",
@@ -92,9 +92,14 @@
      "르우"
     ],
     [
-     "vô mục",
-     "vô mục",
-     "보 묵"
+     "vô",
+     "vô",
+     "보"
+    ],
+    [
+     "mục",
+     "mục",
+     "묵"
     ],
     [
      "muốn",

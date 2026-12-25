@@ -153,11 +153,6 @@
    "twist": false,
    "lemmas": [
     [
-     "Ơ sao",
-     "ơ sao",
-     "어 싸오"
-    ],
-    [
      "tóc",
      "tóc",
      "똑"
@@ -224,9 +219,14 @@
    "twist": true,
    "lemmas": [
     [
-     "Càng chỉnh",
-     "càng chỉnh",
-     "깡 찐"
+     "càng",
+     "càng",
+     "깡"
+    ],
+    [
+     "chỉnh",
+     "chỉnh",
+     "찐"
     ],
     [
      "càng",

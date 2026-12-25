@@ -40,9 +40,9 @@
    "twist": false,
    "lemmas": [
     [
-     "làm",
-     "làm",
-     "람"
+     "Tan làm",
+     "tan làm",
+     "딴 람"
     ],
     [
      "chưa",
@@ -224,14 +224,9 @@
      "호이"
     ],
     [
-     "chừng",
-     "chừng",
-     "쯩"
-    ],
-    [
-     "nào",
-     "nào",
-     "나오"
+     "chừng nào",
+     "chừng nào",
+     "쯩 나오"
     ]
    ],
    "emotion": "gentle",

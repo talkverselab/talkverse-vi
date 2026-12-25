@@ -86,9 +86,9 @@
    "twist": false,
    "lemmas": [
     [
-     "dạo",
-     "dạo",
-     "자오"
+     "dạo này",
+     "dạo này",
+     "자오 나이"
     ],
     [
      "điện thoại",
@@ -336,11 +336,6 @@
    ],
    "twist": false,
    "lemmas": [
-    [
-     "Thế sao",
-     "thế sao",
-     "테 싸오"
-    ],
     [
      "Hiện tại",
      "hiện tại",
@@ -608,9 +603,14 @@
    "twist": false,
    "lemmas": [
     [
-     "Xôi mẹ",
-     "xôi mẹ",
-     "쏘이 메"
+     "Xôi",
+     "xôi",
+     "쏘이"
+    ],
+    [
+     "mẹ",
+     "mẹ",
+     "메"
     ],
     [
      "Nghèo",

@@ -211,9 +211,14 @@
    "twist": false,
    "lemmas": [
     [
-     "thích ý",
-     "thích ý",
-     "틱 이"
+     "thích",
+     "thích",
+     "틱"
+    ],
+    [
+     "ý",
+     "ý",
+     "이"
     ]
    ],
    "emotion": "gentle",

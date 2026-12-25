@@ -1,5 +1,5 @@
 {
-  "art_review": "opus-1211",
+ "art_review": "opus-1211",
  "id": "r1_l2_hobby_10",
  "region": "R1",
  "variant": "north",
@@ -261,14 +261,9 @@
    "twist": false,
    "lemmas": [
     [
-     "Dễ",
-     "dễ",
-     "제"
-    ],
-    [
-     "thương",
-     "thương",
-     "트엉"
+     "Dễ thương",
+     "dễ thương",
+     "제 트엉"
     ],
     [
      "nói",

@@ -1,5 +1,5 @@
 {
-  "art_review": "opus-1211",
+ "art_review": "opus-1211",
  "id": "r1_l2_greet_10",
  "region": "R1",
  "variant": "north",
@@ -263,14 +263,9 @@
      "써우 호"
     ],
     [
-     "oẳn",
-     "oẳn",
-     "완"
-    ],
-    [
-     "tù tì",
-     "tù tì",
-     "뚜 띠"
+     "oẳn tù tì",
+     "oẳn tù tì",
+     "완 뚜 띠"
     ]
    ],
    "emotion": "gentle",
@@ -290,14 +285,9 @@
    "twist": false,
    "lemmas": [
     [
-     "Oẳn tù",
-     "oẳn tù",
-     "완 뚜"
-    ],
-    [
-     "tì",
-     "tì",
-     "띠"
+     "Oẳn tù tì",
+     "oẳn tù tì",
+     "완 뚜 띠"
     ],
     [
      "gì",

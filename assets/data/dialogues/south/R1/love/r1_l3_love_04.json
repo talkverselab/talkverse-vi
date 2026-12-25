@@ -378,26 +378,21 @@
    "num": 8,
    "speaker": "A",
    "tl": "Dễ thương ghê. Cái này có ý nghĩa gì đặc biệt hông?",
-   "rd": "예 트엉 게. 까이 나이 꼬 이 응이아 이 닥 비엣 홍?",
+   "rd": "예 트엉 게. 까이 나이 꼬 이 응이어 이 닥 비엣 홍?",
    "ko": "정말 귀엽네요. 이건 무슨 특별한 뜻이 있어요?",
    "note": "",
    "tags": [],
    "twist": false,
    "lemmas": [
     [
-     "Dễ",
-     "dễ",
-     "예"
-    ],
-    [
-     "thương",
-     "thương",
-     "트엉"
+     "Dễ thương",
+     "dễ thương",
+     "예 트엉"
     ],
     [
      "ý nghĩa",
      "ý nghĩa",
-     "이 응이아"
+     "이 응이어"
     ],
     [
      "gì",
@@ -651,14 +646,14 @@
    "twist": false,
    "lemmas": [
     [
-     "Khắc",
+     "khắc",
      "khắc",
      "칵"
     ],
     [
-     "Con thương",
-     "con thương",
-     "꼰 트엉"
+     "thương",
+     "thương",
+     "트엉"
     ],
     [
      "mẹ",

@@ -1,5 +1,5 @@
 {
-  "art_review": "opus-1211",
+ "art_review": "opus-1211",
  "id": "r1_l2_greet_10",
  "region": "R1",
  "variant": "south",
@@ -229,14 +229,9 @@
      "쯔억"
     ],
     [
-     "mắc",
-     "mắc",
-     "막"
-    ],
-    [
-     "cỡ",
-     "cỡ",
-     "꺼"
+     "mắc cỡ",
+     "mắc cỡ",
+     "막 꺼"
     ]
    ],
    "emotion": "gentle",
@@ -259,14 +254,9 @@
      "막 꺼"
     ],
     [
-     "oẳn",
-     "oẳn",
-     "완"
-    ],
-    [
-     "tù tì",
-     "tù tì",
-     "뚜 띠"
+     "oẳn tù tì",
+     "oẳn tù tì",
+     "완 뚜 띠"
     ]
    ],
    "emotion": "gentle",
@@ -284,14 +274,9 @@
    "twist": false,
    "lemmas": [
     [
-     "Oẳn tù",
-     "oẳn tù",
-     "완 뚜"
-    ],
-    [
-     "tì",
-     "tì",
-     "띠"
+     "Oẳn tù tì",
+     "oẳn tù tì",
+     "완 뚜 띠"
     ],
     [
      "gì",
@@ -369,9 +354,9 @@
      "비엣"
     ],
     [
-     "chào",
-     "chào",
-     "짜오"
+     "xin chào",
+     "xin chào",
+     "씬 짜오"
     ]
    ],
    "emotion": "gentle",

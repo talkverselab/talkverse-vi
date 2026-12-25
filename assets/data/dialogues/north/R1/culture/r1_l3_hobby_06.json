@@ -501,14 +501,14 @@
    "twist": false,
    "lemmas": [
     [
-     "Thảo",
-     "thảo",
-     "타오"
+     "Thảo nào",
+     "thảo nào",
+     "타오 나오"
     ],
     [
-     "nào cốc",
-     "nào cốc",
-     "나오 꼭"
+     "cốc",
+     "cốc",
+     "꼭"
     ],
     [
      "nào",
@@ -541,14 +541,9 @@
      "터이"
     ],
     [
-     "thiếu",
-     "thiếu",
-     "티에우"
-    ],
-    [
-     "thiếu",
-     "thiếu",
-     "티에우"
+     "thiếu thiếu",
+     "thiếu thiếu",
+     "티에우 티에우"
     ]
    ],
    "emotion": "gentle",

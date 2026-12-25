@@ -44,9 +44,14 @@
      "머이"
     ],
     [
-     "đăng hình",
-     "đăng hình",
-     "당 힌"
+     "đăng",
+     "đăng",
+     "당"
+    ],
+    [
+     "hình",
+     "hình",
+     "힌"
     ],
     [
      "mạng",
@@ -185,9 +190,14 @@
    "twist": false,
    "lemmas": [
     [
-     "like hình",
-     "like hình",
-     "라이 힌"
+     "like",
+     "like",
+     "라이"
+    ],
+    [
+     "hình",
+     "hình",
+     "힌"
     ]
    ],
    "emotion": "flustered"
@@ -203,19 +213,14 @@
    "twist": true,
    "lemmas": [
     [
-     "á",
-     "á",
-     "아"
-    ],
-    [
      "Đòi",
      "đòi",
      "도이"
     ],
     [
-     "làm",
-     "làm",
-     "람"
+     "làm mai",
+     "làm mai",
+     "람 마이"
     ]
    ],
    "emotion": "excited",

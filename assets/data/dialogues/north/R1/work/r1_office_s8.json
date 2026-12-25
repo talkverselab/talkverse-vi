@@ -54,11 +54,6 @@
    "twist": false,
    "lemmas": [
     [
-     "Ơ sao",
-     "ơ sao",
-     "어 싸오"
-    ],
-    [
      "ăn",
      "ăn",
      "안"
@@ -156,14 +151,9 @@
    "emotion_f": "surprised",
    "lemmas_f": [
     [
-     "Thế nãy",
-     "thế nãy",
-     "테 나이"
-    ],
-    [
-     "giờ",
-     "giờ",
-     "저"
+     "nãy giờ",
+     "nãy giờ",
+     "나이 저"
     ]
    ]
   },
@@ -202,9 +192,9 @@
      "느"
     ],
     [
-     "bộ",
-     "bộ",
-     "보"
+     "phim bộ",
+     "phim bộ",
+     "핌 보"
     ]
    ],
    "emotion": "amused",

@@ -1,5 +1,5 @@
 {
-  "art_review": "opus-1211",
+ "art_review": "opus-1211",
  "id": "r1_date_s5",
  "region": "R1",
  "variant": "south",
@@ -40,14 +40,9 @@
      "허이"
     ],
     [
-     "buồn",
-     "buồn",
-     "부온"
-    ],
-    [
-     "ngủ",
-     "ngủ",
-     "응우"
+     "buồn ngủ",
+     "buồn ngủ",
+     "부온 응우"
     ],
     [
      "thấy",
@@ -88,11 +83,6 @@
      "cạnh",
      "cạnh",
      "깐"
-    ],
-    [
-     "buồn",
-     "buồn",
-     "부온"
     ]
    ],
    "emotion": "gentle",

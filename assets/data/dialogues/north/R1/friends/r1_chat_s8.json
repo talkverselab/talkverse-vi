@@ -56,9 +56,9 @@
      "념"
     ],
     [
-     "nhắn",
-     "nhắn",
-     "냔"
+     "tin nhắn",
+     "tin nhắn",
+     "띤 냔"
     ]
    ],
    "emotion": "flustered",
@@ -93,11 +93,6 @@
      "Kể",
      "kể",
      "께"
-    ],
-    [
-     "nào",
-     "nào",
-     "나오"
     ]
    ],
    "emotion": "surprised"
@@ -114,19 +109,19 @@
    "twist": false,
    "lemmas": [
     [
-     "bảo canh",
-     "bảo canh",
-     "바오 깐"
+     "bảo",
+     "bảo",
+     "바오"
     ],
     [
-     "chủ",
-     "chủ",
-     "쭈"
+     "canh",
+     "canh",
+     "깐"
     ],
     [
-     "nhà",
-     "nhà",
-     "냐"
+     "chủ nhà",
+     "chủ nhà",
+     "쭈 냐"
     ],
     [
      "nấu",
@@ -213,9 +208,9 @@
    "twist": false,
    "lemmas": [
     [
-     "đất",
-     "đất",
-     "덧"
+     "Trời đất",
+     "trời đất",
+     "쩌이 덧"
     ],
     [
      "thật",

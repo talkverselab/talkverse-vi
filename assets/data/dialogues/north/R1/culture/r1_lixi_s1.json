@@ -222,19 +222,19 @@
    "twist": false,
    "lemmas": [
     [
-     "Thế sao",
-     "thế sao",
-     "테 싸오"
-    ],
-    [
      "bé",
      "bé",
      "배"
     ],
     [
-     "cầm phong",
-     "cầm phong",
-     "껌 퐁"
+     "cầm",
+     "cầm",
+     "껌"
+    ],
+    [
+     "phong bao",
+     "phong bao",
+     "퐁 바오"
     ],
     [
      "vừa",
@@ -251,11 +251,6 @@
    "tl_f": "Thế sao bé cầm phong bao chị vừa đưa thế?",
    "rd_f": "테 싸오 배 껌 퐁 바오 찌 브어 드어 테?",
    "lemmas_f": [
-    [
-     "Thế sao",
-     "thế sao",
-     "테 싸오"
-    ],
     [
      "bé",
      "bé",

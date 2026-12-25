@@ -233,9 +233,9 @@
    "twist": false,
    "lemmas": [
     [
-     "đất",
-     "đất",
-     "덧"
+     "Trời đất",
+     "trời đất",
+     "쩌이 덧"
     ],
     [
      "nghi ngờ",
@@ -327,9 +327,14 @@
      "저이"
     ],
     [
-     "nồi canh",
-     "nồi canh",
-     "노이 깐"
+     "nồi",
+     "nồi",
+     "노이"
+    ],
+    [
+     "canh",
+     "canh",
+     "깐"
     ]
    ],
    "emotion": "gentle",
@@ -347,9 +352,14 @@
    "twist": false,
    "lemmas": [
     [
-     "Nồi canh",
-     "nồi canh",
-     "노이 깐"
+     "Nồi",
+     "nồi",
+     "노이"
+    ],
+    [
+     "canh",
+     "canh",
+     "깐"
     ],
     [
      "rơi",
@@ -390,9 +400,9 @@
      "독"
     ],
     [
-     "nhắn",
-     "nhắn",
-     "냔"
+     "tin nhắn",
+     "tin nhắn",
+     "띤 냔"
     ],
     [
      "cười",
@@ -462,9 +472,9 @@
      "따이"
     ],
     [
-     "nhắn",
-     "nhắn",
-     "냔"
+     "tin nhắn",
+     "tin nhắn",
+     "띤 냔"
     ]
    ],
    "emotion": "gentle",
@@ -616,9 +626,9 @@
    "twist": false,
    "lemmas": [
     [
-     "Thế mẹ",
-     "thế mẹ",
-     "테 메"
+     "mẹ",
+     "mẹ",
+     "메"
     ],
     [
      "hỏi thăm",

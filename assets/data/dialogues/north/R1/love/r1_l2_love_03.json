@@ -1,5 +1,5 @@
 {
-  "art_review": "opus-1211",
+ "art_review": "opus-1211",
  "id": "r1_l2_love_03",
  "region": "R1",
  "variant": "north",
@@ -116,9 +116,14 @@
      "드엉"
     ],
     [
-     "Sao tóc",
-     "sao tóc",
-     "싸오 똑"
+     "Sao",
+     "sao",
+     "싸오"
+    ],
+    [
+     "tóc",
+     "tóc",
+     "똑"
     ],
     [
      "còn",
@@ -181,14 +186,9 @@
      "따이"
     ],
     [
-     "ngủ",
-     "ngủ",
-     "응우"
-    ],
-    [
-     "quên",
-     "quên",
-     "꾸엔"
+     "ngủ quên",
+     "ngủ quên",
+     "응우 꾸엔"
     ],
     [
      "mới",
@@ -397,9 +397,9 @@
    "twist": false,
    "lemmas": [
     [
-     "Thế lẩu",
-     "thế lẩu",
-     "테 러우"
+     "lẩu",
+     "lẩu",
+     "러우"
     ],
     [
      "hải sản",

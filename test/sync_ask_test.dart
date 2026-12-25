@@ -172,11 +172,14 @@ void main() {
       expect(find.text('그림과 음성을 내려받는 중'), findsOneWidget);
     }
     gate.complete(true);
-    for (var i = 0; i < 10; i++) {
+    var done = false;
+    unawaited(again.whenComplete(() => done = true));
+    for (var i = 0; i < 500 && !done; i++) { // 기계가 바쁘면 0.2초로 모자라 `await again` 이 영영 멈췄다
       await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 20)));
       await t.pump();
     }
-    await again;
+    expect(done, isTrue);
+    await t.pump();
     expect(find.text('그림과 음성을 모두 받았어요'), findsOneWidget);
   });
 

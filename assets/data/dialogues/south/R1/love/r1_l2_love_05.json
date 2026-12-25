@@ -1,5 +1,5 @@
 {
-  "art_review": "opus-1211",
+ "art_review": "opus-1211",
  "id": "r1_l2_love_05",
  "region": "R1",
  "variant": "south",
@@ -245,9 +245,14 @@
      "떰"
     ],
     [
-     "hình đẹp",
-     "hình đẹp",
-     "힌 뎁"
+     "hình",
+     "hình",
+     "힌"
+    ],
+    [
+     "đẹp",
+     "đẹp",
+     "뎁"
     ],
     [
      "người",
@@ -362,9 +367,14 @@
    "twist": true,
    "lemmas": [
     [
-     "gởi hình",
-     "gởi hình",
-     "거이 힌"
+     "gởi",
+     "gởi",
+     "거이"
+    ],
+    [
+     "hình",
+     "hình",
+     "힌"
     ],
     [
      "phải",

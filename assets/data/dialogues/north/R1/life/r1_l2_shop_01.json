@@ -65,9 +65,9 @@
    "twist": false,
    "lemmas": [
     [
-     "Ba trăm",
-     "ba trăm",
-     "바 짬"
+     "trăm",
+     "trăm",
+     "짬"
     ],
     [
      "nghìn",
@@ -177,14 +177,9 @@
      "짜"
     ],
     [
-     "lỗ",
-     "lỗ",
-     "로"
-    ],
-    [
-     "vốn",
-     "vốn",
-     "본"
+     "lỗ vốn",
+     "lỗ vốn",
+     "로 본"
     ]
    ],
    "emotion": "gentle"
@@ -281,14 +276,9 @@
    "twist": false,
    "lemmas": [
     [
-     "mở",
-     "mở",
-     "머"
-    ],
-    [
-     "hàng",
-     "hàng",
-     "항"
+     "mở hàng",
+     "mở hàng",
+     "머 항"
     ],
     [
      "một trăm",
@@ -372,9 +362,14 @@
      "더이"
     ],
     [
-     "xem mặt",
-     "xem mặt",
-     "쌤 맛"
+     "xem",
+     "xem",
+     "쌤"
+    ],
+    [
+     "mặt",
+     "mặt",
+     "맛"
     ]
    ],
    "emotion": "gentle"

@@ -60,9 +60,9 @@
      "어이"
     ],
     [
-     "Thứ",
-     "thứ",
-     "트"
+     "Thứ hai",
+     "thứ hai",
+     "트 하이"
     ]
    ],
    "emoji": "😏"
@@ -79,9 +79,9 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "Thứ",
-     "thứ",
-     "트"
+     "Thứ hai",
+     "thứ hai",
+     "트 하이"
     ],
     [
      "á",
@@ -99,9 +99,9 @@
      "쏘"
     ],
     [
-     "thứ",
-     "thứ",
-     "트"
+     "thứ hai",
+     "thứ hai",
+     "트 하이"
     ]
    ]
   },
@@ -117,9 +117,9 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "thứ",
-     "thứ",
-     "트"
+     "thứ ba",
+     "thứ ba",
+     "트 바"
     ]
    ]
   },
@@ -135,9 +135,9 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "Thứ",
-     "thứ",
-     "트"
+     "Thứ ba",
+     "thứ ba",
+     "트 바"
     ],
     [
      "còn",
@@ -183,14 +183,9 @@
      "꼰"
     ],
     [
-     "thứ",
-     "thứ",
-     "트"
-    ],
-    [
-     "tư",
-     "tư",
-     "뜨"
+     "thứ tư",
+     "thứ tư",
+     "트 뜨"
     ]
    ]
   },
@@ -206,14 +201,9 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "Thứ",
-     "thứ",
-     "트"
-    ],
-    [
-     "tư",
-     "tư",
-     "뜨"
+     "Thứ tư",
+     "thứ tư",
+     "트 뜨"
     ],
     [
      "phải",
@@ -249,9 +239,9 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "Thứ",
-     "thứ",
-     "트"
+     "Thứ năm",
+     "thứ năm",
+     "트 남"
     ]
    ]
   },
@@ -267,9 +257,9 @@
    "emotion": "surprised",
    "lemmas": [
     [
-     "Thứ",
-     "thứ",
-     "트"
+     "Thứ năm",
+     "thứ năm",
+     "트 남"
     ],
     [
      "á",
@@ -277,9 +267,9 @@
      "아"
     ],
     [
-     "Năm phút",
-     "năm phút",
-     "남 풋"
+     "phút",
+     "phút",
+     "풋"
     ],
     [
      "rảnh",
@@ -300,9 +290,9 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "thứ",
-     "thứ",
-     "트"
+     "thứ sáu",
+     "thứ sáu",
+     "트 싸우"
     ]
    ]
   },
@@ -318,9 +308,9 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Thứ",
-     "thứ",
-     "트"
+     "Thứ sáu",
+     "thứ sáu",
+     "트 싸우"
     ],
     [
      "chơi",
@@ -346,9 +336,9 @@
    "emotion": "annoyed",
    "lemmas": [
     [
-     "Thứ",
-     "thứ",
-     "트"
+     "Thứ bảy",
+     "thứ bảy",
+     "트 바이"
     ],
     [
      "chắc",
@@ -375,9 +365,9 @@
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Thứ",
-     "thứ",
-     "트"
+     "Thứ bảy",
+     "thứ bảy",
+     "트 바이"
     ],
     [
      "cả",

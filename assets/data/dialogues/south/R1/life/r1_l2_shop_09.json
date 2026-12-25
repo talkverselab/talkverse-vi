@@ -101,9 +101,9 @@
    "twist": false,
    "lemmas": [
     [
-     "Sáu chục",
-     "sáu chục",
-     "싸우 쭉"
+     "chục",
+     "chục",
+     "쭉"
     ],
     [
      "ngàn",
@@ -173,14 +173,9 @@
      "트"
     ],
     [
-     "chôm",
-     "chôm",
-     "쫌"
-    ],
-    [
-     "chôm",
-     "chôm",
-     "쫌"
+     "chôm chôm",
+     "chôm chôm",
+     "쫌 쫌"
     ]
    ],
    "emotion": "cheerful",
@@ -215,14 +210,14 @@
    "twist": false,
    "lemmas": [
     [
-     "Thử măng",
-     "thử măng",
-     "트 망"
+     "Thử",
+     "thử",
+     "트"
     ],
     [
-     "cụt",
-     "cụt",
-     "꿋"
+     "măng cụt",
+     "măng cụt",
+     "망 꿋"
     ],
     [
      "Mùa",
@@ -230,9 +225,14 @@
      "무어"
     ],
     [
-     "ngon nhứt",
-     "ngon nhứt",
-     "응온 늣"
+     "ngon",
+     "ngon",
+     "응온"
+    ],
+    [
+     "nhứt",
+     "nhứt",
+     "늣"
     ]
    ],
    "emotion": "gentle"
@@ -263,9 +263,9 @@
      "니에우"
     ],
     [
-     "con ngại",
-     "con ngại",
-     "꼰 응아이"
+     "ngại",
+     "ngại",
+     "응아이"
     ]
    ],
    "emotion": "gentle"
@@ -296,14 +296,9 @@
      "안"
     ],
     [
-     "Sầu",
-     "sầu",
-     "써우"
-    ],
-    [
-     "riêng",
-     "riêng",
-     "리엥"
+     "Sầu riêng",
+     "sầu riêng",
+     "써우 리엥"
     ],
     [
      "dám",
@@ -403,9 +398,14 @@
    "twist": true,
    "lemmas": [
     [
-     "ăn thử",
-     "ăn thử",
-     "안 트"
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "thử",
+     "thử",
+     "트"
     ],
     [
      "thiệt",

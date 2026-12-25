@@ -38,7 +38,7 @@
    "cat": "cafe",
    "vi": "Cho anh xem menu với.",
    "ko": "메뉴 좀 보여줘요.",
-   "read": "쪼 안 셈 메뉴 버이.",
+   "read": "쪼 안 쌤 메뉴 버이.",
    "focus": "cho·với"
   },
   {
@@ -66,7 +66,7 @@
    "cat": "cafe",
    "vi": "Mình ngồi gần cửa sổ nha?",
    "ko": "창가 쪽에 앉을까?",
-   "read": "민 응오이 건 끄어 소 냐?",
+   "read": "민 응오이 건 끄어 쏘 냐?",
    "focus": "gần"
   },
   {
@@ -132,7 +132,7 @@
    "cat": "cafe",
    "vi": "Bánh ở đây ngọt vừa thôi.",
    "ko": "여기 케이크 적당히 달아.",
-   "read": "바인 어 더이 응옷 브어 토이.",
+   "read": "반 어 더이 응옷 브어 토이.",
    "focus": "thôi"
   },
   {
@@ -245,7 +245,7 @@
    "cat": "cafe",
    "vi": "Em thử bánh này đi, ngon lắm.",
    "ko": "이 케이크 먹어봐, 맛있어.",
-   "read": "엠 트 바인 나이 디, 응온 람.",
+   "read": "엠 트 반 나이 디, 응온 람.",
    "focus": "명령 đi"
   },
   {
@@ -456,7 +456,7 @@
    "cat": "pub",
    "vi": "Bia ở đây lạnh đã ghê.",
    "ko": "여기 맥주 시원하다.",
-   "read": "비아 어 더이 라인 다 게.",
+   "read": "비아 어 더이 란 다 게.",
    "focus": "ghê"
   },
   {
@@ -575,7 +575,7 @@
    "cat": "pub",
    "vi": "Anh thích cách em cười.",
    "ko": "네 웃는 게 좋아.",
-   "read": "안 틱 까익 엠 끄어이.",
+   "read": "안 틱 깍 엠 끄어이.",
    "focus": "cách"
   },
   {
@@ -834,7 +834,7 @@
    "cat": "club",
    "vi": "Đừng buông tay anh giữa đám đông.",
    "ko": "사람들 속에서 손 놓지 마.",
-   "read": "등 부옹 따이 안 으어 담 동.",
+   "read": "등 부옹 따이 안 여어 담 동.",
    "focus": "đừng"
   },
   {
@@ -848,7 +848,7 @@
    "cat": "club",
    "vi": "Anh thấy tối nay tuyệt vời ghê.",
    "ko": "오늘 밤 진짜 좋다.",
-   "read": "안 터이 또이 나이 뚜옛 버이 게.",
+   "read": "안 터이 또이 나이 뚜엣 버이 게.",
    "focus": "ghê"
   },
   {
@@ -960,7 +960,7 @@
    "cat": "praise",
    "vi": "Nhìn em anh quên hết mệt.",
    "ko": "너 보니 피곤이 사라져.",
-   "read": "닌 엠 안 꿴 헷 멧.",
+   "read": "닌 엠 안 꾸엔 헷 멧.",
    "focus": "hết"
   },
   {
@@ -974,7 +974,7 @@
    "cat": "praise",
    "vi": "Anh khen thật lòng đó.",
    "ko": "진심으로 하는 칭찬이야.",
-   "read": "안 켄 텃 롱 도.",
+   "read": "안 캔 텃 롱 도.",
    "focus": "đó"
   },
   {
@@ -1121,7 +1121,7 @@
    "cat": "praise",
    "vi": "Anh chưa từng khen ai vậy đâu.",
    "ko": "이렇게 칭찬한 적 없어.",
-   "read": "안 쯔어 뜽 켄 아이 버이 더우.",
+   "read": "안 쯔어 뜽 캔 아이 버이 더우.",
    "focus": "chưa từng"
   },
   {
@@ -1350,7 +1350,7 @@
    "cat": "date",
    "vi": "Tuần sau mình đi xem phim nha.",
    "ko": "다음 주에 영화 보자.",
-   "read": "뚜언 싸우 민 디 셈 핌 냐.",
+   "read": "뚜언 싸우 민 디 쌤 핌 냐.",
    "focus": "nha"
   },
   {
@@ -1431,7 +1431,7 @@
    "cat": "date",
    "vi": "Em cười lần nữa cho anh xem đi.",
    "ko": "한 번 더 웃어봐.",
-   "read": "엠 끄어이 런 느어 쪼 안 셈 디.",
+   "read": "엠 끄어이 런 느어 쪼 안 쌤 디.",
    "focus": "đi",
    "hidden": true
   },
@@ -1446,7 +1446,7 @@
    "cat": "date",
    "vi": "Gặp được em là điều tuyệt nhất tối nay.",
    "ko": "널 만난 게 오늘 밤 최고야.",
-   "read": "갑 득 엠 라 디에우 뚜옛 녓 또이 나이.",
+   "read": "갑 득 엠 라 디에우 뚜엣 녓 또이 나이.",
    "focus": "nhất",
    "hidden": true
   }

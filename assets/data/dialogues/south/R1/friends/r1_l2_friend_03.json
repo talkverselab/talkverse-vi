@@ -40,9 +40,14 @@
    "twist": false,
    "lemmas": [
     [
-     "mai sinh nhật Lan",
-     "mai sinh nhật lan",
-     "마이 씬 녓 란"
+     "mai",
+     "mai",
+     "마이"
+    ],
+    [
+     "sinh nhật",
+     "sinh nhật",
+     "씬 녓"
     ],
     [
      "làm",
@@ -193,9 +198,9 @@
      "따이"
     ],
     [
-     "Lan hỏi",
-     "lan hỏi",
-     "란 호이"
+     "hỏi",
+     "hỏi",
+     "호이"
     ],
     [
      "nhiều",
@@ -221,9 +226,9 @@
      "런"
     ],
     [
-     "Lan hỏi",
-     "lan hỏi",
-     "란 호이"
+     "hỏi",
+     "hỏi",
+     "호이"
     ],
     [
      "gì",
@@ -260,9 +265,9 @@
    "twist": false,
    "lemmas": [
     [
-     "Lan nhắn",
-     "lan nhắn",
-     "란 냔"
+     "nhắn tin",
+     "nhắn tin",
+     "냔 띤"
     ],
     [
      "giờ",
@@ -282,11 +287,6 @@
    "tags": [],
    "twist": false,
    "lemmas": [
-    [
-     "Sao Lan",
-     "sao lan",
-     "싸오 란"
-    ],
     [
      "biết",
      "biết",
@@ -321,9 +321,14 @@
      "나이"
     ],
     [
-     "gởi lộn",
-     "gởi lộn",
-     "거이 롱"
+     "gởi",
+     "gởi",
+     "거이"
+    ],
+    [
+     "lộn",
+     "lộn",
+     "롱"
     ],
     [
      "hình",
@@ -349,9 +354,9 @@
    "twist": false,
    "lemmas": [
     [
-     "đất",
-     "đất",
-     "덧"
+     "Trời đất",
+     "trời đất",
+     "쩌이 덧"
     ],
     [
      "lộ",

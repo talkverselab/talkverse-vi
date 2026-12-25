@@ -1,5 +1,5 @@
 {
-  "art_review": "opus-1211",
+ "art_review": "opus-1211",
  "id": "r1_msg_s6",
  "region": "R1",
  "variant": "north",
@@ -158,9 +158,9 @@
    "twist": false,
    "lemmas": [
     [
-     "Thế ăn",
-     "thế ăn",
-     "테 안"
+     "ăn",
+     "ăn",
+     "안"
     ],
     [
      "gì",

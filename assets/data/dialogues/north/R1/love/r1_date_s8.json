@@ -1,5 +1,5 @@
 {
-  "art_review": "opus-1211",
+ "art_review": "opus-1211",
  "id": "r1_date_s8",
  "region": "R1",
  "variant": "north",
@@ -158,14 +158,9 @@
    "twist": false,
    "lemmas": [
     [
-     "làm",
-     "làm",
-     "람"
-    ],
-    [
-     "hòa",
-     "hòa",
-     "화"
+     "làm hòa",
+     "làm hòa",
+     "람 화"
     ]
    ],
    "emotion": "gentle"
@@ -181,14 +176,9 @@
    "twist": false,
    "lemmas": [
     [
-     "Làm",
-     "làm",
-     "람"
-    ],
-    [
-     "hòa",
-     "hòa",
-     "화"
+     "Làm hòa",
+     "làm hòa",
+     "람 화"
     ],
     [
      "bánh",
