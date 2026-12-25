@@ -654,7 +654,21 @@
 "8단계 · 약속": "8. szakasz · Találkozó megbeszélése",
 "인사 · 질문 · 약속 한마디": "Rövid mondatok: köszönés · kérdés · találkozó",
 "카페·약속 문장 · 한글 보고 말하기": "Kávézós és találkozós mondatok · Nézd a jelentést, és mondd ki",
-"목록에 없으면 로마자로 직접 써 주세요": "Nincs a listán? Írd be latin betűkkel"
+"목록에 없으면 로마자로 직접 써 주세요": "Nincs a listán? Írd be latin betűkkel",
+"「나중에」를 고르면 받지 않고 앱을 열어요. 설정에서 언제든 받을 수 있어요.": "A „Később” választásakor az alkalmazás letöltés nélkül nyílik meg. A Beállításokban bármikor letöltheted.",
+"그림과 음성 내려받기": "Képek és hanganyagok letöltése",
+"그림과 음성을 내려받는 중": "Képek és hanganyagok letöltése folyamatban",
+"그림과 음성을 모두 받았어요": "Minden kép és hanganyag le van töltve",
+"내려받을 목록을 불러오지 못했어요": "Nem sikerült betölteni a letöltési listát",
+"다시 받기": "Letöltés újra",
+"멈추고 앱 열기": "Leállítás és az alkalmazás megnyitása",
+"멈추기": "Leállítás",
+"받아 두면 그림과 회화 음성이 기다리지 않고 바로 나와요. 와이파이에서 받기를 권해요.": "Letöltés után a képek és a párbeszédek hangja várakozás nélkül, azonnal megjelenik. Wi-Fi használatát javasoljuk.",
+"아직 못 받은 것이 있어요": "Néhány fájl még hiányzik",
+"앱 먼저 열기(뒤에서 계속 받아요)": "Alkalmazás megnyitása most (a letöltés a háttérben folytatódik)",
+"인터넷 연결을 확인하고 다시 눌러 주세요.": "Ellenőrizd az internetkapcsolatot, és koppints újra.",
+"지금 받기": "Letöltés most",
+"탭해서 남은 것 받기": "Koppints a többi letöltéséhez"
 },
 "t": {
 "IPA  남부 [{0}] · 북부 [{1}]": "IPA  Déli [{0}] · Északi [{1}]",
@@ -798,6 +812,8 @@
 "CustomScript: 편 파싱 실패 {0}": "",
 "DialogueAudio: 재생 실패 {0}/{1} {2}": "",
 "ScriptSync: 받기 실패 {0}": "",
-"ScriptSync: 상태 읽기 실패 {0}": ""
+"ScriptSync: 상태 읽기 실패 {0}": "",
+"받는 중 {0} / {1}": "Letöltés {0} / {1}",
+"파일 {0}개 · 약 {1}MB": "{0} fájl · kb. {1} MB"
 }
 }

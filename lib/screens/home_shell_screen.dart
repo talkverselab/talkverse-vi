@@ -7,6 +7,7 @@ import '../core/app_prefs.dart';
 import '../core/pane.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
+import '../services/content_sync.dart';
 import '../widgets/account_section.dart';
 import '../widgets/dialect_toggle.dart';
 import '../widgets/home_map.dart';
@@ -23,6 +24,7 @@ import 'l0_course_screen.dart';
 import 'north_diff_screen.dart';
 import 'scene_flashcard_screen.dart';
 import 'sense_course_screen.dart';
+import 'sync_screen.dart';
 import 'tone_drill_screen.dart';
 import 'word_quiz_screen.dart';
 import 'word_freq_screen.dart';
@@ -771,6 +773,20 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
           '한글 독음',
           on ? '표시 중 — 탭해서 끄기' : '꺼짐 — 탭해서 켜기',
           onTap: AppPrefs.toggleShowRead,
+        ),
+      ),
+      ValueListenableBuilder<SyncProgress>(
+        valueListenable: ContentSync.instance.progress,
+        builder: (context, p, _) => _listRow(
+          '🖼️',
+          AppTheme.green,
+          '그림과 음성 내려받기',
+          p.running && p.phase == 'download'
+              ? '받는 중 ${p.done} / ${p.total}'
+              : p.phase == 'done'
+                  ? '그림과 음성을 모두 받았어요'
+                  : '탭해서 남은 것 받기',
+          onTap: () => openFull(context, (_) => const SyncScreen()),
         ),
       ),
       _sec('정보'),

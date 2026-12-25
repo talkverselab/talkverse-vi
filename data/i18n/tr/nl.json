@@ -677,7 +677,21 @@
 "8단계 · 약속": "Fase 8 · Afspreken",
 "인사 · 질문 · 약속 한마디": "Korte zinnetjes om te groeten · vragen te stellen · af te spreken",
 "카페·약속 문장 · 한글 보고 말하기": "Zinnen voor in het café en om af te spreken · Zie de betekenis, zeg het",
-"목록에 없으면 로마자로 직접 써 주세요": "Niet in de lijst? Typ het zelf in Latijnse letters."
+"목록에 없으면 로마자로 직접 써 주세요": "Niet in de lijst? Typ het zelf in Latijnse letters.",
+"「나중에」를 고르면 받지 않고 앱을 열어요. 설정에서 언제든 받을 수 있어요.": "Als je ‘Later’ kiest, opent de app zonder te downloaden. Je kunt altijd downloaden via Instellingen.",
+"그림과 음성 내려받기": "Afbeeldingen en audio downloaden",
+"그림과 음성을 내려받는 중": "Afbeeldingen en audio worden gedownload",
+"그림과 음성을 모두 받았어요": "Alle afbeeldingen en audio zijn gedownload",
+"내려받을 목록을 불러오지 못했어요": "De downloadlijst kon niet worden geladen",
+"다시 받기": "Opnieuw downloaden",
+"멈추고 앱 열기": "Stoppen en app openen",
+"멈추기": "Stoppen",
+"받아 두면 그림과 회화 음성이 기다리지 않고 바로 나와요. 와이파이에서 받기를 권해요.": "Na het downloaden verschijnen afbeeldingen en gespreksaudio meteen. We raden wifi aan.",
+"아직 못 받은 것이 있어요": "Er ontbreken nog bestanden",
+"앱 먼저 열기(뒤에서 계속 받아요)": "App alvast openen (downloaden gaat door op de achtergrond)",
+"인터넷 연결을 확인하고 다시 눌러 주세요.": "Controleer je internetverbinding en tik opnieuw.",
+"지금 받기": "Nu downloaden",
+"탭해서 남은 것 받기": "Tik om de rest te downloaden"
 },
 "t": {
 "언어교류앱 채팅 {0}편": "{0} chats in een taaluitwisselingsapp",
@@ -832,6 +846,8 @@
 "🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Je doet het al {0} dagen elke dag. Top!",
 "수능 기본 어휘 {0}개입니다. 수능은 이 낱말을 중심으로 출제합니다. 수·요일·나라 이름과, 여기 낱말끼리 합친 말(xe + đạp = xe đạp)은 목록에 없어도 기본 어휘로 봅니다.": "Dit zijn {0} basiswoorden voor de Koreaanse CSAT. De CSAT wordt rond deze woorden opgesteld. Getallen, dagen van de week, landnamen en samenstellingen van deze woorden (xe + đạp = xe đạp) tellen ook als basiswoordenschat als ze niet in de lijst staan.",
 "{0}/{1}회 마침": "{0} van {1} sessies voltooid",
-"{0}개월마다 자동 갱신 · 언제든 해지": "Elke {0} maanden automatisch verlengd · Altijd opzegbaar"
+"{0}개월마다 자동 갱신 · 언제든 해지": "Elke {0} maanden automatisch verlengd · Altijd opzegbaar",
+"받는 중 {0} / {1}": "Downloaden {0} / {1}",
+"파일 {0}개 · 약 {1}MB": "{0} bestanden · ongeveer {1} MB"
 }
 }

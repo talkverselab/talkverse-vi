@@ -677,7 +677,21 @@
 "8단계 · 약속": "Stufe 8 · Verabredungen",
 "인사 · 질문 · 약속 한마디": "Kurze Sätze: Begrüßen · Fragen · Verabreden",
 "카페·약속 문장 · 한글 보고 말하기": "Sätze fürs Café und für Verabredungen · Bedeutung sehen und sprechen",
-"목록에 없으면 로마자로 직접 써 주세요": "Nicht in der Liste? Gib es in lateinischen Buchstaben ein."
+"목록에 없으면 로마자로 직접 써 주세요": "Nicht in der Liste? Gib es in lateinischen Buchstaben ein.",
+"「나중에」를 고르면 받지 않고 앱을 열어요. 설정에서 언제든 받을 수 있어요.": "Bei „Später“ öffnet sich die App ohne Download. In den Einstellungen kannst du jederzeit herunterladen.",
+"그림과 음성 내려받기": "Bilder und Audio herunterladen",
+"그림과 음성을 내려받는 중": "Bilder und Audio werden heruntergeladen",
+"그림과 음성을 모두 받았어요": "Alle Bilder und Audiodateien sind heruntergeladen",
+"내려받을 목록을 불러오지 못했어요": "Die Download-Liste konnte nicht geladen werden",
+"다시 받기": "Erneut herunterladen",
+"멈추고 앱 열기": "Anhalten und App öffnen",
+"멈추기": "Anhalten",
+"받아 두면 그림과 회화 음성이 기다리지 않고 바로 나와요. 와이파이에서 받기를 권해요.": "Nach dem Download erscheinen Bilder und Dialog-Audio sofort, ohne Wartezeit. Wir empfehlen WLAN.",
+"아직 못 받은 것이 있어요": "Es fehlen noch Dateien",
+"앱 먼저 열기(뒤에서 계속 받아요)": "App schon öffnen (Download läuft im Hintergrund weiter)",
+"인터넷 연결을 확인하고 다시 눌러 주세요.": "Internetverbindung prüfen und noch einmal tippen.",
+"지금 받기": "Jetzt herunterladen",
+"탭해서 남은 것 받기": "Tippen, um den Rest herunterzuladen"
 },
 "t": {
 "언어교류앱 채팅 {0}편": "{0} Chats aus der Sprachtausch-App",
@@ -832,6 +846,8 @@
 "🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Du lernst seit {0} Tagen jeden Tag. Großartig!",
 "수능 기본 어휘 {0}개입니다. 수능은 이 낱말을 중심으로 출제합니다. 수·요일·나라 이름과, 여기 낱말끼리 합친 말(xe + đạp = xe đạp)은 목록에 없어도 기본 어휘로 봅니다.": "Das sind {0} Grundwörter für die koreanische CSAT. Die CSAT wird um diese Wörter herum gestellt. Zahlen, Wochentage, Ländernamen und Zusammensetzungen aus diesen Wörtern (xe + đạp = xe đạp) zählen auch dann zum Grundwortschatz, wenn sie nicht in der Liste stehen.",
 "{0}/{1}회 마침": "{0} von {1} Einheiten abgeschlossen",
-"{0}개월마다 자동 갱신 · 언제든 해지": "Automatische Verlängerung alle {0} Monate · jederzeit kündbar"
+"{0}개월마다 자동 갱신 · 언제든 해지": "Automatische Verlängerung alle {0} Monate · jederzeit kündbar",
+"받는 중 {0} / {1}": "Wird heruntergeladen {0} / {1}",
+"파일 {0}개 · 약 {1}MB": "{0} Dateien · ca. {1} MB"
 }
 }

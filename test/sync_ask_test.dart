@@ -1,0 +1,137 @@
+import 'dart:async';
+import 'dart:convert';
+import 'dart:io';
+
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+import 'package:vietnamese_universe/core/ui_lang.dart';
+import 'package:vietnamese_universe/screens/sync_screen.dart';
+import 'package:vietnamese_universe/services/content_sync.dart';
+
+/// 그림 내려받기는 묻기 전에 시작하지 않고, 「나중에」·「멈추기」는 정말 멈춘다(12-25).
+void main() {
+  TestWidgetsFlutterBinding.ensureInitialized();
+  late Directory dir;
+  late List<String> got;
+  late Future<bool> Function(String) onFile;
+
+  ContentSync make({int words = 40}) => ContentSync.forTest(
+        dir: dir,
+        fetch: (url) async => url == ContentSync.wordsManifestUrl
+            ? json.encode({'items': [for (var i = 0; i < words; i++) {'key_512': 'vi/512/$i.webp?v=1'}]})
+            : json.encode({'items': []}),
+        fetchFile: (k) {
+          got.add(k);
+          return onFile(k);
+        },
+      );
+
+  setUp(() {
+    dir = Directory.systemTemp.createTempSync('sync');
+    SharedPreferences.setMockInitialValues({});
+    got = [];
+    onFile = (_) async => true;
+    SyncScreen.done = false;
+    ContentSync.instance = make();
+  });
+  tearDown(() => dir.deleteSync(recursive: true));
+
+  Future<void> open(WidgetTester t, {bool settings = false}) async {
+    await t.runAsync(() => ContentSync.instance.init());
+    await t.pumpWidget(MaterialApp(home: settings ? const SyncScreen() : const SyncScreen(next: Text('HOME'))));
+    for (var i = 0; i < 10; i++) { // 설정에서 열면 목록을 다시 확인한다(파일 읽기 여러 번)
+      await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 20)));
+      await t.pump();
+    }
+  }
+
+  Future<void> tap(WidgetTester t, String s) async {
+    await t.runAsync(() async {
+      await t.tap(find.text(s));
+      await Future<void>.delayed(const Duration(milliseconds: 200));
+    });
+    await t.pump();
+    await t.pump(const Duration(seconds: 1));
+  }
+
+  testWidgets('묻기만 하고 받지 않는다 → 나중에 = 앱이 열리고, 다음에 켤 때 묻지 않는다', (t) async {
+    await open(t);
+    expect(find.text('파일 40개 · 약 1MB'), findsOneWidget);
+    expect(got, isEmpty);
+    await tap(t, '나중에');
+    expect(find.text('HOME'), findsOneWidget);
+    expect(got, isEmpty);
+    ContentSync.instance = make();
+    expect(await t.runAsync(() => ContentSync.instance.init()), isFalse);
+    expect(got, isEmpty);
+  });
+
+  testWidgets('지금 받기 → 다 받으면 앱이 열리고 다시 묻지 않는다', (t) async {
+    await open(t);
+    await tap(t, '지금 받기');
+    expect(got.length, 40);
+    expect(find.text('HOME'), findsOneWidget);
+    ContentSync.instance = make();
+    expect(await t.runAsync(() => ContentSync.instance.init()), isFalse);
+  });
+
+  testWidgets('받다가 멈추면 더 받지 않고, 설정에서 남은 것만 이어 받는다', (t) async {
+    final gate = Completer<bool>();
+    onFile = (k) => got.length <= 10 ? Future.value(true) : gate.future;
+    await open(t);
+    await tap(t, '지금 받기');
+    expect(find.text('그림과 음성을 내려받는 중'), findsOneWidget);
+    await tap(t, '멈추고 앱 열기');
+    expect(find.text('HOME'), findsOneWidget);
+    final n = got.length;
+    await t.runAsync(() async {
+      gate.complete(false);
+      await Future<void>.delayed(const Duration(milliseconds: 100));
+    });
+    expect(got.length, n);
+    expect(ContentSync.instance.progress.value.running, isFalse);
+
+    got.clear();
+    onFile = (_) async => true;
+    await t.pumpWidget(const SizedBox());
+    await open(t, settings: true);
+    expect(find.text('파일 30개 · 약 1MB'), findsOneWidget);
+    expect(got, isEmpty);
+    await tap(t, '지금 받기');
+    expect(got.length, 30);
+    expect(find.text('그림과 음성을 모두 받았어요'), findsOneWidget);
+  });
+
+  testWidgets('인터넷이 끊기면 그만두고 다시 받기를 보인다', (t) async {
+    onFile = (_) async => false;
+    await open(t);
+    await tap(t, '지금 받기');
+    expect(find.text('다시 받기'), findsOneWidget);
+    expect(got.length, lessThan(40));
+  });
+
+  testWidgets('묻는 화면·설정 화면이 모든 화면 언어로 나오고 작은 폰에서도 넘치지 않는다', (t) async {
+    t.view.physicalSize = const Size(320, 568);
+    t.view.devicePixelRatio = 1;
+    addTearDown(t.view.reset);
+    addTearDown(() => UiLang.set('ko'));
+    final hangul = RegExp('[가-힣]');
+    for (final (code, _, _) in UiLang.langs.skip(1)) {
+      await t.runAsync(() => UiLang.set(code));
+      expect(UiLang.code, code);
+      for (final settings in [false, true]) {
+        await open(t, settings: settings);
+        for (final w in t.allWidgets.whereType<RichText>()) {
+          expect(w.text.toPlainText().contains(hangul), isFalse, reason: '$code: ${w.text.toPlainText()}');
+        }
+        expect(t.takeException(), isNull, reason: code);
+        await t.pumpWidget(const SizedBox());
+      }
+      for (final k in ['받는 중 3 / 9', '파일 9,000개 · 약 240MB', '멈추고 앱 열기', '아직 못 받은 것이 있어요', '그림과 음성을 모두 받았어요', '탭해서 남은 것 받기']) {
+        expect(UiLang.tr(k).contains(hangul), isFalse, reason: '$code $k');
+      }
+      expect(UiLang.tr('파일 90개 · 약 7MB'), allOf(contains('90'), contains('7')));
+    }
+  });
+}

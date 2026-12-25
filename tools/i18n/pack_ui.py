@@ -16,11 +16,15 @@ ROOT = Path(__file__).resolve().parents[2]
 HAN = re.compile('[가-힣]')
 PH = re.compile(r'\{\d+\}')
 
+# 지금 코드에는 없지만 이미 깔린 앱(안드로이드 268·아이폰 2612251922 까지)이 쓰는 문구 — 묶음은 서버에서 받으므로 빼면 그 앱에 한국어가 나온다
+OLD_S = {'그림 내려받는 중', '처음 한 번만 그림을 내려받습니다. 다음부터는 바로 열립니다.', '나중에 — 앱 먼저 열기(뒤에서 계속 받음)'}
+OLD_T = {'{0} / {1}   ·   그림 {2}장 · 약 {3}MB'}
+
 
 def main():
     DAYS = json.loads((ROOT / 'data/i18n/extra_days.json').read_text(encoding='utf-8'))
     src = json.loads((ROOT / 'data/i18n/ui_src.json').read_text(encoding='utf-8'))
-    S, T = set(src['s']), set(src['t'])
+    S, T = set(src['s']) | OLD_S, set(src['t']) | OLD_T
     out_dir = ROOT / 'assets/data/i18n'
     out_dir.mkdir(parents=True, exist_ok=True)
     for p in sorted(glob.glob(str(ROOT / 'data/i18n/tr/*.json'))):
