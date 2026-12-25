@@ -1,0 +1,606 @@
+{
+ "id": "tv_08",
+ "region": "R1",
+ "variant": "south",
+ "place": "",
+ "purpose": [
+  "essential"
+ ],
+ "domain": [
+  "essential"
+ ],
+ "title": "성조 · 친구 하나 주세요",
+ "emoji": "🍉",
+ "scene": "시장 안 쌀국수 가게, 바로 옆은 과일 가게다. '나'는 주문할 때마다 성조가 하나씩 틀려서 탁자가 친구가 되고, 소고기가 벌레가 되고, 코코넛이 오 킬로짜리 수박이 된다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "chị(쌀국수 가게 주인)"
+ },
+ "register": "polite",
+ "twist": 10,
+ "twist_type": "chaos",
+ "flags": [],
+ "expressions": [],
+ "b_gender": "female",
+ "f_written": true,
+ "cliff": "L1",
+ "series": "토크버스 필수 회화",
+ "free": true,
+ "written_by": "fable+gemini-1221",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Chị ơi, cho em một cái bạn.",
+   "rd": "찌 어이, 쪼 엠 못 까이 반.",
+   "ko": "저기요, 저한테 친구를 하나 주세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Bạn hả? Chị không bán bạn đâu. À, cái bàn hả? Ngồi đây nè.",
+   "rd": "반 하? 찌 콩 반 반 더우. 아, 까이 반 하? 응오이 더이 네.",
+   "ko": "친구요? 나는 친구는 안 팔아요. 아, 탁자요? 여기 앉아요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "bán",
+     "bán",
+     "반"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "bàn",
+     "bàn",
+     "반"
+    ],
+    [
+     "Ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ]
+   ],
+   "emoji": "😂"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Dạ, cho em một tô phở bọ.",
+   "rd": "야, 쪼 엠 못 또 퍼 보.",
+   "ko": "네, 벌레 쌀국수를 한 그릇 주세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "tô",
+     "tô",
+     "또"
+    ],
+    [
+     "phở",
+     "phở",
+     "퍼"
+    ],
+    [
+     "bọ",
+     "bọ",
+     "보"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Phở bọ?! Quán chị sạch lắm, không có bọ đâu! Phở bò chứ?",
+   "rd": "퍼 보?! 꽌 찌 싹 람, 콩 꼬 보 더우! 퍼 보 쯔?",
+   "ko": "벌레 쌀국수요?! 우리 가게는 아주 깨끗해요, 벌레는 없어요! 소고기 쌀국수 말이죠?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Phở",
+     "phở",
+     "퍼"
+    ],
+    [
+     "bọ",
+     "bọ",
+     "보"
+    ],
+    [
+     "Quán",
+     "quán",
+     "꽌"
+    ],
+    [
+     "sạch",
+     "sạch",
+     "싹"
+    ],
+    [
+     "bọ",
+     "bọ",
+     "보"
+    ],
+    [
+     "đâu",
+     "đâu",
+     "더우"
+    ],
+    [
+     "Phở",
+     "phở",
+     "퍼"
+    ],
+    [
+     "bò",
+     "bò",
+     "보"
+    ]
+   ],
+   "emoji": "😱"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Dạ đúng rồi, phở bò. Cho em ít muỗi thôi nha.",
+   "rd": "야 둥 로이, 퍼 보. 쪼 엠 잇 무오이 토이 냐.",
+   "ko": "네, 맞아요, 소고기 쌀국수요. 모기는 조금만 넣어 주세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "đúng",
+     "đúng",
+     "둥"
+    ],
+    [
+     "phở",
+     "phở",
+     "퍼"
+    ],
+    [
+     "bò",
+     "bò",
+     "보"
+    ],
+    [
+     "ít",
+     "ít",
+     "잇"
+    ],
+    [
+     "muỗi",
+     "muỗi",
+     "무오이"
+    ]
+   ],
+   "emoji": "😊"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Muỗi hả? Ở đây cũng không có muỗi luôn! Ít muối chứ gì?",
+   "rd": "무오이 하? 어 더이 꿍 콩 꼬 무오이 루온! 잇 무오이 쯔 이?",
+   "ko": "모기요? 여기는 모기도 없어요! 소금을 조금만 넣으라는 거죠?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Muỗi",
+     "muỗi",
+     "무오이"
+    ],
+    [
+     "Ở",
+     "ở",
+     "어"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "muỗi",
+     "muỗi",
+     "무오이"
+    ],
+    [
+     "Ít",
+     "ít",
+     "잇"
+    ],
+    [
+     "muối",
+     "muối",
+     "무오이"
+    ],
+    [
+     "gì",
+     "gì",
+     "이"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Dạ, ít muối. Cho em thêm một trái dưa nữa.",
+   "rd": "야, 잇 무오이. 쪼 엠 템 못 짜이 이어 느어.",
+   "ko": "네, 소금을 조금만요. 그리고 수박도 한 통 주세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "ít",
+     "ít",
+     "잇"
+    ],
+    [
+     "muối",
+     "muối",
+     "무오이"
+    ],
+    [
+     "thêm",
+     "thêm",
+     "템"
+    ],
+    [
+     "trái",
+     "trái",
+     "짜이"
+    ],
+    [
+     "dưa",
+     "dưa",
+     "이어"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Dưa hấu hả? Nguyên trái luôn hả? Thôi được, đợi chị chút.",
+   "rd": "이어 허우 하? 응우옌 짜이 루온 하? 토이 득, 더이 찌 쭛.",
+   "ko": "수박이요? 한 통을 통째로요? 알았어요, 잠깐만 기다려요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Dưa hấu",
+     "dưa hấu",
+     "이어 허우"
+    ],
+    [
+     "Nguyên",
+     "nguyên",
+     "응우옌"
+    ],
+    [
+     "trái",
+     "trái",
+     "짜이"
+    ],
+    [
+     "đợi",
+     "đợi",
+     "더이"
+    ],
+    [
+     "chút",
+     "chút",
+     "쭛"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Dạ, em khát nước quá.",
+   "rd": "야, 엠 캇 느억 꽈.",
+   "ko": "네, 제가 목이 너무 말라요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "khát",
+     "khát",
+     "캇"
+    ],
+    [
+     "nước",
+     "nước",
+     "느억"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Phở bò của em nè. Còn đây là trái dưa hấu, năm ký!",
+   "rd": "퍼 보 꾸어 엠 네. 꼰 더이 라 짜이 이어 허우, 남 끼!",
+   "ko": "소고기 쌀국수 나왔어요. 그리고 이건 수박이에요, 오 킬로예요!",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Phở",
+     "phở",
+     "퍼"
+    ],
+    [
+     "bò",
+     "bò",
+     "보"
+    ],
+    [
+     "Còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "đây",
+     "đây",
+     "더이"
+    ],
+    [
+     "trái",
+     "trái",
+     "짜이"
+    ],
+    [
+     "dưa hấu",
+     "dưa hấu",
+     "이어 허우"
+    ],
+    [
+     "ký",
+     "ký",
+     "끼"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Ủa, không phải! Em muốn trái dừa. Dừa! Để uống nước.",
+   "rd": "우어, 콩 파이! 엠 무온 짜이 여어. 여어! 데 우옹 느억.",
+   "ko": "어, 아니에요! 저는 코코넛을 원해요. 코코넛이요! 물을 마시려고요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "trái",
+     "trái",
+     "짜이"
+    ],
+    [
+     "dừa",
+     "dừa",
+     "여어"
+    ],
+    [
+     "Dừa",
+     "dừa",
+     "여어"
+    ],
+    [
+     "Để",
+     "để",
+     "데"
+    ],
+    [
+     "uống",
+     "uống",
+     "우옹"
+    ],
+    [
+     "nước",
+     "nước",
+     "느억"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Dừa thì phải nói dừa chứ! Chị cắt dưa rồi đó.",
+   "rd": "여어 티 파이 노이 여어 쯔! 찌 깟 이어 로이 도.",
+   "ko": "코코넛이면 코코넛이라고 해야죠! 수박은 벌써 잘랐어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Dừa",
+     "dừa",
+     "여어"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "dừa",
+     "dừa",
+     "여어"
+    ],
+    [
+     "cắt",
+     "cắt",
+     "깟"
+    ],
+    [
+     "dưa",
+     "dưa",
+     "이어"
+    ]
+   ],
+   "emoji": "😱"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Em xin lỗi chị. Em nói sai hoài.",
+   "rd": "엠 씬 로이 찌. 엠 노이 싸이 호아이.",
+   "ko": "죄송해요. 제가 자꾸 틀리게 말해요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "xin lỗi",
+     "xin lỗi",
+     "씬 로이"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "hoài",
+     "hoài",
+     "호아이"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Không sao. Hồi nãy em xin một cái bạn mà.",
+   "rd": "콩 싸오. 호이 나이 엠 씬 못 까이 반 마.",
+   "ko": "괜찮아요. 아까 친구를 하나 달라고 했잖아요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Hồi",
+     "hồi",
+     "호이"
+    ],
+    [
+     "nãy",
+     "nãy",
+     "나이"
+    ]
+   ],
+   "emoji": "😜"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "Dạ… em muốn nói cái bàn mà.",
+   "rd": "야… 엠 무온 노이 까이 반 마.",
+   "ko": "네… 탁자라고 말하려던 거였어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "muốn",
+     "muốn",
+     "무온"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "bàn",
+     "bàn",
+     "반"
+    ]
+   ],
+   "emoji": "😳"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "tl": "Thì giờ em có bạn rồi đó. Ngồi xuống, ăn dưa với chị nè.",
+   "rd": "티 여 엠 꼬 반 로이 도. 응오이 쑤옹, 안 이어 버이 찌 네.",
+   "ko": "그래서 이제 친구가 생겼잖아요. 앉아요, 나랑 같이 수박 먹어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Thì giờ",
+     "thì giờ",
+     "티 여"
+    ],
+    [
+     "Ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "ăn dưa",
+     "ăn dưa",
+     "안 이어"
+    ]
+   ],
+   "emoji": "😊"
+  }
+ ]
+}

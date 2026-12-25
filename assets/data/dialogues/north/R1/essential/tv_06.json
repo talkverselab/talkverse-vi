@@ -1,0 +1,508 @@
+{
+ "id": "tv_06",
+ "region": "R1",
+ "variant": "north",
+ "place": "",
+ "purpose": [
+  "essential"
+ ],
+ "domain": [
+  "essential"
+ ],
+ "title": "호칭 · 저를 부르는 말이 세 개예요",
+ "emoji": "👨‍👩‍👧",
+ "scene": "가족이 하는 민박집에 막 도착한 '나'. 교과서에서 배운 tôi 로 인사하자 딸 비가 고쳐 주고, 어머니와 꼬마 조카가 차례로 나타날 때마다 '나'를 가리키는 말이 바뀐다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "em(민박집 딸 비)",
+  "C": "cô(비의 어머니)",
+  "D": "bé(비의 어린 조카 빈)"
+ },
+ "register": "polite",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "expressions": [],
+ "b_gender": "female",
+ "f_written": true,
+ "cliff": "L1",
+ "series": "토크버스 필수 회화",
+ "free": true,
+ "written_by": "fable+gemini-1221",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Xin chào. Tôi tên là {name}.",
+   "rd": "씬 짜오. 또이 뗀 라 {name}.",
+   "ko": "안녕하세요. 저는 {name}입니다.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "chào",
+     "chào",
+     "짜오"
+    ],
+    [
+     "tên",
+     "tên",
+     "뗀"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Đừng nói \"tôi\" anh ơi, nghe lạ lắm. Anh lớn hơn em mà.",
+   "rd": "등 노이 \"또이\" 안 어이, 응에 라 람. 안 런 헌 엠 마.",
+   "ko": "\"tôi\"라고 하지 마세요, 어색하게 들려요. 저보다 나이가 많으시잖아요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Đừng",
+     "đừng",
+     "등"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "lạ",
+     "lạ",
+     "라"
+    ],
+    [
+     "lớn",
+     "lớn",
+     "런"
+    ],
+    [
+     "hơn",
+     "hơn",
+     "헌"
+    ]
+   ],
+   "tl_f": "Đừng nói \"tôi\" chị ơi, nghe lạ lắm. Chị lớn hơn em mà.",
+   "rd_f": "등 노이 \"또이\" 찌 어이, 응에 라 람. 찌 런 헌 엠 마.",
+   "emoji": "😂"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Thế tôi phải nói thế nào?",
+   "rd": "테 또이 파이 노이 테 나오?",
+   "ko": "그럼 저는 뭐라고 말해야 해요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "thế nào",
+     "thế nào",
+     "테 나오"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Anh nói \"anh\", còn em là \"em\". Em tên là Vy.",
+   "rd": "안 노이 \"안\", 꼰 엠 라 \"엠\". 엠 뗀 라 비.",
+   "ko": "자기를 \"anh\"이라고 하세요. 그리고 저는 \"em\"이에요. 제 이름은 비예요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "nói",
+     "nói",
+     "노이"
+    ],
+    [
+     "còn",
+     "còn",
+     "꼰"
+    ],
+    [
+     "tên",
+     "tên",
+     "뗀"
+    ]
+   ],
+   "tl_f": "Chị nói \"chị\", còn em là \"em\". Em tên là Vy.",
+   "rd_f": "찌 노이 \"찌\", 꼰 엠 라 \"엠\". 엠 뗀 라 비.",
+   "ko_f": "자기를 \"chị\"라고 하세요. 그리고 저는 \"em\"이에요. 제 이름은 비예요."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Chào em. Anh tên là {name}. Thế được chưa?",
+   "rd": "짜오 엠. 안 뗀 라 {name}. 테 득 쯔어?",
+   "ko": "안녕하세요. 제 이름은 {name}입니다. 이제 됐어요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Chào",
+     "chào",
+     "짜오"
+    ],
+    [
+     "tên",
+     "tên",
+     "뗀"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ]
+   ],
+   "tl_f": "Chào em. Chị tên là {name}. Thế được chưa?",
+   "rd_f": "짜오 엠. 찌 뗀 라 {name}. 테 득 쯔어?"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Vâng, được rồi ạ! A, mẹ em về kìa.",
+   "rd": "벙, 득 조이 아! 아, 메 엠 베 끼어.",
+   "ko": "네, 됐어요! 아, 저기 저희 엄마가 오시네요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "mẹ",
+     "mẹ",
+     "메"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "tl": "Chào cháu. Cháu ăn cơm chưa?",
+   "rd": "짜오 짜우. 짜우 안 껌 쯔어?",
+   "ko": "어서 와. 밥은 먹었니?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "cheerful",
+   "male": false,
+   "lemmas": [
+    [
+     "Chào",
+     "chào",
+     "짜오"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "cơm",
+     "cơm",
+     "껌"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Dạ chào… Anh chưa ăn ạ.",
+   "rd": "자 짜오… 안 쯔어 안 아.",
+   "ko": "안녕하세요… 오빠는 아직 안 먹었어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "chào",
+     "chào",
+     "짜오"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ]
+   ],
+   "tl_f": "Dạ chào… Chị chưa ăn ạ.",
+   "rd_f": "자 짜오… 찌 쯔어 안 아.",
+   "ko_f": "안녕하세요… 언니는 아직 안 먹었어요.",
+   "emoji": "🙏"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Ôi, không phải! Với mẹ em thì anh phải nói \"cháu\".",
+   "rd": "오이, 콩 파이! 버이 메 엠 티 안 파이 노이 \"짜우\".",
+   "ko": "아이고, 아니에요! 우리 엄마한테는 자기를 「아이」라고 해야 해요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Ôi",
+     "ôi",
+     "오이"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "mẹ",
+     "mẹ",
+     "메"
+    ],
+    [
+     "phải",
+     "phải",
+     "파이"
+    ],
+    [
+     "nói",
+     "nói",
+     "노이"
+    ]
+   ],
+   "tl_f": "Ôi, không phải! Với mẹ em thì chị phải nói \"cháu\".",
+   "rd_f": "오이, 콩 파이! 버이 메 엠 티 찌 파이 노이 \"짜우\"."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Vâng, cháu chào cô ạ. Cháu chưa ăn ạ.",
+   "rd": "벙, 짜우 짜오 꼬 아. 짜우 쯔어 안 아.",
+   "ko": "네, 안녕하세요, 아주머니. 저는 아직 안 먹었어요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "chào",
+     "chào",
+     "짜오"
+    ],
+    [
+     "chưa",
+     "chưa",
+     "쯔어"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ]
+   ],
+   "emoji": "🙏"
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "tl": "Giỏi quá! Vào ăn cơm với cô nào.",
+   "rd": "조이 꽈! 바오 안 껌 버이 꼬 나오.",
+   "ko": "잘하네! 들어와서 나랑 같이 밥 먹자.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "cheerful",
+   "male": false,
+   "lemmas": [
+    [
+     "Giỏi",
+     "giỏi",
+     "조이"
+    ],
+    [
+     "ăn",
+     "ăn",
+     "안"
+    ],
+    [
+     "cơm",
+     "cơm",
+     "껌"
+    ],
+    [
+     "nào",
+     "nào",
+     "나오"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "D",
+   "tl": "Cháu chào chú ạ! Chú là ai thế ạ?",
+   "rd": "짜우 짜오 쭈 아! 쭈 라 아이 테 아?",
+   "ko": "아저씨, 안녕하세요! 아저씨는 누구예요?",
+   "note": "",
+   "tags": [],
+   "twist": true,
+   "emotion": "cheerful",
+   "male": true,
+   "lemmas": [
+    [
+     "chào",
+     "chào",
+     "짜오"
+    ]
+   ],
+   "tl_f": "Cháu chào cô ạ! Cô là ai thế ạ?",
+   "rd_f": "짜우 짜오 꼬 아! 꼬 라 아이 테 아?",
+   "ko_f": "아줌마, 안녕하세요! 아줌마는 누구예요?",
+   "emoji": "😄"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Chú á? Anh mới hai mươi lăm tuổi thôi mà!",
+   "rd": "쭈 아? 안 머이 하이 므어이 람 뚜오이 토이 마!",
+   "ko": "아저씨라고? 형은 이제 겨우 스물다섯 살인데!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "á",
+     "á",
+     "아"
+    ],
+    [
+     "mới",
+     "mới",
+     "머이"
+    ],
+    [
+     "mươi lăm",
+     "mươi lăm",
+     "므어이 람"
+    ],
+    [
+     "tuổi",
+     "tuổi",
+     "뚜오이"
+    ]
+   ],
+   "tl_f": "Cô á? Chị mới hai mươi lăm tuổi thôi mà!",
+   "rd_f": "꼬 아? 찌 머이 하이 므어이 람 뚜오이 토이 마!",
+   "ko_f": "아줌마라고? 누나는 이제 겨우 스물다섯 살인데!",
+   "emoji": "😱"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Bin là cháu em. Với Bin thì anh là \"chú\" rồi.",
+   "rd": "빈 라 짜우 엠. 버이 빈 티 안 라 \"쭈\" 조이.",
+   "ko": "빈은 제 조카예요. 빈한테는 이제 「아저씨」예요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "teasing",
+   "lemmas": [],
+   "tl_f": "Bin là cháu em. Với Bin thì chị là \"cô\" rồi.",
+   "rd_f": "빈 라 짜우 엠. 버이 빈 티 찌 라 \"꼬\" 조이.",
+   "ko_f": "빈은 제 조카예요. 빈한테는 이제 「아줌마」예요."
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "Anh, cháu, chú… Một mình anh mà có tận ba cách gọi!",
+   "rd": "안, 짜우, 쭈… 못 민 안 마 꼬 떤 바 깍 고이!",
+   "ko": "오빠, 아이, 아저씨… 저는 한 사람인데 부르는 말이 세 개나 돼요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "tận",
+     "tận",
+     "떤"
+    ],
+    [
+     "cách",
+     "cách",
+     "깍"
+    ],
+    [
+     "gọi",
+     "gọi",
+     "고이"
+    ]
+   ],
+   "tl_f": "Chị, cháu, cô… Một mình chị mà có tận ba cách gọi!",
+   "rd_f": "찌, 짜우, 꼬… 못 민 찌 마 꼬 떤 바 깍 고이!",
+   "ko_f": "언니, 아이, 아줌마… 저는 한 사람인데 부르는 말이 세 개나 돼요!"
+  },
+  {
+   "num": 16,
+   "speaker": "D",
+   "tl": "Chú ơi, chú ngồi cạnh cháu nhé!",
+   "rd": "쭈 어이, 쭈 응오이 깐 짜우 녜!",
+   "ko": "아저씨, 아저씨는 제 옆에 앉으세요!",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "emotion": "excited",
+   "male": true,
+   "lemmas": [
+    [
+     "ngồi",
+     "ngồi",
+     "응오이"
+    ],
+    [
+     "cạnh",
+     "cạnh",
+     "깐"
+    ]
+   ],
+   "tl_f": "Cô ơi, cô ngồi cạnh cháu nhé!",
+   "rd_f": "꼬 어이, 꼬 응오이 깐 짜우 녜!",
+   "ko_f": "아줌마, 아줌마는 제 옆에 앉으세요!",
+   "emoji": "😆"
+  }
+ ]
+}

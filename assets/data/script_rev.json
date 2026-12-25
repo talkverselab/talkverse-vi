@@ -89,6 +89,10 @@
 "dialogues/north/R1/essential/tv_03.json": "e5b20d032b44",
 "dialogues/north/R1/essential/tv_04.json": "6dbbfc3cb31b",
 "dialogues/north/R1/essential/tv_05.json": "4e431687a817",
+"dialogues/north/R1/essential/tv_06.json": "07a00f463bfa",
+"dialogues/north/R1/essential/tv_08.json": "2a3b9f8e5309",
+"dialogues/north/R1/essential/tv_09.json": "bca9ba5fbb99",
+"dialogues/north/R1/essential/tv_10.json": "67fee7b06d44",
 "dialogues/north/R1/friends/r1_birthday_s1.json": "74aaf6b7e403",
 "dialogues/north/R1/friends/r1_cafe_s1.json": "0cc935be3480",
 "dialogues/north/R1/friends/r1_cafe_s2.json": "a4b239998225",
@@ -318,7 +322,7 @@
 "dialogues/north/R1/work/r1_office_s6.json": "e1f48b358052",
 "dialogues/north/R1/work/r1_office_s7.json": "84c6b74c29e1",
 "dialogues/north/R1/work/r1_office_s8.json": "4b166fdb3581",
-"dialogues/north/index.json": "5896d31116f3",
+"dialogues/north/index.json": "a303acf9449b",
 "dialogues/south/R1/chat/r1_msg_s1.json": "2ddf432d9882",
 "dialogues/south/R1/chat/r1_msg_s10.json": "e477ad68e167",
 "dialogues/south/R1/chat/r1_msg_s11.json": "355432347585",
@@ -404,6 +408,10 @@
 "dialogues/south/R1/essential/tv_03.json": "34c3bcfda987",
 "dialogues/south/R1/essential/tv_04.json": "c5975e2d3a7e",
 "dialogues/south/R1/essential/tv_05.json": "cc5615e9c2eb",
+"dialogues/south/R1/essential/tv_06.json": "c96670d4b9ee",
+"dialogues/south/R1/essential/tv_08.json": "8738f80956fb",
+"dialogues/south/R1/essential/tv_09.json": "00a97763748d",
+"dialogues/south/R1/essential/tv_10.json": "f7514eba708c",
 "dialogues/south/R1/friends/r1_birthday_s1.json": "2553d4a7f982",
 "dialogues/south/R1/friends/r1_cafe_s1.json": "57c8044dab94",
 "dialogues/south/R1/friends/r1_cafe_s2.json": "0f8983b59f4b",
@@ -633,7 +641,7 @@
 "dialogues/south/R1/work/r1_office_s6.json": "d3a3b30a034f",
 "dialogues/south/R1/work/r1_office_s7.json": "3a948fff5744",
 "dialogues/south/R1/work/r1_office_s8.json": "cc02bc134efc",
-"dialogues/south/index.json": "bc3f0ac1bc86",
+"dialogues/south/index.json": "c1cbc779aa21",
 "dialogues/vi_flirt_dialogues.json": "b5bb527f5e91",
 "dialogues/vi_r1_dialogues.json": "11e671035926",
 "dialogues/vi_r2_dialogues.json": "a6fb3f89f5df",
@@ -685,5 +693,5 @@
 "sentences/vi_r1_sentences.json": "edc9cf8db504",
 "sentences/vi_scene_cards.json": "4e81165e3fa3"
 },
-"rev": 78
+"rev": 79
 }
