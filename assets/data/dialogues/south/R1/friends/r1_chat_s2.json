@@ -101,7 +101,7 @@
    "num": 2,
    "speaker": "B",
    "tl": "Ủa {name}! Ông gửi lộn vô nhóm lớp rồi nè!",
-   "rd": "우어 {name}! 옹 그이 롱 보 뇸 럽 로이 네!",
+   "rd": "우어 {name}! 옹 그이 론 보 뇸 럽 로이 네!",
    "ko": "어 {name}! 그거 반 단톡방에 보냈어!",
    "note": "",
    "tags": [],
@@ -115,7 +115,7 @@
     [
      "lộn",
      "lộn",
-     "롱"
+     "론"
     ],
     [
      "nhóm",
@@ -130,12 +130,12 @@
    ],
    "emotion": "surprised",
    "tl_f": "Ủa {name}! Bà gửi lộn vô nhóm lớp rồi nè!",
-   "rd_f": "우어 {name}! 바 그이 롱 보 뇸 럽 로이 네!",
+   "rd_f": "우어 {name}! 바 그이 론 보 뇸 럽 로이 네!",
    "lemmas_f": [
     [
      "gửi lộn",
      "gửi lộn",
-     "그이 롱"
+     "그이 론"
     ],
     [
      "nhóm",

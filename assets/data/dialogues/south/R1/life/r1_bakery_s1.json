@@ -227,7 +227,7 @@
    "num": 8,
    "speaker": "A",
    "tl": "Anh nói lộn, cho anh hai cái bánh nha.",
-   "rd": "안 노이 롱, 쪼 안 하이 까이 반 냐.",
+   "rd": "안 노이 론, 쪼 안 하이 까이 반 냐.",
    "ko": "제가 잘못 말했어요, 빵 두 개 주세요.",
    "note": "",
    "tags": [],
@@ -241,7 +241,7 @@
     [
      "lộn",
      "lộn",
-     "롱"
+     "론"
     ],
     [
      "bánh",
@@ -251,7 +251,7 @@
    ],
    "emotion": "flustered",
    "tl_f": "Chị nói lộn, cho chị hai cái bánh nha.",
-   "rd_f": "찌 노이 롱, 쪼 찌 하이 까이 반 냐.",
+   "rd_f": "찌 노이 론, 쪼 찌 하이 까이 반 냐.",
    "emoji": "😅"
   }
  ],

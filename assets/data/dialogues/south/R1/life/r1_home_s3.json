@@ -227,7 +227,7 @@
    "num": 7,
    "speaker": "B",
    "tl": "Chết, em xếp lộn anh vô phòng trăng mật!",
-   "rd": "쩻, 엠 쎕 롱 안 보 퐁 짱 멋!",
+   "rd": "쩻, 엠 쎕 론 안 보 퐁 짱 멋!",
    "ko": "헉, 제가 신혼여행 방으로 잘못 배정했어요!",
    "note": "phòng trăng mật = 신혼여행 방 · lộn = 잘못(남부)",
    "tags": [],
@@ -246,7 +246,7 @@
     [
      "lộn",
      "lộn",
-     "롱"
+     "론"
     ],
     [
      "phòng",
@@ -261,7 +261,7 @@
    ],
    "emotion": "surprised",
    "tl_f": "Chết, em xếp lộn chị vô phòng trăng mật!",
-   "rd_f": "쩻, 엠 쎕 롱 찌 보 퐁 짱 멋!"
+   "rd_f": "쩻, 엠 쎕 론 찌 보 퐁 짱 멋!"
   },
   {
    "num": 8,
